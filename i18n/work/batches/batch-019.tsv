@@ -1,0 +1,85 @@
+u1495	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, this ⟦2⟧ won't synchronize its movement with identically named ⟦3⟧. This is useful when triggering many ⟦4⟧ with different speeds or different movement-lengths by the same name. If not set, the ⟦5⟧ entities with the same name will adjust their individual speeds to ⟦7⟧ simultaneously, orienting at how the first related ⟦6⟧ the game engine finds would behave timing-wise.
+u1496	<span style="color:#9fc5e8;"><b>Percentage of standard (0 - 100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 100 is default floor friction, less values for less slippery floor.
+u1497	Func_friction supports to have a name (even if it is not listed in object properties). You can set it by adding "targetname" key with ⟦1⟧ mode disabled. It can be kill-targeted.
+u1498	The ⟦1⟧ entity will modify the ground friction for all players moving inside of it. The ⟦2⟧ itself is non-solid and invisible. This entity can for example be used to simulate slippy surfaces as well as hard to navigate mud. You can add targetname manually to this entity.
+u1499	<b>1 </b> : Always non-solid : This makes entity non-solid- all collision info from this entity will be ignored.
+u1500	A ⟦2⟧ is made into solid world brushes upon map compilation. It only exists to be able to group objects in old versions of the Hammer editor, when it was still called Worldcraft. Still, you can use ⟦3⟧ for Vluzacn's compile operations like editing cliphull but it's highly recommended to use <a href="/entity-guide/func_detail">⟦1⟧</a> for this.
+u1501	<span style="color:#9fc5e8;"><b>Disable clipping</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Enable or disable collision of entity.
+u1502	<span style="color:#9fc5e8;"><b>Priority when faces overlap</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Prevents z-fighting. When two brushes have overlapping faces, this value controls which of those brushes faces have rendering priority.
+u1503	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to start it's movement. Only 'On' and 'Toggle' trigger use-types are accepted. Can be kill-targeted.
+u1504	<span style="color:#9fc5e8;"><b>First stop target</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : The name of the first <a href="/entity-guide/path_corner">⟦2⟧</a> (where the train starts). The ⟦3⟧ is teleported to this position on map start, no matter where it's placed.
+u1505	<span style="color:#9fc5e8;"><b>Damage to Take</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Point of damage to take before guntarget trigger an entity typed in "Fire on damage". Should be different than 0.
+u1506	<span style="color:#9fc5e8;"><b>Classification</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Set the class of the spawned ⟦2⟧. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href="https://wiki.svencoop.com/Class_Relationship_Table">monster class relation table</a>.
+u1507	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, this ⟦2⟧ starts enabled.
+u1508	Func_guntarget is a <a href="/entity-guide/func_train">⟦1⟧</a> able to fire it's target once, on receiving specified amount of damage. It need to be turned on (to make it move) in order to take a damage. Once it's gets activated it won't stop it's movement unless "killed". This entity cannot be stopped by triggering it nor reactivated. It is used in the Half-Life training course as gun target, hence the name.
+u1509	When moving, ⟦1⟧ can receive the damage like regular breakable entity, but when it stops, it behaves like regular ⟦2⟧- some projectiles would bounce off out of it's surface.
+u1510	<span style="color:#9fc5e8;"><b>Fire on damage</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Entity to trigger when ⟦2⟧ receive a specified in "Damage to Take" amount of damage. Trigger use-type is 'Toggle'.
+u1511	<span style="color:#9fc5e8;"><b>Custom Loop Sound</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : Sound file to play (in a loop) when charging is in progress, just after "Custom Start Sound".
+u1512	<span style="color:#9fc5e8;"><b>Trigger On Empty</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger when charges are fully consumed. Trigger use-type is 'Toggle'.
+u1513	<span style="color:#9fc5e8;"><b>Custom Juice Amount</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Custom max charges amount. '0' for default.
+u1514	<span style="color:#9fc5e8;"><b>Custom Denied Sound</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : Custom sound file override to play when ⟦2⟧ holds no more charges, but player is still attempting to drain more.
+u1515	<span style="color:#9fc5e8;"><b>Trigger on Recharged</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger when ⟦2⟧ recharge itself after depleting and waiting "Custom Recharge Time". Trigger use-type is 'Toggle'.
+u1516	The medkit will refill once the player has recharged his health to his maximum health; the healthcharger still needs to have health remaining for that to work.
+u1517	⟦1⟧ # (Default: 80, 80, 80): Sets how many health points health chargers store.
+u1518	<span style="color:#9fc5e8;"><b>Custom Recharge Time</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Time, in seconds, for ⟦2⟧ to replenish it's charges. '0' for default.
+u1519	Charging the medkit won't drain the healthcharger.
+u1520	<span style="color:#9fc5e8;"><b>Sound Replacement File</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Allows you to setup a sound replacement file ⟦3⟧ sounds. The path begins in '⟦4⟧', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a <a href="/entity-guide/custom_precache">⟦2⟧</a> point entity.
+u1521	<span style="color:#9fc5e8;"><b>Custom Start Sound</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : Custom sound file override to play when player starts using the ⟦2⟧.
+u1522	The ⟦2⟧ is a visible, solid entity which can be used just as a <a href="/entity-guide/func_button">⟦1⟧</a> can, and will refill 15 health points per second while using it. Multiple players can use it at the same time, but the ⟦3⟧ restored per second is distributed equally among them. Healthchargers refill themselves 30 seconds after being emptied. You can add targetname manually to this entity. CVars:
+u1523	Func_healthcharger supports to have a name (even if it is not listed in object properties). You can set it by adding "targetname" key with ⟦1⟧ mode disabled. Now entity can be killed and triggered to heal an activator by one point.
+u1524	<b>5 </b> : Gentle pulse
+u1525	<b>7 </b> : Candle B
+u1526	<b>1 </b> : Flicker A
+u1527	<b>9 </b> : Slow strobe
+u1528	<b>4 </b> : Fast strobe
+u1529	<b>6 </b> : Flicker B
+u1530	<b>10</b> : Fluorescent flicker
+u1531	<b>3 </b> : Candle A
+u1532	<b>2 </b> : Slow, strong pulse
+u1533	<b>8 </b> : Candle C
+u1534	<b>0 </b> : Normal
+u1535	<b>11</b> : Slow pulse, noblack
+u1536	<b>12</b> : Underwater
+u1537	<b>-3</b> : Grouped : Allow your texlights to be switchable. To use it, create a light entity with the same name as this brush entity. Turning the light on and off will now turn the texlights on and off, too.
+u1538	<span style="color:#9fc5e8;"><b>Texlight style</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Apply a style to texlights of this brush (texlights are textures specified in <a href="/entity-guide/info_texlights">⟦2⟧</a>. This is not required when using <a href="/entity-guide/light_surface">⟦3⟧</a>.
+u1539	<span style="color:#9fc5e8;"><b>Contents</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : It's used to change the 'contents' of this brush.
+u1540	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧. Can't be triggered. Can be kill-targeted.
+u1541	<b>-7</b> : Volumetric Light : Mimic water behaviour.
+u1542	Essentially an entirely non-solid ⟦1⟧. If it has toggleable textures, they will toggle when the entity is triggered.
+u1543	<b>-1</b> : Empty : Default, empty content. Nothing special happens when walking through ⟦1⟧.
+u1544	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the ⟦2⟧ will use its angles (Pitch Yaw Roll). This requires origin brush tied to it, otherwise it will pick world origin.
+u1545	Even if non-solid, this entity still adds clipnodes. Set "⟦2⟧ Disable Clipping" to 'Always non-solid' to prevent that or add ⟦1⟧ key with value of 1. Alternatively, use ⟦3⟧ texture instead of ⟦4⟧ on faces that have the texture on the entity.
+u1546	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to enable or disable it. Depending on trigger use-type: 'On'- enable ladder, 'Toggle'- toggle ladder, 'Off'- disable ladder. Can be kill-targeted.
+u1547	<b>1</b> : Start Off : Ladder starts disabled, must be further triggered to be enabled.
+u1548	<span style="color:#9fc5e8;"><b></b></span> <kbd class="tooltip" data-tooltip="flags">⟦1⟧</kbd> : Keyvalue_Description_here
+u1549	Invisible brush entity which allows players to climb on its surface on touch. Player won't stop using the ladder unless jumping off or moving away from the ladder's surface sideways. Ladders on ceilings works as well. Sloped ladders produce unsatisfactory results and should not be used. Touching a ladder while falling will nullify the player's velocity and safe him from falling damage. Usually used in combination with a <a href="/entity-guide/func_illusionary">⟦1⟧</a> with ladder-textures for the visual counterpart.
+u1550	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Update display only every two frames instead of every frame, this improves performance.
+u1551	<b>0 </b> : { Textures : Apply display on every surface.
+u1552	<span style="color:#9fc5e8;"><b>Texture Mode</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Set which textures on this brush are replaced by display.
+u1553	<b>1 </b> : All Textures : All transparent textures, those which names starts with '{' character.
+u1554	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Enables collision.
+u1555	<b>2 </b> : Named Texture : Textures with name specified in "Texture Name" keyvalue below.
+u1556	<span style="color:#9fc5e8;"><b>Texture Name</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of the texture to apply display on. Works only when "Texture Mode" is set to 'Named Texture'.
+u1557	<span style="color:#9fc5e8;"><b>Zoom</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Scales image the ⟦2⟧ is displaying.
+u1558	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to enable or disable it. Depending on trigger use-type: 'On'- enable mirror, 'Toggle'- toggle mirror, 'Off'- disable mirror. Can be kill-targeted.
+u1559	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u1560	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If selected, ⟦2⟧ need to be enabled.
+u1561	Mirrors can be moved an rotated by <a href="/entity-guide/trigger_setorigin">⟦1⟧</a>. In that case remember to tie origin brush to ⟦2⟧.
+u1562	<span style="color:#9fc5e8;"><b>Min Render Distance</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Minimum render distance in which ⟦2⟧ is rendering. Leave empty or set to 0 for no minimum distance threshold.
+u1563	<span style="color:#9fc5e8;"><b>Max ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Target frames per second rendered by this ⟦3⟧. Decreasing improves performance.
+u1564	Func_mirror is experimental entity that simulates mirror on a brush surfaces with textures of your choice. This entity can be freely triggered to ⟦2⟧ rendering. Mirror also supports any movement type (by <a href="/entity-guide/trigger_setorigin">⟦1⟧</a>).
+u1565	<span style="color:#9fc5e8;"><b>Max Render Distance</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Maximum render distance in which ⟦2⟧ is rendering. Leave empty or set to 0 for infinite.
+u1566	Brush entity that displays view of target <a href="/entity-guide/trigger_camera">⟦1⟧</a> on selected surfaces, turning it into display screen. This entity can be freely triggered to ⟦2⟧ rendering.
+u1567	<span style="color:#9fc5e8;"><b>Zoom</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Scales image the ⟦2⟧ is displaying.
+u1568	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to enable or disable it. Depending on trigger use-type: 'On'- enable monitor, 'Toggle'- toggle monitor, 'Off'- disable monitor. Disabled monitor still renders the brush. Can be kill-targeted.
+u1569	<span style="color:#9fc5e8;"><b>Width (Resolution)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Resolution (width). Better keep it low.
+u1570	<span style="color:#9fc5e8;"><b>Height (Resolution)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Resolution (height). Better keep it low.
+u1571	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If selected, ⟦2⟧ need to be enabled.
+u1572	<span style="color:#9fc5e8;"><b>Min Render Distance</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Minimum render distance in which ⟦2⟧ is rendering. Leave empty or set to 0 for no minimum distance threshold.
+u1573	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Specify <a href="/entity-guide/trigger_camera">⟦2⟧</a> to display a view from.
+u1574	<span style="color:#9fc5e8;"><b>Max ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Target frames per second rendered by this ⟦3⟧. Decreasing improves performance.
+u1575	<span style="color:#9fc5e8;"><b>Max Render Distance</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Maximum render distance in which ⟦2⟧ is rendering. Leave empty or set to 0 for infinite.
+u1576	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to enable or disable monster clipping. Depending on trigger use-type: 'On'- enable clip, 'Toggle'- toggle clip, 'Off'- disable clip. Can be kill-targeted.
+u1577	This is an invisible entity which will block all monsters who have the "⟦3⟧"-spawnflag enabled. Starts enabled, but can be toggled on and off by trigger. To make ⟦2⟧ disabled at start use <a href="/entity-guide/trigger_auto">⟦1⟧</a>.
+u1578	<span style="color:#9fc5e8;"><b>Spread Radius</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Mortars spreading radius, bombs will spawn randomly within specified radius.
+u1579	<b>0 </b> : Random : Makes mortars spawn randomly within volume of ⟦1⟧.

@@ -1,0 +1,85 @@
+u3375	<b>2 </b> : 传送
+u3376	<span style="color:#9fc5e8;"><b>溢出路径点</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果此路径点已满，怪物将转而前往指定的路径点。如果提供的溢出点已被移除或不可用，怪物将停留在上一个路径点或位置，直到有空位。
+u3377	<b>4 </b> : 不移动
+u3378	<b>2 </b> : 调查区域 : 在附近区域走动。
+u3379	<span style="color:#9fc5e8;"><b>强制完成路径点</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 强制怪物即使找到更高优先级的路径，也要完成这个特定的 ⟦2⟧，前提是未满足停止条件。在行程和离开期间，这会禁用对 ⟦3⟧ / ⟦4⟧ 的评估。
+u3380	<span style="color:#9fc5e8;"><b>等待主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。怪物将在此等待，直到 multisource 被激活。
+u3381	<span style="color:#9fc5e8;"><b>离开时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当怪物完成离开动画时要触发的目标。如果没有离开动画，则在等待结束后立即触发。
+u3382	<span style="color:#9fc5e8;"><b>停止条件时触发</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果此 ⟦2⟧ 因停止条件（例如出现新的敌人）而放走怪物，则可以触发某个目标。
+u3383	<span style="color:#9fc5e8;"><b>离开动画</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 离开路径点之前播放的动画。如果存在动画，则在动画完成后触发“离开时目标”。
+u3384	<b>1 </b> : 环顾四周 : 留在原地，环顾四周。
+u3385	<span style="color:#9fc5e8;"><b>占用者半径</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 如果怪物位于此 ⟦2⟧ 的半径内，它就会占用一个占用者名额。
+u3386	<span style="color:#9fc5e8;"><b>到达动画后触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 完成到达动画时要触发的实体。如果没有到达动画，则在“到达时触发”被触发之后触发。
+u3387	<span style="color:#9fc5e8;"><b>移动到位置</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 怪物将如何移动到该路径点。
+u3388	Path_waypoint 是一种路径点实体，大部分情况下工作正常，但存在一些小 bug。它需要测试，请记住某些键值可能无法正常工作。此实体最重要的特性是：跟随它的怪物总能完成自己的路线，即使被阻挡、被攻击、被干扰，或在 ⟦3⟧ 被覆盖、被复活之后也是如此。使用时，在 ⟦2⟧ 的“路径名称”键值中指定第一个 ⟦1⟧ 的名称。
+u3389	<b>0 </b> : 播放等待动画（默认） : 播放“等待动画”中指定的等待动画。
+u3390	<span style="color:#9fc5e8;"><b>最大占用者数量</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 此路径点一次最多只接受这么多怪物。
+u3391	怪物很容易因道路被阻挡、与它们交互等操作而被打断。它们会在处理完干扰后完成路线，但也有可能从头开始整条路径，而不是从上一个节点继续。
+u3392	<span style="color:#9fc5e8;"><b>等待时间</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 到达该位置后，怪物必须等待这段时间才能移动到下一个路径点，并且要等到这段时间之后才会触发任何目标。
+u3393	<span style="color:#9fc5e8;"><b>下一个路径点</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 实体到达此 ⟦3⟧ 后要前往的下一个 ⟦2⟧ 的名称。
+u3394	<span style="color:#9fc5e8;"><b>朝向路径点方向</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为“是”，怪物的 ⟦3⟧ 将逐渐变化，以匹配 ⟦2⟧ 的 ⟦4⟧
+u3395	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。
+u3396	当未指定“等待动画”且等待活动设为“播放等待动画”时，怪物会在等待期间播放其最后的移动动画。
+u3397	<span style="color:#9fc5e8;"><b>到达时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 每当怪物到达此处时要触发的实体。
+u3398	<b>3 </b> : 转向面对
+u3399	<span style="color:#9fc5e8;"><b>等待动画</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在此路径点等待时播放的动画。（循环播放）如果动画为空，怪物将站在原地。如果等待时间为零，则不使用此项。
+u3400	<span style="color:#9fc5e8;"><b>等待至满员</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 强制怪物等待，直到此路径点满员后才能前往下一个路径点。如果“最大占用者数量”为 0，将出现地图错误消息。
+u3401	<span style="color:#9fc5e8;"><b>在半径内移动</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 当进入半径内时，即视为怪物已移动到该路径点。仅适用于行走/奔跑。
+u3402	<span style="color:#9fc5e8;"><b>等待活动</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 控制怪物在此 ⟦2⟧ 等待时的行为。
+u3403	<b>3 </b> : 使用 ⟦1⟧ : 等待时让怪物的 ⟦2⟧ 接管。
+u3404	<span style="color:#9fc5e8;"><b>到达动画</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 到达时播放的动画。
+u3405	当下一个路径点因 'Maximum # Occupant' 而溢出时，正在等待空位的怪物会出现动画问题。
+u3406	player_loadsaved 用于在屏幕淡出并显示自定义屏幕消息后重新开始地图。
+u3407	<span style="color:#9fc5e8;"><b>重载延迟</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 触发此实体重新开始地图后的延迟。请注意，此时间并非在屏幕淡出结束后才开始计算，因此设置此值时应考虑“淡出持续时间”和“保持淡出时间”。例如“淡出持续时间”为 2，“保持淡出时间”为 1.5，则重载延迟的理想值为 2 + 1.5 = 3.5。
+u3408	<span style="color:#9fc5e8;"><b>显示消息延迟</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 触发此实体后到显示文本之间的延迟。
+u3409	<span style="color:#9fc5e8;"><b>淡出持续时间（秒）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 淡出效果淡入所需的时间（秒）。
+u3410	<span style="color:#9fc5e8;"><b>保持淡出（秒）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 完全淡入后的屏幕保持的时间（秒）。
+u3411	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来重新开始地图。
+u3412	<span style="color:#9fc5e8;"><b>要显示的消息</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在屏幕上显示的文本。
+u3413	<span style="color:#9fc5e8;"><b>淡出颜色 (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : 要使用的淡出颜色。
+u3414	此笔刷实体的作用与 <a href="/entity-guide/trigger_respawn">⟦1⟧</a> 相同：触发时会将玩家重生到任意已激活的生成点，但只筛选触发瞬间位于区域内部或外部的玩家。玩家的物品栏保持不变。
+u3415	<span style="color:#9fc5e8;"><b>区域类型</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置此实体被触发时，是重生位于其内部的所有玩家还是外部的所有玩家。
+u3416	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来重生玩家。所有触发使用类型的作用都相同。可被 killtarget 移除。
+u3417	<b>0</b> : 重生外部所有玩家 : 触发时只重生位于 ⟦1⟧ 笔刷外部的玩家，笔刷内的玩家被忽略。
+u3418	<b>1</b> : 重生内部所有玩家 : 触发时只重生位于 ⟦1⟧ 笔刷外部的玩家，笔刷内的玩家被忽略。
+u3419	<b>1 </b> : 所有玩家 : 移除地图上所有人的装备。
+u3420	<b>2 </b> : 除激活者外的所有玩家 : 移除除脚本的 !activator 之外的所有人的装备——例如移除除按下指向此实体的按钮的玩家之外所有人的装备。
+u3421	<b>0 </b> : 仅激活者（默认） : 仅移除脚本的 !activator，例如按下指向此实体的按钮的玩家。
+u3422	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : （也）移除 ⟦2⟧ 防护服。
+u3423	<span style="color:#9fc5e8;"><b>要移除装备的玩家</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 允许更改哪些玩家会受到 ⟦2⟧ 的影响。
+u3424	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来移除玩家的武器。所有触发使用类型的作用都相同。可被 killtarget 移除。
+u3425	移除玩家的所有武器和弹药。也可以移除 ⟦1⟧ 防护服。
+u3426	<span style="color:#9fc5e8;"><b>倾听者类型</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 怪物在“说”语句时看向的实体名称。
+u3427	<b>1 </b> : 中等半径 : 约 768 个单位。
+u3428	<b>0 </b> : 小半径 : 约 384 个单位。
+u3429	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 只能被激活一次。
+u3430	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 仅当此怪物正在跟随玩家（通过 '⟦2⟧' 跟随命令）时才说话。
+u3431	<span style="color:#9fc5e8;"><b>音效半径</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 自定义音效半径（与 <a href="/entity-guide/ambient_generic">⟦2⟧</a> 中的半径标记类似）。
+u3432	<span style="color:#9fc5e8;"><b>音量 0-10</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 说话者的可听度。
+u3433	<span style="color:#9fc5e8;"><b>再次触发前延迟</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 播放语句之间的时间间隔。当语句有名称时，此功能被禁用。
+u3434	<b>3 </b> : 到处播放 : 音效将在所有地方播放。
+u3435	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 语句播放时要触发的实体。触发使用类型为 'Toggle'。
+u3436	允许任何怪物说出预先组合好的语句或自定义音频文件。会根据文件内容自动进行口型同步。如果语句没有指定名称，它将在地图开始时或达到搜索半径时被激活。
+u3437	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 语句播放时要移除的实体。
+u3438	<span style="color:#9fc5e8;"><b>语句时间</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 怪物说话持续的时间（秒）。最佳取值是音效文件的时长。
+u3439	音效文件会自动预缓存（不同于怪物类中的语句）。
+u3440	<span style="color:#9fc5e8;"><b>说话者类型</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 将要“说出”此语句的怪物的名称 ⟦2⟧ 类名。如果指定了类名，则使用搜索半径（当具有指定类名的怪物到达半径内时激活语句）。
+u3441	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来播放语句。仅当“搜索半径”设为 '0' 时才会生效。所有触发使用类型的作用都相同。可被 killtarget 移除。
+u3442	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 此语句不能与其他语句同时播放（从当前被调用的语句中随机挑选）。还会覆盖任何其他语句（类似中断语音，但全局生效），但其他怪物的默认语句除外。
+u3443	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 覆盖受影响怪物当前的语音（包括默认语音）。不过，某些怪物交互仍可能打断此语句。
+u3444	<span style="color:#9fc5e8;"><b>语句名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要播放的语句名称（来自“sentences.txt”）或音效文件。输入音效文件时会自动进行口型同步。要使用音效文件，请先写 '+' 符号，再写带路径的文件名（例如，如果要设置位于“⟦2⟧”中的文件，请输入 '+⟦3⟧'。
+u3445	<b>2 </b> : 大半径 : 约 1536 个单位。
+u3446	<span style="color:#9fc5e8;"><b>搜索半径</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 搜索有效目标怪物的半径（单位）。仅当你为“说话者类型”指定了怪物类名时才会生效。会禁用直接触发。设为 0 可禁用。
+u3447	<b>0 </b> : 否 : 默认且唯一无 bug 的设置。空闲动画会循环播放，直到被触发播放动作动画。
+u3448	<b>2 </b> : 奔跑 : 怪物会跑到此实体的位置，不播放空闲动画，自动播放动作动画。
+u3449	<b>4 </b> : 瞬移 : 传送到此实体，然后播放空闲动画，直到被触发。
+u3450	如果将“移动到位置”设为“否 - 转向面对”，则触发此实体时空闲动画不会停止播放。
+u3451	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来播放序列。如果指定了空闲动画，这也会切换空闲动画。所有触发使用类型的作用都相同。可被 killtarget 移除，这同时会停止动作动画和空闲动画。
+u3452	<b>1 </b> : 行走 : 怪物会走到此实体的位置，不播放空闲动画，自动播放动作动画。
+u3453	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 除非怪物完成它，否则序列不会结束。怪物可以受到伤害，但不会死亡。
+u3454	<span style="color:#9fc5e8;"><b>空闲动画</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果设置，此动画会为目标怪物播放，直到 ⟦2⟧ 被触发。该动画应为空闲动画，且 ⟦3⟧ 需要设置 targetname 才能生效。
+u3455	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 序列结束时移除的实体。
+u3456	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 序列结束时触发的实体。触发使用类型为 'Toggle'。
+u3457	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : ⟦2⟧ 完成后不会被移除，从而可以再次使用。
+u3458	如果将“移动到位置”设为“奔跑”或“行走”，则不会播放空闲动画，且整个动画的播放不够平滑。
+u3459	<b>5 </b> : 否 - 转向面对 : 空闲动画无限循环播放，会阻止动作动画，因此无法触发此实体。

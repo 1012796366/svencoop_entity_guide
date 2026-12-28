@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>trigger_autosave | Sven Coop Manor</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="generator" content="GravCMS" />
+    <meta name="description" content="Sven Co-op Entity Guide and mapping resources" />
+
+    <link rel="icon" type="image/png" href="/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/trigger_autosave" />
+
+                            
+      
+    <link href="/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+
+    <script src="/user/themes/darkquark/js/checkboxCommon.js"></script>
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+            <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>                    </section>
+                    <section class="navbar-section desktop-menu">
+
+                        <nav class="dropmenu animated">
+                                                    <ul class="langswitcher">
+</ul>                                                                            
+<ul >
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+                                                </nav>
+
+                        
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+    
+    
+        <section id="start">
+                    <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>trigger_autosave</h2></div>
+            <div class="columnwrap entitylastmodified">
+                Modified <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="/entity-guide/trigger_autosave/preview.png" alt="" /></p>
+</div>
+<div class="column entityentry">
+<p>Obsolete in Sven Co-op. Used in Half-Life to create auto-save.</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>Keyvalues</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> Display Common Keyvalues</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy Function</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> :
+Name of the function to use from already parsed .as script files when entity is destroyed (killed) in any way. If the function belongs to namespace, you must use prefix with the namespace name (e.g. mynamespace::MyFunction) for the keyvalue.</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> :
+Set name of trigger_autosave so other entities can trigger it.</p>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-1">
+<span style="color:#cae4fc;"><b>ZHLT Keyvalues</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT Template Model Target</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_usemodel</kbd> :
+For Brush entities: sets brush model template of this entity. Set it to the name of other brush entity (now called a template) and it's brush model will be used instead. Templates might save server resources by "copying" single brush entity (template identified by name) and using it in multiple places (can be used for entities like tables, columns, barrels, cars e.t.c.). Also one template occupies only one entity slot when compiling a map, no matter how many entities refers to it. For model-based point entities: copy display model of specified entity, to use it's model instead. Using "Custom model" is more appropriate in most cases, however, when it's not possible, use "ZHLT Copy Lighting From Target".</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT Copy Lighting From Target</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_copylight</kbd> :
+For Brush entities: copies light info from specified entity. This can be useful when we want this entity to be light up in a similar way the other entity of the map is, e.g. we have few func_pushables on map, and they are lit differently, tough they can be moved (and lightning is not updated on dynamic entities), it may looks shabby. With this keyvalue we can prevent this making all func_pushables received light in a same way. Another example: we have few windows in corridor (e.g. func_breakables), all of them receive a light in acceptable way, but the last window receive part of the light from another room and breaking whole atmosphere. We can set this window "Copy Lightning From Target" to any other window to fix this. Note that this can be also used for completely different entities, so we copy lightning from func_door to func_breakable as well.
+For model-based point entities: if model lightning does not satisfy you (e.g. it's too dark) you can specify a name of entity here to copy it's lightning values- it can be other model-based entity or simply <a href="/entity-guide/info_target">info_target</a>.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT Disable Clipping</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_noclip</kbd> :
+Enable or disable collision of entity.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : Default : Keep default collision.</li>
+<li><b>1 </b> : Always non-solid : This makes entity non-solid- all collision info from this entity will be ignored. Use it in case when entity have no build-in collision disabling ability (e.g. by selecting "Passable" flag in func_door) and you much desire to disable collision for this entity.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT Invisible</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_invisible</kbd> :
+Brush entities only. Determines if entity should be visible.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : Visible (default)</li>
+<li><b>1 </b> : Invisible</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT Custom Shadow (when opaque)</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_customshadow</kbd> :
+Opaque brush entities only. If "ZHLT Ligth Flags" of this entity uses any of the option with 'Opaque' word, this will allow to customize shadow dropped by this entity. Value format: [0 - 1.0] [0 - 1.0] [0 - 1.0], use three values for color or only one for transparency.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT Embed Light Map (when translucent)</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_embedlightmap</kbd> :
+Transparent brush entities only. Set it to 'Yes' and this transparent entity will take a light from environment making it looks much more natural. Use it when entities (e.g. glass represented by func_wall) omits lightning from surrounding. Note that this is expensive so shouldn't be used too often, but resolution of those lightmaps can be controlled by keyvalue explained below.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No (default)</li>
+<li><b>1 </b> : Yes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT Embed Light Map Resolution</b></span> <kbd class="tooltip" data-tooltip="integer">zhlt_embedlightmapresolution</kbd> :
+Value of power of two that controls the resolution of embedded lightmaps of transparent textures (see keyvalue above). Higher value for better optimization. Default and recommended value is 4.</p>
+</div>
+</div>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>Master</b></span> <kbd class="tooltip" data-tooltip="string">master</kbd> :
+Name of the <a href="/entity-guide/multisource">multisource</a> entity that (temporary) locks this trigger_autosave. If master is specified the trigger_autosave will be disabled and it will not save the game. When <a href="/entity-guide/multisource">multisource</a> entity is triggered/being triggering by all possible inputs, the trigger_autosave will be unlocked. When <a href="/entity-guide/multisource">multisource</a> lost at least one input signal, the entities becomes locked again.</p>
+</div>
+</div>
+        </div>
+    </div>
+
+                </section>
+            </section>
+                </section>
+
+    </div>
+
+            <section id="footer" class="section bg-gray">
+    <section class="container grid-lg">
+        <div class="theme-switch">
+   			<div class="switch"></div>
+  		</div>		
+        <p style="float: left">
+			<a href="http://www.svencoop.com/"><img src="https://www.svencoop.com/images/svenbutton.gif" alt="Sven Co-op" /></a>
+			<a href="http://scmapdb.com/"><img src="http://scmapdb.wdfiles.com/local--files/site:images/scmapdb.gif" alt="Sven Co-Op Map Database" /></a>
+			<a href="https://svencoopedia.fandom.com/"><img alt="Sven Co-Opedia" src="/user/pages/images/scpedia.png" /></a>
+		</p>
+    </section>
+</section>    
+        <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>            </div>
+            <nav class="overlay-menu">
+                
+<ul class="tree">
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+            </nav>
+        </div>
+    </div>
+    
+    <script src="/user/plugins/simplesearch/js/simplesearch.js"></script>
+
+
+</body>
+</html>

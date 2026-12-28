@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>trigger_endsection · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="在 Sven Co-op 中已过时。在 Half-Life 中用于结束游戏（而非地图）。请改用 game_end。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/trigger_endsection">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>trigger_endsection</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>在 Sven Co-op 中已过时。在 Half-Life 中用于结束游戏（而非地图）。请改用 <a href="../../entity-guide/game_end/index.html">game_end</a>。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 trigger_endsection 的名称，以便其他实体可以触发它。</p>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<span style="color:#cae4fc;"><b>ZHLT 键值</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 模板模型目标</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_usemodel</kbd> : 对于笔刷实体：设置此实体的笔刷模型模板。将其设为另一个笔刷实体（现称为模板）的名称，就会改用该实体的笔刷模型。模板可以通过“复制”单个笔刷实体（按名称标识的模板）并在多处使用来节省服务器资源（可用于桌子、柱子、桶、汽车等实体）。此外，编译地图时，无论有多少实体引用某个模板，该模板都只占用一个实体槽位。对于基于模型的点实体：复制指定实体的显示模型，以改用它的模型。在大多数情况下，使用“自定义模型”更为合适，但如果无法使用，请使用“ZHLT 从目标复制光照”。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 从目标复制光照</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_copylight</kbd> : 对于笔刷实体：从指定实体复制光照信息。当我们希望此实体以与地图中其他实体相似的方式被照亮时，这会很有用。例如，地图上有几个 func_pushables，它们的光照各不相同，但它们可以移动（而动态实体上的光照不会更新），看起来可能会很粗糙。借助此键值，我们可以避免这种情况，让所有 func_pushables 以相同的方式接收光照。另一个例子：走廊里有几扇窗户（例如 func_breakables），它们的光照都还可以接受，但最后一扇窗户从另一个房间接收到了一部分光线，破坏了整体氛围。我们可以把这扇窗户的“从目标复制光照”设为任意另一扇窗户来修复。请注意，这也可以用于完全不同的实体，因此我们也可以把光照从 func_door 复制到 func_breakable。对于基于模型的点实体：如果你对模型光照不满意（例如太暗），可以在此指定一个实体的名称，以复制它的光照数值——它可以是另一个基于模型的实体，或者干脆是 <a href="../../entity-guide/info_target/index.html">info_target</a>。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 禁用裁剪</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_noclip</kbd> : 启用或禁用实体的碰撞。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 默认 : 保持默认碰撞。</li>
+<li><b>1 </b> : 始终非固体 : 这会使实体变为非固体——该实体的所有碰撞信息都会被忽略。当实体没有内置的禁用碰撞能力（例如在 func_door 中选择“Passable”标记），而你非常希望禁用此实体的碰撞时，可以使用它。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 不可见</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_invisible</kbd> : 仅限笔刷实体。决定实体是否可见。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 可见（默认）</li>
+<li><b>1 </b> : 不可见</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 自定义阴影（不透明时）</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_customshadow</kbd> : 仅限不透明笔刷实体。如果此实体的“ZHLT 光照标记”使用了任何含 'Opaque' 一词的选项，就可以自定义该实体投下的阴影。数值格式：[0 - 1.0] [0 - 1.0] [0 - 1.0]，三个值表示颜色，或只用一个值表示透明度。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 嵌入光照贴图（半透明时）</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_embedlightmap</kbd> : 仅限透明笔刷实体。将其设为 'Yes'，这个透明实体会从周围环境获取光照，看起来会自然得多。当实体（例如由 func_wall 表示的玻璃）忽略周围的光照时，可以使用它。请注意，这开销很大，因此不应过于频繁地使用，但这些光照贴图的分辨率可以通过下方说明的键值来控制。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否（默认）</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 嵌入光照贴图分辨率</b></span> <kbd class="tooltip" data-tooltip="integer">zhlt_embedlightmapresolution</kbd> : 取值为 2 的幂，用于控制透明贴图所嵌入光照贴图的分辨率（见上方键值）。数值越高，优化效果越好。默认且推荐的值为 4。</p>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>段落</b></span> <kbd class="tooltip" data-tooltip="string">section</kbd> :</p>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1</b> : <span style="color:#9fc5e8;">USE Only</span></p>
+</li>
+</ul>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/trigger_endsection" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

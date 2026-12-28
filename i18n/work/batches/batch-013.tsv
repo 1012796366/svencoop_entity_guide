@@ -1,0 +1,85 @@
+u1016	<b>13</b> : Bright Large
+u1017	<span style="color:#9fc5e8;"><b>Room Type</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Pick the ambient effect here. There are 29 options.
+u1018	<b>6 </b> : Tunnel Medium
+u1019	<b>22</b> : Biggest Room
+u1020	<b>5 </b> : Tunnel Small
+u1021	<b>28</b> : Weirdo - Psychotic
+u1022	<b>24</b> : Cavern Medium
+u1023	<b>11</b> : Bright Small
+u1024	<b>15</b> : Water Medium
+u1025	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to apply sound effect to entities in radius- only when 'Use only' and 'Radius' are used. Every trigger use-type works uniformly. Can be kill-targeted but already applied effects persist.
+u1026	<b>21</b> : Bigger Room
+u1027	<b>7 </b> : Tunnel Large
+u1028	<b>1 </b> : Generic
+u1029	<b>20</b> : Big Room
+u1030	When a player spawns within the radius of an ⟦1⟧, he won't be affected.
+u1031	<b>19</b> : Concrete Large
+u1032	Allows you to set up specific ambient effects for increasing the sound experience and making it consistent with the visuals of your map.
+u1033	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the ⟦2⟧ entity will start enabled. Makes sense only in combination with the 'Toggle'-flag above.
+u1034	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to make a spark or toggle sparks if 'Toggle' flag is used. Every trigger use-type works uniformly. Can be kill-targeted.
+u1035	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Instead of emitting one spark whenever it is fired, the ⟦2⟧ will automatically emit multiple sparks consecutively, with a delay between them, while activated.
+u1036	The ⟦1⟧ entity is used for emitting the visuals and sounds of a spark, often used for implying cut electric cables, broken buttons and malfunctioning machinery.
+u1037	<span style="color:#9fc5e8;"><b>Max Delay</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Set the maximum delay, in seconds, between sparks, when the 'Toggle'-flag is set. Otherwise, this is redundant.
+u1038	<b>0</b> : Default : Default setting.
+u1039	There is no key as of yet to set the initial frame of the ⟦2⟧ for it to draw. This must be done manually by changing the ⟦3⟧'s "frame" key via <a href="/entity-guide/trigger_changevalue">⟦1⟧</a>.
+u1040	<b>4</b> : Orientated : Orientated: Sprite is oriented to the worlds, uses it's angles and it's not rotating.
+u1041	<span style="color:#9fc5e8;"><b>Draw Type / Orientation</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Feature that allows to override view port of the sprite.
+u1042	<span style="color:#9fc5e8;"><b>Scale</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Set the scale of the sprite effect. This defaults to 0.25 if not set.
+u1043	Sprite alignment can also be set through the sprite itself. To do this, edit byte at offset 8 (meaning the 9th byte) in the sprite file using a ⟦1⟧ editor: 00: Sprite fixed on vertical axis- ⟦2⟧; 01: Not supported- ⟦3⟧; 02: Normal behaviour, sprite always faces you- ⟦4⟧; 03: Sprite is fixed in space and can be rotated using angles- ⟦5⟧; 04: As ⟦6⟧, but sprite can be rotated relatively to perspective using angles- ⟦7⟧.
+u1044	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the sprite animation won't loop and end after cycling through all of its frames once. If the sprite is not animated, only the first frame will show for a moment.
+u1045	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Causes the ⟦2⟧ effect to be visible from map-load onwards. Useful when the ⟦3⟧ has a targetname. Makes little to no sense in combination with "Play Once".
+u1046	<span style="color:#9fc5e8;"><b>Framerate</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Sprite framerate.
+u1047	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set along with "Play once", causes the ⟦2⟧ entity to be removed from the game after having played. Useful for saving some entities.
+u1048	<b>5</b> : Parallel Orientated : Parallel Orientated: Rotate sprite to ⟦1⟧ angles.
+u1049	To make sprite work properly use "Render Mode" with optional "⟦1⟧ Amount". Most sprites can make use of 'Glow' or 'Additive' render modes (most sprites are in 'additive' format), however sprites with 'alphatest' works best with 'Texture' mode (background gets removed, image is opaque), while 'indexalpha' sprites are rendered properly only in 'Solid' and 'Texture', in any other mode they appearance is invalid. You can use third party tools like Sprite Explorer to check format of sprite if you are not sure, or check this Sprite List to check format type each sprite.
+u1050	<b>3</b> : Parallel : Parallel: Always face the player.
+u1051	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to enable or disable sprite. Depending on trigger use-type: 'On'- show sprite, 'Off'- hide sprite, 'Toggle'- toggle sprite. Can be kill-targeted.
+u1052	<b>2</b> : Facing Upright : Facing Upright: Not ⟦1⟧
+u1053	Oriented mode sprites tend to have problems with angle co-ordinates in hammer so its best to set them manually starting from [180,180,180] instead of [0,0,0]. In addition don't use negative numbers; instead subtract from 360. Also use 360 instead of 0 and carefully watch the use of hammer transforms as it will likely give you numbers that might look fine in hammer but will not work in-game. If you are still having troubles with angles not appearing in map I have an example ⟦2⟧ included in the example file download at the bottom (called "⟦1⟧.rmf"). Taken from: <a href="http://www.the303.org/tutorials/gold_sprite.htm">http://www.⟦3⟧</a>.
+u1054	<b>1</b> : Parallel Upright : Parallel Upright: Sprites rotates around vertical axis to always face player, but it's fixed to this axis.
+u1055	The ⟦1⟧ entity allows you to render sprites, which are common 2D-graphics which will appear aligned to face you at all times, unless specified otherwise.
+u1056	<b>0</b> : No Sound
+u1057	<b>1</b> : Yes
+u1058	<b>0</b> : No
+u1059	<span style="color:#9fc5e8;"><b>Move Sound Loops?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Sets if "Move Sound" should be looped during movement until it stops.
+u1060	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="freight elev stop"><source src="/user/pages/03.entity-guide/audio/freight-elev-stop.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1061	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rail elev"><source src="/user/pages/03.entity-guide/audio/rail-elev.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1062	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="odd elev 2"><source src="/user/pages/03.entity-guide/audio/odd-elev-2.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1063	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rack stop"><source src="/user/pages/03.entity-guide/audio/rack-stop.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1064	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="squeek stop"><source src="/user/pages/03.entity-guide/audio/squeek-stop.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1065	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="freight elev 1"><source src="/user/pages/03.entity-guide/audio/freight-elev-1.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1066	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev 2"><source src="/user/pages/03.entity-guide/audio/big-elev-2.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1067	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="tech elev 2"><source src="/user/pages/03.entity-guide/audio/tech-elev-2.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1068	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="freight elev 2"><source src="/user/pages/03.entity-guide/audio/freight-elev-2.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1069	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="heavy elev"><source src="/user/pages/03.entity-guide/audio/heavy-elev.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1070	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rail stop"><source src="/user/pages/03.entity-guide/audio/rail-stop.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1071	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="tech elev 3"><source src="/user/pages/03.entity-guide/audio/tech-elev-3.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1072	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="odd elev 1"><source src="/user/pages/03.entity-guide/audio/odd-elev-1.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1073	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev stop1"><source src="/user/pages/03.entity-guide/audio/big-elev-stop-1.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1074	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="tech elev 1"><source src="/user/pages/03.entity-guide/audio/tech-elev-1.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1075	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="heavy elev stop"><source src="/user/pages/03.entity-guide/audio/heavy-elev-stop.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1076	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="squeek elev"><source src="/user/pages/03.entity-guide/audio/squeek-elev.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1077	<span style="color:#9fc5e8;"><b>Sound Volume 0.0 - 1.0</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Move and stop sound volume.
+u1078	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="quick stop"><source src="/user/pages/03.entity-guide/audio/quick-stop.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1079	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev 1"><source src="/user/pages/03.entity-guide/audio/big-elev-1.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1080	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rack elev"><source src="/user/pages/03.entity-guide/audio/rack-elev.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1081	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev stop2"><source src="/user/pages/03.entity-guide/audio/big-elev-stop-2.wav?loading=auto">Your browser does not support the audio tag.</audio>
+u1082	<span style="color:#9fc5e8;"><b>Speed (units per second)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Movement-speed in units per second.
+u1083	<b>1 </b> : Yes : 'On'- start moving, 'Off'- stop moving, 'Toggle'- toggle moving.
+u1084	<span style="color:#9fc5e8;"><b>Sound Replacement File</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Allows you to setup a sound replacement file for the ⟦3⟧ sounds. The path begins in '⟦4⟧', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a <a href="/entity-guide/custom_precache">⟦2⟧</a> point entity.
+u1085	<b>0 </b> : No : 'Off', 'On' and 'Toggle'- toggle ⟦1⟧ movement.
+u1086	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to start or stop sprite movement. Depending on trigger use-type: 'On'- start movement, 'Off'- stop movement, 'Toggle'- toggle movement. Can be kill-targeted but sprite is not removed, only the 'train' part.
+u1087	<span style="color:#9fc5e8;"><b>Move Sound Override</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : Sound file to use when the ⟦2⟧ is moving. Useful when you don't want to use sound from default sound list. This overrides default "Move Sound" sound. Note that other sounds format (⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, M3U, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧, ⟦12⟧, S3M, ⟦13⟧, ⟦14⟧, ⟦15⟧) can be used, even if editor sound browser allows to pick only ⟦16⟧ files.
+u1088	The ⟦4⟧ entity resembles an <a href="/entity-guide/env_sprite">⟦1⟧</a> which can move along <a href="/entity-guide/path_corner">⟦2⟧</a> entities as a <a href="/entity-guide/func_train">⟦3⟧</a> can. Ever wanted to make a flame travel along a fuse to a bomb? This entity is for you.
+u1089	<span style="color:#9fc5e8;"><b>Sprite Scale</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Scaling factor for the sprite. Defaults to 0.25 if not set.
+u1090	<span style="color:#9fc5e8;"><b>Stop Sound</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Sound which is played once as the ⟦2⟧ stops moving.
+u1091	<span style="color:#9fc5e8;"><b>Move Sound</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Sound that is played while the ⟦2⟧ is moving.
+u1092	<span style="color:#9fc5e8;"><b>Sprite Name</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : Set a sprite here. Path starts in modification's folder.
+u1093	Spritetrains are not efficient on the network-code. You should use them as little as possible and only temporarily.
+u1094	<span style="color:#9fc5e8;"><b>Obey Trigger Mode</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Controls how ⟦2⟧ behave when triggered with different use-types.
+u1095	<span style="color:#9fc5e8;"><b>Stop Sound Override</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : Sound file to use when the ⟦2⟧ is stop moving. Useful when you don't want to use sound from default sound list. This overrides default "Stop Sound" sound. Note that other sounds format (⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, M3U, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧, ⟦12⟧, S3M, ⟦13⟧, ⟦14⟧, ⟦15⟧) can be used, even if editor sound browser allows to pick only ⟦16⟧ files.
+u1096	<span style="color:#9fc5e8;"><b>First stop target</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : The name of the first <a href="/entity-guide/path_corner">⟦2⟧</a> (where the train starts). The ⟦3⟧ is teleported to this position on map start, no matter where it's placed.
+u1097	<b>5</b> : Parallel Orientated
+u1098	<b>4</b> : Orientated
+u1099	<b>3</b> : Parallel
+u1100	<b>2</b> : Facing Upright

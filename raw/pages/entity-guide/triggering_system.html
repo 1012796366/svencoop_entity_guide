@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Triggering System | Sven Coop Manor</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="generator" content="GravCMS" />
+    <meta name="description" content="Sven Co-op Entity Guide and mapping resources" />
+
+    <link rel="icon" type="image/png" href="/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/triggering_system" />
+
+                            
+      
+    <link href="/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+
+    <script src="/user/themes/darkquark/js/checkboxCommon.js"></script>
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+            <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>                    </section>
+                    <section class="navbar-section desktop-menu">
+
+                        <nav class="dropmenu animated">
+                                                    <ul class="langswitcher">
+</ul>                                                                            
+<ul >
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="active">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+                                                </nav>
+
+                        
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+    
+    
+        <section id="start">
+                    <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>Triggering System</h2></div>
+            <div class="columnwrap entitylastmodified">
+                Modified <p>06-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<h3>Introduction</h3>
+<hr>
+<p>The game engine holds all entities in one chained list. Every entity has an internal unique entity id by which it can be referenced. For every entity there is, one edict is required. An edict is a sort of entity slot. The default amount of edicts is 885 + (maxplayers * 15) and cannot be changed while a map is running on a server. The number '885' in that formula can be altered by using the command line parameter 'num_edicts #', whereas the hash has to be replaced with a number greater than 885. This is commonly set to 4095 for Sven Co-op servers. If an entity has to be created, but no free edict is available, the game will crash with the error "ED_Alloc: No free edicts.".</p>
+<h3>Triggering</h3>
+<hr>
+<p>Entities can trigger each other with different inputs. The following is a list of these inputs. This guide may refer to these at some points in order to explain things better, so make sure you remember them.</p>
+<ul>
+<li><strong>Activator</strong>: The first entity in a trigger chain. E.g.: A player pressing a func_button, which then triggers further entities. Entities which make use of their activator, depending on their configuration, for example, are: Game_text, env_fade or game_player_hurt. For all entities where a delay between them being triggered and them triggering their target is expected, the activator they pass on to their targets is, by default, replaced by themselves. This is to prevent cases of entities which have already been removed from the game being referenced, resulting in unwanted behavior. An activator can, in some cases, be referenced to using the special string '!activator' (without the quotes). This does not consistently apply everywhere. See the specific entity entries in this guide for whether a specific entity supports this or not.</li>
+<li><strong>Caller</strong>: The previous entity in a trigger chain. E.g.: The aforementioned func_button triggers a multi_manager, hence the multi_manager's caller would be the func_button. A caller can, in some cases, be referenced to using the special string '!caller' (without the quotes). This does not consistently apply everywhere. See the specific entity entries in this guide for whether a specific entity supports this or not.</li>
+<li><strong>Use-type</strong>: Tells the targeted entity what to do. This is not implemented consistently. An entity will only react according to the use-type if the exact behavior for the according use-type case has been explicitly written in the game's source code, which is not the case for every entity and use-type. The following explains all five use-types currently present in the game engine.
+<ul>
+<li><strong>Off</strong>: Turn the targeted entity off.</li>
+<li><strong>On</strong>: Turn the targeted entity on.</li>
+<li><strong>Set</strong>: A specific value of the target entity, if it supports it, is set and the targeted entity may react accordingly.</li>
+<li><strong>Toggle</strong>: If the targeted entity is on, turn it off. If the targeted entity is off, turn it on.</li>
+<li><strong>Kill</strong>: Remove the targeted entity from the game.</li>
+</ul></li>
+<li><strong>Value</strong>: A real number, which is used for different purposes, depending on triggering and targeted entity. E.g., a game_zone_player, when triggered, will trigger its 'out-counter' (which should be a game_counter entity) with use-type 'Set' and set the transmitted value to the amount of players outside of its collision hull. The game_counter will recognize the use-type 'Set' and set its current value to the one forwarded by the game_zone_player entity. Furthermore, the game_counter will then check if the new value matches its "Limit value" and trigger its target(s) in case that is true. A completely different usage, however, can, for example, be seen when a func_button triggers an entity. The func_button puts its delay before reset as the value, but does not allow use-type 'Set'. You can see the effect of this when triggering a multisource entity with a func_button. The multisource entity's state will only be 'unlocked' for as long as the func_button's delay before reset has not been reached. This is because the multisource entity knows the exact delay from when it was triggered by the func_button with its delay before reset being set as the transmitted value.</li>
+</ul>
+<h3>Wildcards</h3>
+<hr>
+<p>There is possibility to trigger multiple entities with same prefix at once, making it faster to target or killtarget them without using multimanager or relays. Just write an entity name in the target field and add asterisk (*) at the end of string. Any entity that begins with that string will be targeted. Example: func_door target is 'action_*', so it will fire entities like 'action_door', 'action_wall', 'action_grunts' e.t.c. You can do the same with kill targeting entities.</p>
+<h3>Expected Default Behavior</h3>
+<hr>
+<p>Some default behaviour is to be expected from most entities, in which cases this guide will not specifically explain the according keyvalue(s) and/or spawnflag(s). Whenever an entity can have a target, it will usually mean that all entities by the name specified as the target will be fired. Same goes for kill-target, which will remove all targeted entities from the game. Whenever an entity allows 'Trigger-state' to be set, this guide should not be expected to explain what that means, as you should already have read about use-types above. This guide, for most of it, only explains things which work different from the normally to-be-expected default behaviour. I am not here to copy and paste the same basic keyvalues a thousand times for every entity, as this guide is written in pure HTML entirely, without any help from programs other than Notepad2. I also do not intend to make this a guide about mapping in general. It is mainly for reference on how specific entities work in Sven Co-op 4.5. Mapping experience with some GoldSource mod is expected.</p>
+<h3>Special Targetnames</h3>
+<hr>
+<p>The game engine knows five special targetnames. Entities which are named with these are triggered with use-type 'Toggle'
+whenever the according player-event occurs. Activator and caller are set to the player who causes the event.</p>
+<ul>
+<li><strong><em>"game_playerkill"</em></strong>: A player kills another player. Activator and caller are set to the player who killed.</li>
+<li><strong><em>"game_playerdie"</em></strong>: A player dies. Activator and caller are set to the player who died.</li>
+<li><strong><em>"game_playerjoin"</em></strong>: A player joins the game. Activator and caller are set to the joining player.</li>
+<li><strong><em>"game_playerleave"</em></strong>: A player leaves the game. Activator and caller are set to the leaving player.</li>
+<li><strong><em>"game_playerspawn"</em></strong>: A player spawns or respawns. Activator and caller are set to the spawning/respawning player.</li>
+</ul>
+<p><br>On another note, entity names should never start with '0'.</p>
+        </div>
+    </div>
+
+                </section>
+            </section>
+                </section>
+
+    </div>
+
+            <section id="footer" class="section bg-gray">
+    <section class="container grid-lg">
+        <div class="theme-switch">
+   			<div class="switch"></div>
+  		</div>		
+        <p style="float: left">
+			<a href="http://www.svencoop.com/"><img src="https://www.svencoop.com/images/svenbutton.gif" alt="Sven Co-op" /></a>
+			<a href="http://scmapdb.com/"><img src="http://scmapdb.wdfiles.com/local--files/site:images/scmapdb.gif" alt="Sven Co-Op Map Database" /></a>
+			<a href="https://svencoopedia.fandom.com/"><img alt="Sven Co-Opedia" src="/user/pages/images/scpedia.png" /></a>
+		</p>
+    </section>
+</section>    
+        <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>            </div>
+            <nav class="overlay-menu">
+                
+<ul class="tree">
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="active">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+            </nav>
+        </div>
+    </div>
+    
+    <script src="/user/plugins/simplesearch/js/simplesearch.js"></script>
+
+
+</body>
+</html>

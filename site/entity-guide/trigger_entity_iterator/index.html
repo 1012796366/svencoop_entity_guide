@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>trigger_entity_iterator · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="此实体允许你模拟一个或多个实体触发某个特定的其他实体。例如，你可以让所有类名为 &quot;player&quot; 的实体触发 trigger_condition，或者让所有 targetname 为 &quot;zombie&quot; 的实体触发 trigger_copyvalue。被触发的实体将收到每个被迭代的实体作为激活者。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/trigger_entity_iterator">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>trigger_entity_iterator</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>此实体允许你模拟一个或多个实体触发某个特定的其他实体。例如，你可以让所有类名为 "player" 的实体触发 <a href="../../entity-guide/trigger_condition/index.html">trigger_condition</a>，或者让所有 targetname 为 "zombie" 的实体触发 <a href="../../entity-guide/trigger_copyvalue/index.html">trigger_copyvalue</a>。被触发的实体将收到每个被迭代的实体作为激活者。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 trigger_entity_iterator 的名称，以便其他实体可以触发它开始迭代。根据触发使用类型的不同：'On'——开始迭代；如果已经在运行则重置它，'Toggle'——开始迭代；如果已经在运行则停止它，'Off'——停止迭代。可被作为移除目标。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>按名称过滤实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">name_filter</kbd> : 任何具有给定名称的 entity/entities 都会被迭代，前提是它们也具有“按类名过滤实体”中设置的特定类（如果设置了）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>按类名过滤实体</b></span> <kbd class="tooltip" data-tooltip="string">classname_filter</kbd> : 任何具有给定类名的 entity/entities 都会被迭代，前提是它们也匹配“按名称过滤实体”中设置的名称（如果设置了）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>按状态过滤实体</b></span> <kbd class="tooltip" data-tooltip="choices">status_filter</kbd> : 根据你设置为“无过滤（默认）”以外的其他选项，除了通过上面两个键值按名称和类名过滤之外，还会只迭代死亡实体或只迭代存活实体。（当 PEV 的 "deadflag" 为 0 时，实体被视为存活）</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无过滤（默认）</li>
+<li><b>1 </b> : 仅存活实体</li>
+<li><b>2 </b> : 仅死亡实体</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>实体之间的延迟（秒）</b></span> <kbd class="tooltip" data-tooltip="string">delay_between_triggers</kbd> : 指定各个迭代之间的延迟，以秒计。例如，在迭代多个僵尸时，这就是迭代每个僵尸之间的延迟。值为 0 表示禁用（默认），导致所有迭代实体一次性迭代完。像 0.00001 这样的极小值意味着每个服务器帧迭代一个实体。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>实体的触发目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 由各个 iteration/activator-entities. 触发的实体名称。它“承载”迭代。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>实体的触发状态</b></span> <kbd class="tooltip" data-tooltip="choices">triggerstate</kbd> : 设置 iterated/activating 实体触发由“触发目标”设置的迭代载体实体时使用的使用类型。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 关闭</li>
+<li><b>1 </b> : 开启</li>
+<li><b>2 </b> : 切换</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>运行模式</b></span> <kbd class="tooltip" data-tooltip="choices">run_mode</kbd> : 设置触发目标的模式。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 运行一次 : 默认，单次触发行为。</li>
+<li><b>1 </b> : 运行一次；多线程 : 每次触发它时，都会创建一个临时副本执行一次完整运行，然后从游戏中移除自身。你可以让多个副本同时运行。这仅在使用非零的“实体之间的延迟（秒）”时才有意义。</li>
+<li><b>2 </b> : 切换 On/Off : 此实体变为可切换，并且在所有迭代实体的完整迭代轮次之间会有延迟，由“重启前延迟（秒）”设置。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>每次运行结束时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">trigger_after_run</kbd> : 在完整的一轮运行 completed/performed. 后要触发的实体。触发使用类型为 'Toggle'。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最大运行次数（0 表示无限）</b></span> <kbd class="tooltip" data-tooltip="integer">maximum_runs</kbd> : 指定在此实体从游戏中移除之前可以执行多少次完整的迭代轮次。将此值设为 0 可禁用此功能。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>重启前延迟（秒）</b></span> <kbd class="tooltip" data-tooltip="string">delay_between_runs</kbd> : 指定完整迭代轮次之间的延迟，以秒计。例如，当迭代多个僵尸时，这就是迭代完所有僵尸与再次迭代所有僵尸之间的延迟。这仅在持续模式下相关，且使用此项时仍会考虑单独的间隔。值为 0 总是会导致单个服务器帧的延迟。单独的间隔不会叠加到其上。</p>
+</div>
+</div>
+<div class="notices blue">
+<p>如果“运行模式”设为 'Run Once'，并且 trigger_entity_iterator 在当前正在运行时（触发之间的延迟大于零）被触发，那么以 "On" 使用类型触发时它会立即停止并重新开始迭代过程，但以任何其他使用类型触发时只会停止。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/trigger_entity_iterator" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

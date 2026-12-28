@@ -1,0 +1,32 @@
+{
+  "name": "svenmanor-entity-guide-zh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sven Co-op Manor Entity Guide 中文离线镜像（抓取 + 汉化 + 术语库 + 校验）",
+  "type": "commonjs",
+  "scripts": {
+    "crawl": "node tools/crawl.mjs",
+    "extract": "node tools/extract-units.mjs",
+    "analyze": "node tools/analyze.mjs",
+    "labels": "node tools/labels.mjs",
+    "prepare": "node tools/prepare-i18n.mjs",
+    "check": "node tools/verify-translations.mjs",
+    "check:batch": "node tools/check-batch.mjs",
+    "glossary": "node tools/gen-glossary-doc.mjs",
+    "build": "node tools/build.mjs",
+    "verify": "node tools/verify-site.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "keywords": [
+    "sven-coop",
+    "goldsrc",
+    "entity-guide",
+    "zh-cn",
+    "localization"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

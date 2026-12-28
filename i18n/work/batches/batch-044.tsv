@@ -1,0 +1,85 @@
+u3545	<b>13 </b> : Track 13
+u3546	<b>30 </b> : Track 30
+u3547	<b>4 </b> : Track 4
+u3548	<b>-1 </b> : Stop
+u3549	<b>18 </b> : Track 18
+u3550	<b>22 </b> : Track 22
+u3551	<b>21 </b> : Track 21
+u3552	<b>12 </b> : Track 12
+u3553	<b>25 </b> : Track 25
+u3554	<b>19 </b> : Track 19
+u3555	<b>27 </b> : Track 27
+u3556	<b>23 </b> : Track 23
+u3557	<b>11 </b> : Track 11
+u3558	<b>29 </b> : Track 29
+u3559	<b>8 </b> : Track 8
+u3560	<b>16 </b> : Track 16
+u3561	<b>10 </b> : Track 10
+u3562	<b>7 </b> : Track 7
+u3563	<b>24 </b> : Track 24
+u3564	<b>1 </b> : Track 1
+u3565	<b>6 </b> : Track 6
+u3566	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to play audio track. Every trigger use-type works uniformly. Kill-targeting this entity will not stop audio from playing.
+u3567	Entity that, when triggered, play a music track chosen from predefined list of tracks.
+u3568	<b>1 </b> : On : Trigger use-type 'On'.
+u3569	<b>2 </b> : Toggle : Trigger use-type 'Toggle'.
+u3570	<span style="color:#9fc5e8;"><b>Global State to Read</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Reads a global state variable (from ⟦2⟧) to use as ⟦3⟧
+u3571	<b>0 </b> : Off : Trigger use-type 'Off'.
+u3572	Trigger_auto is a simple point entity which will trigger in the first server frame, right after the map has loaded. Because some entities still set themselves up properly in the first server frame, it is advised to set a little delay of about 0.5 seconds, so ⟦1⟧ does fire in a later frame and no unwanted behaviour is exhibited.
+u3573	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger on map start. Trigger use-type is defined in "Trigger State" keyvalue.
+u3574	<span style="color:#9fc5e8;"><b>Trigger State</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Changes trigger use-type in which target will be triggered.
+u3575	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to remove on map start.
+u3576	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Remove this entity when it's done triggering. This should be always selected due to performance reasons.
+u3577	<span style="color:#9fc5e8;"><b>Master</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of the <a href="/entity-guide/multisource">⟦2⟧</a> entity that (temporary) locks this ⟦5⟧. If master is specified the ⟦6⟧ will be disabled and it will not save the game. When <a href="/entity-guide/multisource">⟦3⟧</a> entity is ⟦8⟧ triggering by all possible inputs, the ⟦7⟧ will be unlocked. When <a href="/entity-guide/multisource">⟦4⟧</a> lost at least one input signal, the entities becomes locked again.
+u3578	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it.
+u3579	Obsolete in Sven Co-op. Used in Half-Life to create auto-save.
+u3580	<b>0 </b> : No Action : No action (disable this feature).
+u3581	<b>3 </b> : Trigger Toggle : Trigger clicked entity with 'Toggle' use-type.
+u3582	<b>11 </b> : Drag : Drags entities around.
+u3583	<b>10 </b> : Create Explosion : Creates an explosion effect on clicked ⟦1⟧, no damage.
+u3584	<b>1 </b> : Trigger Off : Trigger clicked entity with 'Off' use-type.
+u3585	<b>4 </b> : Remove : Remove (kill-target) clicked entity.
+u3586	<b>5 </b> : Hurt : Deal a damage to clicked entity, use "Click Param" to specify damage amount.
+u3587	<b>7 </b> : Spawn : Spawns an entity in clicked location, use "Click Param" to specify entity classname.
+u3588	<b>2 </b> : Trigger On : Trigger clicked entity with 'On' use-type.
+u3589	<b>8 </b> : Teleport : Teleports specified entity to clicked location, use "Click Param" to specify entity targetname.
+u3590	<b>255 </b> : Exit Camera (Non-forced only) : Close camera view, leave the camera and return to game (only if "Force View" flag is not selected).
+u3591	<b>6 </b> : Heal : Heal clicked entity, use "Click Param" to specify heal amount.
+u3592	<b>9 </b> : Teleport Away : Teleports clicked entity to specified location, use "Click Param" to specify location: targetname, destination(not tested) or coordinates(not tested).
+u3593	<span style="color:#9fc5e8;"><b>Third Double Click Param</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Some actions from keyvalue above can have parameter specified.
+u3594	<span style="color:#9fc5e8;"><b>Right Click Param</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Some actions from keyvalue above can have parameter specified.
+u3595	<span style="color:#9fc5e8;"><b>Right Double Click Param</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Some actions from keyvalue above can have parameter specified.
+u3596	<span style="color:#9fc5e8;"><b>Third Click Param</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Some actions from keyvalue above can have parameter specified.
+u3597	<span style="color:#9fc5e8;"><b>Left Click Param</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Some actions from keyvalue above can have parameter specified.
+u3598	<span style="color:#9fc5e8;"><b>Left Double Click Param</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Some actions from keyvalue above can have parameter specified.
+u3599	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If selected, the camera won't smooths its rotation ⟦2⟧ starting angles ⟦3⟧ face target, instead it will turn instantaneously. If "Start at Player" is selected, the player's facing direction is the camera starting angle. If flag is not selected, the camera start facing it's target, and the rotation speed is non-functional. If no "Target" specified, the flag is obsolete.
+u3600	<span style="color:#9fc5e8;"><b>Target: Player tried to use, but Max Players reached</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Entity to trigger when player attempts to use the camera but "Max players" limit has been reached.
+u3601	<b>1 </b> : Hide Flashlight
+u3602	<span style="color:#9fc5e8;"><b>Left Double Click Block Drag Repeating Action</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : When "Mouse Cursor" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door ⟦2⟧ just by holding a mouse button and jittering movement a bit.
+u3603	<span style="color:#9fc5e8;"><b>Initial Speed</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Starting speed of camera when camera is moving.
+u3604	<span style="color:#9fc5e8;"><b>Hold time</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : How many seconds camera controls player view. Player recovers his view and all camera effects are exterminated after that.
+u3605	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to remove when camera hold time expires.
+u3606	<span style="color:#9fc5e8;"><b>Target when turned off</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Target to trigger when camera is turned off (e.g. when camera hold time expires).
+u3607	<span style="color:#9fc5e8;"><b>Right Click Action</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Action to perform when player clicked with right mouse button.
+u3608	<span style="color:#9fc5e8;"><b>⟦2⟧ Key Input Callback Name</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of ⟦3⟧ method to call on camera input events.
+u3609	<b>0 </b> : Show Health and Battery
+u3610	<span style="color:#9fc5e8;"><b>Stop Deceleration ⟦2⟧^2</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Amount of units the camera accelerates each second (if it's moving). It is not required, the camera actually smooth it's movement very well. Doesn't work when "Instant Move" is selected.
+u3611	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Force camera view whenever player is dead or not.
+u3612	<b>1 </b> : Hide Health and Battery
+u3613	<span style="color:#9fc5e8;"><b>⟦2⟧: Health and Battery</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Specify if health and battery counters hud elements should be hidden during camera view.
+u3614	<span style="color:#9fc5e8;"><b>Third Click Action</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Action to perform when player clicked with middle mouse button.
+u3615	<span style="color:#9fc5e8;"><b>Set Player Targetname</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Set player's targetname to new value when they use the camera, and revert those changes after finishing using it.
+u3616	<b>256</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Players cannot be hurt when view is swapped. Use it as often as possible to avoid monster attacking you while cutscene is in progress.
+u3617	<span style="color:#9fc5e8;"><b>Max Players</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Maximum number of players that can be using this camera at once, only applicable when "All players" flag is disabled.
+u3618	<span style="color:#9fc5e8;"><b>⟦2⟧ Mouse Event Callback Name</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of ⟦3⟧ method to call on camera mouse events.
+u3619	When triggered, temporarily swaps the player's view with that of the camera, and has the camera follow a path, if set up that way. This is usually used for cut-scenes. Set the camera target to make ⟦3⟧ look at this target, e.g. set it to <a href="/entity-guide/func_train">⟦1⟧</a> and camera will look at this ⟦4⟧ (this train need origin brush), you can also use <a href="/entity-guide/info_target">⟦2⟧</a> for this. By default, camera moves among path made by ⟦5⟧, smooths it's movement in the whole path, and facing target (when no target specified, the camera takes it's angles). Trigger_camera can also detects mouse clicking on different entities and surfaces to perform actions of your choice. Triggering another camera when previous is still playing overrides first camera.
+u3620	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Players can't move until end of camera movement.
+u3621	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it display camera view. Depending on trigger use-type: 'On'- enable camera view, 'Off'- disable camera view, 'Toggle'- toggle camera view. Can be kill-targeted but player would get stuck in camera view if removed while using this!
+u3622	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Uses player (!activator) as a target to looking at.
+u3623	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Used mostly for targeting camera view by specifying entity to look at (<a href="/entity-guide/func_train">⟦2⟧</a> or <a href="/entity-guide/info_target">⟦3⟧</a>). In unusual cases this can be used to trigger an entity. It is advised to use "Target when player stops using" and "Target when player starts using" for this.
+u3624	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : All players will be affected by ⟦2⟧ (not only the !activator).
+u3625	<span style="color:#9fc5e8;"><b>Right Click Block Drag Repeating Action</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : When "Mouse Cursor" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door ⟦2⟧ just by holding a mouse button and jittering movement a bit.
+u3626	<span style="color:#9fc5e8;"><b>Left Click Action</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Action to perform when player clicked with left mouse button.
+u3627	<span style="color:#9fc5e8;"><b>⟦2⟧: Weapons</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Specify if weapon belt and ammo bar hud elements should be hidden during camera view.
+u3628	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If selected, the camera is moving from path to path without any movement smoothing.
+u3629	<span style="color:#9fc5e8;"><b>Acceleration ⟦2⟧^2</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Amount of units the camera accelerates each second (if it's moving). Doesn't work when "Instant Move" is selected.

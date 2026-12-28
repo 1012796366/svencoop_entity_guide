@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>trigger_camera | Sven Coop Manor</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="generator" content="GravCMS" />
+    <meta name="description" content="Sven Co-op Entity Guide and mapping resources" />
+
+    <link rel="icon" type="image/png" href="/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/trigger_camera" />
+
+                            
+      
+    <link href="/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+
+    <script src="/user/themes/darkquark/js/checkboxCommon.js"></script>
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+            <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>                    </section>
+                    <section class="navbar-section desktop-menu">
+
+                        <nav class="dropmenu animated">
+                                                    <ul class="langswitcher">
+</ul>                                                                            
+<ul >
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+                                                </nav>
+
+                        
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+    
+    
+        <section id="start">
+                    <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>trigger_camera</h2></div>
+            <div class="columnwrap entitylastmodified">
+                Modified <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="/entity-guide/trigger_camera/preview.png" alt="" /></p>
+</div>
+<div class="column entityentry">
+<p>When triggered, temporarily swaps the player's view with that of the camera, and has the camera follow a path, if set up that way. This is usually used for cut-scenes. Set the camera target to make trigger_camera look at this target, e.g. set it to <a href="/entity-guide/func_train">func_train</a> and camera will look at this func_train (this train need origin brush), you can also use <a href="/entity-guide/info_target">info_target</a> for this. By default, camera moves among path made by path_corners, smooths it's movement in the whole path, and facing target (when no target specified, the camera takes it's angles). Trigger_camera can also detects mouse clicking on different entities and surfaces to perform actions of your choice. Triggering another camera when previous is still playing overrides first camera.</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>Keyvalues</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> Display Common Keyvalues</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> :
+Used mostly for targeting camera view by specifying entity to look at (<a href="/entity-guide/func_train">func_train</a> or <a href="/entity-guide/info_target">info_target</a>). In unusual cases this can be used to trigger an entity. It is advised to use "Target when player stops using" and "Target when player starts using" for this.</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">delay</kbd> :
+Delay before trigger entity specified in "Target".</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">killtarget</kbd> :
+Entity to remove when camera hold time expires.</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy Function</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> :
+Name of the function to use from already parsed .as script files when entity is destroyed (killed) in any way. If the function belongs to namespace, you must use prefix with the namespace name (e.g. mynamespace::MyFunction) for the keyvalue.</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> :
+Set name of trigger_camera so other entities can trigger it display camera view. Depending on trigger use-type: 'On'- enable camera view, 'Off'- disable camera view, 'Toggle'- toggle camera view. Can be kill-targeted but player would get stuck in camera view if removed while using this!</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>Pitch Yaw Roll (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">angles</kbd> :
+Where Z means Y and Y means Z, that is, when you're thinking Hammer-grid. (Hammer uses Z for height and Y for depth, while every other sane 3D-application does this the other way round; nonetheless this keyvalue description has the letters in the conventional order) This, technically, is a 3D-vector containing Euler-angles to describe either the entity's rotation or direction of effect. E.g. a func_door_rotating will use this as its initial rotation, while a trigger_push will keep its original alignment and use this for the direction of its push-effect instead. Euler-angles are a hierarchical system to determine an object's orientation in 3D-space. A yaw-value of 0 would mean the entity would face east. (right in top-down view) 90 would mean it would face north. (up in top-down-view) After yaw, pitch is applied. Think aiming up/down with your character in first person. At last, the roll-value is applied. Think your character falling over sideways in first person. Some entities, mostly point entities, do not use the angles keyvalue for any purpose.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Hold time</b></span> <kbd class="tooltip" data-tooltip="integer">wait</kbd> :
+How many seconds camera controls player view. Player recovers his view and all camera effects are exterminated after that.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Path Corner</b></span> <kbd class="tooltip" data-tooltip="string">moveto</kbd> :
+Name of <a href="/entity-guide/path_corner">path_corner</a> this camera spawns at. Path_corners are entities that connected with each other creates path. For static camera leave this empty. Supports <a href="/entity-guide/path_track">path_track</a> as well (but does no big difference).</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Initial Speed</b></span> <kbd class="tooltip" data-tooltip="string">speed</kbd> :
+Starting speed of camera when camera is moving.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Acceleration units/sec^2</b></span> <kbd class="tooltip" data-tooltip="string">acceleration</kbd> :
+Amount of units the camera accelerates each second (if it's moving). Doesn't work when "Instant Move" is selected.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Stop Deceleration units/sec^2</b></span> <kbd class="tooltip" data-tooltip="string">deceleration</kbd> :
+Amount of units the camera accelerates each second (if it's moving). It is not required, the camera actually smooth it's movement very well. Doesn't work when "Instant Move" is selected.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Camera Rotation Speed</b></span> <kbd class="tooltip" data-tooltip="string">turnspeed</kbd> :
+Camera rotation speed. Camera does not rotate itself as that, it also won't rotate within path_corners/path_tracks (only micro rotations when camera moves smoothly ("Instant Move" not selected) and tries to keep target on the center of the screen). The camera only rotates from starting angle to face it's target when "Instant Turn is selected". The starting angle is a default angle of the camera, if "start at player" is set, the starting angle is a player angle.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Left Click Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_0_0</kbd> :
+Action to perform when player clicked with left mouse button.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No Action : No action (disable this feature).</li>
+<li><b>1 </b> : Trigger Off : Trigger clicked entity with 'Off' use-type.</li>
+<li><b>2 </b> : Trigger On : Trigger clicked entity with 'On' use-type.</li>
+<li><b>3 </b> : Trigger Toggle : Trigger clicked entity with 'Toggle' use-type.</li>
+<li><b>4 </b> : Remove : Remove (kill-target) clicked entity.</li>
+<li><b>5 </b> : Hurt : Deal a damage to clicked entity, use "Click Param" to specify damage amount.</li>
+<li><b>6 </b> : Heal : Heal clicked entity, use "Click Param" to specify heal amount.</li>
+<li><b>7 </b> : Spawn : Spawns an entity in clicked location, use "Click Param" to specify entity classname.</li>
+<li><b>8 </b> : Teleport : Teleports specified entity to clicked location, use "Click Param" to specify entity targetname.</li>
+<li><b>9 </b> : Teleport Away : Teleports clicked entity to specified location, use "Click Param" to specify location: targetname, destination(not tested) or coordinates(not tested).</li>
+<li><b>10 </b> : Create Explosion : Creates an explosion effect on clicked surface/entity, no damage.</li>
+<li><b>11 </b> : Drag : Drags entities around.</li>
+<li><b>255 </b> : Exit Camera (Non-forced only) : Close camera view, leave the camera and return to game (only if "Force View" flag is not selected).</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Left Click Param</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_0_0</kbd> :
+Some actions from keyvalue above can have parameter specified.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Left Click Block Drag Repeating Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_0_0</kbd> :
+When "Mouse Cursor" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No</li>
+<li><b>1 </b> : Yes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Right Click Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_1_0</kbd> :
+Action to perform when player clicked with right mouse button.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No Action : No action (disable this feature).</li>
+<li><b>1 </b> : Trigger Off : Trigger clicked entity with 'Off' use-type.</li>
+<li><b>2 </b> : Trigger On : Trigger clicked entity with 'On' use-type.</li>
+<li><b>3 </b> : Trigger Toggle : Trigger clicked entity with 'Toggle' use-type.</li>
+<li><b>4 </b> : Remove : Remove (kill-target) clicked entity.</li>
+<li><b>5 </b> : Hurt : Deal a damage to clicked entity, use "Click Param" to specify damage amount.</li>
+<li><b>6 </b> : Heal : Heal clicked entity, use "Click Param" to specify heal amount.</li>
+<li><b>7 </b> : Spawn : Spawns an entity in clicked location, use "Click Param" to specify entity classname.</li>
+<li><b>8 </b> : Teleport : Teleports specified entity to clicked location, use "Click Param" to specify entity targetname.</li>
+<li><b>9 </b> : Teleport Away : Teleports clicked entity to specified location, use "Click Param" to specify location: targetname, destination(not tested) or coordinates(not tested).</li>
+<li><b>10 </b> : Create Explosion : Creates an explosion effect on clicked surface/entity, no damage.</li>
+<li><b>11 </b> : Drag : Drags entities around.</li>
+<li><b>255 </b> : Exit Camera (Non-forced only) : Close camera view, leave the camera and return to game (only if "Force View" flag is not selected).</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Right Click Param</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_1_0</kbd> :
+Some actions from keyvalue above can have parameter specified.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Right Click Block Drag Repeating Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_1_0</kbd> :
+When "Mouse Cursor" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No</li>
+<li><b>1 </b> : Yes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Third Click Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_2_0</kbd> :
+Action to perform when player clicked with middle mouse button.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No Action : No action (disable this feature).</li>
+<li><b>1 </b> : Trigger Off : Trigger clicked entity with 'Off' use-type.</li>
+<li><b>2 </b> : Trigger On : Trigger clicked entity with 'On' use-type.</li>
+<li><b>3 </b> : Trigger Toggle : Trigger clicked entity with 'Toggle' use-type.</li>
+<li><b>4 </b> : Remove : Remove (kill-target) clicked entity.</li>
+<li><b>5 </b> : Hurt : Deal a damage to clicked entity, use "Click Param" to specify damage amount.</li>
+<li><b>6 </b> : Heal : Heal clicked entity, use "Click Param" to specify heal amount.</li>
+<li><b>7 </b> : Spawn : Spawns an entity in clicked location, use "Click Param" to specify entity classname.</li>
+<li><b>8 </b> : Teleport : Teleports specified entity to clicked location, use "Click Param" to specify entity targetname.</li>
+<li><b>9 </b> : Teleport Away : Teleports clicked entity to specified location, use "Click Param" to specify location: targetname, destination(not tested) or coordinates(not tested).</li>
+<li><b>10 </b> : Create Explosion : Creates an explosion effect on clicked surface/entity, no damage.</li>
+<li><b>11 </b> : Drag : Drags entities around.</li>
+<li><b>255 </b> : Exit Camera (Non-forced only) : Close camera view, leave the camera and return to game (only if "Force View" flag is not selected).</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Third Click Param</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_2_0</kbd> :
+Some actions from keyvalue above can have parameter specified.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Third Click Block Drag Repeating Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_2_0</kbd> :
+When "Mouse Cursor" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-6" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-6">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No</li>
+<li><b>1 </b> : Yes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Left Double Click Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_0_1</kbd> :
+Action to perform when player double-clicked with left mouse button.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-7" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-7">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No Action : No action (disable this feature).</li>
+<li><b>1 </b> : Trigger Off : Trigger clicked entity with 'Off' use-type.</li>
+<li><b>2 </b> : Trigger On : Trigger clicked entity with 'On' use-type.</li>
+<li><b>3 </b> : Trigger Toggle : Trigger clicked entity with 'Toggle' use-type.</li>
+<li><b>4 </b> : Remove : Remove (kill-target) clicked entity.</li>
+<li><b>5 </b> : Hurt : Deal a damage to clicked entity, use "Click Param" to specify damage amount.</li>
+<li><b>6 </b> : Heal : Heal clicked entity, use "Click Param" to specify heal amount.</li>
+<li><b>7 </b> : Spawn : Spawns an entity in clicked location, use "Click Param" to specify entity classname.</li>
+<li><b>8 </b> : Teleport : Teleports specified entity to clicked location, use "Click Param" to specify entity targetname.</li>
+<li><b>9 </b> : Teleport Away : Teleports clicked entity to specified location, use "Click Param" to specify location: targetname, destination(not tested) or coordinates(not tested).</li>
+<li><b>10 </b> : Create Explosion : Creates an explosion effect on clicked surface/entity, no damage.</li>
+<li><b>11 </b> : Drag : Drags entities around.</li>
+<li><b>255 </b> : Exit Camera (Non-forced only) : Close camera view, leave the camera and return to game (only if "Force View" flag is not selected).</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Left Double Click Param</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_0_1</kbd> :
+Some actions from keyvalue above can have parameter specified.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Left Double Click Block Drag Repeating Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_0_1</kbd> :
+When "Mouse Cursor" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-8" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-8">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No</li>
+<li><b>1 </b> : Yes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Right Double Click Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_1_1</kbd> :
+Action to perform when player double-clicked with right mouse button.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-9" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-9">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No Action : No action (disable this feature).</li>
+<li><b>1 </b> : Trigger Off : Trigger clicked entity with 'Off' use-type.</li>
+<li><b>2 </b> : Trigger On : Trigger clicked entity with 'On' use-type.</li>
+<li><b>3 </b> : Trigger Toggle : Trigger clicked entity with 'Toggle' use-type.</li>
+<li><b>4 </b> : Remove : Remove (kill-target) clicked entity.</li>
+<li><b>5 </b> : Hurt : Deal a damage to clicked entity, use "Click Param" to specify damage amount.</li>
+<li><b>6 </b> : Heal : Heal clicked entity, use "Click Param" to specify heal amount.</li>
+<li><b>7 </b> : Spawn : Spawns an entity in clicked location, use "Click Param" to specify entity classname.</li>
+<li><b>8 </b> : Teleport : Teleports specified entity to clicked location, use "Click Param" to specify entity targetname.</li>
+<li><b>9 </b> : Teleport Away : Teleports clicked entity to specified location, use "Click Param" to specify location: targetname, destination(not tested) or coordinates(not tested).</li>
+<li><b>10 </b> : Create Explosion : Creates an explosion effect on clicked surface/entity, no damage.</li>
+<li><b>11 </b> : Drag : Drags entities around.</li>
+<li><b>255 </b> : Exit Camera (Non-forced only) : Close camera view, leave the camera and return to game (only if "Force View" flag is not selected).</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Right Double Click Param</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_1_1</kbd> :
+Some actions from keyvalue above can have parameter specified.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Right Double Click Block Drag Repeating Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_1_1</kbd> :
+When "Mouse Cursor" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-10" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-10">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No</li>
+<li><b>1 </b> : Yes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Third Double Click Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_2_1</kbd> :
+Action to perform when player double-clicked with middle mouse button.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-11" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-11">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No Action : No action (disable this feature).</li>
+<li><b>1 </b> : Trigger Off : Trigger clicked entity with 'Off' use-type.</li>
+<li><b>2 </b> : Trigger On : Trigger clicked entity with 'On' use-type.</li>
+<li><b>3 </b> : Trigger Toggle : Trigger clicked entity with 'Toggle' use-type.</li>
+<li><b>4 </b> : Remove : Remove (kill-target) clicked entity.</li>
+<li><b>5 </b> : Hurt : Deal a damage to clicked entity, use "Click Param" to specify damage amount.</li>
+<li><b>6 </b> : Heal : Heal clicked entity, use "Click Param" to specify heal amount.</li>
+<li><b>7 </b> : Spawn : Spawns an entity in clicked location, use "Click Param" to specify entity classname.</li>
+<li><b>8 </b> : Teleport : Teleports specified entity to clicked location, use "Click Param" to specify entity targetname.</li>
+<li><b>9 </b> : Teleport Away : Teleports clicked entity to specified location, use "Click Param" to specify location: targetname, destination(not tested) or coordinates(not tested).</li>
+<li><b>10 </b> : Create Explosion : Creates an explosion effect on clicked surface/entity, no damage.</li>
+<li><b>11 </b> : Drag : Drags entities around.</li>
+<li><b>255 </b> : Exit Camera (Non-forced only) : Close camera view, leave the camera and return to game (only if "Force View" flag is not selected).</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Third Double Click Param</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_2_1</kbd> :
+Some actions from keyvalue above can have parameter specified.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Third Double Click Block Drag Repeating Action</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_2_1</kbd> :
+When "Mouse Cursor" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-12" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-12">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No</li>
+<li><b>1 </b> : Yes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Mouse Digital Action Reset Time</b></span> <kbd class="tooltip" data-tooltip="string">mouse_digital_action_reset</kbd> :
+When "Mouse Cursor" is enabled, change the wait/reset time between each digital mouse action, though there is still a minimum of 0.01 (10ms). Digital mouse action including clicking, double-clicking and wheel up/down. This doesn't apply to analogue actions, being moving or dragging.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>AS Mouse Event Callback Name</b></span> <kbd class="tooltip" data-tooltip="string">m_iszASMouseEventCallbackName</kbd> :
+Name of AngelScript method to call on camera mouse events.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>AS Key Input Callback Name</b></span> <kbd class="tooltip" data-tooltip="string">m_iszASKeyInputCallbackName</kbd> :
+Name of AngelScript method to call on camera input events.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Set Player Targetname</b></span> <kbd class="tooltip" data-tooltip="string">m_iszOverridePlayerTargetname</kbd> :
+Set player's targetname to new value when they use the camera, and revert those changes after finishing using it.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Target when player starts using</b></span> <kbd class="tooltip" data-tooltip="string">m_iszTargetWhenPlayerStartsUsing</kbd> :
+Target to trigger when player starts using this camera.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Target when player stops using</b></span> <kbd class="tooltip" data-tooltip="string">m_iszTargetWhenPlayerStopsUsing</kbd> :
+Target to trigger when player stops using this camera.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Target when turned off</b></span> <kbd class="tooltip" data-tooltip="string">m_iszTurnedOffTarget</kbd> :
+Target to trigger when camera is turned off (e.g. when camera hold time expires).</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Max Players</b></span> <kbd class="tooltip" data-tooltip="integer">max_player_count</kbd> :
+Maximum number of players that can be using this camera at once, only applicable when "All players" flag is disabled.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Target: Player tried to use, but Max Players reached</b></span> <kbd class="tooltip" data-tooltip="string">max_player_target</kbd> :
+Entity to trigger when player attempts to use the camera but "Max players" limit has been reached.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>HUD: Health and Battery</b></span> <kbd class="tooltip" data-tooltip="choices">hud_health</kbd> :
+Specify if health and battery counters hud elements should be hidden during camera view.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-13" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-13">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : Show Health and Battery</li>
+<li><b>1 </b> : Hide Health and Battery</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>HUD: Flashlight</b></span> <kbd class="tooltip" data-tooltip="choices">hud_flashlight</kbd> :
+Specify if flashlight indicator hud element should be hidden during camera view.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-14" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-14">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : Show Flashlight</li>
+<li><b>1 </b> : Hide Flashlight</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>HUD: Weapons</b></span> <kbd class="tooltip" data-tooltip="choices">hud_weapons</kbd> :
+Specify if weapon belt and ammo bar hud elements should be hidden during camera view.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-15" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-15">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : Show Weapons</li>
+<li><b>1 </b> : Hide Weapons</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Custom Cursor (Sprite)</b></span> <kbd class="tooltip" data-tooltip="sprite">cursor_sprite</kbd> :
+Name of custom sprite that will be used as the mouse cursor during camera view.</p>
+</div>
+</div>
+<h3>Flags</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1</b> : <span style="color:#9fc5e8;">Start At Player</span> : Camera starts at player position, after that it will gradually switch to path_corner route. If no path_corner specified, the camera will move at the direction the player was looking at and won't stop until hold time reach it's limit.</p>
+</li>
+<li class="imagepadding">
+<p><b>2</b> : <span style="color:#9fc5e8;">Follow Player</span> : Uses player (!activator) as a target to looking at.</p>
+</li>
+<li class="imagepadding">
+<p><b>4</b> : <span style="color:#9fc5e8;">Freeze Player</span> : Players can't move until end of camera movement.</p>
+</li>
+<li class="imagepadding">
+<p><b>8</b> : <span style="color:#9fc5e8;">All Players</span> : All players will be affected by trigger_camera (not only the !activator).</p>
+</li>
+<li class="imagepadding">
+<p><b>16</b> : <span style="color:#9fc5e8;">Force View</span> : Force camera view whenever player is dead or not.</p>
+</li>
+<li class="imagepadding">
+<p><b>32</b> : <span style="color:#9fc5e8;">No Instant Turn</span> : If selected, the camera won't smooths its rotation FROM starting angles TO face target, instead it will turn instantaneously. If "Start at Player" is selected, the player's facing direction is the camera starting angle. If flag is not selected, the camera start facing it's target, and the rotation speed is non-functional. If no "Target" specified, the flag is obsolete.</p>
+</li>
+<li class="imagepadding">
+<p><b>64</b> : <span style="color:#9fc5e8;">Instant Move</span> : If selected, the camera is moving from path to path without any movement smoothing.</p>
+</li>
+<li class="imagepadding">
+<p><b>128</b> : <span style="color:#9fc5e8;">Mouse Cursor</span> : Enable mouse cursor. Now all <a href="/entity-guide/trigger_cameratarget">trigger_cameratarget</a> entities are allowed to be clicked (until hold time ends).</p>
+</li>
+<li class="imagepadding">
+<p><b>256</b> : <span style="color:#9fc5e8;">Player Invulnerable</span> : Players cannot be hurt when view is swapped. Use it as often as possible to avoid monster attacking you while cutscene is in progress.</p>
+</li>
+<li class="imagepadding">
+<p><b>512</b> : <span style="color:#9fc5e8;">Ignore Hold Time</span> : Camera ignores hold time and will be turned off when re-triggered.</p>
+</li>
+</ul>
+</div>
+<div class="notices blue">
+<p>The best way to make camera rotate is to "Target" the entity. The camera will face entity specified in "Target" field, it could be <a href="/entity-guide/info_target">info_target</a>, monster or even another train. If you make a train that moves in a same path as trigger_camera, but it's a little further in a path, the camera will face always the direction that it moves.</p>
+</div>
+<div class="notices blue">
+<p>When targeting func_train or other brush-based entity, the ORIGIN brush tied to those entities is required.</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            </section>
+                </section>
+
+    </div>
+
+            <section id="footer" class="section bg-gray">
+    <section class="container grid-lg">
+        <div class="theme-switch">
+   			<div class="switch"></div>
+  		</div>		
+        <p style="float: left">
+			<a href="http://www.svencoop.com/"><img src="https://www.svencoop.com/images/svenbutton.gif" alt="Sven Co-op" /></a>
+			<a href="http://scmapdb.com/"><img src="http://scmapdb.wdfiles.com/local--files/site:images/scmapdb.gif" alt="Sven Co-Op Map Database" /></a>
+			<a href="https://svencoopedia.fandom.com/"><img alt="Sven Co-Opedia" src="/user/pages/images/scpedia.png" /></a>
+		</p>
+    </section>
+</section>    
+        <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>            </div>
+            <nav class="overlay-menu">
+                
+<ul class="tree">
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+            </nav>
+        </div>
+    </div>
+    
+    <script src="/user/plugins/simplesearch/js/simplesearch.js"></script>
+
+
+</body>
+</html>

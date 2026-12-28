@@ -1,0 +1,5640 @@
+{
+ "builtAt": "2026-12-28T16:58:48.012Z",
+ "pages": 328,
+ "unitsApplied": 21650,
+ "leftoversApplied": 2746,
+ "unmatchedUnits": [],
+ "missingAssets": [],
+ "unknownLinks": [],
+ "untranslatedNodes": 1407,
+ "untranslated": [
+  {
+   "page": "aiscripted_sequence",
+   "text": "Leave Corpse"
+  },
+  {
+   "page": "ambient_generic",
+   "text": ": Planet X"
+  },
+  {
+   "page": "ambient_generic",
+   "text": "Play Everywhere"
+  },
+  {
+   "page": "ambient_generic",
+   "text": "Small Radius (~384)"
+  },
+  {
+   "page": "ambient_generic",
+   "text": "Medium Radius (~768)"
+  },
+  {
+   "page": "ambient_generic",
+   "text": "Large Radius (~1536)"
+  },
+  {
+   "page": "ambient_generic",
+   "text": "Start Silent"
+  },
+  {
+   "page": "ambient_generic",
+   "text": "Un-looped|Cyclic"
+  },
+  {
+   "page": "ambient_generic",
+   "text": "User Only (+origin)"
+  },
+  {
+   "page": "ambient_music",
+   "text": "Start Silent"
+  },
+  {
+   "page": "ambient_music",
+   "text": "Activator Only"
+  },
+  {
+   "page": "ammo_357",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_357",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_357",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_357",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_357",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_556",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_556",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_556",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_556",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_556",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_556clip",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_556clip",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_556clip",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_556clip",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_556clip",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_762",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_762",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_762",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_762",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_762",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_9mmar",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_9mmar",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_9mmar",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_9mmar",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_9mmar",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_9mmbox",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_9mmbox",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_9mmbox",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_9mmbox",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_9mmbox",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_9mmclip",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_9mmclip",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_9mmclip",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_9mmclip",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_9mmclip",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_argrenades",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_argrenades",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_argrenades",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_argrenades",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_argrenades",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_buckshot",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_buckshot",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_buckshot",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_buckshot",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_buckshot",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_crossbow",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_crossbow",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_crossbow",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_crossbow",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_crossbow",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_gaussclip",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_gaussclip",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_gaussclip",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_gaussclip",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_gaussclip",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_rpgclip",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_rpgclip",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_rpgclip",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_rpgclip",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_rpgclip",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_spore",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_spore",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_spore",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_spore",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_spore",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_sporeclip",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_sporeclip",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_sporeclip",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_sporeclip",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_sporeclip",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "ammo_uziclip",
+   "text": "（Glock）、"
+  },
+  {
+   "page": "ammo_uziclip",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "ammo_uziclip",
+   "text": "USE Only"
+  },
+  {
+   "page": "ammo_uziclip",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "ammo_uziclip",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "ammo_uziclip",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "button_target",
+   "text": "Use Activates"
+  },
+  {
+   "page": "button_target",
+   "text": "Start On"
+  },
+  {
+   "page": "custom_keyvalues",
+   "text": "$i_donutseaten"
+  },
+  {
+   "page": "custom_keyvalues",
+   "text": "$f_healthreserve"
+  },
+  {
+   "page": "custom_keyvalues",
+   "text": "$v_vectortoenemy"
+  },
+  {
+   "page": "custom_keyvalues",
+   "text": "$s_infotext"
+  },
+  {
+   "page": "cycler_weapon",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "cycler_weapon",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "cycler_weapon",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "cycler_wreckage",
+   "text": "Start ON"
+  },
+  {
+   "page": "cycler_wreckage",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Alien Controller"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Xen Overlord"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Apache Helicopter"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Baby Gargantua"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Osprey Helicopter"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Female Assassin"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Male Assassin"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Small Mounted Turret"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Osprey Helicopter"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Shock Roach"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Shock Trooper"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Snark Nest"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Large Mounted Turret"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Zombie Scientist"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Zombie Barney"
+  },
+  {
+   "page": "entity_cvars",
+   "text": "Zombie Scientist"
+  },
+  {
+   "page": "entity_keyvalues",
+   "text": "byte[4]"
+  },
+  {
+   "page": "entity_keyvalues",
+   "text": "byte[2]"
+  },
+  {
+   "page": "entity_keyvalues",
+   "text": "iuser1 - iuser4"
+  },
+  {
+   "page": "entity_keyvalues",
+   "text": "fuser1 - fuser4"
+  },
+  {
+   "page": "entity_keyvalues",
+   "text": "vuser1 - vuser4"
+  },
+  {
+   "page": "entity_keyvalues",
+   "text": "euser1 - euser4"
+  },
+  {
+   "page": "entity_keyvalues",
+   "text": "MOVETYPE_ BOUNCEMISSILE"
+  },
+  {
+   "page": "env_beam",
+   "text": "Start On"
+  },
+  {
+   "page": "env_beam",
+   "text": "Random Strike"
+  },
+  {
+   "page": "env_beam",
+   "text": "Decal End"
+  },
+  {
+   "page": "env_beam",
+   "text": "Shade Start"
+  },
+  {
+   "page": "env_beam",
+   "text": "Shade End"
+  },
+  {
+   "page": "env_beverage",
+   "text": ": Surge"
+  },
+  {
+   "page": "env_beverage",
+   "text": ": Moxie"
+  },
+  {
+   "page": "env_blood",
+   "text": "Random Direction"
+  },
+  {
+   "page": "env_blood",
+   "text": "Blood Stream"
+  },
+  {
+   "page": "env_blood",
+   "text": "On Player"
+  },
+  {
+   "page": "env_blood",
+   "text": "Spray decals"
+  },
+  {
+   "page": "env_bubbles",
+   "text": "Start Off"
+  },
+  {
+   "page": "env_explosion",
+   "text": "No Damage"
+  },
+  {
+   "page": "env_explosion",
+   "text": "No Fireball"
+  },
+  {
+   "page": "env_explosion",
+   "text": "No Smoke"
+  },
+  {
+   "page": "env_explosion",
+   "text": "No Decal"
+  },
+  {
+   "page": "env_explosion",
+   "text": "No Sparks"
+  },
+  {
+   "page": "env_fade",
+   "text": "Fade From"
+  },
+  {
+   "page": "env_fade",
+   "text": "Activator Only"
+  },
+  {
+   "page": "env_fog",
+   "text": "Start Off"
+  },
+  {
+   "page": "env_global",
+   "text": "Set Initial State"
+  },
+  {
+   "page": "env_glow",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "env_laser",
+   "text": "Start On"
+  },
+  {
+   "page": "env_laser",
+   "text": "Decal End"
+  },
+  {
+   "page": "env_message",
+   "text": "Play Once"
+  },
+  {
+   "page": "env_message",
+   "text": "All Clients"
+  },
+  {
+   "page": "env_render",
+   "text": "No Renderfx"
+  },
+  {
+   "page": "env_render",
+   "text": "No Renderamt"
+  },
+  {
+   "page": "env_render",
+   "text": "No Rendermode"
+  },
+  {
+   "page": "env_render",
+   "text": "No Rendercolor"
+  },
+  {
+   "page": "env_render",
+   "text": "Auto Apply"
+  },
+  {
+   "page": "env_render",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "env_render_individual",
+   "text": "No Renderfx"
+  },
+  {
+   "page": "env_render_individual",
+   "text": "No Renderamt"
+  },
+  {
+   "page": "env_render_individual",
+   "text": "No Rendermode"
+  },
+  {
+   "page": "env_render_individual",
+   "text": "No Rendercolor"
+  },
+  {
+   "page": "env_render_individual",
+   "text": "Auto Apply"
+  },
+  {
+   "page": "env_render_individual",
+   "text": "Start On"
+  },
+  {
+   "page": "env_render_individual",
+   "text": "Affect Activator (ignore netname)"
+  },
+  {
+   "page": "env_render_individual",
+   "text": "Use Entity to copy from"
+  },
+  {
+   "page": "env_render_individual",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "env_sentence",
+   "text": "Activator Only"
+  },
+  {
+   "page": "env_shake",
+   "text": "Global Shake"
+  },
+  {
+   "page": "env_shooter",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "env_sound",
+   "text": "Room Type"
+  },
+  {
+   "page": "env_sound",
+   "text": "USE Only"
+  },
+  {
+   "page": "env_spark",
+   "text": "Max Delay"
+  },
+  {
+   "page": "env_spark",
+   "text": "Start ON"
+  },
+  {
+   "page": "env_sprite",
+   "text": "Draw Type / Orientation"
+  },
+  {
+   "page": "env_sprite",
+   "text": "Start on"
+  },
+  {
+   "page": "env_sprite",
+   "text": "Play Once"
+  },
+  {
+   "page": "env_sprite",
+   "text": "Once + Remove"
+  },
+  {
+   "page": "env_sprite",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "env_spritetrain",
+   "text": "Sound Replacement File"
+  },
+  {
+   "page": "env_spritetrain",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "env_weather",
+   "text": "Start On"
+  },
+  {
+   "page": "env_weather",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "env_xenmaker",
+   "text": "Try Once"
+  },
+  {
+   "page": "env_xenmaker",
+   "text": "No Spawn"
+  },
+  {
+   "page": "func_breakable",
+   "text": ": RPG"
+  },
+  {
+   "page": "func_breakable",
+   "text": "Only Trigger"
+  },
+  {
+   "page": "func_breakable",
+   "text": "Show HUD Info"
+  },
+  {
+   "page": "func_breakable",
+   "text": "Immune To Clients"
+  },
+  {
+   "page": "func_breakable",
+   "text": "Instant Break"
+  },
+  {
+   "page": "func_breakable",
+   "text": "Explosives Only"
+  },
+  {
+   "page": "func_breakable",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_button",
+   "text": "Don't move"
+  },
+  {
+   "page": "func_button",
+   "text": "Touch Activates"
+  },
+  {
+   "page": "func_button",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_clip",
+   "text": "Start Off"
+  },
+  {
+   "page": "func_clip",
+   "text": "Directional (Angles)"
+  },
+  {
+   "page": "func_clip",
+   "text": "No Clients"
+  },
+  {
+   "page": "func_clip",
+   "text": "Everything else"
+  },
+  {
+   "page": "func_clip",
+   "text": "item_inv (thrown)"
+  },
+  {
+   "page": "func_conveyor",
+   "text": "No Push"
+  },
+  {
+   "page": "func_conveyor",
+   "text": "Not Solid"
+  },
+  {
+   "page": "func_conveyor",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_door",
+   "text": "Starts Open"
+  },
+  {
+   "page": "func_door",
+   "text": "Don't link"
+  },
+  {
+   "page": "func_door",
+   "text": "USE Only"
+  },
+  {
+   "page": "func_door",
+   "text": "Monsters Can't"
+  },
+  {
+   "page": "func_door",
+   "text": "No Link-Checking"
+  },
+  {
+   "page": "func_door",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_door_rotating",
+   "text": "Starts Open"
+  },
+  {
+   "page": "func_door_rotating",
+   "text": "Reverse Dir"
+  },
+  {
+   "page": "func_door_rotating",
+   "text": "Don't link"
+  },
+  {
+   "page": "func_door_rotating",
+   "text": "X Axis"
+  },
+  {
+   "page": "func_door_rotating",
+   "text": "Y Axis"
+  },
+  {
+   "page": "func_door_rotating",
+   "text": "USE Only"
+  },
+  {
+   "page": "func_door_rotating",
+   "text": "Monsters Can't"
+  },
+  {
+   "page": "func_door_rotating",
+   "text": "No Link-Checking"
+  },
+  {
+   "page": "func_door_rotating",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_friction",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_guntarget",
+   "text": "Start On"
+  },
+  {
+   "page": "func_guntarget",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_healthcharger",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_illusionary",
+   "text": "Use Angles"
+  },
+  {
+   "page": "func_illusionary",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_ladder",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "func_mirror",
+   "text": "Start Disabled"
+  },
+  {
+   "page": "func_mirror",
+   "text": "Render only every 2nd frame"
+  },
+  {
+   "page": "func_monitor",
+   "text": "Start Disabled"
+  },
+  {
+   "page": "func_monitor",
+   "text": "Render only every 2nd frame"
+  },
+  {
+   "page": "func_pendulum",
+   "text": "Start ON"
+  },
+  {
+   "page": "func_pendulum",
+   "text": "X Axis"
+  },
+  {
+   "page": "func_pendulum",
+   "text": "Y Axis"
+  },
+  {
+   "page": "func_pendulum",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_plat",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_platrot",
+   "text": "X Axis"
+  },
+  {
+   "page": "func_platrot",
+   "text": "Y Axis"
+  },
+  {
+   "page": "func_platrot",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_portal",
+   "text": "Start Disabled"
+  },
+  {
+   "page": "func_portal",
+   "text": "No GL ClipPlanes"
+  },
+  {
+   "page": "func_portal",
+   "text": "Render only every 2nd frame"
+  },
+  {
+   "page": "func_portal",
+   "text": "Shoot through"
+  },
+  {
+   "page": "func_pushable",
+   "text": ": RPG"
+  },
+  {
+   "page": "func_pushable",
+   "text": "Monsters Ignore?"
+  },
+  {
+   "page": "func_pushable",
+   "text": "Show HUD Info"
+  },
+  {
+   "page": "func_pushable",
+   "text": "1-Hit Break"
+  },
+  {
+   "page": "func_pushable",
+   "text": "Explosives Only"
+  },
+  {
+   "page": "func_pushable",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_recharge",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_rotating",
+   "text": "Start ON"
+  },
+  {
+   "page": "func_rotating",
+   "text": "Reverse Direction"
+  },
+  {
+   "page": "func_rotating",
+   "text": "X Axis"
+  },
+  {
+   "page": "func_rotating",
+   "text": "Y Axis"
+  },
+  {
+   "page": "func_rotating",
+   "text": "Fan Pain"
+  },
+  {
+   "page": "func_rotating",
+   "text": "Not Solid"
+  },
+  {
+   "page": "func_rotating",
+   "text": "Small Radius"
+  },
+  {
+   "page": "func_rotating",
+   "text": "Medium Radius"
+  },
+  {
+   "page": "func_rotating",
+   "text": "Large Radius"
+  },
+  {
+   "page": "func_rotating",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "Not solid"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "Reverse Dir"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "X Axis"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "Y Axis"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "Touch Activates"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_tank",
+   "text": "Only Direct"
+  },
+  {
+   "page": "func_tank",
+   "text": "Use Relations"
+  },
+  {
+   "page": "func_tank",
+   "text": "Player can't fire"
+  },
+  {
+   "page": "func_tank",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_tanklaser",
+   "text": "Only Direct"
+  },
+  {
+   "page": "func_tanklaser",
+   "text": "Use Relations"
+  },
+  {
+   "page": "func_tanklaser",
+   "text": "Player can't fire"
+  },
+  {
+   "page": "func_tanklaser",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_tankmortar",
+   "text": "Only Direct"
+  },
+  {
+   "page": "func_tankmortar",
+   "text": "Use Relations"
+  },
+  {
+   "page": "func_tankmortar",
+   "text": "Player can't fire"
+  },
+  {
+   "page": "func_tankmortar",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_tankrocket",
+   "text": "Only Direct"
+  },
+  {
+   "page": "func_tankrocket",
+   "text": "Use Relations"
+  },
+  {
+   "page": "func_tankrocket",
+   "text": "Player can't fire"
+  },
+  {
+   "page": "func_tankrocket",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_trackautochange",
+   "text": "Auto Activate train"
+  },
+  {
+   "page": "func_trackautochange",
+   "text": "Relink track"
+  },
+  {
+   "page": "func_trackautochange",
+   "text": "Start at Bottom"
+  },
+  {
+   "page": "func_trackautochange",
+   "text": "Rotate Only"
+  },
+  {
+   "page": "func_trackautochange",
+   "text": "X Axis"
+  },
+  {
+   "page": "func_trackautochange",
+   "text": "Y Axis"
+  },
+  {
+   "page": "func_trackautochange",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_trackchange",
+   "text": "Auto Activate train"
+  },
+  {
+   "page": "func_trackchange",
+   "text": "Relink track"
+  },
+  {
+   "page": "func_trackchange",
+   "text": "Start at Bottom"
+  },
+  {
+   "page": "func_trackchange",
+   "text": "Rotate Only"
+  },
+  {
+   "page": "func_trackchange",
+   "text": "X Axis"
+  },
+  {
+   "page": "func_trackchange",
+   "text": "Y Axis"
+  },
+  {
+   "page": "func_trackchange",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_tracktrain",
+   "text": "No Pitch (X-rot)"
+  },
+  {
+   "page": "func_tracktrain",
+   "text": "No User Control"
+  },
+  {
+   "page": "func_tracktrain",
+   "text": "Forward Only"
+  },
+  {
+   "page": "func_tracktrain",
+   "text": "No YAW (Y-rot)"
+  },
+  {
+   "page": "func_tracktrain",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_train",
+   "text": "Not solid"
+  },
+  {
+   "page": "func_train",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_wall",
+   "text": "Use Angles"
+  },
+  {
+   "page": "func_wall",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_wall_toggle",
+   "text": "Starts Invisible"
+  },
+  {
+   "page": "func_wall_toggle",
+   "text": "Use Angles"
+  },
+  {
+   "page": "func_wall_toggle",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "func_water",
+   "text": "Starts Open"
+  },
+  {
+   "page": "func_water",
+   "text": "Don't link"
+  },
+  {
+   "page": "func_water",
+   "text": "USE Only"
+  },
+  {
+   "page": "func_water",
+   "text": "Monsters Can't"
+  },
+  {
+   "page": "func_water",
+   "text": "No Link-Checking"
+  },
+  {
+   "page": "func_water",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "game_counter",
+   "text": "Remove On fire"
+  },
+  {
+   "page": "game_counter",
+   "text": "Reset On fire"
+  },
+  {
+   "page": "game_counter",
+   "text": "Fire if over limit"
+  },
+  {
+   "page": "game_counter_set",
+   "text": "Remove On fire"
+  },
+  {
+   "page": "game_player_equip",
+   "text": "USE Only"
+  },
+  {
+   "page": "game_player_equip",
+   "text": "Filter Playername"
+  },
+  {
+   "page": "game_player_equip",
+   "text": "Re-Equip on Use"
+  },
+  {
+   "page": "game_player_equip",
+   "text": "Append Map CFG"
+  },
+  {
+   "page": "game_player_hurt",
+   "text": "Remove On fire"
+  },
+  {
+   "page": "game_player_team",
+   "text": "Remove On fire"
+  },
+  {
+   "page": "game_player_team",
+   "text": "Kill Player"
+  },
+  {
+   "page": "game_player_team",
+   "text": "Gib Player"
+  },
+  {
+   "page": "game_score",
+   "text": "Allow Negative"
+  },
+  {
+   "page": "game_score",
+   "text": "Team Points"
+  },
+  {
+   "page": "game_team_master",
+   "text": "Remove On fire"
+  },
+  {
+   "page": "game_team_set",
+   "text": "Remove On fire"
+  },
+  {
+   "page": "game_text",
+   "text": "All Players"
+  },
+  {
+   "page": "game_text",
+   "text": "No console echo"
+  },
+  {
+   "page": "game_zone_player",
+   "text": "Ignore Dead Players"
+  },
+  {
+   "page": "global_light_control",
+   "text": "Custom Lightstyle Generator"
+  },
+  {
+   "page": "infodecal",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "info_bigmomma",
+   "text": "Run To Node"
+  },
+  {
+   "page": "info_bigmomma",
+   "text": "Wait Indefinitely"
+  },
+  {
+   "page": "info_compile_parameters",
+   "text": "Ignore shared settings"
+  },
+  {
+   "page": "info_compile_parameters",
+   "text": "Ignore CSG settings"
+  },
+  {
+   "page": "info_compile_parameters",
+   "text": "Ignore BSP settings"
+  },
+  {
+   "page": "info_compile_parameters",
+   "text": "Ignore VIS settings"
+  },
+  {
+   "page": "info_compile_parameters",
+   "text": "Ignore RAD settings"
+  },
+  {
+   "page": "info_monster_goal",
+   "text": "Start Off"
+  },
+  {
+   "page": "info_monster_goal",
+   "text": "Toggle On Reach"
+  },
+  {
+   "page": "info_player_coop",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "info_player_deathmatch",
+   "text": "Start Off"
+  },
+  {
+   "page": "info_player_deathmatch",
+   "text": "Repel Spawn"
+  },
+  {
+   "page": "info_player_deathmatch",
+   "text": "Filter player targetname"
+  },
+  {
+   "page": "info_player_deathmatch",
+   "text": "Invert Filter"
+  },
+  {
+   "page": "info_player_deathmatch",
+   "text": "Trigger on spawn"
+  },
+  {
+   "page": "info_player_deathmatch",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "info_player_dm2",
+   "text": "Start Off"
+  },
+  {
+   "page": "info_player_dm2",
+   "text": "Repel Spawn"
+  },
+  {
+   "page": "info_player_dm2",
+   "text": "Filter player targetname"
+  },
+  {
+   "page": "info_player_dm2",
+   "text": "Invert Filter"
+  },
+  {
+   "page": "info_player_dm2",
+   "text": "Trigger on spawn"
+  },
+  {
+   "page": "info_player_dm2",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "info_player_start",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "info_teleport_destination",
+   "text": "Trigger on arrival"
+  },
+  {
+   "page": "info_teleport_destination",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_airtank",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_airtank",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_airtank",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_airtank",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_airtank",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_antidote",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_antidote",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_antidote",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_antidote",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_antidote",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_armorvest",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_armorvest",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_armorvest",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_armorvest",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_armorvest",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_battery",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_battery",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_battery",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_battery",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_battery",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_generic",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_generic",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_generic",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_generic",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_generic",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_healthcharger",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_healthcharger",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_healthcharger",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_healthcharger",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_healthcharger",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_healthkit",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_healthkit",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_healthkit",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_healthkit",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_healthkit",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_helmet",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_helmet",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_helmet",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_helmet",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_helmet",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_inventory",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_inventory",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_inventory",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_inventory",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_inventory",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_longjump",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_longjump",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_longjump",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_longjump",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_longjump",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_recharge",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_recharge",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_recharge",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_recharge",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_recharge",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_security",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_security",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_security",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_security",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_security",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "item_suit",
+   "text": "Short Logon"
+  },
+  {
+   "page": "item_suit",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "item_suit",
+   "text": "USE Only"
+  },
+  {
+   "page": "item_suit",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "item_suit",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "item_suit",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "light",
+   "text": "Initially dark"
+  },
+  {
+   "page": "light",
+   "text": "Remove Entity"
+  },
+  {
+   "page": "light_bounce",
+   "text": ": light"
+  },
+  {
+   "page": "light_bounce",
+   "text": ": light_spot"
+  },
+  {
+   "page": "light_bounce",
+   "text": "Initially dark"
+  },
+  {
+   "page": "light_bounce",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "light_shadow",
+   "text": ": light"
+  },
+  {
+   "page": "light_shadow",
+   "text": ": light_spot"
+  },
+  {
+   "page": "light_shadow",
+   "text": "Initially dark"
+  },
+  {
+   "page": "light_shadow",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "light_spot",
+   "text": "Initially dark"
+  },
+  {
+   "page": "light_surface",
+   "text": ": light"
+  },
+  {
+   "page": "light_surface",
+   "text": ": light_spot"
+  },
+  {
+   "page": "light_surface",
+   "text": "Initially dark"
+  },
+  {
+   "page": "light_surface",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "momentary_door",
+   "text": "Starts Open"
+  },
+  {
+   "page": "momentary_door",
+   "text": "Don't link"
+  },
+  {
+   "page": "momentary_door",
+   "text": "USE Only"
+  },
+  {
+   "page": "momentary_door",
+   "text": "Monsters Can't"
+  },
+  {
+   "page": "momentary_door",
+   "text": "No Link-Checking"
+  },
+  {
+   "page": "momentary_door",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "momentary_rot_button",
+   "text": "Door Hack"
+  },
+  {
+   "page": "momentary_rot_button",
+   "text": "Not useable"
+  },
+  {
+   "page": "momentary_rot_button",
+   "text": "Auto Return"
+  },
+  {
+   "page": "momentary_rot_button",
+   "text": "X Axis"
+  },
+  {
+   "page": "momentary_rot_button",
+   "text": "Y Axis"
+  },
+  {
+   "page": "momentary_rot_button",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monstermaker",
+   "text": "Start ON"
+  },
+  {
+   "page": "monstermaker",
+   "text": "No Respawn (Collectible)"
+  },
+  {
+   "page": "monster_alien_babyvoltigore",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_alien_babyvoltigore",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_alien_babyvoltigore",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_alien_controller",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_alien_controller",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_alien_controller",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_alien_grunt",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_alien_grunt",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_alien_grunt",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_alien_slave",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_alien_slave",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_alien_slave",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_alien_tor",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_alien_tor",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_alien_tor",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_alien_voltigore",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_alien_voltigore",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_alien_voltigore",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_apache",
+   "text": "Start Inactive"
+  },
+  {
+   "page": "monster_apache",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_apache",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_apache",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_assassin_repel",
+   "text": ": repel_repel"
+  },
+  {
+   "page": "monster_assassin_repel",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_assassin_repel",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_assassin_repel",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_babycrab",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_babycrab",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_babycrab",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_babygarg",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_babygarg",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_babygarg",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_barnacle",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_barnacle",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_barnacle",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": idle1"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": locked_door"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": barn_Wave"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": beat_grunt"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": beat_gruntidle"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": flashlight"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": stuffed_in_vent"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": cprbarney"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": cprbarneyrevive"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": barney_dragvent"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": dying_barney"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": dying_barneyidle"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": dying_friend"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": dying_friendidle"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": c1a3_bidle"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": c1a3_ventb"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": c1a3_emergeidle"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": c1a3_emerge"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": haulbarney"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": intropush"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": fence"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": sit1"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": almostidle"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": almost"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": laseridle"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": laser_top"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": laser_bottom"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": barneyfallidle"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": barneyfall"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": c3a2_draw"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": unlatch"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": retina"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": relaxstand"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": assassinated"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": trackswitch"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": pepsiswing"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": pepsipush"
+  },
+  {
+   "page": "monster_barney",
+   "text": ": buttonpush"
+  },
+  {
+   "page": "monster_barney",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_barney",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_barney",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_barney_dead",
+   "text": ": lying_on_back"
+  },
+  {
+   "page": "monster_barney_dead",
+   "text": ": lying_on_side"
+  },
+  {
+   "page": "monster_barney_dead",
+   "text": ": lying_on_stomach"
+  },
+  {
+   "page": "monster_barney_dead",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_bigmomma",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_bigmomma",
+   "text": "No Babycrabs"
+  },
+  {
+   "page": "monster_bigmomma",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_bigmomma",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_blkop_apache",
+   "text": "Start Inactive"
+  },
+  {
+   "page": "monster_blkop_apache",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_blkop_apache",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_blkop_apache",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_blkop_osprey",
+   "text": "Start Inactive"
+  },
+  {
+   "page": "monster_blkop_osprey",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_blkop_osprey",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_blkop_osprey",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_bloater",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_bloater",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_bloater",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_bodyguard",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_bodyguard",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_bodyguard",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_bullchicken",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_bullchicken",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_bullchicken",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_chumtoad",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_chumtoad",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_chumtoad",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": idle1"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": eye_wipe"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": pull_needle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": return_needle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": give_shot"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": germandeath"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": console"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": dryhands"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": tieshoe"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": whiteboard"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": studycart"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": lean"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": pondering"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": pondering2"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": pondering3"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": buysoda"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": push_button"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": converse1"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": converse2"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": retina"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": talkleft"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": talkright"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": deskidle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": coffee"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": franticbutton"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": scientist_throwna"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": scientist_thrownb"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": scientist_beatwindow"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": scientist_zombiefear"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": teleport_fidget"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": sitlookleft"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": sitlookright"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": sitscared"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": sitting2"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": sitting3"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": cprscientist"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": cprscientistrevive"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": cowering_in_corner"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": sstruggleidle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": sstruggle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": headcrabbed"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": c1a0_catwalkidle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": c1a0_catwalk"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": ceiling_dangle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": ventpull1"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": ventpull2"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": ventpullidle1"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": ventpullidle2"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": sitidle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": sitstand"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": keypad"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": lookwindow"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": wave"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": pulldoor"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": beatdoor"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": fallingloop"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": crawlwindow"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": divewindow"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": locked_door"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": push_button2"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": unlock_door"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": handrailidle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": handrail"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": hanging_idle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": fall"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": scientist_get_pulled"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": hanging_idle2"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": fall_elevator"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": scientist_idlewall"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": ickyjump_sci"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": haulscientist"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": c1a4_wounded_idle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": c1a4_dying_speech"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": tentacle_grab"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": helicack"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": windive"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": scicrashidle"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": scicrash"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": onguard"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": seeya"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": rocketcrawl"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": portal"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": gluonshow"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": ": kneel"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_cleansuit_scientist",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_cockroach",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_cockroach",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_cockroach",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_flyer_flock",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_flyer_flock",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_flyer_flock",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_furniture",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_furniture",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_furniture",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_gargantua",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_gargantua",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_gargantua",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_generic",
+   "text": "Not solid"
+  },
+  {
+   "page": "monster_generic",
+   "text": "Head Controller"
+  },
+  {
+   "page": "monster_generic",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_generic",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_generic",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_gman",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_gman",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_gman",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_gonome",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_gonome",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_gonome",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_grunt_ally_repel",
+   "text": ": repel_repel"
+  },
+  {
+   "page": "monster_grunt_ally_repel",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_grunt_ally_repel",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_grunt_ally_repel",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_grunt_repel",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_grunt_repel",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_grunt_repel",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_handgrenade",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_headcrab",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_headcrab",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_headcrab",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_hevsuit_dead",
+   "text": ": deadback"
+  },
+  {
+   "page": "monster_hevsuit_dead",
+   "text": ": deadsitting"
+  },
+  {
+   "page": "monster_hevsuit_dead",
+   "text": ": deadstomach"
+  },
+  {
+   "page": "monster_hevsuit_dead",
+   "text": ": deadtable"
+  },
+  {
+   "page": "monster_hevsuit_dead",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_hgrunt_dead",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_houndeye",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_houndeye",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_houndeye",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_human_assassin",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_human_assassin",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_human_assassin",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_human_grunt",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_human_grunt",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_human_grunt",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_human_grunt_ally",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_human_grunt_ally",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_human_grunt_ally",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_human_grunt_ally_dead",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_human_medic_ally",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_human_medic_ally",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_human_medic_ally",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_human_torch_ally",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_human_torch_ally",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_human_torch_ally",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_hwgrunt",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_hwgrunt",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_hwgrunt",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_hwgrunt_repel",
+   "text": ": repel_repel"
+  },
+  {
+   "page": "monster_hwgrunt_repel",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_hwgrunt_repel",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_hwgrunt_repel",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_ichthyosaur",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_ichthyosaur",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_ichthyosaur",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_kingpin",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_kingpin",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_kingpin",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_leech",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_leech",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_leech",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_male_assassin",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_male_assassin",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_male_assassin",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_medic_ally_repel",
+   "text": ": repel_repel"
+  },
+  {
+   "page": "monster_medic_ally_repel",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_medic_ally_repel",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_medic_ally_repel",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_miniturret",
+   "text": "Start Inactive"
+  },
+  {
+   "page": "monster_miniturret",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_miniturret",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_miniturret",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_nihilanth",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_nihilanth",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_nihilanth",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_osprey",
+   "text": "Start Inactive"
+  },
+  {
+   "page": "monster_osprey",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_osprey",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_osprey",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": idle1"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": locked_door"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": barn_Wave"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": beat_grunt"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": beat_gruntidle"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": flashlight"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": cprbarney"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": cprbarneyrevive"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": barney_dragvent"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": dying_barney"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": dying_barneyidle"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": dying_friend"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": dying_friendidle"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": c1a3_bidle"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": intropush"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": fence"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": wave"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": unlatch"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": retina"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": relaxstand"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": trackswitch"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": pepsiswing"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": pepsipush"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": buttonpush"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": cowering"
+  },
+  {
+   "page": "monster_otis",
+   "text": ": candygrab"
+  },
+  {
+   "page": "monster_otis",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_otis",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_otis",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_otis_dead",
+   "text": ": lying_on_back"
+  },
+  {
+   "page": "monster_otis_dead",
+   "text": ": lying_on_side"
+  },
+  {
+   "page": "monster_otis_dead",
+   "text": ": lying_on_stomach"
+  },
+  {
+   "page": "monster_otis_dead",
+   "text": ": stuffed_in_vent"
+  },
+  {
+   "page": "monster_otis_dead",
+   "text": ": dead_sitting"
+  },
+  {
+   "page": "monster_otis_dead",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_pitdrone",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_pitdrone",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_pitdrone",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_rat",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_rat",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_rat",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_robogrunt",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_robogrunt",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_robogrunt",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_robogrunt_repel",
+   "text": ": repel_repel"
+  },
+  {
+   "page": "monster_robogrunt_repel",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_robogrunt_repel",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_robogrunt_repel",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_satchel",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "monster_satchel",
+   "text": "USE Only"
+  },
+  {
+   "page": "monster_satchel",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "monster_satchel",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "monster_satchel",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": idle1"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": eye_wipe"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": pull_needle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": return_needle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": give_shot"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": lying_on_back"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": lying_on_stomach"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": dead_sitting"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": dead_table1"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": dead_table2"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": dead_table3"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": console"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": checktie"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": dryhands"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": tieshoe"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": whiteboard"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": studycart"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": lean"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": pondering"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": pondering2"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": pondering3"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": buysoda"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": push_button"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": converse1"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": converse2"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": retina"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": talkleft"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": talkright"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": deskidle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": coffee"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": franticbutton"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": sitlookleft"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": sitlookright"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": sitscared"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": sitting2"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": sitting3"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": cprscientist"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": cprscientistrevive"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": cowering_in_corner"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": sstruggleidle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": sstruggle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": headcrabbed"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": c1a0_catwalkidle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": c1a0_catwalk"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": ceiling_dangle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": ventpull1"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": ventpull2"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": ventpullidle1"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": ventpullidle2"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": sitidle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": sitstand"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": keypad"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": lookwindow"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": wave"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": pulldoor"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": beatdoor"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": fallingloop"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": crawlwindow"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": divewindow"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": locked_door"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": push_button2"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": unlock_door"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": handrailidle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": handrail"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": hanging_idle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": fall"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": scientist_get_pulled"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": hanging_idle2"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": fall_elevator"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": scientist_idlewall"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": ickyjump_sci"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": haulscientist"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": c1a4_wounded_idle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": c1a4_dying_speech"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": tentacle_grab"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": helicack"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": windive"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": scicrashidle"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": scicrash"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": onguard"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": seeya"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": rocketcrawl"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": portal"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": gluonshow"
+  },
+  {
+   "page": "monster_scientist",
+   "text": ": kneel"
+  },
+  {
+   "page": "monster_scientist",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_scientist",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_scientist",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_scientist_dead",
+   "text": ": Table1"
+  },
+  {
+   "page": "monster_scientist_dead",
+   "text": ": Table2"
+  },
+  {
+   "page": "monster_scientist_dead",
+   "text": ": Table3"
+  },
+  {
+   "page": "monster_scientist_dead",
+   "text": ": lying_on_back"
+  },
+  {
+   "page": "monster_scientist_dead",
+   "text": ": lying_on_stomach"
+  },
+  {
+   "page": "monster_scientist_dead",
+   "text": ": dead_sitting"
+  },
+  {
+   "page": "monster_scientist_dead",
+   "text": ": dead_table1"
+  },
+  {
+   "page": "monster_scientist_dead",
+   "text": ": dead_table2"
+  },
+  {
+   "page": "monster_scientist_dead",
+   "text": ": dead_table3"
+  },
+  {
+   "page": "monster_scientist_dead",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_sentry",
+   "text": "Start Inactive"
+  },
+  {
+   "page": "monster_sentry",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_sentry",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_sentry",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_shockroach",
+   "text": "Shock Trooper"
+  },
+  {
+   "page": "monster_shockroach",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_shockroach",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_shockroach",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_shocktrooper",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_shocktrooper",
+   "text": "No Shockroach"
+  },
+  {
+   "page": "monster_shocktrooper",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_shocktrooper",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_sitting_scientist",
+   "text": ": sitlookleft"
+  },
+  {
+   "page": "monster_sitting_scientist",
+   "text": ": sitlookright"
+  },
+  {
+   "page": "monster_sitting_scientist",
+   "text": ": sitscared"
+  },
+  {
+   "page": "monster_sitting_scientist",
+   "text": ": sitting2"
+  },
+  {
+   "page": "monster_sitting_scientist",
+   "text": ": sitting3"
+  },
+  {
+   "page": "monster_sitting_scientist",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_sitting_scientist",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_sitting_scientist",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_snark",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_snark",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_snark",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_sqknest",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_sqknest",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_sqknest",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_stukabat",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_stukabat",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_stukabat",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_tentacle",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_tentacle",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_tentacle",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_torch_ally_repel",
+   "text": ": repel_repel"
+  },
+  {
+   "page": "monster_torch_ally_repel",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_torch_ally_repel",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_torch_ally_repel",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_tripmine",
+   "text": "Instant On"
+  },
+  {
+   "page": "monster_tripmine",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_tripmine",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_tripmine",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_turret",
+   "text": "Start Inactive"
+  },
+  {
+   "page": "monster_turret",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_turret",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_turret",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": idle1"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": getup"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": pause"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": busting_through_wall"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": kick_punch_wall"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": bust_window"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": soda"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": slideidle"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": slidewall"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": ventclimbidle"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": ventclimb"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": deadidle"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": deadwall"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": freakdie"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": freak"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": eatbodytable"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": eatbody"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": eatbodystand"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": ripdoor"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": zombie_pull_scientist"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": zombie_eating"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": eat_to_stand"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": vent_zidle"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": vent_c1a3"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": haulzombie"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": c2a3_snack_getup"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": zombie_fight"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": crush"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": crushed"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": spazhard"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": spaz"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": compthrow_idle"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": compthrow"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": iceslip"
+  },
+  {
+   "page": "monster_zombie",
+   "text": ": get_run_over"
+  },
+  {
+   "page": "monster_zombie",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_zombie",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_zombie",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_zombie_barney",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_zombie_barney",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_zombie_barney",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "monster_zombie_soldier",
+   "text": "Don't Fade Corpse"
+  },
+  {
+   "page": "monster_zombie_soldier",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "monster_zombie_soldier",
+   "text": "No Dyn Collision"
+  },
+  {
+   "page": "op4mortar",
+   "text": "Line of Sight"
+  },
+  {
+   "page": "op4mortar",
+   "text": "Can Control"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition",
+   "text": "Start Off"
+  },
+  {
+   "page": "path_condition_controller",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition_controller",
+   "text": ": Keyvalue_Description_here"
+  },
+  {
+   "page": "path_condition_controller",
+   "text": "Start Off"
+  },
+  {
+   "page": "path_corner",
+   "text": "Wait for retrigger"
+  },
+  {
+   "page": "path_corner",
+   "text": "Teleport to this"
+  },
+  {
+   "page": "path_corner",
+   "text": "Fire once"
+  },
+  {
+   "page": "path_corner",
+   "text": "Random targets"
+  },
+  {
+   "page": "path_track",
+   "text": "Fire once"
+  },
+  {
+   "page": "path_track",
+   "text": "Branch Reverse"
+  },
+  {
+   "page": "path_track",
+   "text": "Disable train"
+  },
+  {
+   "page": "player_weaponstrip",
+   "text": "Strip suit, too"
+  },
+  {
+   "page": "scripted_sentence",
+   "text": "Fire Once"
+  },
+  {
+   "page": "scripted_sentence",
+   "text": "Followers Only"
+  },
+  {
+   "page": "scripted_sentence",
+   "text": "Interrupt Speech"
+  },
+  {
+   "page": "scripted_sequence",
+   "text": "Leave Corpse"
+  },
+  {
+   "page": "scripted_sequence",
+   "text": "No Interruptions"
+  },
+  {
+   "page": "scripted_sequence",
+   "text": "Override AI"
+  },
+  {
+   "page": "scripted_sequence",
+   "text": "No Script Movement"
+  },
+  {
+   "page": "scripted_sequence",
+   "text": "No Reset Entity"
+  },
+  {
+   "page": "speaker",
+   "text": "Start Silent"
+  },
+  {
+   "page": "squadmaker",
+   "text": "Start ON"
+  },
+  {
+   "page": "squadmaker",
+   "text": "Auto Size BBox"
+  },
+  {
+   "page": "squadmaker",
+   "text": "Cyclic Backlog"
+  },
+  {
+   "page": "squadmaker",
+   "text": "No Respawn (Collectible)"
+  },
+  {
+   "page": "squadmaker",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnAnimationEnd （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSentenceStart（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnHitMax/OnOverMax（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnHitMax/"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnValueSet（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnHitMin （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnHitMax"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEquipModify"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnDamageDeal（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnDisplayText （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "OnReachNode（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSpawned（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSpawned（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnPickedUp（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTouched（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTouched（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSpawnMonster （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEveryInputReceived （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "@Slave*"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEveryInputReceived （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "@Slave*"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnAnyInputMissing （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnArrive（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnPassThrough （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnDeadEnd （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> StripWeapons"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> SpeakSentence"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnArrive（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEndAnimation（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSpawnMonster （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnMapStart （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrue（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEveryTickIsTrue"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnFalse ("
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEveryTickIsFalse"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEveryTick"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSpawnEntity（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEntityTriggered（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "ForceTrigger- BySpecifiedCaller（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnIterationFinished"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnExecute"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEndVote"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnDamagedPressed（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "Start On"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "'!caller'"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "'!caller'"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "'!caller'"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "（left/right/third）"
+  },
+  {
+   "page": "trigger_auto",
+   "text": "Remove On fire"
+  },
+  {
+   "page": "trigger_camera",
+   "text": "Start At Player"
+  },
+  {
+   "page": "trigger_camera",
+   "text": "Follow Player"
+  },
+  {
+   "page": "trigger_camera",
+   "text": "Freeze Player"
+  },
+  {
+   "page": "trigger_camera",
+   "text": "All Players"
+  },
+  {
+   "page": "trigger_camera",
+   "text": "Force View"
+  },
+  {
+   "page": "trigger_camera",
+   "text": "No Instant Turn"
+  },
+  {
+   "page": "trigger_camera",
+   "text": "Instant Move"
+  },
+  {
+   "page": "trigger_camera",
+   "text": "Mouse Cursor"
+  },
+  {
+   "page": "trigger_camera",
+   "text": "Player Invulnerable"
+  },
+  {
+   "page": "trigger_camera",
+   "text": "Ignore Hold Time"
+  },
+  {
+   "page": "trigger_cameratarget",
+   "text": "Start Off"
+  },
+  {
+   "page": "trigger_changelevel",
+   "text": "No Intermission"
+  },
+  {
+   "page": "trigger_changelevel",
+   "text": "USE Only"
+  },
+  {
+   "page": "trigger_changelevel",
+   "text": "No CVAR override"
+  },
+  {
+   "page": "trigger_changemaxammo",
+   "text": "\"Hand Grenade\""
+  },
+  {
+   "page": "trigger_changemaxammo",
+   "text": "\"Satchel Charge\""
+  },
+  {
+   "page": "trigger_changemaxammo",
+   "text": "\"shock charges\""
+  },
+  {
+   "page": "trigger_changemaxammo",
+   "text": "\"Trip Mine\""
+  },
+  {
+   "page": "trigger_changemaxammo",
+   "text": "All players"
+  },
+  {
+   "page": "trigger_changemaxammo",
+   "text": "Remove excess ammo"
+  },
+  {
+   "page": "trigger_changemaxammo",
+   "text": "Set ammo to new max"
+  },
+  {
+   "page": "trigger_changesky",
+   "text": "All players"
+  },
+  {
+   "page": "trigger_changesky",
+   "text": "No clients"
+  },
+  {
+   "page": "trigger_changesky",
+   "text": "Update server"
+  },
+  {
+   "page": "trigger_changevalue",
+   "text": "Don't use X"
+  },
+  {
+   "page": "trigger_changevalue",
+   "text": "Don't use Y"
+  },
+  {
+   "page": "trigger_changevalue",
+   "text": "Don't use Z"
+  },
+  {
+   "page": "trigger_changevalue",
+   "text": "Invert target value"
+  },
+  {
+   "page": "trigger_changevalue",
+   "text": "Invert source value"
+  },
+  {
+   "page": "trigger_condition",
+   "text": "Start Off"
+  },
+  {
+   "page": "trigger_condition",
+   "text": "Don't use X (R)"
+  },
+  {
+   "page": "trigger_condition",
+   "text": "Don't use Y (G)"
+  },
+  {
+   "page": "trigger_condition",
+   "text": "Don't use Z (B)"
+  },
+  {
+   "page": "trigger_condition",
+   "text": "Don't use W (A)"
+  },
+  {
+   "page": "trigger_condition",
+   "text": "Cyclic; no toggle"
+  },
+  {
+   "page": "trigger_condition",
+   "text": "Keep '!activator'"
+  },
+  {
+   "page": "trigger_condition",
+   "text": "Ignore initial result"
+  },
+  {
+   "page": "trigger_copyvalue",
+   "text": "Don't use X"
+  },
+  {
+   "page": "trigger_copyvalue",
+   "text": "Don't use Y"
+  },
+  {
+   "page": "trigger_copyvalue",
+   "text": "Don't use Z"
+  },
+  {
+   "page": "trigger_copyvalue",
+   "text": "Start On"
+  },
+  {
+   "page": "trigger_copyvalue",
+   "text": "Invert target value"
+  },
+  {
+   "page": "trigger_copyvalue",
+   "text": "Invert source value"
+  },
+  {
+   "page": "trigger_copyvalue",
+   "text": "Multiple destinations"
+  },
+  {
+   "page": "trigger_counter",
+   "text": "No Message"
+  },
+  {
+   "page": "trigger_counter",
+   "text": "No Clients"
+  },
+  {
+   "page": "trigger_counter",
+   "text": "Everything else"
+  },
+  {
+   "page": "trigger_counter",
+   "text": "Fire On Enter"
+  },
+  {
+   "page": "trigger_counter",
+   "text": "Fire On Exit"
+  },
+  {
+   "page": "trigger_counter",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "trigger_endsection",
+   "text": "USE Only"
+  },
+  {
+   "page": "trigger_gravity",
+   "text": "No Clients"
+  },
+  {
+   "page": "trigger_gravity",
+   "text": "Everything else"
+  },
+  {
+   "page": "trigger_gravity",
+   "text": "Fire On Enter"
+  },
+  {
+   "page": "trigger_gravity",
+   "text": "Fire On Exit"
+  },
+  {
+   "page": "trigger_gravity",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": GENERIC"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": CRUSH"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": BULLET"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": SLASH"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": BURN"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": FREEZE"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": FALL"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": BLAST"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": CLUB"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": SHOCK"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": SONIC"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": ENERGYBEAM"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": DROWN"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": PARALYSE"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": NERVEGAS"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": POISON"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": RADIATION"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": DROWNRECOVER"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": CHEMICAL"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": SLOWBURN"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": ": SLOWFREEZE"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": "Target Once"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": "Start Off"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": "No clients"
+  },
+  {
+   "page": "trigger_hurt",
+   "text": "Affect non-moving NPC's"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": GENERIC"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": CRUSH"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": BULLET"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": SLASH"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": BURN"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": FREEZE"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": FALL"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": BLAST"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": CLUB"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": SHOCK"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": SONIC"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": ENERGYBEAM"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": DROWN"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": PARALYSE"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": NERVEGAS"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": POISON"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": RADIATION"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": DROWNRECOVER"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": CHEMICAL"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": SLOWBURN"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": ": SLOWFREEZE"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": "Instant Kill"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": "Start On"
+  },
+  {
+   "page": "trigger_hurt_remote",
+   "text": "Do Armor"
+  },
+  {
+   "page": "trigger_lookat",
+   "text": "Start On"
+  },
+  {
+   "page": "trigger_lookat",
+   "text": "Set Once"
+  },
+  {
+   "page": "trigger_multiple",
+   "text": "No Clients"
+  },
+  {
+   "page": "trigger_multiple",
+   "text": "Everything else"
+  },
+  {
+   "page": "trigger_multiple",
+   "text": "Fire On Enter"
+  },
+  {
+   "page": "trigger_multiple",
+   "text": "Fire On Exit"
+  },
+  {
+   "page": "trigger_multiple",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "trigger_numericdisplay",
+   "text": "Start On"
+  },
+  {
+   "page": "trigger_numericdisplay",
+   "text": "Ignore leading zeroes"
+  },
+  {
+   "page": "trigger_numericdisplay",
+   "text": "Zero as leading"
+  },
+  {
+   "page": "trigger_once",
+   "text": "No Clients"
+  },
+  {
+   "page": "trigger_once",
+   "text": "Everything else"
+  },
+  {
+   "page": "trigger_once",
+   "text": "Fire On Enter"
+  },
+  {
+   "page": "trigger_once",
+   "text": "Fire On Exit"
+  },
+  {
+   "page": "trigger_once",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "trigger_push",
+   "text": "Once Only"
+  },
+  {
+   "page": "trigger_push",
+   "text": "Start Off"
+  },
+  {
+   "page": "trigger_push",
+   "text": "No Clients"
+  },
+  {
+   "page": "trigger_push",
+   "text": "No Monsters"
+  },
+  {
+   "page": "trigger_push",
+   "text": "Fire On Exit"
+  },
+  {
+   "page": "trigger_push",
+   "text": "Force push"
+  },
+  {
+   "page": "trigger_push",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "trigger_random",
+   "text": "Start On (Timed only)"
+  },
+  {
+   "page": "trigger_random",
+   "text": "Trigger Once (Timed only)"
+  },
+  {
+   "page": "trigger_random",
+   "text": "Reusable (Unique only)"
+  },
+  {
+   "page": "trigger_random_time",
+   "text": "Start On (Timed only)"
+  },
+  {
+   "page": "trigger_random_time",
+   "text": "Trigger Once (Timed only)"
+  },
+  {
+   "page": "trigger_random_time",
+   "text": "Reusable (Unique only)"
+  },
+  {
+   "page": "trigger_relay",
+   "text": "Remove On fire"
+  },
+  {
+   "page": "trigger_relay",
+   "text": "Keep '!activator'"
+  },
+  {
+   "page": "trigger_respawn",
+   "text": "Respawn Target"
+  },
+  {
+   "page": "trigger_respawn",
+   "text": "Respawn dead players"
+  },
+  {
+   "page": "trigger_respawn",
+   "text": "Don't move living players"
+  },
+  {
+   "page": "trigger_script",
+   "text": "Start on"
+  },
+  {
+   "page": "trigger_setcvar",
+   "text": ": AngelScript"
+  },
+  {
+   "page": "trigger_setorigin",
+   "text": "Set Once"
+  },
+  {
+   "page": "trigger_setorigin",
+   "text": "Lock Offsets"
+  },
+  {
+   "page": "trigger_setorigin",
+   "text": "Copy X Angle"
+  },
+  {
+   "page": "trigger_setorigin",
+   "text": "Copy Y Angle"
+  },
+  {
+   "page": "trigger_setorigin",
+   "text": "Copy Z Angle"
+  },
+  {
+   "page": "trigger_setorigin",
+   "text": "Copy X Axis"
+  },
+  {
+   "page": "trigger_setorigin",
+   "text": "Copy Y Axis"
+  },
+  {
+   "page": "trigger_setorigin",
+   "text": "Copy Z Axis"
+  },
+  {
+   "page": "trigger_setorigin",
+   "text": "Skip Initial Set"
+  },
+  {
+   "page": "trigger_teleport",
+   "text": "No Clients"
+  },
+  {
+   "page": "trigger_teleport",
+   "text": "Everything else"
+  },
+  {
+   "page": "trigger_teleport",
+   "text": "Fire On Enter"
+  },
+  {
+   "page": "trigger_teleport",
+   "text": "Fire On Exit"
+  },
+  {
+   "page": "trigger_teleport",
+   "text": "Random Destination"
+  },
+  {
+   "page": "trigger_teleport",
+   "text": "Relative Teleport"
+  },
+  {
+   "page": "trigger_teleport",
+   "text": "Keep Angles"
+  },
+  {
+   "page": "trigger_teleport",
+   "text": "Keep velocity"
+  },
+  {
+   "page": "trigger_teleport",
+   "text": "Rotate (Dest Angles)"
+  },
+  {
+   "page": "trigger_teleport",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "trigger_track_goal",
+   "text": "Stopped Only"
+  },
+  {
+   "page": "trigger_track_goal",
+   "text": "Don't move if no path available"
+  },
+  {
+   "page": "weaponbox",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weaponbox",
+   "text": "USE Only"
+  },
+  {
+   "page": "weaponbox",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weaponbox",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weaponbox",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_357",
+   "text": "。CVar："
+  },
+  {
+   "page": "weapon_357",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_357",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_357",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_357",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_357",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_9mmar",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_9mmar",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_9mmar",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_9mmar",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_9mmar",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_9mmhandgun",
+   "text": "。CVar："
+  },
+  {
+   "page": "weapon_9mmhandgun",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_9mmhandgun",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_9mmhandgun",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_9mmhandgun",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_9mmhandgun",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_crossbow",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_crossbow",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_crossbow",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_crossbow",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_crossbow",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_crowbar",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_crowbar",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_crowbar",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_crowbar",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_crowbar",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_displacer",
+   "text": "Random Destination"
+  },
+  {
+   "page": "weapon_displacer",
+   "text": "Rotate (Dest Angles)"
+  },
+  {
+   "page": "weapon_displacer",
+   "text": "Keep Angles"
+  },
+  {
+   "page": "weapon_displacer",
+   "text": "Keep velocity"
+  },
+  {
+   "page": "weapon_displacer",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_displacer",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_displacer",
+   "text": "Ignore delay"
+  },
+  {
+   "page": "weapon_eagle",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_eagle",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_eagle",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_eagle",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_eagle",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_egon",
+   "text": "。CVar："
+  },
+  {
+   "page": "weapon_egon",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_egon",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_egon",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_egon",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_egon",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_gauss",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_gauss",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_gauss",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_gauss",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_gauss",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_grapple",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_grapple",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_grapple",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_grapple",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_grapple",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_handgrenade",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_handgrenade",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_handgrenade",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_handgrenade",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_handgrenade",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_hornetgun",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_hornetgun",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_hornetgun",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_hornetgun",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_hornetgun",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_m16",
+   "text": "。CVar："
+  },
+  {
+   "page": "weapon_m16",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_m16",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_m16",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_m16",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_m16",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_m249",
+   "text": "。CVar："
+  },
+  {
+   "page": "weapon_m249",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_m249",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_m249",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_m249",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_m249",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_medkit",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_medkit",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_medkit",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_medkit",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_medkit",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_minigun",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_minigun",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_minigun",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_minigun",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_minigun",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_pipewrench",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_pipewrench",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_pipewrench",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_pipewrench",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_pipewrench",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_rpg",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_rpg",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_rpg",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_rpg",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_rpg",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_satchel",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_satchel",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_satchel",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_satchel",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_satchel",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_shockrifle",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_shockrifle",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_shockrifle",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_shockrifle",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_shockrifle",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_shotgun",
+   "text": "。CVar："
+  },
+  {
+   "page": "weapon_shotgun",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_shotgun",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_shotgun",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_shotgun",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_shotgun",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_snark",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_snark",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_snark",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_snark",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_snark",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_sniperrifle",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_sniperrifle",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_sniperrifle",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_sniperrifle",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_sniperrifle",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_sporelauncher",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_sporelauncher",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_sporelauncher",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_sporelauncher",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_sporelauncher",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_tripmine",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_tripmine",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_tripmine",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_tripmine",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_tripmine",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_uzi",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_uzi",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_uzi",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_uzi",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_uzi",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "weapon_uziakimbo",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weapon_uziakimbo",
+   "text": "USE Only"
+  },
+  {
+   "page": "weapon_uziakimbo",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weapon_uziakimbo",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weapon_uziakimbo",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "worldspawn",
+   "text": "skyname）"
+  },
+  {
+   "page": "world_items",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "world_items",
+   "text": "USE Only"
+  },
+  {
+   "page": "world_items",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "world_items",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "world_items",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "xen_hair",
+   "text": "Sync Movement"
+  },
+  {
+   "page": "xen_hair",
+   "text": "Drop To Ground"
+  },
+  {
+   "page": "xen_hair",
+   "text": "Face Randomly"
+  },
+  {
+   "page": "xen_hair",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "xen_plantlight",
+   "text": "Drop To Ground"
+  },
+  {
+   "page": "xen_plantlight",
+   "text": "Face Randomly"
+  },
+  {
+   "page": "xen_plantlight",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "xen_spore_large",
+   "text": "Drop To Ground"
+  },
+  {
+   "page": "xen_spore_large",
+   "text": "Face Randomly"
+  },
+  {
+   "page": "xen_spore_large",
+   "text": "Non Solid"
+  },
+  {
+   "page": "xen_spore_large",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "xen_spore_medium",
+   "text": "Drop To Ground"
+  },
+  {
+   "page": "xen_spore_medium",
+   "text": "Face Randomly"
+  },
+  {
+   "page": "xen_spore_medium",
+   "text": "Non Solid"
+  },
+  {
+   "page": "xen_spore_medium",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "xen_spore_small",
+   "text": "Drop To Ground"
+  },
+  {
+   "page": "xen_spore_small",
+   "text": "Face Randomly"
+  },
+  {
+   "page": "xen_spore_small",
+   "text": "Non Solid"
+  },
+  {
+   "page": "xen_spore_small",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "xen_tree",
+   "text": "Drop To Ground"
+  },
+  {
+   "page": "xen_tree",
+   "text": "Face Randomly"
+  },
+  {
+   "page": "xen_tree",
+   "text": "Non Solid"
+  },
+  {
+   "page": "xen_tree",
+   "text": "Not in Deathmatch"
+  }
+ ]
+}

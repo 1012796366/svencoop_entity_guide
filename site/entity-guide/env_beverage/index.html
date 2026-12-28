@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>env_beverage · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="被触发时会为你生成一瓶美味的可口可乐。不，我没在跟你开玩笑。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/env_beverage">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>env_beverage</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>被触发时会为你生成一瓶美味的可口可乐。不，我没在跟你开玩笑。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 env_beverage 的名称，以便其他实体触发它生成饮料（前提是当前没有其他饮料已生成）。所有触发使用类型的效果都相同。可被设为移除目标，已经生成的模型不会被移除。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>俯仰 偏航 翻滚 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">angles</kbd> : 这里的 Z 表示 Y，Y 表示 Z，也就是说，要按 Hammer 网格的思维方式来理解。（Hammer 用 Z 表示高度，用 Y 表示深度，而其他所有正常的三维应用程序恰好相反；尽管如此，此键值描述中的字母仍按惯例顺序排列）从技术上讲，这是一个包含欧拉角的三维向量，用于描述实体的旋转或效果方向。例如，func_door_rotating 会将其用作初始旋转，而 trigger_push 则会保持其原始朝向，并将其用于推动效果的方向。欧拉角是一个层级系统，用于确定物体在三维空间中的朝向。偏航值为 0 表示实体面向东方。（在俯视图中朝右）90 表示面向北方。（在俯视图中朝上）偏航之后应用俯仰。想象在第一人称视角下用你的角色瞄准 up/down。最后应用翻滚值。想象你的角色在第一人称视角下向侧面倒下。有些实体（大多是点实体）不会将 angles 键值用于任何用途。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>容量</b></span> <kbd class="tooltip" data-tooltip="integer">health</kbd> : 设置此处可以生成多少瓶饮料。无法将其设为无限，但可以设成一个很大的值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>饮料类型</b></span> <kbd class="tooltip" data-tooltip="choices">skin</kbd> : 从六种美味口味中选择一种，或者随机来一个！这决定了使用哪个子模型，可能只会影响饮料的外观。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 可口可乐</li>
+<li><b>1 </b> : 雪碧（Sprite）</li>
+<li><b>2 </b> : 健怡可乐</li>
+<li><b>3 </b> : 橙味</li>
+<li><b>4 </b> : Surge</li>
+<li><b>5 </b> : Moxie</li>
+<li><b>6 </b> : 随机</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自定义模型</b></span> <kbd class="tooltip" data-tooltip="string">model</kbd> : 允许你提供自己的饮料模型，不过从技术上讲，你在这里可以提供任何东西。你可以通过饮料类型访问各个子模型。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>拾取时恢复的生命值</b></span> <kbd class="tooltip" data-tooltip="integer">weapons</kbd> : 设置使用饮料时会恢复多少点生命值。</p>
+</div>
+</div>
+<div class="notices blue">
+<p>此实体曾用于制作 Half-Life 单人游戏中的自动售货机。</p>
+</div>
+<div class="notices blue">
+<p>如果在 env_beverage 的位置仍有饮料时触发它，则不会发生任何事。生成处必须没有饮料。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/env_beverage" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

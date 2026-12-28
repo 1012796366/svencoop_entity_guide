@@ -1,0 +1,330 @@
+[
+ [
+  "Choices:",
+  1868
+ ],
+ [
+  "Render Keyvalues",
+  120
+ ],
+ [
+  "ZHLT Keyvalues",
+  55
+ ],
+ [
+  "Inventory Rules",
+  16
+ ],
+ [
+  ": Small zap",
+  14
+ ],
+ [
+  ": Buzz",
+  13
+ ],
+ [
+  ": Access Denied",
+  8
+ ],
+ [
+  ": Big zap & Warmup",
+  8
+ ],
+ [
+  ": Access Granted",
+  8
+ ],
+ [
+  ": Quick Combolock",
+  8
+ ],
+ [
+  ": Power Deadbolt 1",
+  8
+ ],
+ [
+  ": Power Deadbolt 2",
+  8
+ ],
+ [
+  ": Plunger",
+  8
+ ],
+ [
+  ": Keycard Sound",
+  8
+ ],
+ [
+  "More Open/Close Triggers",
+  8
+ ],
+ [
+  ": Buzz Off",
+  7
+ ],
+ [
+  ": Lightswitch",
+  7
+ ],
+ [
+  "Move and Stop Sounds",
+  6
+ ],
+ [
+  ": big elev 1",
+  6
+ ],
+ [
+  ": big elev 2",
+  6
+ ],
+ [
+  ": tech elev 1",
+  6
+ ],
+ [
+  ": tech elev 2",
+  6
+ ],
+ [
+  ": tech elev 3",
+  6
+ ],
+ [
+  ": freight elev 1",
+  6
+ ],
+ [
+  ": freight elev 2",
+  6
+ ],
+ [
+  ": heavy elev",
+  6
+ ],
+ [
+  ": rack elev",
+  6
+ ],
+ [
+  ": rail elev",
+  6
+ ],
+ [
+  ": squeek elev",
+  6
+ ],
+ [
+  ": odd elev 1",
+  6
+ ],
+ [
+  ": odd elev 2",
+  6
+ ],
+ [
+  ": big elev stop1",
+  6
+ ],
+ [
+  ": big elev stop2",
+  6
+ ],
+ [
+  ": freight elev stop",
+  6
+ ],
+ [
+  ": heavy elev stop",
+  6
+ ],
+ [
+  ": rack stop",
+  6
+ ],
+ [
+  ": rail stop",
+  6
+ ],
+ [
+  ": squeek stop",
+  6
+ ],
+ [
+  ": quick stop",
+  6
+ ],
+ [
+  "Sounds and Sentences",
+  6
+ ],
+ [
+  ": Latch Locked",
+  6
+ ],
+ [
+  ": Latch Unlocked",
+  6
+ ],
+ [
+  ": Servo (Sliding)",
+  4
+ ],
+ [
+  ": Pneumatic (Sliding)",
+  4
+ ],
+ [
+  ": Pneumatic (Rolling)",
+  4
+ ],
+ [
+  ": Vacuum",
+  4
+ ],
+ [
+  ": Power Hydraulic",
+  4
+ ],
+ [
+  ": Large Rollers",
+  4
+ ],
+ [
+  ": Track Door",
+  4
+ ],
+ [
+  ": Snappy Metal Door",
+  4
+ ],
+ [
+  ": Squeaky 1",
+  4
+ ],
+ [
+  ": Squeaky 2",
+  4
+ ],
+ [
+  ": Clang with brake",
+  4
+ ],
+ [
+  ": Clang reverb",
+  4
+ ],
+ [
+  ": Ratchet Stop",
+  4
+ ],
+ [
+  ": Chunk",
+  4
+ ],
+ [
+  ": Light airbrake",
+  4
+ ],
+ [
+  ": Metal Slide Stop",
+  4
+ ],
+ [
+  ": Metal Lock Stop",
+  4
+ ],
+ [
+  ": Snappy Metal Stop",
+  4
+ ],
+ [
+  ": Squeaky",
+  2
+ ],
+ [
+  ": Squeaky Pneumatic",
+  2
+ ],
+ [
+  ": Ratchet Groan",
+  2
+ ],
+ [
+  ": Clean Ratchet",
+  2
+ ],
+ [
+  ": Gas Clunk",
+  2
+ ],
+ [
+  ": None",
+  1
+ ],
+ [
+  ": Fast Whine",
+  1
+ ],
+ [
+  ": Slow Rush",
+  1
+ ],
+ [
+  ": Medium Rickety",
+  1
+ ],
+ [
+  ": Fast Beating",
+  1
+ ],
+ [
+  ": Slow Smooth",
+  1
+ ],
+ [
+  "###Flags",
+  1
+ ],
+ [
+  ": Rail 1",
+  1
+ ],
+ [
+  ": Rail 2",
+  1
+ ],
+ [
+  ": Rail 3",
+  1
+ ],
+ [
+  ": Rail 4",
+  1
+ ],
+ [
+  ": Rail 6",
+  1
+ ],
+ [
+  ": Rail 7",
+  1
+ ],
+ [
+  "As a master entity: \"locking\" entities, triggers, buttons and doors. You can lock or temporary disable some entities by specifying 'multisource' name as a \"master\" entity of trigger/button/door e.t.c. When 'multisource' is triggered by all possible triggers (when all entities having this multisource as a target has triggered it) the trigger/button/door is unlocked (released). Func_button has special ability to revert it's trigger signal when button resets (it's not pressed anymore, see \"Delay Before Reset\" keyvalue in func_button), that means the trigger/button/door gets locked again and awaits multisource be enabled again. You can create two buttons that unlocks the door but only for limited amount of time, or func_trigger that activates button only when someone step into it e.t.c. Entities that support master keyvalue:",
+  1
+ ],
+ [
+  "Use-type",
+  1
+ ],
+ [
+  ": Tells the targeted entity what to do. This is not implemented consistently. An entity will only react according to the use-type if the exact behavior for the according use-type case has been explicitly written in the game's source code, which is not the case for every entity and use-type. The following explains all five use-types currently present in the game engine.",
+  1
+ ],
+ [
+  "Indeed, targetname out-filtering is trivial, since you know by what name you're targeting.",
+  1
+ ]
+]

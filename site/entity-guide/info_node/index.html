@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>info_node · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="需要节点，怪物才能在地图中正确寻路。建议让节点的原点略微悬空于地面上方 1 到 4 个单位，以防节点因被误判为卡在地板中而在节点图计算中被忽略。如果当前节点图看起来已过期（地图的“创建日期”晚于节点图的）或不存在，节点图会在地图加载约 3 秒后创建。节点图文件是 maps/graphs/mapname.nod.。同时生">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/info_node">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>info_node</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>需要节点，怪物才能在地图中正确寻路。建议让节点的原点略微悬空于地面上方 1 到 4 个单位，以防节点因被误判为卡在地板中而在节点图计算中被忽略。如果当前节点图看起来已过期（地图的“创建日期”晚于节点图的）或不存在，节点图会在地图加载约 3 秒后创建。节点图文件是 maps/graphs/mapname.nod.。同时生成的 *.nrp 文件是一个日志文件，其中包含相当难用的信息。两个节点之间的距离没有限制。尽量少放置节点，并按需放置足够数量。当怪物被 scripted_sequence 命令移动到某处时，也会使用节点，除非该怪物被设置为不使用节点。没有节点时，怪物只有在目标位于直接视线内且路径上没有障碍物阻挡时，才能走向目标。另请注意：节点图在游戏过程中永远不会改变。如果两个节点之间的连接路径在节点图生成后的某个时刻被阻挡，怪物会察觉到这一点。然而，如果一条路径在节点图计算期间被阻挡，但之后被打开，怪物就不会理解这一点。当有一扇门初始为关闭状态时，就可能发生这种情况。要解决此问题，你必须让门初始为打开状态，并在地图加载后约 5 秒、节点图生成时，使用 trigger_auto 将其关闭。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>提示类型</b></span> <kbd class="tooltip" data-tooltip="Choices">hinttype</kbd> : 目前不起作用。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无</li>
+<li><b>4 </b> : 世界机械</li>
+<li><b>8 </b> : 世界闪烁灯光</li>
+<li><b>10 </b> : 世界人类血液</li>
+<li><b>11 </b> : 世界外星血液</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>提示活动</b></span> <kbd class="tooltip" data-tooltip="Choices">activity</kbd> : 目前无功能。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-1 </b> : 无</li>
+<li><b>0 </b> : 重置</li>
+<li><b>1 </b> : 待机</li>
+<li><b>2 </b> : 警戒</li>
+<li><b>3 </b> : 行走</li>
+<li><b>4 </b> : 奔跑</li>
+<li><b>5 </b> : 飞行</li>
+<li><b>6 </b> : 游泳</li>
+<li><b>7 </b> : 蹦跳</li>
+<li><b>8 </b> : 跳跃</li>
+<li><b>9 </b> : 下落</li>
+<li><b>10 </b> : 着陆</li>
+<li><b>11 </b> : 向左平移</li>
+<li><b>12 </b> : 向右平移</li>
+<li><b>13 </b> : 向左翻滚</li>
+<li><b>14 </b> : 向右翻滚</li>
+<li><b>15 </b> : 向左转</li>
+<li><b>16 </b> : 向右转</li>
+<li><b>17 </b> : 蹲下</li>
+<li><b>18 </b> : 蹲伏待机</li>
+<li><b>19 </b> : 从蹲伏中站起</li>
+<li><b>20 </b> : 使用</li>
+<li><b>21 </b> : 信号 1</li>
+<li><b>22 </b> : 信号 2</li>
+<li><b>23 </b> : 信号 3</li>
+<li><b>24 </b> : 抽搐</li>
+<li><b>25 </b> : 蜷缩</li>
+<li><b>26 </b> : 轻微畏缩</li>
+<li><b>27 </b> : 大幅畏缩</li>
+<li><b>28 </b> : 远程攻击 1</li>
+<li><b>29 </b> : 远程攻击 2</li>
+<li><b>30 </b> : 近战攻击 1</li>
+<li><b>31 </b> : 近战攻击 2</li>
+<li><b>32 </b> : 装填</li>
+<li><b>33 </b> : 武装</li>
+<li><b>34 </b> : 解除武装</li>
+<li><b>35 </b> : 进食</li>
+<li><b>36 </b> : 简单死亡</li>
+<li><b>37 </b> : 向后倒下</li>
+<li><b>38 </b> : 向前倒地死亡</li>
+<li><b>39 </b> : 剧烈死亡</li>
+<li><b>40 </b> : 被藤壶击中</li>
+<li><b>41 </b> : Barnacle 拉拽</li>
+<li><b>42 </b> : Barnacle 撕咬</li>
+<li><b>43 </b> : Barnacle 咀嚼</li>
+<li><b>44 </b> : 睡眠</li>
+<li><b>45 </b> : 检查地面</li>
+<li><b>46 </b> : 检查墙壁</li>
+<li><b>47 </b> : 愤怒待机</li>
+<li><b>48 </b> : 行走受伤</li>
+<li><b>49 </b> : 奔跑受伤</li>
+<li><b>50 </b> : 悬停</li>
+<li><b>51 </b> : 滑翔</li>
+<li><b>52 </b> : 向左飞</li>
+<li><b>53 </b> : 向右飞</li>
+<li><b>54 </b> : 察觉气味</li>
+<li><b>55 </b> : 嗅闻</li>
+<li><b>56 </b> : 撕咬</li>
+<li><b>57 </b> : 威胁展示</li>
+<li><b>58 </b> : 恐惧展示</li>
+<li><b>59 </b> : 兴奋</li>
+<li><b>60 </b> : 特殊攻击 1</li>
+<li><b>61 </b> : 特殊攻击 2</li>
+<li><b>62 </b> : 战斗待机</li>
+<li><b>63 </b> : 惊慌行走</li>
+<li><b>64 </b> : 惊慌奔跑</li>
+<li><b>65 </b> : 胜利之舞</li>
+<li><b>66 </b> : 头部中弹死亡</li>
+<li><b>67 </b> : 胸部中弹死亡</li>
+<li><b>68 </b> : 腹部中弹死亡</li>
+<li><b>69 </b> : 背部中弹死亡</li>
+<li><b>70 </b> : 头部畏缩</li>
+<li><b>71 </b> : 胸部畏缩</li>
+<li><b>72 </b> : 腹部畏缩</li>
+<li><b>73 </b> : 左臂畏缩</li>
+<li><b>74 </b> : 右臂畏缩</li>
+<li><b>75 </b> : 左腿畏缩</li>
+<li><b>76 </b> : 右腿畏缩</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/info_node" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

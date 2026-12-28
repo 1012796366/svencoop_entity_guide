@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Entity Rendering | Sven Coop Manor</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="generator" content="GravCMS" />
+    <meta name="description" content="Sven Co-op Entity Guide and mapping resources" />
+
+    <link rel="icon" type="image/png" href="/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/entity_rendering" />
+
+                            
+      
+    <link href="/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+
+    <script src="/user/themes/darkquark/js/checkboxCommon.js"></script>
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+            <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>                    </section>
+                    <section class="navbar-section desktop-menu">
+
+                        <nav class="dropmenu animated">
+                                                    <ul class="langswitcher">
+</ul>                                                                            
+<ul >
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="active">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+                                                </nav>
+
+                        
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+    
+    
+        <section id="start">
+                    <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>Entity Rendering</h2></div>
+            <div class="columnwrap entitylastmodified">
+                Modified <p>06-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<h3>Introduction</h3>
+<hr>
+<p>Using the GoldSrc engine, visible entities will either be rendered as a whole or not at all. This applies to visible brush entities and any entity using a model file for visual appearance. Up to 256 can be rendered at the same time, which should be sufficient for most maps. Below is explained the different render-modes and how they work. These won't be listed on entities in this guide unless they supply special functionality on it. </p>
+<h3>Render Modes Preview</h3>
+<hr>
+<style type="text/css">
+
+</style>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell" colspan="6"><b>Solid Entity Render Mode</b></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="rndt-cell">Normal</td>
+    <td class="rndt-cell" colspan="4"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview0.png" /></td>
+    <td class="rndt-cell30">Default render mode.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell" rowspan="2">Color</td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview1.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview2.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview3.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview4.png" /></td>
+    <td class="rndt-cell">Replace texture with chosen color in FX Color.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">255</td>
+    <td class="rndt-cell">165</td>
+    <td class="rndt-cell">70</td>
+    <td class="rndt-cell">25</td>
+    <td class="rndt-cell">Fx Amount</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell" rowspan="2">Texture</td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview5.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview6.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview7.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview8.png" /></td>
+    <td class="rndt-cell">Applies transparency to brush.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">255</td>
+    <td class="rndt-cell">165</td>
+    <td class="rndt-cell">70</td>
+    <td class="rndt-cell">25</td>
+    <td class="rndt-cell">Fx Amount</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">Glow</td>
+    <td class="rndt-cell" colspan="5">Does not work on solid entities</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell" rowspan="2">Solid</td>
+    <td class="rndt-cell" colspan="2"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview9.png" /></td>
+    <td class="rndt-cell" colspan="2"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview10.png" /></td>
+    <td class="rndt-cell" rowspan="2">Removed blue color from textures tagged with '{' (render FX is 255).</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell" colspan="2">Editor preview</td>
+    <td class="rndt-cell" colspan="2">Game preview</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell" rowspan="2">Additive</td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview11.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview12.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview13.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/solidpreview14.png" /></td>
+    <td class="rndt-cell">Adds the texture colors to background. Darker colors become less visible- black color is removed. Glowing in the darkness.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">255</td>
+    <td class="rndt-cell">165</td>
+    <td class="rndt-cell">70</td>
+    <td class="rndt-cell">25</td>
+    <td class="rndt-cell">Fx Amount</td>
+  </tr>
+</tbody>
+</table>
+<p><br></p>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell" colspan="6"><b>Sprite Render Mode</b></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="rndt-cell">Normal</td>
+    <td class="rndt-cell" colspan="5">Use other than normal render mode to remove sprite background.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">Color</td>
+    <td class="rndt-cell" colspan="5">Use "Glow" render mode instead to set color.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">Texture</td>
+    <td class="rndt-cell" colspan="5">Use "Glow" or "Additive" render mode instead.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell" rowspan="2">Glow</td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/spritepreview1.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/spritepreview2.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/spritepreview3.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/spritepreview4.png" /></td>
+    <td class="rndt-cell30">Removes black background from sprites. Color can be applied. Resizes as the player approaches.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">255</td>
+    <td class="rndt-cell">165</td>
+    <td class="rndt-cell">70</td>
+    <td class="rndt-cell">25</td>
+    <td class="rndt-cell">Fx Amount</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">Solid</td>
+    <td class="rndt-cell" colspan="5">Does not affect sprites.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell" rowspan="2">Additive</td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/spritepreview5.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/spritepreview6.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/spritepreview7.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/spritepreview8.png" /></td>
+    <td class="rndt-cell">Add sprite colors to the background. Darker colors become less visible- black color is removed. Glowing in the darkness. No resizing.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">255</td>
+    <td class="rndt-cell">165</td>
+    <td class="rndt-cell">70</td>
+    <td class="rndt-cell">25</td>
+    <td class="rndt-cell">Fx Amount</td>
+  </tr>
+</tbody>
+</table>
+<p><br></p>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell" colspan="6"><b>Model Render Mode</b></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="rndt-cell">Normal</td>
+    <td class="rndt-cell" colspan="4"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/modelpreview1.png" /></td>
+    <td class="rndt-cell30">Default render mode.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">Color</td>
+    <td class="rndt-cell" colspan="5">Does not affect models.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell" rowspan="2">Texture</td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/modelpreview2.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/modelpreview3.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/modelpreview4.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/modelpreview5.png" /></td>
+    <td class="rndt-cell">Applies a transparency to model.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">255</td>
+    <td class="rndt-cell">165</td>
+    <td class="rndt-cell">70</td>
+    <td class="rndt-cell">25</td>
+    <td class="rndt-cell">Fx Amount</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">Glow</td>
+    <td class="rndt-cell" colspan="5">Does not affect models.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">Solid</td>
+    <td class="rndt-cell" colspan="5">Does not affect models.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell" rowspan="2">Additive</td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/modelpreview6.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/modelpreview7.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/modelpreview8.png" /></td>
+    <td class="rndt-cell"><img alt="Preview" src="/user/pages/03.entity-guide/04.entity_rendering/modelpreview9.png" /></td>
+    <td class="rndt-cell">Add texture colors to the background. Darker colors become less visible- black color is removed. Glowing in the darkness.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">255</td>
+    <td class="rndt-cell">165</td>
+    <td class="rndt-cell">70</td>
+    <td class="rndt-cell">25</td>
+    <td class="rndt-cell">Fx Amount</td>
+  </tr>
+</tbody>
+</table>
+<p><br></p>
+<h3>Render Modes and Amounts</h3>
+<hr>
+<p>The following render-modes exist:</p>
+<p><strong>Normal</strong>: Normal rendering. Entity will receive light, except if it is a sprite. Render-amount is redundant.</p>
+<p><strong>Color</strong>: Brush entities only: Instead of rendering the texture, the whole entity will appear in one color, set by render-color. Render-amount sets the transparency. 0 means invisible. 255 means fully opaque.</p>
+<p><strong>Texture</strong>: Texture-only rendering. Entity will not receive light. Instead, only the texture will be rendered as is. Render-amount sets the transparency. 0 means invisible. 255 means fully opaque. This is used for transparent things such as windows. Tip: If you have a window separating a dark and a bright room using only one entity, you can apply a brighter glass texture to the side of the window seen from within the dark room than to the side seen from the bright room. That way, the window's brightness will look realistic from both sides, instead of from just one. Generally, darker rooms require the render amount to be lower, making the glass more transparent, or it would look illogically bright.</p>
+<p><strong>Glow</strong>: Sprites only. The sprite will appear in the same size regardless of your distance to it. In addition to that, the further away you are from it, the less visible it will be. (It's only barely visible at about 500 units far away) Good for light coronas. This renders the sprite in additive mode. See the additive render-mode below for how to use render-amount.</p>
+<p><strong>Solid</strong>: Brush entities only. All textures of the brush entity starting with '{' will have the last color of their palette (usually blue, black or purple) be rendered fully transparent. This is used for textures with see-through parts, such as grates and railings. Requires render-amount to be set to a value greater than 0, commonly 255. Light is rendered as it normally would; for normal textures on an entity with this render-mode as well.</p>
+<p><strong>Additive</strong>: Works just as the render-mode 'Texture', except that the entity's appearance will be added to the background instead of forming a mean. This means, black pixels of textures will be fully transparent, while full-bright pixels are added with a factor of render-amount divided by 255. This is often used for sprites indicating a glowing light, as well as for overlay func_illusionaries to give a computer texture the appearance of having many small, glowing lights, screens and whatever other elements. Render-amount of 255 makes it bright. 0 makes it invisible.
+<br></p>
+<h3>Render FX</h3>
+<hr>
+<p>Special effects can be added by specifying Render FX. Render FX works only when reder mode is different than Normal. The following render-fxes exist:</p>
+<p><strong>Normal</strong>: Default render mode, no special effects.</p>
+<p><strong>Pulse</strong>: Transparency fading in, fading out (looped). The range is small or wide and total range can be changed with render FX amount.</p>
+<p><strong>Strobe</strong>: Regular appearing and disappearing (looped).</p>
+<p><strong>Flicker</strong>: Random appearing and disappearing (looped).</p>
+<p><strong>Fade Away</strong>: Fades out until reaching invisibility. Works once when entity spawns or have changed it's Redner FX in real time (e.g. through env_render entity). Requires high FX Amount.</p>
+<p><strong>Become Solid</strong>: Fades in from invisible to visible. Works once when entity spawns or have changed it's Redner FX in real time (e.g. through env_render entity). Requires low or zero FX Amount.</p>
+<p><strong>Constant Glow</strong>: Sprites with "Glow" render mode only. Disables sprite resizing by distance.</p>
+<p><strong>Distort</strong>: Random distortion (looped).</p>
+<p><strong>Hologram</strong>: Random distortion with Pulse applied (looped).</p>
+<p><strong>Dead Player</strong>: Should not be used.</p>
+<p><strong>Explode</strong>: Affects only monsters and players. Works once, stretches model horizontally then makes it dissapear.</p>
+<p><strong>Glow Shell</strong>: Applies nice animated glowing shell on model. Color can be applied. FX amount manipulates glow size.</p>
+<p><strong>Clamp Minimum Scale</strong>: Prevent sprites from getting too small.</p>
+        </div>
+    </div>
+
+                </section>
+            </section>
+                </section>
+
+    </div>
+
+            <section id="footer" class="section bg-gray">
+    <section class="container grid-lg">
+        <div class="theme-switch">
+   			<div class="switch"></div>
+  		</div>		
+        <p style="float: left">
+			<a href="http://www.svencoop.com/"><img src="https://www.svencoop.com/images/svenbutton.gif" alt="Sven Co-op" /></a>
+			<a href="http://scmapdb.com/"><img src="http://scmapdb.wdfiles.com/local--files/site:images/scmapdb.gif" alt="Sven Co-Op Map Database" /></a>
+			<a href="https://svencoopedia.fandom.com/"><img alt="Sven Co-Opedia" src="/user/pages/images/scpedia.png" /></a>
+		</p>
+    </section>
+</section>    
+        <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>            </div>
+            <nav class="overlay-menu">
+                
+<ul class="tree">
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="active">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+            </nav>
+        </div>
+    </div>
+    
+    <script src="/user/plugins/simplesearch/js/simplesearch.js"></script>
+
+
+</body>
+</html>

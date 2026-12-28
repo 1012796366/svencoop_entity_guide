@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>env_sound | Sven Coop Manor</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="generator" content="GravCMS" />
+    <meta name="description" content="Sven Co-op Entity Guide and mapping resources" />
+
+    <link rel="icon" type="image/png" href="/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/env_sound" />
+
+                            
+      
+    <link href="/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+
+    <script src="/user/themes/darkquark/js/checkboxCommon.js"></script>
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+            <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>                    </section>
+                    <section class="navbar-section desktop-menu">
+
+                        <nav class="dropmenu animated">
+                                                    <ul class="langswitcher">
+</ul>                                                                            
+<ul >
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+                                                </nav>
+
+                        
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+    
+    
+        <section id="start">
+                    <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>env_sound</h2></div>
+            <div class="columnwrap entitylastmodified">
+                Modified <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="/entity-guide/env_sound/preview.png" alt="" /></p>
+</div>
+<div class="column entityentry">
+<p>Allows you to set up specific ambient effects for increasing the sound experience and making it consistent with the visuals of your map.</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>Keyvalues</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> Display Common Keyvalues</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy Function</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> :
+Name of the function to use from already parsed .as script files when entity is destroyed (killed) in any way. If the function belongs to namespace, you must use prefix with the namespace name (e.g. mynamespace::MyFunction) for the keyvalue.</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> :
+Set name of env_sound so other entities can trigger it to apply sound effect to entities in radius- only when 'Use only' and 'Radius' are used. Every trigger use-type works uniformly. Can be kill-targeted but already applied effects persist.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Radius</b></span> <kbd class="tooltip" data-tooltip="integer">radius</kbd> :
+Radius, in units, in which a player has to be for the ambient effect to change for him. The ambient effect will stay after leaving the radius, until another env_sound is entered. If set to 0, the radius won't be used, this is useful when entity is "Use only".</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Room Type</b></span> <kbd class="tooltip" data-tooltip="Choices">roomtype</kbd> :
+Pick the ambient effect here. There are 29 options.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : Normal (off)</li>
+<li><b>1 </b> : Generic</li>
+<li><b>2 </b> : Metal Small</li>
+<li><b>3 </b> : Metal Medium</li>
+<li><b>4 </b> : Metal Large</li>
+<li><b>5 </b> : Tunnel Small</li>
+<li><b>6 </b> : Tunnel Medium</li>
+<li><b>7 </b> : Tunnel Large</li>
+<li><b>8 </b> : Chamber Small</li>
+<li><b>9 </b> : Chamber Medium</li>
+<li><b>10</b> : Chamber Large</li>
+<li><b>11</b> : Bright Small</li>
+<li><b>12</b> : Bright Medium</li>
+<li><b>13</b> : Bright Large</li>
+<li><b>14</b> : Water Small</li>
+<li><b>15</b> : Water Medium</li>
+<li><b>16</b> : Water Large</li>
+<li><b>17</b> : Concrete Small</li>
+<li><b>18</b> : Concrete Medium</li>
+<li><b>19</b> : Concrete Large</li>
+<li><b>20</b> : Big Room</li>
+<li><b>21</b> : Bigger Room</li>
+<li><b>22</b> : Biggest Room</li>
+<li><b>23</b> : Cavern Small</li>
+<li><b>24</b> : Cavern Medium</li>
+<li><b>25</b> : Cavern Large</li>
+<li><b>26</b> : Weirdo - Drugged</li>
+<li><b>27</b> : Weirdo - Dizzy</li>
+<li><b>28</b> : Weirdo - Psychotic</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<h3>Flags</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1</b> : <span style="color:#9fc5e8;">USE Only</span> : If selected, the env_sound apply sound effect directly (if radius is 0), or will check for players inside that radius single time whenever it is triggered.</p>
+</li>
+</ul>
+</div>
+<div class="notices red">
+<p>When a player spawns within the radius of an env_sound, he won't be affected.</p>
+</div>
+<div class="notices red">
+<p>Being in an env_sound for too short of a time won't cause its effects to be applied on the player.</p>
+</div>
+<div class="notices red">
+<p>An env_sound effect is not reset to normal after a map change. If you do not want to use env_sounds in your map, you should at least add a few around its start locations to properly reset the effect.</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            </section>
+                </section>
+
+    </div>
+
+            <section id="footer" class="section bg-gray">
+    <section class="container grid-lg">
+        <div class="theme-switch">
+   			<div class="switch"></div>
+  		</div>		
+        <p style="float: left">
+			<a href="http://www.svencoop.com/"><img src="https://www.svencoop.com/images/svenbutton.gif" alt="Sven Co-op" /></a>
+			<a href="http://scmapdb.com/"><img src="http://scmapdb.wdfiles.com/local--files/site:images/scmapdb.gif" alt="Sven Co-Op Map Database" /></a>
+			<a href="https://svencoopedia.fandom.com/"><img alt="Sven Co-Opedia" src="/user/pages/images/scpedia.png" /></a>
+		</p>
+    </section>
+</section>    
+        <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>            </div>
+            <nav class="overlay-menu">
+                
+<ul class="tree">
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+            </nav>
+        </div>
+    </div>
+    
+    <script src="/user/plugins/simplesearch/js/simplesearch.js"></script>
+
+
+</body>
+</html>

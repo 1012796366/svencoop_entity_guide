@@ -1,0 +1,85 @@
+u4451	一种 ⟦5⟧，弹匣可装 30 发弹药。你可以携带 250 发弹药作为背包储备。使用 <a href="/entity-guide/ammo_9mmar">⟦1⟧</a>/<a href="/entity-guide/ammo_9mmbox">⟦2⟧</a>/<a href="/entity-guide/ammo_9mmclip">⟦3⟧</a>/<a href="/entity-guide/ammo_uziclip">⟦4⟧</a>。此武器可以缩放。CVar：
+u4452	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 weapon_9mmAR 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_9mmAR 并阻止其重生。
+u4453	⟦4⟧ ⟦1⟧（默认：0）：如果设为 1，次要攻击会 ⟦2⟧ 消音器。这确实需要一个带有身体组和动画的兼容视图模型。怪物会将消音格洛克的开火音效识别为与未安装消音器时完全相同的枪声，因此这只是 ⟦3⟧ 渲染层面的特性。
+u4454	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4455	格洛克手枪，弹匣可装 17 发弹药。你可以携带 250 发弹药作为背包储备。使用 <a href="/entity-guide/ammo_9mmar">⟦1⟧</a>/<a href="/entity-guide/ammo_9mmbox">⟦2⟧</a>/<a href="/entity-guide/ammo_9mmclip">⟦3⟧</a>/<a href="/entity-guide/ammo_uziclip">⟦4⟧</a>。CVar：
+u4456	⟦1⟧#（默认：12, 12, 19）：格洛克手枪直接命中的伤害。
+u4457	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4458	⟦2⟧ ⟦1⟧（默认：0）：设为 1 后，弩箭不会爆炸。
+u4459	⟦1⟧#（默认：65, 65, 120）：弩直接命中的伤害。
+u4460	<b>0 </b> : 普通（平放）
+u4461	一把弹匣可装 5 支弩箭的弩，背包弹药总共可以携带 50 支弩箭。使用 <a href="/entity-guide/ammo_crossbow">⟦1⟧</a>。默认情况下，如果不用此武器缩放，弩箭飞行较慢并在命中时爆炸。缩放时，弩箭永远不会爆炸，并且像普通弹药一样瞬间到达。CVar：
+u4462	<span style="color:#9fc5e8;"><b>放置方式</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 弩的放置方式。似乎更改选项没有任何区别。
+u4463	<b>1 </b> : 写实（倾斜）
+u4464	⟦1⟧#（默认：15, 15, 28）：撬棍命中的伤害。
+u4465	一种近战武器。捐赠者和 Sven Co-op 工作人员可以用次要攻击为其撬棍通电，使撬棍造成双倍伤害，但会消耗 ⟦1⟧ 防护服护甲。如果你在 ⟦2⟧ 中创建游戏，所有人都可以使用电击撬棍。CVar：
+u4466	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4467	<b>2 </b> : 启用
+u4468	<b>1 </b> : 禁用
+u4469	<span style="color:#9fc5e8;"><b>用于第三攻击的弹药 ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 第三攻击的弹药消耗。
+u4470	<b>4096 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果选中，将移除所有传送延迟。
+u4471	<span style="color:#9fc5e8;"><b>传送目的地</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 次要攻击模式的传送目的地（<a href="/entity-guide/info_teleport_destination">⟦2⟧</a>）名称。如果未指定，将选取所有名称为 "⟦3⟧" 的传送目的地。
+u4472	<b>128 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 将 ⟦2⟧ 目的地的角度加到玩家的角度上。
+u4473	⟦1⟧#（默认：0）：决定是否启用第三模式。
+u4474	<span style="color:#9fc5e8;"><b>用于次要攻击的弹药 ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 次要（传送）攻击的弹药消耗。
+u4475	<b>512 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 在玩家使用次要模式时，不将其速度设为 0，而是保留其当前速度。
+u4476	<span style="color:#9fc5e8;"><b>用于主要攻击的弹药 ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 主要攻击的弹药消耗。
+u4477	⟦1⟧#（默认：250, 250, 250）：传送门弹丸伤害。
+u4478	Displacer 使用 gaussclip，无需装填。使用 <a href="/entity-guide/ammo_gaussclip">⟦1⟧</a>。你一次可以携带 100 发。主要攻击消耗 20 发，次要攻击（传送器）消耗 60 发。此武器还有第三模式（撬棍投掷键），可发射威力更大、速度更快的弹丸，但消耗 50 发。CVar：
+u4479	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置了多个目的地，将随机选择一个。
+u4480	<span style="color:#9fc5e8;"><b>第三攻击模式</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 决定该武器是否可以使用第三模式，或者是否应使用地图设置。
+u4481	<span style="color:#9fc5e8;"><b>传送门半径</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 覆盖默认的传送门范围效果半径。
+u4482	<span style="color:#9fc5e8;"><b>传送门速度</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 覆盖默认的传送门弹丸速度。
+u4483	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4484	⟦1⟧#（默认：300, 300, 300）：传送半径伤害。
+u4485	<b>256 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 作为传送的一部分，不将目的地实体的角度复制到玩家身上，而是让玩家保持其当前角度。
+u4486	<b>0 </b> : 默认（⟦1⟧）
+u4487	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4488	⟦1⟧#（默认：66, 66, 120）：沙漠之鹰直接命中的伤害。
+u4489	沙漠之鹰，弹匣可装 7 发弹药。你可以携带 36 发弹药作为背包储备。使用 <a href="/entity-guide/ammo_357">⟦1⟧</a>。次要攻击可开启激光瞄准并大幅提高精度。CVar：
+u4490	Egon 使用放射性弹药将敌人打成碎块。它直接消耗放射性弹药，你一次可以携带 100 发。没有弹匣。无需装填。使用 <a href="/entity-guide/ammo_gaussclip">⟦1⟧</a>。CVar：
+u4491	⟦1⟧#（默认：12, 12, 24）：Egon 每消耗一发弹药在其冲击区域造成的伤害。
+u4492	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4493	⟦1⟧#（默认：190, 190, 350）：高斯枪满蓄力的伤害。
+u4494	⟦1⟧#（默认：19, 19, 35）：高斯枪主要攻击的伤害。
+u4495	⟦2⟧ ⟦1⟧（默认：0）：如果设为 1，高斯枪的次要攻击不会影响携带玩家的垂直速度。
+u4496	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4497	高斯枪，具有单发主要攻击和可蓄力的次要攻击。直接使用 <a href="/entity-guide/ammo_gaussclip">⟦1⟧</a>，你一次可以携带 100 发。没有弹匣弹药。无需装填。蓄力攻击可以穿墙射击。主要攻击消耗 1 发，次要攻击最多消耗 10 发。CVar：
+u4498	⟦3⟧ ⟦2⟧（默认：0）：如果设为 1，则不能使用 ⟦1⟧ 将自己拉向其他玩家。
+u4499	⟦1⟧#（默认：25, 25, 50）：抓钩每次咬合的伤害。
+u4500	⟦3⟧ ⟦2⟧（默认：0）：如果设为 1，也可以使用 ⟦1⟧ 将自己拉向怪物。像猎头蟹这样的小型怪物反而会被拉向你。
+u4501	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4502	一种藤壶，你可以用它攀爬到高处，或安全地绳降下任何深渊而不用担心坠落伤害。用次要攻击在拉拽模式和绳降模式之间切换。可以作为近战武器对抗敌人。只能用于拉向贴图名称以 '⟦1⟧' 开头（区分大小写）的表面和其他玩家。没有弹药。CVar：
+u4503	⟦2⟧ ⟦1⟧（默认：1）：如果设为 1，玩家在次要攻击模式下可以使用 10 枚手榴弹投掷香蕉集束炸弹。还会播放一个熟悉的音效，并在屏幕上打印 "⟦3⟧ ⟦4⟧!"。
+u4504	⟦1⟧#（默认：110, 120, 165）：手榴弹爆炸伤害。已知爆炸伤害值大于 200 时偶尔会令伤害穿透墙壁生效。
+u4505	一包 5 枚手榴弹，尽管看起来只有 1 枚。你可以携带 10 枚。激活后，它会在 5 秒后爆炸。会从墙壁、敌人和盟友身上弹开而不会引爆，如果目标是敌人则造成 1 点伤害。当背包中有 10 枚手榴弹时，可以用次要攻击投掷香蕉炸弹。CVar：
+u4506	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4507	⟦1⟧#（默认：10, 10, 20）：黄蜂伤害。
+u4508	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4509	也被称为 Hivehand，黄蜂枪储存着 100 只愤怒的黄蜂，可向敌人发射，使其成为可怕的武器。主要攻击发射缓慢的追踪黄蜂，冷却时间较长。次要攻击以直线发射高速黄蜂，冷却时间较短。停止射击时弹药会重新充能。CVar：
+u4510	M16 的弹匣可装 30 发弹药，你可以携带 600 发弹药作为背包储备。它以三发点射的方式开火。次要攻击装填一枚 ⟦4⟧ 榴弹，或发射已装填的 ⟦5⟧ 榴弹。你可以携带 10 枚 ⟦6⟧ 榴弹作为背包弹药。使用 <a href="/entity-guide/ammo_556">⟦1⟧</a>/<a href="/entity-guide/ammo_556clip">⟦2⟧</a> 和 <a href="/entity-guide/ammo_argrenades">⟦3⟧</a>。CVar：
+u4511	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4512	⟦1⟧#（默认：15, 15, 25）：M16 每发子弹的伤害。
+u4513	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4514	⟦1⟧#（默认：15, 15, 25）：M249 ⟦2⟧ 每发子弹伤害的 CVar。
+u4515	M249 小队自动武器（'⟦3⟧'）的弹匣可装 200 发弹药，你可以携带 600 发弹药作为背包储备。使用 <a href="/entity-guide/ammo_556">⟦1⟧</a>/<a href="/entity-guide/ammo_556clip">⟦2⟧</a>。CVar：
+u4516	医疗包，可用于治疗玩家和盟友 NPC。可储存 100 点弹药。默认每次使用治疗 10 点生命值。次要攻击可以复活盟友玩家和 NPC，前提是你有 50 点弹药。不能用来治疗自己。充能缓慢。CVar：
+u4517	sk_plr_HpMedic#（默认：10, 10, 20）：医疗包每次使用的生命值。
+u4518	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4519	转管机枪直接消耗弹药。使用 <a href="/entity-guide/ammo_556">⟦1⟧</a>/<a href="/entity-guide/ammo_556clip">⟦2⟧</a>。主要攻击会转动转管机枪的枪管预热，随后不久开始射击。次要攻击只会预热。它是一种重型武器，会降低携带玩家的速度并使其无法跳跃。只有玩家对其发出“使用”命令时才会被拾取。持有该武器时，不能选择其他武器。必须先放下转管机枪。CVar：
+u4520	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4521	⟦1⟧#（默认：15, 15, 25）：转管机枪每发子弹的伤害。
+u4522	一种近战武器。主要攻击是普通挥击。次要攻击会让玩家向后收臂再发力击打。你可以蓄力约三秒，获得 85 点额外伤害。可用于修复友方机械单位，或在摧毁敌人的炮塔后将其重新编程为盟友单位。CVar：
+u4523	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4524	⟦1⟧#（默认：22, 22, 45）：扳手主要和次要攻击的伤害。次要攻击的伤害会加上额外伤害，这部分无法自定义。
+u4525	⟦1⟧#（默认：150, 150, 180）：火箭爆炸伤害。已知爆炸伤害值大于 200 时偶尔会令伤害穿透墙壁生效。
+u4526	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4527	火箭推进榴弹（⟦2⟧）发射器。使用 <a href="/entity-guide/ammo_rpgclip">⟦1⟧</a>。主要攻击发射一枚火箭，一次只能装填一枚。次要攻击切换火箭激光制导 ⟦3⟧ 你可以携带 5 枚火箭作为背包弹药。在水下，火箭会减速直至静止不动。火箭可以飞入水中而不爆炸，但不能从水中飞出。CVar：
+u4528	远程触发的爆炸物。你一次可以携带 5 个。只要地图上至少放置了一个，你就不能拾取新的。这是为了防止滥用，因为全部同时触发最终可能会使服务器崩溃。次要攻击投掷一个炸药包。主要攻击引爆你放置的所有炸药包。你可以通过使用已投掷的炸药包将其重新拾起。已投掷的炸药包可以被玩家走过时踢动，不过大多数情况下这并不想要。会从目标上弹开而不会引爆，不造成伤害。CVar：
+u4529	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4530	⟦1⟧#（默认：160, 160, 225）：炸药包爆炸伤害。已知爆炸伤害值大于 200 时偶尔会令伤害穿透墙壁生效。
+u4531	⟦1⟧#（默认：150）：爆炸伤害。
+u4532	电击步枪（也称为 Shock Roach）直接消耗弹药。主要攻击发射一道快速的激光，造成中等程度的伤害。次要攻击在玩家前方产生不稳定的三重闪电，可以伤害多个敌人。只有玩家在它死亡之前对 shock roach（由 Shock Troopers 掉落）发出“使用”命令时，它才会被拾取。持有该武器时，不能选择其他武器。必须先放下电击步枪。Shockroach 在电量几乎耗尽时会爆炸。放下它会伤害附近的敌人——它的作用就像电击手榴弹。放下得太晚或完全不放下会对携带者造成大量伤害。电击步枪无法重新充能。CVar：
+u4533	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u4534	⟦1⟧#（默认：350）：过载时对携带者造成的伤害。
+u4535	⟦2⟧ ⟦1⟧（默认：0）：如果设为 1，次要攻击将变成双管齐射，冷却时间长于主要攻击，但伤害更高，而不是低精度的快速射击。

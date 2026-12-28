@@ -1,0 +1,85 @@
+u3967	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 每当造成伤害时要触发的实体。触发使用类型为“切换”。
+u3968	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : （临时）禁用此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用，且不会伤害任何人。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体被所有可能的输入 ⟦8⟧ 触发时，⟦7⟧ 将重新工作。当 <a href="/entity-guide/multisource">⟦4⟧</a> 至少丢失一个输入信号时，这些实体将再次被禁用。
+u3969	怪物只有在 ⟦1⟧ 内部移动时才会受伤——请使用“影响不移动的 ⟦2⟧”标记来解决此问题。
+u3970	Trigger_hurt 支持设置 killtarget（即使它并未列在对象属性中）。你可以在禁用 ⟦1⟧ 模式的情况下添加 "killtarget" 键来设置它。当对任何人造成伤害时，指定的目标会被移除。
+u3971	<span style="color:#9fc5e8;"><b>伤害</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 定期施加的伤害。可以为负值以产生治疗效果。
+u3972	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 立即杀死目标。当 "Damage" 值为负数时，则会立即治疗目标。
+u3973	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 利用 "Delay" 键值并反复影响目标实体。
+u3974	<span style="color:#9fc5e8;"><b>伤害</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 要造成的伤害。如果选中 "Constant" 标记，则这是每隔 "Delay" 秒要造成的伤害。可以为负值，以提供治疗而非造成伤害。
+u3975	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Trigger_hurt_remote 在开始时处于启用状态；这仅在选中 "Constant" 标记时才有意义。
+u3976	常量功能对服务器来说并不稳定，建议使用循环的 <a href="/entity-guide/multi_manager">⟦1⟧</a> 来触发此实体，以实现类似效果。
+u3977	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 允许使用“护甲伤害”键值。
+u3978	<span style="color:#9fc5e8;"><b>护甲伤害</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 要造成的护甲伤害，仅在选中 "Do Armor" 标记时有效。当目标的护甲耗尽时，不会造成伤害。可以为负值，以给予护甲而非吸取护甲。
+u3979	<span style="color:#9fc5e8;"><b>目标类名</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果指定，所有具有给定类名的实体都会受影响。在此字段中写入 'player' 可使其伤害玩家。
+u3980	这是 <a href="/entity-guide/game_player_hurt">⟦1⟧</a> 的功能更丰富的变体。
+u3981	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 要造成伤害的目标实体。写入 '!activator' 可使其伤害脚本的激活者。
+u3982	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来施加伤害（或在勾选 "Constant" 标记时启用常量伤害）。启用 "Constant" 标记时，行为取决于触发使用类型：'On'——开启常量伤害，'Off'——关闭常量伤害，'Toggle'——切换常量伤害。未启用 "Constant" 标记时，仅接受 "On" 和 "Toggle" 触发使用类型来施加伤害。可设为 Kill 目标。
+u3983	<span style="color:#9fc5e8;"><b>延迟（仅常量模式）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 选中 "Constant" 标记时，每次伤害之间的延迟。
+u3984	<span style="color:#9fc5e8;"><b>加载后触发</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 加载操作完成后要触发的实体，即使没有加载任何内容。
+u3985	<span style="color:#9fc5e8;"><b>目标键值</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要写入加载值的目标实体的键值名称。
+u3986	这只会设置找到的第一个目标实体的键值。
+u3987	<span style="color:#9fc5e8;"><b>读取的标签</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 数据存储在其下的标签。
+u3988	<span style="color:#9fc5e8;"><b>目标实体</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要写入值的实体。
+u3989	Trigger_load 允许从运行地图的服务器上的 "maps" 文件夹中的 mapname.save 文件，将外部地图数据读入实体的键值。它的对应物是 <a href="/entity-guide/trigger_save">⟦1⟧</a>。支持<a href="/entity-guide/custom_keyvalues">自定义键值</a>。
+u3990	<span style="color:#9fc5e8;"><b>备用关卡存档文件</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 需要更多信息。
+u3991	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它，将键值数据加载到实体中。
+u3992	如果找不到请求的数据，或者尚未为该地图创建存档文件，则不会改动目标键值。
+u3993	<span style="color:#9fc5e8;"><b>要看向的实体</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要调整其朝向角度的实体的名称。
+u3994	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Trigger_lookat 只会设置一次角度，而不是持续设置。
+u3995	旨在强制一个实体面向另一个实体一次或持续面向它。它应当根据另一个实体的位置来设置自己的角度。不支持改变玩家的角度。此实体存在缺陷，目前无法完全正常使用。
+u3996	此实体总体上很难正常工作。更新延迟高，且一次性指向功能失效，使此实体无法使用。
+u3997	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使 ⟦2⟧ 初始为启用状态。
+u3998	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要调整其朝向角度的实体的名称。
+u3999	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它，使目标看向指定的实体。
+u4000	<span style="color:#9fc5e8;"><b>跳跃高度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 跳跃的高度。必须明显很大（例如 3000）才能看到效果。
+u4001	强制第一个碰到它的怪物跳跃。此实体只能工作一次，无法在关闭和开启之间切换（除非使用 "master"），也无法以任何方式重置。怪物类型不可自定义。此实体的实用性存疑。
+u4002	<span style="color:#9fc5e8;"><b>跳跃速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 模拟跳跃的速度。
+u4003	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : （临时）禁用此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用，怪物将无法跳跃。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体被所有可能的输入 ⟦8⟧ 触发时，⟦7⟧ 将被解锁。当 <a href="/entity-guide/multisource">⟦4⟧</a> 至少丢失一个输入信号时，这些实体将再次被锁定。
+u4004	怪物只有在笔刷触发实体内部移动时才能触发它们。
+u4005	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 触摸 ⟦2⟧ 时要移除的实体（如果选中 "Fire On Exit" 标记，则在停止触摸时移除）。
+u4006	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称。可设为 Kill 目标。
+u4007	一个简单的基于笔刷的触发，当玩家进入它时，以及每当有东西进入它或在其重置前延迟结束时仍在它内部时，都会触发其目标。简单来说，此实体的工作方式与 <a href="/entity-guide/trigger_once">⟦1⟧</a> 相同，只是它可以被多次触发。
+u4008	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 触摸 ⟦2⟧ 时要触发的实体（如果选中 "Fire On Exit" 标记，则在停止触摸时触发）。
+u4009	<span style="color:#9fc5e8;"><b>重置前延迟</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 触摸后，⟦2⟧ 再次触发其目标之前所需的时间（秒）。
+u4010	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 会在进入它的东西离开它时立即触发，而不是在东西进入它的瞬间触发。
+u4011	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 会在初次进入时触发，而不会在触碰实体期间持续触发；需要再次进入才能再次触发。
+u4012	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : （临时）禁用此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用且无法工作。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体被所有可能的输入 ⟦8⟧ 触发时，⟦7⟧ 将重新工作。当 <a href="/entity-guide/multisource">⟦4⟧</a> 至少丢失一个输入信号时，这些实体将再次被禁用。
+u4013	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 所有前导零都将显示为字母 'a'（'+A~⟦2⟧'），因此 "0345" 会转换为 "a345"。这很有用，因为 'a' 贴图可能代表空白，所以像 00045 这样的值会显示为 45。
+u4014	<span style="color:#9fc5e8;"><b>要读取的键</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 用于提取数字的键值，例如 "health"。
+u4015	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它开始更新显示的值（或在勾选 "Cyclic" 标记时更新一次值）。未启用 "Cyclic" 标记时，行为取决于触发使用类型：'On'——开启显示值更新，'Off'——关闭显示值更新，'Toggle'——切换显示值更新。启用 "Cyclic" 标记时，接受所有触发使用类型以更新一次显示的数字。可设为 Kill 目标。
+u4016	<span style="color:#9fc5e8;"><b>基础数字名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 将显示数字的笔刷实体的名称。这些实体的动画贴图会被调整以匹配读取到的值。笔刷需要按以下模式命名：'basename%d'，其中 basename 在每个受影响的笔刷中必须相同，%d 是每个笔刷递增的数字（从 1 开始），例如 "brushdigit1"、"brushdigit2"、"brushdigit3" 等等。迭代从右向左开始——数字 573 会被拆分为以下部分："brushdigit1" = 3，"brushdigit2" = 7，"brushdigit3" = 5。
+u4017	如果使用 '~texturename' 序列中的其他贴图（例如用 '+3~⟦1⟧' 代替 '+0~⟦2⟧'），则显示的数字值会增加三；对于 '+7~⟦3⟧'，值会增加七，依此类推。
+u4018	此实体支持任何带动画的贴图，即使缺少某些动画帧。如果未提供 '+a' 贴图，贴图会正常自行播放动画。
+u4019	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 实体在开始时即被激活。
+u4020	在一组笔刷实体上显示数字，为了获得最佳效果，这些笔刷实体应覆盖 '+0~⟦2⟧' 贴图。数字取自所选实体的键值，例如 "⟦1⟧" 的 "health"。你可以从任意实体提取任何可访问的值，支持<a href="/entity-guide/entitykeyvalues">私有实体变量</a>。数字显示在此实体的 "Base digit name" 键值所指定的笔刷上。每个覆盖了 '+0~⟦10⟧'（或任何其他动画贴图）的笔刷代表一位数字。例如：如果你想显示三位数，并将 "Base digit name" 设为 "⟦3⟧"，则笔刷实体必须命名为 "⟦4⟧"、"⟦5⟧" 和 "⟦6⟧"。这些笔刷应按相反顺序从右到左放置（"⟦7⟧" 代表最右边的数字，"⟦8⟧" 代表中间的数字，"⟦9⟧" 代表最左边的数字）。
+u4021	<span style="color:#9fc5e8;"><b>更新延迟</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 值更新之间的时间间隔。数值越小，数字更新越频繁。
+u4022	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 将 ⟦2⟧ 的行为改为单次触发行为。设置此标记后，数字会更新一次，然后进入空闲状态，直到再次被触发。
+u4023	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 数字零会被视为前导零。
+u4024	<span style="color:#9fc5e8;"><b>要跟踪的实体（轨道）</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 从中提取值的实体。该值将被显示。
+u4025	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 会在进入它的东西离开它时立即触发，而不是在东西进入它的瞬间触发。
+u4026	一个简单的基于笔刷的触发，当玩家进入它时触发其目标一次——绝不会触发第二次。无论是否成功触发其目标，该实体都会从游戏中删除自己。如需可重复使用的版本，请使用 <a href="/entity-guide/trigger_multiple">⟦1⟧</a>。
+u4027	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : （临时）禁用此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用且无法工作。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体被所有可能的输入 ⟦8⟧ 触发时，⟦7⟧ 将重新工作。当 <a href="/entity-guide/multisource">⟦4⟧</a> 至少丢失一个输入信号时，这些实体将再次被禁用。
+u4028	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 触摸 ⟦2⟧ 时要移除的实体（如果选中 "Fire On Exit" 标记，则在停止触摸时移除）。
+u4029	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 不适用于 ⟦2⟧——它在进入时就已经会被触发！
+u4030	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称。可设为 Kill 目标。
+u4031	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 触摸 ⟦2⟧ 时要触发的实体（如果选中 "Fire On Exit" 标记，则在停止触摸时触发）。
+u4032	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : （临时）禁用此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用且无法工作。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体被所有可能的输入 ⟦8⟧ 触发时，⟦7⟧ 将重新工作。当 <a href="/entity-guide/multisource">⟦4⟧</a> 至少丢失一个输入信号时，这些实体将再次被禁用。
+u4033	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中无实际功能。
+u4034	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，此 ⟦2⟧ 将初始为禁用状态，并且每次都需要被触发才能激活。
+u4035	<span style="color:#9fc5e8;"><b>推动速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 设置加速度，以每秒平方单位计。这与重力产生的加速度类型相同（默认重力为 '800'），只是方向不同，方向由 'angle'（俯仰、偏航和翻滚）指定。
+u4036	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，玩家不会受影响。
+u4037	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，此 ⟦2⟧ 只会在第一个进入它并受影响的实体留在其中期间保持激活。
+u4038	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 会在进入它的东西离开它时立即触发，而不是在东西进入它的瞬间触发。
+u4039	此实体不支持主控键值。
+u4040	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称。可设为 Kill 目标。
+u4041	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，怪物不会受影响。
+u4042	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中无实际功能。
+u4043	一个简单的笔刷实体，用于对位于其内部的实体施加朝某一方向的加速度。
+u4044	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 阻止玩家和怪物朝推动的反方向移动。
+u4045	<span style="color:#9fc5e8;"><b>目标 3</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在挑选随机目标时可触发的第 3 个目标。
+u4046	<span style="color:#9fc5e8;"><b>目标 8</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在挑选随机目标时可触发的第 8 个目标。
+u4047	<span style="color:#9fc5e8;"><b>目标 2</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在挑选随机目标时可触发的第 2 个目标。
+u4048	<span style="color:#9fc5e8;"><b>目标 11</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在挑选随机目标时可触发的第 11 个目标。
+u4049	<span style="color:#9fc5e8;"><b>目标 1</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在挑选随机目标时可触发的第 1 个目标。
+u4050	<span style="color:#9fc5e8;"><b>目标 6</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在挑选随机目标时可触发的第 6 个目标。
+u4051	<span style="color:#9fc5e8;"><b>目标 12</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在挑选随机目标时可触发的第 12 个目标。

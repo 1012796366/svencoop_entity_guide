@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>info_angularfade · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="更改指定贴图的光照淡出对比度，使它们看起来更暗。要使用此实体，只需将其放置在地图的任意位置，打开其属性，在使用 Valve Hammer Editor 时禁用智能编辑模式并添加自定义键值，其中键的名称是要更改光照淡出的贴图名称，值为缩放系数。1.0 为正常值，较高的值会使光照从光源处淡出得更快，通常会让该贴图上的光照显">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/info_angularfade">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>info_angularfade</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>更改指定贴图的光照淡出对比度，使它们看起来更暗。要使用此实体，只需将其放置在地图的任意位置，打开其属性，在使用 Valve Hammer Editor 时禁用智能编辑模式并添加自定义键值，其中键的名称是要更改光照淡出的贴图名称，值为缩放系数。1.0 为正常值，较高的值会使光照从光源处淡出得更快，通常会让该贴图上的光照显得更暗。</p>
+</div>
+</div>
+</div>
+<p></p></div><p></p>
+        </div>
+    </section>
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/info_angularfade" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

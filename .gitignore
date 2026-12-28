@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+.npm-cache/
+
+# generated distributable / preview artifacts
+dist/
+
+# local logs & scratch profiles
+raw/*.log
+raw/preview/
+raw/*-profile/
+raw/sample/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,85 @@
+u2220	<span style="color:#9fc5e8;"><b>Clipping hull type</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Select the clip hull generation method.
+u2221	<span style="color:#9fc5e8;"><b>Global fade (Larger values = shorter lights)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Set global fade (larger values = shorter lights).
+u2222	<span style="color:#9fc5e8;"><b>Don't load textures?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> :
+u2223	<b>4 </b> : Legacy
+u2224	<span style="color:#9fc5e8;"><b>⟦3⟧ thread count (0 for ⟦2⟧)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Manually specify the number of threads to run.
+u2225	<span style="color:#9fc5e8;"><b>Remove the black areas around opaque entities?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Disabling it stop preventing black areas on opaque entities from leaking out.
+u2226	<span style="color:#9fc5e8;"><b>Disable opaque light flags?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Disable all entities using ⟦2⟧ 2 to block light.
+u2227	<b>2 </b> : 32-bit
+u2228	<span style="color:#9fc5e8;"><b>Lighting data memory (KiB)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set custom lightdata maximum (⟦2⟧).
+u2229	<span style="color:#9fc5e8;"><b>⟦2⟧ an incremental transfer list file?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Use or create an incremental transfer list file.
+u2230	<b>2 </b> : Warning
+u2231	<span style="color:#9fc5e8;"><b>Global light scaling</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Set global light scaling value.
+u2232	<b>16 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Ignore ⟦2⟧ parameters.
+u2233	<b>1 </b> : Error
+u2234	<b>1 </b> : Low
+u2235	<b>2 </b> : 8-bit
+u2236	<span style="color:#9fc5e8;"><b>Adds noise, monochromatic, for dithering (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Adds noise, independent colours, for dithering.
+u2237	<span style="color:#9fc5e8;"><b>Ambient world light (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Set ambient world light (0.0 to 1.0, r g b).
+u2238	<span style="color:#9fc5e8;"><b>Don't strip null texture faces?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Disables ⟦2⟧ texture stripping.
+u2239	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Ignore ⟦2⟧ parameters.
+u2240	<b>1 </b> : 48-bit
+u2241	<span style="color:#9fc5e8;"><b>Disable interpolation? (Nearest point instead.)</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Disable three multi-point interpolation for radiosity patch blending, use nearest point sample instead.
+u2242	<b>-1 </b> : Yes
+u2243	<span style="color:#9fc5e8;"><b>Don't generate compile log file?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Don't generate the compile logfiles.
+u2244	<span style="color:#9fc5e8;"><b>Compress transfers?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> :
+u2245	<b>4 </b> : Fluff
+u2246	<span style="color:#9fc5e8;"><b>Don't fill empty spaces?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Disable automatic empty areas filling.
+u2247	<span style="color:#9fc5e8;"><b>Ambient sunlight shade contribution</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Set ambient sunlight contribution in the shade outside.
+u2248	<span style="color:#9fc5e8;"><b>Reflection gamma</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Normally, the surface hit by bounced light has gamma value dependent on that light. It is set to 1.76 by default, and can be customized by this command.
+u2249	<span style="color:#9fc5e8;"><b>Strip redundant clip nodes? (Economy mode.)</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Disables redundant clipnode stripping.
+u2250	<span style="color:#9fc5e8;"><b>Bounces</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set number of radiosity bounces.
+u2251	<span style="color:#9fc5e8;"><b>Don't fix pointy texture lights?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> :
+u2252	<span style="color:#9fc5e8;"><b>Developer message level</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Compile with developer message.
+u2253	<b>2 </b> : Simple (most compact)
+u2254	<span style="color:#9fc5e8;"><b>Enlarge light map sample to blur the light map</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Controls shadow sharpness. The higher value is, the more blurred and less blocky shadows are.
+u2255	<b>2 </b> : Normal
+u2256	<span style="color:#9fc5e8;"><b>Disable clipping hull generation?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Don't process the clipping hull (not for final runs).
+u2257	<b>-1 </b> : 32-bit
+u2258	<span style="color:#9fc5e8;"><b>Light textures file</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Manually specify a lights.rad file to use.
+u2259	<span style="color:#9fc5e8;"><b>Per-colour light scaling (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Sets different lightscale values for r, g ,b.
+u2260	<span style="color:#9fc5e8;"><b>Minimum final light (0-255)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Use to determine minimal lightning level for this map, in a range from 0 to 255.
+u2261	<span style="color:#9fc5e8;"><b>Adds noise, independent colours, for dithering (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Adds noise, monochromatic, for dithering.
+u2262	<b>3 </b> : Info
+u2263	Set various map compile parameters without need of using batch file for advanced compilation settings. Makes compile settings inseparable from map, very useful when multiple mappers are involved in creation process. No extra actions are needed- place entity anywhere, tweak desired keyvalues and during compile process all parameters will be applied automatically. Each keyvalue sets parameter for compilers, in spawnflags all parameters for each compilers (⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧) can be disabled- with separated option for parameters shared bewteen compilers. See official ⟦5⟧ parameters documentation: <a href="http://zhlt.info/command-reference.html">⟦6⟧ Command Reference</a>. You can also check my advanced lightning tutorial that covers basics of compile process and explains most important parameters: Advanced Compilation.
+u2264	<span style="color:#9fc5e8;"><b>⟦2⟧ auto detect?</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Enable automatic wad detection.
+u2265	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Ignore ⟦2⟧ parameters.
+u2266	<span style="color:#9fc5e8;"><b>Direct lighting threshold</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Set direct lighting threshold.
+u2267	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Name of this ⟦4⟧. This name need to be specified in <a href="/entity-guide/func_detail">⟦2⟧</a> or <a href="/entity-guide/func_group">⟦3⟧</a>.
+u2268	<span style="color:#9fc5e8;"><b>Set as default shape</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : If set, this brush will replace player hull shape globally.
+u2269	<b>2</b> : Hull 1 : Set this brush as a player standing player hull (hull 1).
+u2270	Allows to modify player behavior when standing on spiked ramps by replacing the default cuboid shape of the player when generating collision hulls for certain brushes. You can use brush shape of this ⟦1⟧ as player hull. This is used mostly for "surf" maps to prevent player standing on top of curved brushes. You can set this shape globally or use it only on certain brushes. For global hull shape use "Set as default shape" keyvalue. To apply hull shapes into desired brushes do the following: firstly, there have to be two '⟦2⟧' entities, one with the shape of a standing player and the other with the shape of a crouching player. Secondly, the ramp should be tied to a brush entity or ⟦3⟧ or ⟦4⟧, and then you set the '⟦5⟧' and '⟦6⟧' keys in that entity to specify the player's shape for the entity's standing hull and crouching hull. Note that the crouching player must not be bigger than the standing player, otherwise the player will get stuck when he presses the crouch key. If the shape is too complex, the brushes that use this shape will consume much more clipnodes than normal brushes.
+u2271	<b>4</b> : Hull 2 : Set this brush as big monster's hull (hull 2) but ask yourself- do you really need to change this?.
+u2272	<b>8</b> : Hull 3 : Set this brush as a player crouching hull shape (hull 3).
+u2273	<b>0</b> : No : No
+u2274	<span style="color:#9fc5e8;"><b>Disable</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : You can temporarily disable this entity.
+u2275	Not used in Sven co-op.
+u2276	<b>1 </b> : Run
+u2277	<b>0 </b> : Walk
+u2278	Non-functional. Use <a href="/entity-guide/path_waypoint">⟦1⟧</a> for monster control.
+u2279	<span style="color:#9fc5e8;"><b>Wait before trigger</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u2280	<span style="color:#9fc5e8;"><b>Move-Complete Radius</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u2281	<span style="color:#9fc5e8;"><b>Priority</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> :
+u2282	<b>3 </b> : Goal closer than enemy
+u2283	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span>
+u2284	<span style="color:#9fc5e8;"><b>Action Animation</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :
+u2285	<b>4 </b> : ⟦1⟧ occluded
+u2286	<b>2 </b> : Ignore enemy
+u2287	<b>16 </b> : <span style="color:#9fc5e8;">⟦1⟧</span>
+u2288	<span style="color:#9fc5e8;"><b>Target Enemy</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :
+u2289	<b>32 </b> : <span style="color:#9fc5e8;">⟦1⟧</span>
+u2290	<b>5 </b> : Stop only if can attack
+u2291	<span style="color:#9fc5e8;"><b>Maximum Required Distance</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u2292	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it.
+u2293	<span style="color:#9fc5e8;"><b>Movement Type</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> :
+u2294	<b>1 </b> : No ⟦1⟧ occluded
+u2295	<b>0 </b> : No enemy
+u2296	<span style="color:#9fc5e8;"><b>Health Bonus</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u2297	<span style="color:#9fc5e8;"><b>Distance For Inactivity</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u2298	<b>0 </b> : None
+u2299	<span style="color:#9fc5e8;"><b>Hint type</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Currently non-functional.
+u2300	<b>17 </b> : Crouch
+u2301	<b>44 </b> : Sleep
+u2302	<b>74 </b> : Flinch right arm
+u2303	<b>40 </b> : Barnacle hit
+u2304	<b>37 </b> : Die backward

@@ -1,0 +1,85 @@
+u3460	Kill-targeting this entity crashes the game when action animation ends or idle animation is being played.
+u3461	<span style="color:#9fc5e8;"><b>Action Animation</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of the animation to play when the monster arrives at the ⟦2⟧'s location. Animation names and animations vary between monsters. A model viewer like Jed's Half-Life Model Viewer allows you to look at the animations of a Half-Life model file. The action animation is optional.
+u3462	A point entity, which allows you to order a monster to walk or run to a specific location and, if wanted, play an animation. Furthermore, you may set up an idle animation which will play for the targeted monster till the ⟦1⟧ entity is triggered or have a specific monster or monster class use the ⟦2⟧ when entering its radius.
+u3463	<span style="color:#9fc5e8;"><b>Move to Radius</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : When the monster hits the supplied radius around the script, it'll stop moving and start its sequence. Useful when the area around the ⟦2⟧ is hard to navigate or you want your monster to stop in a distance from the ⟦3⟧ no matter from which direction the monster comes.
+u3464	<b>256</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : y default, the monster is 'reset' after the sequence ends. This means, that its recent activity will be stopped and no animation interpolation will be done. The monster will appear to suddenly start its next ⟦2⟧ of its own common ⟦4⟧ behaviour, depending on the circumstances. Activity means the very action the monster is doing in a moment. These can be different attacks, movements into different directions, the monster flinching from the impact of an attack, dying or doing anything it can do. (E.g.: Barney has two activity states for ⟦3⟧ his gun.) Checking this flag disables this behaviour, causing a smoother transition from the end of the sequence to the monster picking up its ⟦5⟧ again, in the sense of visual appearance and monster action. This comes at the risk of unwanted effects. You may experiment with this.
+u3465	<b>128</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Certain target animations cause the monster to change its position. (E.g., an animation of the monster jumping ahead a few meters) This flag prevents the animation from causing the monster to get moved.
+u3466	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Forces the monster to start the sequence regardless of its state. With this set, the sequence will start even when the monster is under attack by something.
+u3467	<span style="color:#9fc5e8;"><b>Move to Position</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Here, you can set in which manner the monster will move to the ⟦2⟧, or to not have it move there at all. 'Turn to face', as all other options besides 'No', means that the monster will end the sequence with looking in the same direction as the ⟦3⟧, followed by the action animation (You may change the ⟦4⟧'s yaw).
+u3468	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Speaker need to be triggered in order to be enabled.
+u3469	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of speaker so other entities can trigger it to enable announcements. Depending on trigger use-type: 'On'- enable announcement, 'Off'- disable announcement, 'Toggle'- toggle announcement. Can be kill-targeted but sound already played won't be removed.
+u3470	<b>6</b> : ⟦1⟧ Announcer
+u3471	<b>9</b> : ⟦1⟧ Announcer
+u3472	<b>7</b> : ⟦1⟧ Announcer
+u3473	<b>12</b> : ⟦1⟧ Announcer
+u3474	<b>5</b> : ⟦1⟧ Announcer
+u3475	<span style="color:#9fc5e8;"><b>Announcement Presets</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Name of announcement group to play. Found in ⟦2⟧.txt, look for grouped "intercom" labeled entries.
+u3476	<b>4</b> : ⟦1⟧ Announcer
+u3477	<b>11</b> : ⟦1⟧ Announcer
+u3478	<b>2</b> : ⟦1⟧ Announcer
+u3479	<b>1</b> : ⟦1⟧ Announcer
+u3480	<span style="color:#9fc5e8;"><b>Volume (10 = loudest)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Announcement volume.
+u3481	<span style="color:#9fc5e8;"><b>Sentence Group Name</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Better use presets to choose announcement group.
+u3482	<b>3</b> : ⟦1⟧ Announcer
+u3483	A black mesa announcer doing random announcements.
+u3484	<span style="color:#9fc5e8;"><b>Trigger Condition</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Choose trigger condition for spawned monster. When condition is met, the entity specified in "⟦2⟧" is triggered.
+u3485	<b>128 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, a spawned monster won't react to anything after being spawned until it enters a scripted sequence.
+u3486	<span style="color:#9fc5e8;"><b>Override Render Mode</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : If set to 'Yes', the rendermode of the spawned entity will be changed to the one set in this squadmaker.
+u3487	<span style="color:#9fc5e8;"><b>W_model (Weapons Only)</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : If spawning a weapon, this will replace its world model (the weapon as seen when lying somewhere).
+u3488	<span style="color:#9fc5e8;"><b>Angelscript function name</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of the function to use from already parsed .as script files. If the function belongs to namespace, you must use prefix with the namespace name (e.g. mynamespace::⟦2⟧) for the keyvalue.
+u3489	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The squadmaker will start on and start spawning as soon as the map loads.
+u3490	<b>16 </b> : ⟦2⟧ (⟦1⟧ only!)
+u3491	<span style="color:#9fc5e8;"><b>Xenmaker Template Name</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : If you set the name of an <a href="/entity-guide/env_xenmaker">⟦2⟧</a> here, its effects will appear every time the squadmaker spawns something.
+u3492	<b>1 </b> : Block, spawn as soon as clear : Ignore the delay between spawns and spawn as soon as the spawn area is clear. Not recommendable for spawning multiple monsters.
+u3493	<b>10 </b> : Shotgun / Sniper Rifle + ⟦1⟧
+u3494	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Monsters spawned by a squadmaker with this flag set will be blocked by the <a href="/entity-guide/func_monsterclip">⟦2⟧</a> brush entity.
+u3495	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Changes the squadmaker toggle-behaviour to a single-fire-behaviour. With this flag set, the entity will spawn one time every time it is fired.
+u3496	<span style="color:#9fc5e8;"><b>P_model (Weapons Only)</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : If spawning a weapon, this will replace its player model (the model as seen held by other players).
+u3497	<b>2 </b> : Force spawn, never block : Causes a monster to spawn every instant the delay between spawns is over, ignoring whether the spawn area is free or not. If "Cyclic" is selected, this will be used as well.
+u3498	<span style="color:#9fc5e8;"><b>Path Name</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of the optional <a href="/entity-guide/path_waypoint">⟦2⟧</a> to go to.
+u3499	<span style="color:#9fc5e8;"><b>V_model (Weapons Only)</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : If spawning a weapon, this will replace its view model (the weapon as seen in first person view).
+u3500	<span style="color:#9fc5e8;"><b>Monster Type</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Set the classname of the monster, weapon, item, ammunition or whatever else may be spawned by squadmaker without working incorrectly here. You must specify monster type, otherwise it will crash the game with "Spawned a ⟦2⟧ entity!" error message.
+u3501	Not Solid key does not work.
+u3502	<b>8 </b> : Shotgun / Sniper Rifle
+u3503	<span style="color:#9fc5e8;"><b>Delay between spawns</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Delay, in seconds, between spawns.
+u3504	<b>32 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : When trying to spawn something, the squadmaker checks whether the spawn area is free or not. If it is not free, it won't spawn. By default, the checked area is way larger than the average monster. Checking this flag will resize the checked area depending on what you set the squadmaker to spawn. Setting this flag is highly recommended.
+u3505	<span style="color:#9fc5e8;"><b>Custom Model</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : If set, this will overwrite the monster's default model. This needs to be precached using a <a href="/entity-guide/custom_precache">⟦2⟧</a> point entity.
+u3506	<span style="color:#9fc5e8;"><b>Squad Leader</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Set whether the spawned monsters will be leaders of their squad or not.
+u3507	<b>0 </b> : Default (0) : Keep game defaults.
+u3508	<span style="color:#9fc5e8;"><b>Sound Replacement File</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Allows you to setup a sound replacement file for the squadmaker sounds. The path begins in '⟦3⟧', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a <a href="/entity-guide/custom_precache">⟦2⟧</a> point entity.
+u3509	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of squadmaker so other entities can trigger it to spawn monsters. With 'Cyclic' flag disabled the behaviour is based on trigger use-type: 'On'- turn spawner on, 'Off'- turn spawner off, 'Toggle'- toggle spawner. With 'Cyclic' flag enabled every trigger use-type works uniformly to spawn a single monster. Can be kill-targeted but monsters already spawned are not removed.
+u3510	<b>256 </b> : Don't drop weapon (⟦1⟧ etc)
+u3511	A point entity which allows you to spawn any amount of a specific monster type. This can also be used to spawn other entities as well, though only partially supported. It can be toggled on and off or spawn one monster every time it is triggered and allows many options to be set for the spawned monster(s). You must specify monster type, otherwise it will crash the game with "Spawned a ⟦1⟧ entity!" error message.
+u3512	<span style="color:#9fc5e8;"><b>Blocked Spawn Handling</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Determines how monster spawn is handled when there is no room for monster to spawn.
+u3513	<span style="color:#9fc5e8;"><b>Not Solid</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Set whether the spawned monsters will appear solid to each other and the players or not.
+u3514	<span style="color:#9fc5e8;"><b>Amount of Telefrag Damage</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Amount of damage to apply to entities that are blocking this spawner. If the entity dies by this a new monster is spawned.
+u3515	<span style="color:#9fc5e8;"><b>Max live children</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Maximum amount of spawns by this squadmaker which may exist at a time. Note that for monsters, they will be counted as a live child till their corpse has faded out.
+u3516	<span style="color:#9fc5e8;"><b>Classification</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Set the class of the spawned squadmaker. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href="https://wiki.svencoop.com/Class_Relationship_Table">monster class relation table</a>.
+u3517	<b>1 </b> : Opposite (1) : Invert relationship, e.g. ⟦1⟧ becomes enemy because he is friendly by default; ⟦2⟧ becomes friendly because he is an enemy by default e.t.c.
+u3518	<span style="color:#9fc5e8;"><b>Body (-1 off)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : This will set which body to use. Body's are different ⟦2⟧ in model files. Think of the different scientists. Not all models do have multiple body's. '-1' means random.
+u3519	<span style="color:#9fc5e8;"><b>⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : Entity to trigger when condition in "Trigger Condition" is met. Trigger use-type is 'Toggle'.
+u3520	<b>64 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : When "Cyclic" flag is selected this will keep track of that and spawn the monster as soon as the spawn is free. This works for multiple monsters and makes a sort of spawn queue. This is useful when a ⟦2⟧ of yours is triggered by monster death events and thus expects a minimum amount of monsters to be spawned, so the trigger can ever fire.
+u3521	<span style="color:#9fc5e8;"><b>Childrens' Name</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : If set, everything that is spawned by this squadmaker will receive this as it's targetname.
+u3522	<b>32 </b> : No Weapons (⟦1⟧ only!)
+u3523	<span style="color:#9fc5e8;"><b>In-game Name</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : If set, this will overwrite the monster's default in-game name, which appears in the ⟦4⟧ monsterinfo, which can be ⟦2⟧ using the CVar '⟦3⟧'. You can use '\n' here to perform a line-break.
+u3524	<span style="color:#9fc5e8;"><b>Is Player Ally</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Set whether the spawned monster is an ally or a foe of the players. Note that keyvalue name is misleading.
+u3525	<span style="color:#9fc5e8;"><b>Gag</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Allows you to mute the spawned monsters.
+u3526	<b>0 </b> : Default / No setting
+u3527	<span style="color:#9fc5e8;"><b>Weapons (⟦2⟧)</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : You can choose which weapon the monster uses (⟦3⟧ = Hand Grenade, ⟦4⟧= M16 Grenade Launcher e.t.c.). Remember that monster must support chosen weapon.
+u3528	<b>128 </b> : Sniper Rifle (⟦1⟧ only!)
+u3529	<span style="color:#9fc5e8;"><b>Monster count </b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Total amount of monsters which can be spawned by this squadmaker. If this value runs, the squadmaker won't spawn anything anymore. Setting this to '-1' means an endless supply.
+u3530	<b>130 </b> : Sniper Rifle + ⟦2⟧ (⟦1⟧ only!)
+u3531	<span style="color:#9fc5e8;"><b>Squad Name</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : Name of a squad for this monster to be part of. Monsters which share the same ⟦2⟧ in the same squad, will attempt to stay together and follow their squad's leader (monster with "⟦3⟧" set to 'Yes').
+u3532	<b>16 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Causes the spawned monster to be an enemy regardless of the ally setting, but it won't attack or harm you in any way.
+u3533	<b>0 </b> : Legacy, no special handling : The next monster will spawn as soon as the delay between spawns is over and the spawn area is free.
+u3534	<b>9 </b> : Track 9
+u3535	<b>28 </b> : Track 28
+u3536	<b>5 </b> : Track 5
+u3537	<b>20 </b> : Track 20
+u3538	<b>17 </b> : Track 17
+u3539	<b>14 </b> : Track 14
+u3540	<b>3 </b> : Track 3
+u3541	<b>15 </b> : Track 15
+u3542	<span style="color:#9fc5e8;"><b>Track #</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Track to play. Pick 'Stop' to stop any currently playing track. Tracks are located in "media" folder, options starts from 'Track 2' (Half-Life0.mp3) and ends at 'Track 28' (Half-Life27.mp3). Tracks number 1, 29 and 30 are empty.
+u3543	<b>26 </b> : Track 26
+u3544	<b>2 </b> : Track 2

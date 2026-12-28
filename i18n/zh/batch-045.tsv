@@ -1,0 +1,85 @@
+u3630	<span style="color:#9fc5e8;"><b>玩家停止使用时的目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 玩家停止使用此摄像机时要触发的目标。
+u3631	让摄像机旋转的最佳方法是将“目标”设为一个实体。摄像机会朝向“目标”字段中指定的实体，该实体可以是 <a href="/entity-guide/info_target">⟦1⟧</a>、怪物，甚至另一列列车。如果你让一列列车沿着与 ⟦2⟧ 相同的路径移动，但在路径上稍稍靠前一点，摄像机就会始终朝向它移动的方向。
+u3632	<span style="color:#9fc5e8;"><b>中键双击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 玩家用鼠标中键双击时要执行的动作。
+u3633	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 摄像机从玩家位置开始，之后会逐渐切换到 ⟦2⟧ 路线。如果未指定 ⟦3⟧，摄像机会沿着玩家当时所看的方向移动，直到保持时间达到上限才会停止。
+u3634	<b>1 </b> : 隐藏武器
+u3635	<span style="color:#9fc5e8;"><b>左键双击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 玩家用鼠标左键双击时要执行的动作。
+u3636	<span style="color:#9fc5e8;"><b>左键单击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 ⟦2⟧。
+u3637	<span style="color:#9fc5e8;"><b>右键双击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 ⟦2⟧。
+u3638	当以 ⟦1⟧ 或其他基于笔刷的实体作为目标时，需要与其绑定的 ⟦2⟧ 笔刷。
+u3639	<span style="color:#9fc5e8;"><b>路径拐角</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 此摄像机生成所在的 <a href="/entity-guide/path_corner">⟦2⟧</a> 名称。路径拐角是相互连接即可创建路径的实体。对于静态摄像机，请将此项留空。也支持 <a href="/entity-guide/path_track">⟦3⟧</a>（但差别不大）。
+u3640	<b>128</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 启用鼠标光标。现在所有 <a href="/entity-guide/trigger_cameratarget">⟦2⟧</a> 实体都可以被点击（直到保持时间结束）。
+u3641	<span style="color:#9fc5e8;"><b>玩家开始使用时的目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 玩家开始使用此摄像机时要触发的目标。
+u3642	<b>512</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 摄像机忽略保持时间，并会在重新触发时关闭。
+u3643	<span style="color:#9fc5e8;"><b>右键双击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 玩家用鼠标右键双击时要执行的动作。
+u3644	<b>0 </b> : 显示武器
+u3645	<span style="color:#9fc5e8;"><b>中键双击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 ⟦2⟧。
+u3646	<span style="color:#9fc5e8;"><b>⟦2⟧：手电筒</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 指定在摄像机视角期间是否应隐藏手电筒指示器 HUD 元素。
+u3647	<span style="color:#9fc5e8;"><b>摄像机旋转速度</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 摄像机旋转速度。摄像机本身并不会那样旋转，它在 ⟦2⟧ 中也不会旋转（只有当摄像机平滑移动（未选中“立即移动”）并试图让目标保持在屏幕中央时，才会有微小的旋转）。只有当选中“立即转向”时，摄像机才会从起始角度旋转以朝向其目标。起始角度是摄像机的默认角度；如果设置了“从玩家开始”，起始角度就是玩家的角度。
+u3648	<span style="color:#9fc5e8;"><b>自定义光标（精灵）</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : 在摄像机视角期间用作鼠标光标的自定义精灵名称。
+u3649	<span style="color:#9fc5e8;"><b>中键单击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 ⟦2⟧。
+u3650	<span style="color:#9fc5e8;"><b>鼠标数字动作重置时间</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 启用“鼠标光标”时，更改每次数字鼠标动作之间的 ⟦2⟧ 时间，不过最小值仍为 0.01（10ms）。数字鼠标动作包括单击、双击和滚轮 ⟦3⟧ 这不适用于移动或拖动等模拟动作。
+u3651	<b>0 </b> : 显示手电筒
+u3652	<b>1 </b> : 以关闭触发 : 以“关闭”使用类型触发“单击目标”中指定的目标。
+u3653	<b>3 </b> : 以切换触发 : 以“切换”使用类型触发“单击目标”中指定的目标。
+u3654	<b>4 </b> : 移除 : 移除“单击目标”中指定的目标。
+u3655	<b>2 </b> : 以开启触发 : 以“开启”使用类型触发“单击目标”中指定的目标。
+u3656	<b>6 </b> : 治疗 : 按“单击参数”中指定的量治疗“单击目标”中指定的目标。
+u3657	<b>5 </b> : 伤害 : 按“单击参数”中指定的数值对“单击目标”中指定的目标造成伤害。
+u3658	<span style="color:#9fc5e8;"><b>左键双击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 用鼠标左键双击此实体时执行所选动作。
+u3659	<span style="color:#9fc5e8;"><b>右键双击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 ⟦2⟧。
+u3660	<span style="color:#9fc5e8;"><b>中键双击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 用鼠标中键双击此实体时执行所选动作。
+u3661	<span style="color:#9fc5e8;"><b>右键单击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 ⟦2⟧。
+u3662	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 在地图开始时禁用实体，因此需要触发 ⟦2⟧ 后才能使用。
+u3663	<span style="color:#9fc5e8;"><b>左键单击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 用鼠标左键单击此实体时执行所选动作。
+u3664	<span style="color:#9fc5e8;"><b>右键单击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 用鼠标右键单击此实体时执行所选动作。
+u3665	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 此实体的所有笔刷都是不可见的——仍然可以被点击、具有碰撞，只是不可见；子弹可以穿过它（就像在 '⟦2⟧' 笔刷中一样），但任何其他投射物都不能穿过（如手榴弹、孢子手榴弹、黄蜂等）。
+u3666	<span style="color:#9fc5e8;"><b>左键双击目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要使用指定动作和参数触发的实体。
+u3667	<span style="color:#9fc5e8;"><b>中键单击目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要使用指定动作和参数触发的实体。
+u3668	<span style="color:#9fc5e8;"><b>中键双击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 ⟦2⟧。
+u3669	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来启用或禁用摄像机目标。取决于触发使用类型：“开启”——启用摄像机目标，“切换”——切换摄像机目标，“关闭”——禁用摄像机目标。可被作为移除目标。
+u3670	它是唯一可以在游戏内可见的触发实体。
+u3671	所有双击动作都无法正常工作。
+u3672	<span style="color:#9fc5e8;"><b>中键双击目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要使用指定动作和参数触发的实体。
+u3673	<span style="color:#9fc5e8;"><b>中键单击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 ⟦2⟧。
+u3674	<span style="color:#9fc5e8;"><b>右键单击目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要使用指定动作和参数触发的实体。
+u3675	<span style="color:#9fc5e8;"><b>鼠标数字动作重置时间</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 更改每次数字鼠标动作之间的 ⟦2⟧ 时间，不过最小值仍为 0.01（10ms）。数字鼠标动作包括单击、双击和滚轮 ⟦3⟧ 这不适用于移动或拖动等模拟动作。
+u3676	<span style="color:#9fc5e8;"><b>右键双击目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要使用指定动作和参数触发的实体。
+u3677	一种基于笔刷的实体，你可以使用 <a href="/entity-guide/trigger_camera">⟦1⟧</a> 的鼠标光标功能单击它。
+u3678	<span style="color:#9fc5e8;"><b>左键单击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 ⟦2⟧。
+u3679	<span style="color:#9fc5e8;"><b>左键双击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 ⟦2⟧。
+u3680	<span style="color:#9fc5e8;"><b>左键单击目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要使用指定动作和参数触发的实体。
+u3681	<span style="color:#9fc5e8;"><b>右键双击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 用鼠标右键双击此实体时执行所选动作。
+u3682	<span style="color:#9fc5e8;"><b>中键单击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 用鼠标中键单击此实体时执行所选动作。
+u3683	实体，被触碰时会播放从预定义曲目列表中选择的音乐曲目。
+u3684	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来播放音轨。所有触发使用类型的作用方式都相同。可被作为移除目标，但已经播放的音轨不会被停止。
+u3685	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置目标实体的分类。关于不同类别之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物类别关系表</a>。
+u3686	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来更改“目标”中指定的实体的类别。只接受“开启”和“切换”触发使用类型。可被作为移除目标。
+u3687	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 要更改类别的实体。
+u3688	允许你更改实体的分类，例如怪物或 <a href="/entity-guide/func_breakable">⟦1⟧</a>。怪物使用实体的分类来判断它应被视为敌人、盟友、中立还是令其恐惧的东西。大多数分类都会将自身视为盟友。
+u3689	将激活者（!activator）作为目标来更改激活实体的分类是无效的。可以改用 <a href="/entity-guide/trigger_changevalue">⟦1⟧</a> 来绕过此问题。
+u3690	<span style="color:#9fc5e8;"><b>更改目标前延迟</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 延迟“更改目标”动作，无论该动作是什么。
+u3691	<span style="color:#9fc5e8;"><b>地标名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 地标曾用于在两幅地图的 ⟦2⟧ 中心处充当两张地图之间的方位点。它在 Sven Co-op 中不起作用，因为新地图加载时玩家通常会从生成点开始。
+u3692	使用地图 cfg CVar "nomaptrans" 后跟一个地图名称，将禁用所有地图值与之一致的 ⟦1⟧ 实体，使它们变成阻挡玩家的固体墙壁。
+u3693	<span style="color:#9fc5e8;"><b>所需玩家百分比</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 需要到达此点才能切换地图的玩家占总玩家数的百分比。
+u3694	“所需玩家百分比”功能只统计当前正在接触 ⟦1⟧ 的玩家，也就是说，曾经接触过但已不再接触的玩家将不会被计入。
+u3695	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 来自 Quake 的过时遗留项。
+u3696	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来切换地图。所有触发使用类型的作用方式都相同。可被作为移除目标。
+u3697	<span style="color:#9fc5e8;"><b>新地图名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要切换到的地图名称。
+u3698	<span style="color:#9fc5e8;"><b>玩家将物品栏带到新地图</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为“是”，玩家的弹药、护甲和武器会被带到目标地图。
+u3699	实体，进入时会引发地图切换，且不会显示计分板。分数不会被转移。可以设置为仅响应触发。你可以手动为此实体添加 "master" 键值。
+u3700	<span style="color:#9fc5e8;"><b>更改目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 用途未知。也许会触发目标地图中的某个目标。
+u3701	Trigger_changelevel 支持 "master" 键（即使它未列在实体属性中）。你可以在禁用 ⟦2⟧ 模式的情况下添加 "master" 键来设置它，并使用指定 <a href="/entity-guide/multisource">⟦1⟧</a> 实体的 targetname 作为该键的值。
+u3702	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 不要覆盖目标地图的 CVAR。
+u3703	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使 ⟦2⟧ 像点实体一样工作，这意味着它需要被触发才能执行地图切换。
+u3704	<b>3 </b> : 减少 : 最大弹药量会恢复为其默认值。
+u3705	<b>"Hand Grenade" </b> : 手榴弹
+u3706	<b>"shock charges" </b> : 电击步枪弹药
+u3707	<b>"health" </b> : 生命值（医疗包弹药）
+u3708	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 将玩家的弹药补充到最大值。
+u3709	<b>"m40a1" </b> : 狙击步枪弹药
+u3710	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 完全移除弹药上限。
+u3711	<b>"bolts" </b> : 弩箭
+u3712	<b>"9mm" </b> : 9mm 弹药
+u3713	<b>2 </b> : 增加 : 从当前最大弹药量中减去“要使用的值”。
+u3714	<b>"Trip Mine" </b> : 绊雷

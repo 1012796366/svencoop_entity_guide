@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>custom_precache | Sven Coop Manor</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="generator" content="GravCMS" />
+    <meta name="description" content="Sven Co-op Entity Guide and mapping resources" />
+
+    <link rel="icon" type="image/png" href="/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/custom_precache" />
+
+                            
+      
+    <link href="/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+
+    <script src="/user/themes/darkquark/js/checkboxCommon.js"></script>
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+            <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>                    </section>
+                    <section class="navbar-section desktop-menu">
+
+                        <nav class="dropmenu animated">
+                                                    <ul class="langswitcher">
+</ul>                                                                            
+<ul >
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+                                                </nav>
+
+                        
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+    
+    
+        <section id="start">
+                    <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>custom_precache</h2></div>
+            <div class="columnwrap entitylastmodified">
+                Modified <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="/entity-guide/custom_precache/preview.png" alt="" /></p>
+</div>
+<div class="column entityentry">
+<p>Allows you to set 9 custom models, 9 custom sounds and 9 custom skies to be precached. Note that model and sound replacements done through model and/or sound replacement file are already precached automatically. In case 9 of either sort do not suffice for your case, create another custom_precache entity. Model path starts in Sven Co-op's directory. You should put your models into the 'models'-folder. Sound path starts in the 'sound'-folder. Creating subfolders by your map's name is advised. As for skies, it allows to additional envmaps in cause you use trigger_changevalue or trigger_copyvalue towards trigger_changesky (as default target sky in trigger_changesky is precached automatically)</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>Keyvalues</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> Display Common Keyvalues</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Model 1</b></span> <kbd class="tooltip" data-tooltip="studio">model_1</kbd> :
+Model #1 to precache. Example path: models/myMap/myModel.mdl.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Model 2</b></span> <kbd class="tooltip" data-tooltip="studio">model_2</kbd> :
+Model #2 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Model 3</b></span> <kbd class="tooltip" data-tooltip="studio">model_3</kbd> :
+Model #3 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Model 4</b></span> <kbd class="tooltip" data-tooltip="studio">model_4</kbd> :
+Model #4 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Model 5</b></span> <kbd class="tooltip" data-tooltip="studio">model_5</kbd> :
+Model #5 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Model 6</b></span> <kbd class="tooltip" data-tooltip="studio">model_6</kbd> :
+Model #6 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Model 7</b></span> <kbd class="tooltip" data-tooltip="studio">model_7</kbd> :
+Model #7 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Model 8</b></span> <kbd class="tooltip" data-tooltip="studio">model_8</kbd> :
+Model #8 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Model 9</b></span> <kbd class="tooltip" data-tooltip="studio">model_9</kbd> :
+Model #9 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sound 1</b></span> <kbd class="tooltip" data-tooltip="sound">sound_1</kbd> :
+Sound #1 to precache. Example path (starts at /sounds folder): myMap/mySound.ogg.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sound 2</b></span> <kbd class="tooltip" data-tooltip="sound">sound_2</kbd> :
+Sound #2 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sound 3</b></span> <kbd class="tooltip" data-tooltip="sound">sound_3</kbd> :
+Sound #3 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sound 4</b></span> <kbd class="tooltip" data-tooltip="sound">sound_4</kbd> :
+Sound #4 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sound 5</b></span> <kbd class="tooltip" data-tooltip="sound">sound_5</kbd> :
+Sound #5 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sound 6</b></span> <kbd class="tooltip" data-tooltip="sound">sound_6</kbd> :
+Sound #6 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sound 7</b></span> <kbd class="tooltip" data-tooltip="sound">sound_7</kbd> :
+Sound #7 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sound 8</b></span> <kbd class="tooltip" data-tooltip="sound">sound_8</kbd> :
+Sound #8 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sound 9</b></span> <kbd class="tooltip" data-tooltip="sound">sound_9</kbd> :
+Sound #9 to precache.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sky map 1</b></span> <kbd class="tooltip" data-tooltip="string">sky_1</kbd> :
+Sky #1. Not needed when using trigger_changesky.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sky map 2</b></span> <kbd class="tooltip" data-tooltip="string">sky_2</kbd> :
+Sky #2.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sky map 3</b></span> <kbd class="tooltip" data-tooltip="string">sky_3</kbd> :
+Sky #3</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sky map 4</b></span> <kbd class="tooltip" data-tooltip="string">sky_4</kbd> :
+Sky #4</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sky map 5</b></span> <kbd class="tooltip" data-tooltip="string">sky_5</kbd> :
+Sky #5</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sky map 6</b></span> <kbd class="tooltip" data-tooltip="string">sky_6</kbd> :
+Sky #6</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sky map 7</b></span> <kbd class="tooltip" data-tooltip="string">sky_7</kbd> :
+Sky #7</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sky map 8</b></span> <kbd class="tooltip" data-tooltip="string">sky_8</kbd> :
+Sky #8</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sky map 9</b></span> <kbd class="tooltip" data-tooltip="string">sky_9</kbd> :
+Sky #9</p>
+</div>
+</div>
+        </div>
+    </div>
+
+                </section>
+            </section>
+                </section>
+
+    </div>
+
+            <section id="footer" class="section bg-gray">
+    <section class="container grid-lg">
+        <div class="theme-switch">
+   			<div class="switch"></div>
+  		</div>		
+        <p style="float: left">
+			<a href="http://www.svencoop.com/"><img src="https://www.svencoop.com/images/svenbutton.gif" alt="Sven Co-op" /></a>
+			<a href="http://scmapdb.com/"><img src="http://scmapdb.wdfiles.com/local--files/site:images/scmapdb.gif" alt="Sven Co-Op Map Database" /></a>
+			<a href="https://svencoopedia.fandom.com/"><img alt="Sven Co-Opedia" src="/user/pages/images/scpedia.png" /></a>
+		</p>
+    </section>
+</section>    
+        <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>            </div>
+            <nav class="overlay-menu">
+                
+<ul class="tree">
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+            </nav>
+        </div>
+    </div>
+    
+    <script src="/user/plugins/simplesearch/js/simplesearch.js"></script>
+
+
+</body>
+</html>

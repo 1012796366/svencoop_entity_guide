@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Entity CVARs | Sven Coop Manor</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="generator" content="GravCMS" />
+    <meta name="description" content="Sven Co-op Entity Guide and mapping resources" />
+
+    <link rel="icon" type="image/png" href="/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/entity_cvars" />
+
+                            
+      
+    <link href="/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+
+    <script src="/user/themes/darkquark/js/checkboxCommon.js"></script>
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+            <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>                    </section>
+                    <section class="navbar-section desktop-menu">
+
+                        <nav class="dropmenu animated">
+                                                    <ul class="langswitcher">
+</ul>                                                                            
+<ul >
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="active">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+                                                </nav>
+
+                        
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+    
+    
+        <section id="start">
+                    <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>Entity CVARs</h2></div>
+            <div class="columnwrap entitylastmodified">
+                Modified <p>06-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<h3>Introduction</h3>
+<hr>
+<p>Entity-related commands that can be edited through configuration file or console command in-game. Most monsters and weapons can be modified to fit your map. After 3-tier system has been removed in never version, only one default setting for all skill levels is used, and modified to fit difficulty based on player number. Still, you can override them with those CVARs. Note that not all monsters can be edited (all entities listed here can be modified though). To see available weapons commands, check weapon entities page.</p>
+<h3>Monsters</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell"><b>Preview</b></th>
+    <th class="rndt-cell"><b>Description</b></th>
+  </tr>
+</thead>
+<tbody class="cvarst">
+  <tr>
+    <td class="rndt-cell20"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_alien_controller.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Alien Controller</span><br><span class="highlight1">monster_alien_controller</span><br><br>sk_controller_health # (Default: 90): health.<br><br>sk_controller_dmgzap # (Default: 20): big energy ball damage.<br><br>sk_controller_speedball # (Default: 900): alien controller's energy ball's speed.<br><br>sk_controller_dmgball # (Default: 4): small energy ball damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_alien_grunt.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Alien Grunt</span><br><span class="highlight1">monster_alien_grunt</span><br><br>sk_agrunt_health # (Default: 150): health.<br><br>sk_agrunt_dmg_punch # (Default: 20): punch damage.<br><br>sk_agrunt_melee_engage_distance # (Default: 256): distance to reach to perform melee attack.<br><br>sk_agrunt_berserker_dmg_punch # (Default: 30): berserker punch damage.<br><br>sk_hornet_dmg # (Default: 10): hornet damage.<br><br>sk_hornet_pdmg # (Default: 12): unknown.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_alien_slave.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Vortigaunt</span><br><span class="highlight1">monster_alien_slave</span><br><br>sk_islave_health # (Default: 80): health.<br><br>sk_islave_dmg_claw # (Default: 8): single slash damage.<br><br>sk_islave_dmg_clawrake # (Default: 24): multi-slash damage.<br><br>sk_islave_dmg_zap # (Default: 11): green enegery beam damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_alien_tor.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Xen Overlord</span><br><span class="highlight1">monster_alien_tor</span><br><br>sk_tor_health # (Default: 800): health.<br><br>sk_tor_punch # (Default: 55): melee attack damage.<br><br>sk_tor_energybeam # (Default: 3): staff energy shot damage (the one that blasts you into the air).<br><br>sk_tor_sonicblast # (Default: 15): stomp blast damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_alien_voltigore.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Voltigore</span><br><span class="highlight1">monster_alien_voltigore</span><br><br>sk_voltigore_health # (Default: 350): health.<br><br>sk_voltigore_dmg_punch # (Default: 30): melee attack damage.<br><br>sk_voltigore_dmg_beam # (Default: 40): purple energy beam damage.<br><br>sk_voltigore_dmg_explode # (Default: 200): death beam-explosion damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_apache.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Apache Helicopter</span><br><span class="highlight1">monster_apache</span><br><br>sk_apache_health # (Default: 500): health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_babygarg.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Baby Gargantua</span><br><span class="highlight1">monster_babygarg</span><br><br>sk_babygargantua_health # (Default: 600): health.<br><br>sk_babygargantua_dmg_slash # (Default: 25): slash damage.<br><br>sk_babygargantua_dmg_fire # (Default: 2): fire damage.<br><br>sk_babygargantua_dmg_stomp # (Default: 50): stomp damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_barnacle.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Barnacle</span><br><span class="highlight1">monster_barnacle</span><br><br>sk_barnacle_health # (Default: 50): health.<br><br>sk_barnacle_bite # (Default: 8): single bite damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_barney.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Barney/Barnabus</span><br><span class="highlight1">monster_barney</span><br><br>sk_barney_health # (Default: 65): health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_bigmomma.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Gonarch</span><br><span class="highlight1">monster_bigmomma</span><br><br>sk_bigmomma_health_factor # (Default: 1): health multliplier.<br><br>sk_bigmomma_dmg_slash # (Default: 60): slash damage.<br><br>sk_bigmomma_dmg_blast # (Default: 140): blast damage.<br><br>sk_bigmomma_radius_blast # (Default: 260): blast radius.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_blkop_osprey.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Osprey Helicopter</span><br><span class="highlight1">monster_blkop_osprey</span><br><br>sk_blkopsopsrey # (Default: 600): health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_bullchicken.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Bullsquid</span><br><span class="highlight1">monster_bullchicken</span><br><br>sk_bullsquid_health # (Default: 110): slash damage.<br><br>sk_bullsquid_dmg_bite # (Default: 25): bite damage.<br><br>sk_bullsquid_dmg_whip # (Default: 45): bite damage.<br><br>sk_bullsquid_dmg_spit # (Default: 15): bite damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_gargantua.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Gargantua</span><br><span class="highlight1">monster_gargantua</span><br><br>sk_gargantua_health # (Default: 1000): health.<br><br>sk_gargantua_dmg_slash # (Default: 50): slash damage.<br><br>sk_gargantua_dmg_fire # (Default: 4): fire damage.<br><br>sk_gargantua_dmg_stomp # (Default: 100): stomp damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_gonome.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Gonome</span><br><span class="highlight1">monster_gonome</span><br><br>sk_gonome_health # (Default: 200): health.<br><br>sk_gonome_dmg_one_slash # (Default: 30): single slash damage.<br><br>sk_gonome_dmg_guts # (Default: 15): rangedattack damage.<br><br>sk_gonome_dmg_one_bite # (Default: 15): stomp damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_headcrab.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Headcrab</span><br><span class="highlight1">monster_headcrab</span><br><br>sk_headcrab_health # (Default: 20): health.<br><br>sk_headcrab_dmg_bite # (Default: 10): head humping damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_houndeye.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Snark</span><br><span class="highlight1">monster_houndeye</span><br><br>sk_houndeye_health # (Default:  60): health.<br><br>sk_houndeye_dmg_blast # (Default: 15): sonic blast damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_human_assassin.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Female Assassin</span><br><span class="highlight1">monster_human_assassin</span><br><br>sk_hassassin_health # (Default: 50): health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_human_grunt.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Grunt</span><br><span class="highlight1">monster_human_grunt</span><br><br>sk_hgrunt_health # (Default: 100): health.<br><br>sk_hgrunt_kick # (Default: 12): kick damage.<br><br>sk_hgrunt_pellets # (Default: 7): damage per single pellet (6 pellets per shot).<br><br>sk_hgrunt_gspeed # (Default: 500): shooting speed.<br><br>sk_grunt_buckshot # (Default: 6): damage per single pellet (6 pellets per shot), overrides pellet setting above.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_hwgrunt.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Heavy Weapons Grunt</span><br><span class="highlight1">monster_hwgrunt</span><br><br>sk_hwgrunt_health # (Default: 200): health.<br><br>sk_hwgrunt_minipellets # (Default: 1): damage multiplier.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_ichthyosaur.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Ichthyosaur</span><br><span class="highlight1">monster_ichthyosaur</span><br><br>sk_ichthyosaur_health # (Default: 350): health.<br><br>sk_ichthyosaur_shake # (Default: 30): damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_kingpin.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Kingpin</span><br><span class="highlight1">monster_kingpin</span><br><br>sk_kingpin_health # (Default: 450): health.<br><br>sk_kingpin_ligthning # (Default: 25): lightning damage.<br><br>sk_kingpin_teleblast # (Default: 15): teleport projectile blast damage.<br><br>sk_kingpin_plasma_blast # (Default: 80): plasma blast damage.<br><br>sk_kingpin_melee # (Default: 40): melee damage.<br><br>sk_kingpin_telefrag # (Default: 500): teleportation blocker damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_leech.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Leech</span><br><span class="highlight1">monster_leech</span><br><br>sk_leech_health # (Default: 3): health.<br><br>sk_leech_dmg_bite # (Default: 5): bite damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_male_assassin.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Male Assassin</span><br><span class="highlight1">monster_male_assassin</span><br><br>sk_massassin_sniper # (Default: 40): sniper damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_miniturret.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Small Mounted Turret</span><br><span class="highlight1">monster_miniturret</span><br><br>sk_miniturret_health # (Default: 80): health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_nihilanth.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Nihilanth</span><br><span class="highlight1">monster_nihilanth</span><br><br>sk_nihilanth_health # (Default: 900): health.<br><br>sk_nihilanth_zap # (Default: 30): zap damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_osprey.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Osprey Helicopter</span><br><span class="highlight1">monster_osprey</span><br><br>sk_opsrey # (Default: 600): health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_otis.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Otis/Otto</span><br><span class="highlight1">monster_otis</span><br><br>sk_otis_health # (Default: 65): health.<br><br>sk_otis_bullet # (Default: 34): ranged damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_pitdrone.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Pitdrone</span><br><span class="highlight1">monster_pitdrone</span><br><br>sk_pitdrone_health # (Default: 60): health.<br><br>sk_pitdrone_dmg_bite # (Default: 25): bite damage.<br><br>sk_pitdrone_dmg_whip # (Default: 25): whip damage.<br><br>sk_pitdrone_dmg_spit # (Default: 15): ranged damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_robogrunt.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Robot Grunt</span><br><span class="highlight1">monster_robogrunt</span><br><br>sk_grunt_buckshot # (Default: 6): damage per single pellet (6 pellets per shot).<br><br>sk_rgrunt_explode # (Default: 100): after death explosion damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_scientist.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Scientist</span><br><span class="highlight1">monster_scientist</span><br><br>sk_scientist_heal # (Default: 100): scientist first aid player heal amount. <br><br>sk_scientist_health # (Default: 50): scientist health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_sentry.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Sentry</span><br><span class="highlight1">monster_sentry</span><br><br>sk_sentry_health # (Default: 80): scientist health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_shockroach.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Shock Roach</span><br><span class="highlight1">monster_shockroach</span><br><br>sk_shockroach_dmg_xpl_touch # (Default: 350): equipped on explosion.<br><br>sk_shockroach_dmg_xpl_splash # (Default: 150): near damage on explosion.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_shocktrooper.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Shock Trooper</span><br><span class="highlight1">monster_shocktrooper</span><br><br>sk_shocktrooper_health # (Default: 200): health.sk_shocktrooper_kick # (Default: 12): kick damage.sk_shocktrooper_maxcharge # (Default: 10): maximum charges amount.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_snark.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Snark</span><br><span class="highlight1">monster_snark</span><br><br>sk_snark_health # (Default: 2): health.sk_snark_bite # (Default: 10): bite damage.<br><br>sk_snark_pop # (Default: 5): explosion damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_sqknest.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Snark Nest</span><br><span class="highlight1">monster_sqknest</span><br><br>sk_sqnest_health # (Default: 50): health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_stukabat.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Stukabat</span><br><span class="highlight1">monster_stukabat</span><br><br>sk_stukabat # (Default: 123): health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_tentacle.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Tentacle</span><br><span class="highlight1">monster_tentacle</span><br><br>sk_tentacle # (Default: 750): health.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_turret.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Large Mounted Turret</span><br><span class="highlight1">monster_turret</span><br>sk_turret_health # (Default: 200): health.</td>
+  </tr>
+<tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_zombie.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Zombie Scientist</span><br><span class="highlight1">monster_zombie</span><br><br>sk_zombie_health # (Default: 100): health.<br><br>sk_zombie_dmg_one_slash # (Default: 25): bite damage.<br><br>sk_zombie_dmg_both_slash # (Default: 40): explosion damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_zombie_barney.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Zombie Barney</span><br><span class="highlight1">monster_zombie_barney</span><br><br>sk_zombie_barney_health # (Default: 110): health.<br><br>sk_zombie_barney_dmg_one_slash # (Default: 25): bite damage.<br><br>sk_zombie_barney_dmg_both_slash # (Default: 40): explosion damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="/user/pages/03.entity-guide/08.entity_cvars/monster_zombie_soldier.png" /></td>
+    <td class="rndt-cell"><span style="font-weight:700">Zombie Scientist</span><br><span class="highlight1">monster_zombie_soldier</span><br><br>sk_zombie_soldier_health # (Default: 150): health.<br><br>sk_zombie_soldier_dmg_one_slash # (Default: 40): bite damage.<br><br>sk_zombie_soldier_dmg_both_slash # (Default: 55): explosion damage.</td>
+  </tr>
+</tbody>
+</table>
+        </div>
+    </div>
+
+                </section>
+            </section>
+                </section>
+
+    </div>
+
+            <section id="footer" class="section bg-gray">
+    <section class="container grid-lg">
+        <div class="theme-switch">
+   			<div class="switch"></div>
+  		</div>		
+        <p style="float: left">
+			<a href="http://www.svencoop.com/"><img src="https://www.svencoop.com/images/svenbutton.gif" alt="Sven Co-op" /></a>
+			<a href="http://scmapdb.com/"><img src="http://scmapdb.wdfiles.com/local--files/site:images/scmapdb.gif" alt="Sven Co-Op Map Database" /></a>
+			<a href="https://svencoopedia.fandom.com/"><img alt="Sven Co-Opedia" src="/user/pages/images/scpedia.png" /></a>
+		</p>
+    </section>
+</section>    
+        <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>            </div>
+            <nav class="overlay-menu">
+                
+<ul class="tree">
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="active">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+            </nav>
+        </div>
+    </div>
+    
+    <script src="/user/plugins/simplesearch/js/simplesearch.js"></script>
+
+
+</body>
+</html>

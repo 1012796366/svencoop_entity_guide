@@ -1,0 +1,498 @@
+unique english-only texts: 497
+191	"Not in Deathmatch"	entity-guide/ammo_357,entity-guide/ammo_556,entity-guide/ammo_556clip,entity-guide/ammo_762
+67	"Don't Fade Corpse"	entity-guide/cycler_weapon,entity-guide/monster_alien_babyvoltigore,entity-guide/monster_alien_controller,entity-guide/monster_alien_grunt
+67	"No Dyn Collision"	entity-guide/cycler_weapon,entity-guide/monster_alien_babyvoltigore,entity-guide/monster_alien_controller,entity-guide/monster_alien_grunt
+65	"USE Only"	entity-guide/ammo_357,entity-guide/ammo_556,entity-guide/ammo_556clip,entity-guide/ammo_762
+58	"Disable Respawn"	entity-guide/ammo_357,entity-guide/ammo_556,entity-guide/ammo_556clip,entity-guide/ammo_762
+57	"TOUCH Only"	entity-guide/ammo_357,entity-guide/ammo_556,entity-guide/ammo_556clip,entity-guide/ammo_762
+57	"Can Use w/o LoS"	entity-guide/ammo_357,entity-guide/ammo_556,entity-guide/ammo_556clip,entity-guide/ammo_762
+18	": Keyvalue_Description_here"	entity-guide/func_ladder,entity-guide/path_condition,entity-guide/path_condition,entity-guide/path_condition
+12	"Start Off"	entity-guide/env_bubbles,entity-guide/env_fog,entity-guide/func_clip,entity-guide/info_monster_goal
+11	"Start On"	entity-guide/button_target,entity-guide/env_beam,entity-guide/env_laser,entity-guide/env_render_individual
+8	"X Axis"	entity-guide/func_door_rotating,entity-guide/func_pendulum,entity-guide/func_platrot,entity-guide/func_rotating
+8	"Y Axis"	entity-guide/func_door_rotating,entity-guide/func_pendulum,entity-guide/func_platrot,entity-guide/func_rotating
+8	"Remove On fire"	entity-guide/game_counter,entity-guide/game_counter_set,entity-guide/game_player_hurt,entity-guide/game_player_team
+7	"No Clients"	entity-guide/func_clip,entity-guide/trigger_counter,entity-guide/trigger_gravity,entity-guide/trigger_multiple
+7	"Start Inactive"	entity-guide/monster_apache,entity-guide/monster_blkop_apache,entity-guide/monster_blkop_osprey,entity-guide/monster_miniturret
+6	"Start ON"	entity-guide/cycler_wreckage,entity-guide/env_spark,entity-guide/func_pendulum,entity-guide/func_rotating
+6	"Everything else"	entity-guide/func_clip,entity-guide/trigger_counter,entity-guide/trigger_gravity,entity-guide/trigger_multiple
+6	": repel_repel"	entity-guide/monster_assassin_repel,entity-guide/monster_grunt_ally_repel,entity-guide/monster_hwgrunt_repel,entity-guide/monster_medic_ally_repel
+6	"Fire On Exit"	entity-guide/trigger_counter,entity-guide/trigger_gravity,entity-guide/trigger_multiple,entity-guide/trigger_once
+6	"。CVar："	entity-guide/weapon_357,entity-guide/weapon_9mmhandgun,entity-guide/weapon_egon,entity-guide/weapon_m16
+6	"Drop To Ground"	entity-guide/xen_hair,entity-guide/xen_plantlight,entity-guide/xen_spore_large,entity-guide/xen_spore_medium
+6	"Face Randomly"	entity-guide/xen_hair,entity-guide/xen_plantlight,entity-guide/xen_spore_large,entity-guide/xen_spore_medium
+5	"Initially dark"	entity-guide/light,entity-guide/light_bounce,entity-guide/light_shadow,entity-guide/light_spot
+5	": idle1"	entity-guide/monster_barney,entity-guide/monster_cleansuit_scientist,entity-guide/monster_otis,entity-guide/monster_scientist
+5	"Fire On Enter"	entity-guide/trigger_counter,entity-guide/trigger_gravity,entity-guide/trigger_multiple,entity-guide/trigger_once
+4	"Starts Open"	entity-guide/func_door,entity-guide/func_door_rotating,entity-guide/func_water,entity-guide/momentary_door
+4	"Don't link"	entity-guide/func_door,entity-guide/func_door_rotating,entity-guide/func_water,entity-guide/momentary_door
+4	"Monsters Can't"	entity-guide/func_door,entity-guide/func_door_rotating,entity-guide/func_water,entity-guide/momentary_door
+4	"No Link-Checking"	entity-guide/func_door,entity-guide/func_door_rotating,entity-guide/func_water,entity-guide/momentary_door
+4	"Only Direct"	entity-guide/func_tank,entity-guide/func_tanklaser,entity-guide/func_tankmortar,entity-guide/func_tankrocket
+4	"Use Relations"	entity-guide/func_tank,entity-guide/func_tanklaser,entity-guide/func_tankmortar,entity-guide/func_tankrocket
+4	"Player can't fire"	entity-guide/func_tank,entity-guide/func_tanklaser,entity-guide/func_tankmortar,entity-guide/func_tankrocket
+4	": locked_door"	entity-guide/monster_barney,entity-guide/monster_cleansuit_scientist,entity-guide/monster_otis,entity-guide/monster_scientist
+4	": retina"	entity-guide/monster_barney,entity-guide/monster_cleansuit_scientist,entity-guide/monster_otis,entity-guide/monster_scientist
+4	": lying_on_back"	entity-guide/monster_barney_dead,entity-guide/monster_otis_dead,entity-guide/monster_scientist,entity-guide/monster_scientist_dead
+4	": lying_on_stomach"	entity-guide/monster_barney_dead,entity-guide/monster_otis_dead,entity-guide/monster_scientist,entity-guide/monster_scientist_dead
+4	"Non Solid"	entity-guide/xen_spore_large,entity-guide/xen_spore_medium,entity-guide/xen_spore_small,entity-guide/xen_tree
+3	"Start Silent"	entity-guide/ambient_generic,entity-guide/ambient_music,entity-guide/speaker
+3	"Activator Only"	entity-guide/ambient_music,entity-guide/env_fade,entity-guide/env_sentence
+3	"Use Angles"	entity-guide/func_illusionary,entity-guide/func_wall,entity-guide/func_wall_toggle
+3	"Start Disabled"	entity-guide/func_mirror,entity-guide/func_monitor,entity-guide/func_portal
+3	"Render only every 2nd frame"	entity-guide/func_mirror,entity-guide/func_monitor,entity-guide/func_portal
+3	"Not solid"	entity-guide/func_rot_button,entity-guide/func_train,entity-guide/monster_generic
+3	": light"	entity-guide/light_bounce,entity-guide/light_shadow,entity-guide/light_surface
+3	": light_spot"	entity-guide/light_bounce,entity-guide/light_shadow,entity-guide/light_surface
+3	": sitlookleft"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist,entity-guide/monster_sitting_scientist
+3	": sitlookright"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist,entity-guide/monster_sitting_scientist
+3	": sitscared"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist,entity-guide/monster_sitting_scientist
+3	": sitting2"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist,entity-guide/monster_sitting_scientist
+3	": sitting3"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist,entity-guide/monster_sitting_scientist
+3	": wave"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_otis,entity-guide/monster_scientist
+3	": dead_sitting"	entity-guide/monster_otis_dead,entity-guide/monster_scientist,entity-guide/monster_scientist_dead
+3	"-> OnTrigger （"	entity-guide/triggering_reference,entity-guide/triggering_reference,entity-guide/triggering_reference
+3	"'!caller'"	entity-guide/triggering_reference,entity-guide/triggering_reference,entity-guide/triggering_reference
+2	"Leave Corpse"	entity-guide/aiscripted_sequence,entity-guide/scripted_sequence
+2	"Osprey Helicopter"	entity-guide/entity_cvars,entity-guide/entity_cvars
+2	"Shock Trooper"	entity-guide/entity_cvars,entity-guide/monster_shockroach
+2	"Zombie Scientist"	entity-guide/entity_cvars,entity-guide/entity_cvars
+2	"Decal End"	entity-guide/env_beam,entity-guide/env_laser
+2	"Play Once"	entity-guide/env_message,entity-guide/env_sprite
+2	"No Renderfx"	entity-guide/env_render,entity-guide/env_render_individual
+2	"No Renderamt"	entity-guide/env_render,entity-guide/env_render_individual
+2	"No Rendermode"	entity-guide/env_render,entity-guide/env_render_individual
+2	"No Rendercolor"	entity-guide/env_render,entity-guide/env_render_individual
+2	"Auto Apply"	entity-guide/env_render,entity-guide/env_render_individual
+2	"Start on"	entity-guide/env_sprite,entity-guide/trigger_script
+2	": RPG"	entity-guide/func_breakable,entity-guide/func_pushable
+2	"Show HUD Info"	entity-guide/func_breakable,entity-guide/func_pushable
+2	"Explosives Only"	entity-guide/func_breakable,entity-guide/func_pushable
+2	"Touch Activates"	entity-guide/func_button,entity-guide/func_rot_button
+2	"Not Solid"	entity-guide/func_conveyor,entity-guide/func_rotating
+2	"Reverse Dir"	entity-guide/func_door_rotating,entity-guide/func_rot_button
+2	"Auto Activate train"	entity-guide/func_trackautochange,entity-guide/func_trackchange
+2	"Relink track"	entity-guide/func_trackautochange,entity-guide/func_trackchange
+2	"Start at Bottom"	entity-guide/func_trackautochange,entity-guide/func_trackchange
+2	"Rotate Only"	entity-guide/func_trackautochange,entity-guide/func_trackchange
+2	"All Players"	entity-guide/game_text,entity-guide/trigger_camera
+2	"Repel Spawn"	entity-guide/info_player_deathmatch,entity-guide/info_player_dm2
+2	"Filter player targetname"	entity-guide/info_player_deathmatch,entity-guide/info_player_dm2
+2	"Invert Filter"	entity-guide/info_player_deathmatch,entity-guide/info_player_dm2
+2	"Trigger on spawn"	entity-guide/info_player_deathmatch,entity-guide/info_player_dm2
+2	"No Respawn (Collectible)"	entity-guide/monstermaker,entity-guide/squadmaker
+2	": barn_Wave"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": beat_grunt"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": beat_gruntidle"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": flashlight"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": stuffed_in_vent"	entity-guide/monster_barney,entity-guide/monster_otis_dead
+2	": cprbarney"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": cprbarneyrevive"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": barney_dragvent"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": dying_barney"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": dying_barneyidle"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": dying_friend"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": dying_friendidle"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": c1a3_bidle"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": intropush"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": fence"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": unlatch"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": relaxstand"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": trackswitch"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": pepsiswing"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": pepsipush"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": buttonpush"	entity-guide/monster_barney,entity-guide/monster_otis
+2	": lying_on_side"	entity-guide/monster_barney_dead,entity-guide/monster_otis_dead
+2	": eye_wipe"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": pull_needle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": return_needle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": give_shot"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": console"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": dryhands"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": tieshoe"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": whiteboard"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": studycart"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": lean"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": pondering"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": pondering2"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": pondering3"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": buysoda"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": push_button"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": converse1"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": converse2"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": talkleft"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": talkright"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": deskidle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": coffee"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": franticbutton"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": cprscientist"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": cprscientistrevive"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": cowering_in_corner"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": sstruggleidle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": sstruggle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": headcrabbed"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": c1a0_catwalkidle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": c1a0_catwalk"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": ceiling_dangle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": ventpull1"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": ventpull2"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": ventpullidle1"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": ventpullidle2"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": sitidle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": sitstand"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": keypad"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": lookwindow"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": pulldoor"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": beatdoor"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": fallingloop"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": crawlwindow"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": divewindow"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": push_button2"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": unlock_door"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": handrailidle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": handrail"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": hanging_idle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": fall"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": scientist_get_pulled"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": hanging_idle2"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": fall_elevator"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": scientist_idlewall"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": ickyjump_sci"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": haulscientist"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": c1a4_wounded_idle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": c1a4_dying_speech"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": tentacle_grab"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": helicack"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": windive"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": scicrashidle"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": scicrash"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": onguard"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": seeya"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": rocketcrawl"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": portal"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": gluonshow"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": kneel"	entity-guide/monster_cleansuit_scientist,entity-guide/monster_scientist
+2	": dead_table1"	entity-guide/monster_scientist,entity-guide/monster_scientist_dead
+2	": dead_table2"	entity-guide/monster_scientist,entity-guide/monster_scientist_dead
+2	": dead_table3"	entity-guide/monster_scientist,entity-guide/monster_scientist_dead
+2	"Fire once"	entity-guide/path_corner,entity-guide/path_track
+2	"-> OnTrigger（"	entity-guide/triggering_reference,entity-guide/triggering_reference
+2	"-> OnSpawned（"	entity-guide/triggering_reference,entity-guide/triggering_reference
+2	"-> OnTouched（"	entity-guide/triggering_reference,entity-guide/triggering_reference
+2	"-> OnSpawnMonster （"	entity-guide/triggering_reference,entity-guide/triggering_reference
+2	"-> OnEveryInputReceived （"	entity-guide/triggering_reference,entity-guide/triggering_reference
+2	"@Slave*"	entity-guide/triggering_reference,entity-guide/triggering_reference
+2	"-> OnArrive（"	entity-guide/triggering_reference,entity-guide/triggering_reference
+2	"All players"	entity-guide/trigger_changemaxammo,entity-guide/trigger_changesky
+2	"No clients"	entity-guide/trigger_changesky,entity-guide/trigger_hurt
+2	"Don't use X"	entity-guide/trigger_changevalue,entity-guide/trigger_copyvalue
+2	"Don't use Y"	entity-guide/trigger_changevalue,entity-guide/trigger_copyvalue
+2	"Don't use Z"	entity-guide/trigger_changevalue,entity-guide/trigger_copyvalue
+2	"Invert target value"	entity-guide/trigger_changevalue,entity-guide/trigger_copyvalue
+2	"Invert source value"	entity-guide/trigger_changevalue,entity-guide/trigger_copyvalue
+2	"Keep '!activator'"	entity-guide/trigger_condition,entity-guide/trigger_relay
+2	": GENERIC"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": CRUSH"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": BULLET"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": SLASH"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": BURN"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": FREEZE"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": FALL"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": BLAST"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": CLUB"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": SHOCK"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": SONIC"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": ENERGYBEAM"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": DROWN"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": PARALYSE"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": NERVEGAS"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": POISON"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": RADIATION"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": DROWNRECOVER"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": CHEMICAL"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": SLOWBURN"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	": SLOWFREEZE"	entity-guide/trigger_hurt,entity-guide/trigger_hurt_remote
+2	"Set Once"	entity-guide/trigger_lookat,entity-guide/trigger_setorigin
+2	"Start On (Timed only)"	entity-guide/trigger_random,entity-guide/trigger_random_time
+2	"Trigger Once (Timed only)"	entity-guide/trigger_random,entity-guide/trigger_random_time
+2	"Reusable (Unique only)"	entity-guide/trigger_random,entity-guide/trigger_random_time
+2	"Random Destination"	entity-guide/trigger_teleport,entity-guide/weapon_displacer
+2	"Keep Angles"	entity-guide/trigger_teleport,entity-guide/weapon_displacer
+2	"Keep velocity"	entity-guide/trigger_teleport,entity-guide/weapon_displacer
+2	"Rotate (Dest Angles)"	entity-guide/trigger_teleport,entity-guide/weapon_displacer
+1	": Planet X"	entity-guide/ambient_generic
+1	"Play Everywhere"	entity-guide/ambient_generic
+1	"Small Radius (~384)"	entity-guide/ambient_generic
+1	"Medium Radius (~768)"	entity-guide/ambient_generic
+1	"Large Radius (~1536)"	entity-guide/ambient_generic
+1	"Un-looped|Cyclic"	entity-guide/ambient_generic
+1	"User Only (+origin)"	entity-guide/ambient_generic
+1	"（Glock）、"	entity-guide/ammo_uziclip
+1	"Use Activates"	entity-guide/button_target
+1	"$i_donutseaten"	entity-guide/custom_keyvalues
+1	"$f_healthreserve"	entity-guide/custom_keyvalues
+1	"$v_vectortoenemy"	entity-guide/custom_keyvalues
+1	"$s_infotext"	entity-guide/custom_keyvalues
+1	"Alien Controller"	entity-guide/entity_cvars
+1	"Xen Overlord"	entity-guide/entity_cvars
+1	"Apache Helicopter"	entity-guide/entity_cvars
+1	"Baby Gargantua"	entity-guide/entity_cvars
+1	"Female Assassin"	entity-guide/entity_cvars
+1	"Male Assassin"	entity-guide/entity_cvars
+1	"Small Mounted Turret"	entity-guide/entity_cvars
+1	"Shock Roach"	entity-guide/entity_cvars
+1	"Snark Nest"	entity-guide/entity_cvars
+1	"Large Mounted Turret"	entity-guide/entity_cvars
+1	"Zombie Barney"	entity-guide/entity_cvars
+1	"byte[4]"	entity-guide/entity_keyvalues
+1	"byte[2]"	entity-guide/entity_keyvalues
+1	"iuser1 - iuser4"	entity-guide/entity_keyvalues
+1	"fuser1 - fuser4"	entity-guide/entity_keyvalues
+1	"vuser1 - vuser4"	entity-guide/entity_keyvalues
+1	"euser1 - euser4"	entity-guide/entity_keyvalues
+1	"MOVETYPE_ BOUNCEMISSILE"	entity-guide/entity_keyvalues
+1	"Random Strike"	entity-guide/env_beam
+1	"Shade Start"	entity-guide/env_beam
+1	"Shade End"	entity-guide/env_beam
+1	": Surge"	entity-guide/env_beverage
+1	": Moxie"	entity-guide/env_beverage
+1	"Random Direction"	entity-guide/env_blood
+1	"Blood Stream"	entity-guide/env_blood
+1	"On Player"	entity-guide/env_blood
+1	"Spray decals"	entity-guide/env_blood
+1	"No Damage"	entity-guide/env_explosion
+1	"No Fireball"	entity-guide/env_explosion
+1	"No Smoke"	entity-guide/env_explosion
+1	"No Decal"	entity-guide/env_explosion
+1	"No Sparks"	entity-guide/env_explosion
+1	"Fade From"	entity-guide/env_fade
+1	"Set Initial State"	entity-guide/env_global
+1	"All Clients"	entity-guide/env_message
+1	"Affect Activator (ignore netname)"	entity-guide/env_render_individual
+1	"Use Entity to copy from"	entity-guide/env_render_individual
+1	"Global Shake"	entity-guide/env_shake
+1	"Room Type"	entity-guide/env_sound
+1	"Max Delay"	entity-guide/env_spark
+1	"Draw Type / Orientation"	entity-guide/env_sprite
+1	"Once + Remove"	entity-guide/env_sprite
+1	"Sound Replacement File"	entity-guide/env_spritetrain
+1	"Try Once"	entity-guide/env_xenmaker
+1	"No Spawn"	entity-guide/env_xenmaker
+1	"Only Trigger"	entity-guide/func_breakable
+1	"Immune To Clients"	entity-guide/func_breakable
+1	"Instant Break"	entity-guide/func_breakable
+1	"Don't move"	entity-guide/func_button
+1	"Directional (Angles)"	entity-guide/func_clip
+1	"item_inv (thrown)"	entity-guide/func_clip
+1	"No Push"	entity-guide/func_conveyor
+1	"No GL ClipPlanes"	entity-guide/func_portal
+1	"Shoot through"	entity-guide/func_portal
+1	"Monsters Ignore?"	entity-guide/func_pushable
+1	"1-Hit Break"	entity-guide/func_pushable
+1	"Reverse Direction"	entity-guide/func_rotating
+1	"Fan Pain"	entity-guide/func_rotating
+1	"Small Radius"	entity-guide/func_rotating
+1	"Medium Radius"	entity-guide/func_rotating
+1	"Large Radius"	entity-guide/func_rotating
+1	"No Pitch (X-rot)"	entity-guide/func_tracktrain
+1	"No User Control"	entity-guide/func_tracktrain
+1	"Forward Only"	entity-guide/func_tracktrain
+1	"No YAW (Y-rot)"	entity-guide/func_tracktrain
+1	"Starts Invisible"	entity-guide/func_wall_toggle
+1	"Reset On fire"	entity-guide/game_counter
+1	"Fire if over limit"	entity-guide/game_counter
+1	"Filter Playername"	entity-guide/game_player_equip
+1	"Re-Equip on Use"	entity-guide/game_player_equip
+1	"Append Map CFG"	entity-guide/game_player_equip
+1	"Kill Player"	entity-guide/game_player_team
+1	"Gib Player"	entity-guide/game_player_team
+1	"Allow Negative"	entity-guide/game_score
+1	"Team Points"	entity-guide/game_score
+1	"No console echo"	entity-guide/game_text
+1	"Ignore Dead Players"	entity-guide/game_zone_player
+1	"Custom Lightstyle Generator"	entity-guide/global_light_control
+1	"Run To Node"	entity-guide/info_bigmomma
+1	"Wait Indefinitely"	entity-guide/info_bigmomma
+1	"Ignore shared settings"	entity-guide/info_compile_parameters
+1	"Ignore CSG settings"	entity-guide/info_compile_parameters
+1	"Ignore BSP settings"	entity-guide/info_compile_parameters
+1	"Ignore VIS settings"	entity-guide/info_compile_parameters
+1	"Ignore RAD settings"	entity-guide/info_compile_parameters
+1	"Toggle On Reach"	entity-guide/info_monster_goal
+1	"Trigger on arrival"	entity-guide/info_teleport_destination
+1	"Short Logon"	entity-guide/item_suit
+1	"Remove Entity"	entity-guide/light
+1	"Door Hack"	entity-guide/momentary_rot_button
+1	"Not useable"	entity-guide/momentary_rot_button
+1	"Auto Return"	entity-guide/momentary_rot_button
+1	": c1a3_ventb"	entity-guide/monster_barney
+1	": c1a3_emergeidle"	entity-guide/monster_barney
+1	": c1a3_emerge"	entity-guide/monster_barney
+1	": haulbarney"	entity-guide/monster_barney
+1	": sit1"	entity-guide/monster_barney
+1	": almostidle"	entity-guide/monster_barney
+1	": almost"	entity-guide/monster_barney
+1	": laseridle"	entity-guide/monster_barney
+1	": laser_top"	entity-guide/monster_barney
+1	": laser_bottom"	entity-guide/monster_barney
+1	": barneyfallidle"	entity-guide/monster_barney
+1	": barneyfall"	entity-guide/monster_barney
+1	": c3a2_draw"	entity-guide/monster_barney
+1	": assassinated"	entity-guide/monster_barney
+1	"No Babycrabs"	entity-guide/monster_bigmomma
+1	": germandeath"	entity-guide/monster_cleansuit_scientist
+1	": scientist_throwna"	entity-guide/monster_cleansuit_scientist
+1	": scientist_thrownb"	entity-guide/monster_cleansuit_scientist
+1	": scientist_beatwindow"	entity-guide/monster_cleansuit_scientist
+1	": scientist_zombiefear"	entity-guide/monster_cleansuit_scientist
+1	": teleport_fidget"	entity-guide/monster_cleansuit_scientist
+1	"Head Controller"	entity-guide/monster_generic
+1	": deadback"	entity-guide/monster_hevsuit_dead
+1	": deadsitting"	entity-guide/monster_hevsuit_dead
+1	": deadstomach"	entity-guide/monster_hevsuit_dead
+1	": deadtable"	entity-guide/monster_hevsuit_dead
+1	": cowering"	entity-guide/monster_otis
+1	": candygrab"	entity-guide/monster_otis
+1	": checktie"	entity-guide/monster_scientist
+1	": Table1"	entity-guide/monster_scientist_dead
+1	": Table2"	entity-guide/monster_scientist_dead
+1	": Table3"	entity-guide/monster_scientist_dead
+1	"No Shockroach"	entity-guide/monster_shocktrooper
+1	"Instant On"	entity-guide/monster_tripmine
+1	": getup"	entity-guide/monster_zombie
+1	": pause"	entity-guide/monster_zombie
+1	": busting_through_wall"	entity-guide/monster_zombie
+1	": kick_punch_wall"	entity-guide/monster_zombie
+1	": bust_window"	entity-guide/monster_zombie
+1	": soda"	entity-guide/monster_zombie
+1	": slideidle"	entity-guide/monster_zombie
+1	": slidewall"	entity-guide/monster_zombie
+1	": ventclimbidle"	entity-guide/monster_zombie
+1	": ventclimb"	entity-guide/monster_zombie
+1	": deadidle"	entity-guide/monster_zombie
+1	": deadwall"	entity-guide/monster_zombie
+1	": freakdie"	entity-guide/monster_zombie
+1	": freak"	entity-guide/monster_zombie
+1	": eatbodytable"	entity-guide/monster_zombie
+1	": eatbody"	entity-guide/monster_zombie
+1	": eatbodystand"	entity-guide/monster_zombie
+1	": ripdoor"	entity-guide/monster_zombie
+1	": zombie_pull_scientist"	entity-guide/monster_zombie
+1	": zombie_eating"	entity-guide/monster_zombie
+1	": eat_to_stand"	entity-guide/monster_zombie
+1	": vent_zidle"	entity-guide/monster_zombie
+1	": vent_c1a3"	entity-guide/monster_zombie
+1	": haulzombie"	entity-guide/monster_zombie
+1	": c2a3_snack_getup"	entity-guide/monster_zombie
+1	": zombie_fight"	entity-guide/monster_zombie
+1	": crush"	entity-guide/monster_zombie
+1	": crushed"	entity-guide/monster_zombie
+1	": spazhard"	entity-guide/monster_zombie
+1	": spaz"	entity-guide/monster_zombie
+1	": compthrow_idle"	entity-guide/monster_zombie
+1	": compthrow"	entity-guide/monster_zombie
+1	": iceslip"	entity-guide/monster_zombie
+1	": get_run_over"	entity-guide/monster_zombie
+1	"Line of Sight"	entity-guide/op4mortar
+1	"Can Control"	entity-guide/op4mortar
+1	"Wait for retrigger"	entity-guide/path_corner
+1	"Teleport to this"	entity-guide/path_corner
+1	"Random targets"	entity-guide/path_corner
+1	"Branch Reverse"	entity-guide/path_track
+1	"Disable train"	entity-guide/path_track
+1	"Strip suit, too"	entity-guide/player_weaponstrip
+1	"Fire Once"	entity-guide/scripted_sentence
+1	"Followers Only"	entity-guide/scripted_sentence
+1	"Interrupt Speech"	entity-guide/scripted_sentence
+1	"No Interruptions"	entity-guide/scripted_sequence
+1	"Override AI"	entity-guide/scripted_sequence
+1	"No Script Movement"	entity-guide/scripted_sequence
+1	"No Reset Entity"	entity-guide/scripted_sequence
+1	"Auto Size BBox"	entity-guide/squadmaker
+1	"Cyclic Backlog"	entity-guide/squadmaker
+1	"-> OnAnimationEnd （"	entity-guide/triggering_reference
+1	"-> OnSentenceStart（"	entity-guide/triggering_reference
+1	"-> OnHitMax/OnOverMax（"	entity-guide/triggering_reference
+1	"-> OnHitMax/"	entity-guide/triggering_reference
+1	"-> OnValueSet（"	entity-guide/triggering_reference
+1	"-> OnHitMin （"	entity-guide/triggering_reference
+1	"-> OnHitMax"	entity-guide/triggering_reference
+1	"-> OnEquipModify"	entity-guide/triggering_reference
+1	"-> OnDamageDeal（"	entity-guide/triggering_reference
+1	"-> OnDisplayText （"	entity-guide/triggering_reference
+1	"OnReachNode（"	entity-guide/triggering_reference
+1	"-> OnPickedUp（"	entity-guide/triggering_reference
+1	"-> OnAnyInputMissing （"	entity-guide/triggering_reference
+1	"-> OnPassThrough （"	entity-guide/triggering_reference
+1	"-> OnDeadEnd （"	entity-guide/triggering_reference
+1	"-> StripWeapons"	entity-guide/triggering_reference
+1	"-> SpeakSentence"	entity-guide/triggering_reference
+1	"-> OnEndAnimation（"	entity-guide/triggering_reference
+1	"-> OnMapStart （"	entity-guide/triggering_reference
+1	"-> OnTrue（"	entity-guide/triggering_reference
+1	"-> OnEveryTickIsTrue"	entity-guide/triggering_reference
+1	"-> OnFalse ("	entity-guide/triggering_reference
+1	"-> OnEveryTickIsFalse"	entity-guide/triggering_reference
+1	"-> OnEveryTick"	entity-guide/triggering_reference
+1	"-> OnSpawnEntity（"	entity-guide/triggering_reference
+1	"-> OnEntityTriggered（"	entity-guide/triggering_reference
+1	"ForceTrigger- BySpecifiedCaller（"	entity-guide/triggering_reference
+1	"-> OnIterationFinished"	entity-guide/triggering_reference
+1	"-> OnTrigger"	entity-guide/triggering_reference
+1	"-> OnExecute"	entity-guide/triggering_reference
+1	"-> OnEndVote"	entity-guide/triggering_reference
+1	"-> OnDamagedPressed（"	entity-guide/triggering_reference
+1	"（left/right/third）"	entity-guide/triggering_reference
+1	"Start At Player"	entity-guide/trigger_camera
+1	"Follow Player"	entity-guide/trigger_camera
+1	"Freeze Player"	entity-guide/trigger_camera
+1	"Force View"	entity-guide/trigger_camera
+1	"No Instant Turn"	entity-guide/trigger_camera
+1	"Instant Move"	entity-guide/trigger_camera
+1	"Mouse Cursor"	entity-guide/trigger_camera
+1	"Player Invulnerable"	entity-guide/trigger_camera
+1	"Ignore Hold Time"	entity-guide/trigger_camera
+1	"No Intermission"	entity-guide/trigger_changelevel
+1	"No CVAR override"	entity-guide/trigger_changelevel
+1	"\"Hand Grenade\""	entity-guide/trigger_changemaxammo
+1	"\"Satchel Charge\""	entity-guide/trigger_changemaxammo
+1	"\"shock charges\""	entity-guide/trigger_changemaxammo
+1	"\"Trip Mine\""	entity-guide/trigger_changemaxammo
+1	"Remove excess ammo"	entity-guide/trigger_changemaxammo
+1	"Set ammo to new max"	entity-guide/trigger_changemaxammo
+1	"Update server"	entity-guide/trigger_changesky
+1	"Don't use X (R)"	entity-guide/trigger_condition
+1	"Don't use Y (G)"	entity-guide/trigger_condition
+1	"Don't use Z (B)"	entity-guide/trigger_condition
+1	"Don't use W (A)"	entity-guide/trigger_condition
+1	"Cyclic; no toggle"	entity-guide/trigger_condition
+1	"Ignore initial result"	entity-guide/trigger_condition
+1	"Multiple destinations"	entity-guide/trigger_copyvalue
+1	"No Message"	entity-guide/trigger_counter
+1	"Target Once"	entity-guide/trigger_hurt
+1	"Affect non-moving NPC's"	entity-guide/trigger_hurt
+1	"Instant Kill"	entity-guide/trigger_hurt_remote
+1	"Do Armor"	entity-guide/trigger_hurt_remote
+1	"Ignore leading zeroes"	entity-guide/trigger_numericdisplay
+1	"Zero as leading"	entity-guide/trigger_numericdisplay
+1	"Once Only"	entity-guide/trigger_push
+1	"No Monsters"	entity-guide/trigger_push
+1	"Force push"	entity-guide/trigger_push
+1	"Respawn Target"	entity-guide/trigger_respawn
+1	"Respawn dead players"	entity-guide/trigger_respawn
+1	"Don't move living players"	entity-guide/trigger_respawn
+1	": AngelScript"	entity-guide/trigger_setcvar
+1	"Lock Offsets"	entity-guide/trigger_setorigin
+1	"Copy X Angle"	entity-guide/trigger_setorigin
+1	"Copy Y Angle"	entity-guide/trigger_setorigin
+1	"Copy Z Angle"	entity-guide/trigger_setorigin
+1	"Copy X Axis"	entity-guide/trigger_setorigin
+1	"Copy Y Axis"	entity-guide/trigger_setorigin
+1	"Copy Z Axis"	entity-guide/trigger_setorigin
+1	"Skip Initial Set"	entity-guide/trigger_setorigin
+1	"Relative Teleport"	entity-guide/trigger_teleport
+1	"Stopped Only"	entity-guide/trigger_track_goal
+1	"Don't move if no path available"	entity-guide/trigger_track_goal
+1	"Ignore delay"	entity-guide/weapon_displacer
+1	"skyname）"	entity-guide/worldspawn
+1	"Sync Movement"	entity-guide/xen_hair

@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>trigger_camera · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="被触发时，会暂时将玩家的视角与镜头的视角互换，并让镜头沿预设的路径移动（如果设置了路径）。这通常用于过场动画。设置镜头目标可使 trigger_camera 注视该目标，例如将其设为 func_train，镜头就会注视这列 func_train（该列车需要 origin 笔刷）；你也可以使用 info_target 来">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/trigger_camera">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>trigger_camera</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>被触发时，会暂时将玩家的视角与镜头的视角互换，并让镜头沿预设的路径移动（如果设置了路径）。这通常用于过场动画。设置镜头目标可使 trigger_camera 注视该目标，例如将其设为 <a href="../../entity-guide/func_train/index.html">func_train</a>，镜头就会注视这列 func_train（该列车需要 origin 笔刷）；你也可以使用 <a href="../../entity-guide/info_target/index.html">info_target</a> 来实现。默认情况下，镜头会沿由 path_corners 构成的路径移动，在整个路径上平滑运动，并面向目标（未指定目标时，镜头采用自身角度）。Trigger_camera 还能检测鼠标对不同实体和表面的点击，以执行你选择的操作。当上一个镜头仍在播放时触发另一个镜头，会覆盖第一个镜头。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 主要用于通过指定要注视的实体（<a href="../../entity-guide/func_train/index.html">func_train</a> 或 <a href="../../entity-guide/info_target/index.html">info_target</a>）来确定镜头视图的目标。在特殊情况下，它也可以用来触发一个实体。对于触发实体的用途，建议改用 "Target when player stops using" 和 "Target when player starts using"。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>触发前延迟</b></span> <kbd class="tooltip" data-tooltip="string">delay</kbd> : 触发“目标”中指定的实体之前的延迟。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">killtarget</kbd> : 镜头保持时间到期时要移除的实体。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 trigger_camera 的名称，使其他实体可以触发它来显示镜头视图。根据触发使用类型：'On'——启用镜头视图，'Off'——禁用镜头视图，'Toggle'——切换镜头视图。可被指定为移除目标，但如果在玩家使用镜头时将其移除，玩家会卡在镜头视图中！</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>俯仰 偏航 翻滚 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">angles</kbd> : 这里的 Z 表示 Y，Y 表示 Z，也就是说，要按 Hammer 网格的思维方式来理解。（Hammer 用 Z 表示高度，用 Y 表示深度，而其他所有正常的三维应用程序恰好相反；尽管如此，此键值描述中的字母仍按惯例顺序排列）从技术上讲，这是一个包含欧拉角的三维向量，用于描述实体的旋转或效果方向。例如，func_door_rotating 会将其用作初始旋转，而 trigger_push 则会保持其原始朝向，并将其用于推动效果的方向。欧拉角是一个层级系统，用于确定物体在三维空间中的朝向。偏航值为 0 表示实体面向东方。（在俯视图中朝右）90 表示面向北方。（在俯视图中朝上）偏航之后应用俯仰。想象在第一人称视角下用你的角色瞄准 up/down。最后应用翻滚值。想象你的角色在第一人称视角下向侧面倒下。有些实体（大多是点实体）不会将 angles 键值用于任何用途。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>保持时间</b></span> <kbd class="tooltip" data-tooltip="integer">wait</kbd> : 镜头控制玩家视角的秒数。之后玩家会恢复自己的视角，所有镜头效果都会被清除。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>路径拐角</b></span> <kbd class="tooltip" data-tooltip="string">moveto</kbd> : 此摄像机生成所在的 <a href="../../entity-guide/path_corner/index.html">path_corner</a> 名称。路径拐角是相互连接即可创建路径的实体。对于静态摄像机，请将此项留空。也支持 <a href="../../entity-guide/path_track/index.html">path_track</a>（但差别不大）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>初始速度</b></span> <kbd class="tooltip" data-tooltip="string">speed</kbd> : 镜头移动时的起始速度。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>加速度 units/sec^2</b></span> <kbd class="tooltip" data-tooltip="string">acceleration</kbd> : 镜头（在移动时）每秒加速的单位数。选中 "Instant Move" 时无效。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>停止减速 units/sec^2</b></span> <kbd class="tooltip" data-tooltip="string">deceleration</kbd> : 镜头（在移动时）每秒加速的单位数。此项并非必需，镜头的移动实际上已经非常平滑。选中 "Instant Move" 时无效。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>摄像机旋转速度</b></span> <kbd class="tooltip" data-tooltip="string">turnspeed</kbd> : 摄像机旋转速度。摄像机本身并不会那样旋转，它在 path_corners/path_tracks 中也不会旋转（只有当摄像机平滑移动（未选中“立即移动”）并试图让目标保持在屏幕中央时，才会有微小的旋转）。只有当选中“立即转向”时，摄像机才会从起始角度旋转以朝向其目标。起始角度是摄像机的默认角度；如果设置了“从玩家开始”，起始角度就是玩家的角度。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>左键单击动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_0_0</kbd> : 玩家单击鼠标左键时要执行的动作。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无操作 : 不执行操作（禁用此功能）。</li>
+<li><b>1 </b> : 以关闭触发 : 以 'Off' 使用类型触发被点击的实体。</li>
+<li><b>2 </b> : 以开启触发 : 以 'On' 使用类型触发被点击的实体。</li>
+<li><b>3 </b> : 以切换触发 : 以 'Toggle' 使用类型触发被点击的实体。</li>
+<li><b>4 </b> : 移除 : 移除（作为移除目标）被点击的实体。</li>
+<li><b>5 </b> : 伤害 : 对被点击的实体造成伤害，使用 "Click Param" 指定伤害量。</li>
+<li><b>6 </b> : 治疗 : 治疗被点击的实体，使用 "Click Param" 指定治疗量。</li>
+<li><b>7 </b> : 生成 : 在被点击的位置生成一个实体，使用 "Click Param" 指定实体类名。</li>
+<li><b>8 </b> : 传送 : 将指定的实体传送到被点击的位置，使用 "Click Param" 指定实体的 targetname。</li>
+<li><b>9 </b> : 传送离开 : 将被点击的实体传送到指定位置，使用 "Click Param" 指定位置：targetname、destination（未测试）或 coordinates（未测试）。</li>
+<li><b>10 </b> : 创建爆炸 : 在被点击的 surface/entity 上创建爆炸效果，不造成伤害。</li>
+<li><b>11 </b> : 拖动 : 拖动实体四处移动。</li>
+<li><b>255 </b> : 退出镜头（仅非强制） : 关闭镜头视图，离开镜头并返回游戏（仅在未选中 "Force View" 标记时有效）。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>左键单击参数</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_0_0</kbd> : 上方的键值中的某些动作可以指定参数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>左键单击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_0_0</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>右键单击动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_1_0</kbd> : 玩家单击鼠标右键时要执行的动作。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无操作 : 不执行操作（禁用此功能）。</li>
+<li><b>1 </b> : 以关闭触发 : 以 'Off' 使用类型触发被点击的实体。</li>
+<li><b>2 </b> : 以开启触发 : 以 'On' 使用类型触发被点击的实体。</li>
+<li><b>3 </b> : 以切换触发 : 以 'Toggle' 使用类型触发被点击的实体。</li>
+<li><b>4 </b> : 移除 : 移除（作为移除目标）被点击的实体。</li>
+<li><b>5 </b> : 伤害 : 对被点击的实体造成伤害，使用 "Click Param" 指定伤害量。</li>
+<li><b>6 </b> : 治疗 : 治疗被点击的实体，使用 "Click Param" 指定治疗量。</li>
+<li><b>7 </b> : 生成 : 在被点击的位置生成一个实体，使用 "Click Param" 指定实体类名。</li>
+<li><b>8 </b> : 传送 : 将指定的实体传送到被点击的位置，使用 "Click Param" 指定实体的 targetname。</li>
+<li><b>9 </b> : 传送离开 : 将被点击的实体传送到指定位置，使用 "Click Param" 指定位置：targetname、destination（未测试）或 coordinates（未测试）。</li>
+<li><b>10 </b> : 创建爆炸 : 在被点击的 surface/entity 上创建爆炸效果，不造成伤害。</li>
+<li><b>11 </b> : 拖动 : 拖动实体四处移动。</li>
+<li><b>255 </b> : 退出镜头（仅非强制） : 关闭镜头视图，离开镜头并返回游戏（仅在未选中 "Force View" 标记时有效）。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>右键单击参数</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_1_0</kbd> : 上方的键值中的某些动作可以指定参数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>右键单击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_1_0</kbd> : 启用 "Mouse Cursor" 时，阻止在按住鼠标按键并移动鼠标期间重复触发动作，例如仅靠按住鼠标按键并稍微晃动鼠标，就不断 open/close 门。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>中键单击动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_2_0</kbd> : 玩家单击鼠标中键时要执行的动作。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无操作 : 不执行操作（禁用此功能）。</li>
+<li><b>1 </b> : 以关闭触发 : 以 'Off' 使用类型触发被点击的实体。</li>
+<li><b>2 </b> : 以开启触发 : 以 'On' 使用类型触发被点击的实体。</li>
+<li><b>3 </b> : 以切换触发 : 以 'Toggle' 使用类型触发被点击的实体。</li>
+<li><b>4 </b> : 移除 : 移除（作为移除目标）被点击的实体。</li>
+<li><b>5 </b> : 伤害 : 对被点击的实体造成伤害，使用 "Click Param" 指定伤害量。</li>
+<li><b>6 </b> : 治疗 : 治疗被点击的实体，使用 "Click Param" 指定治疗量。</li>
+<li><b>7 </b> : 生成 : 在被点击的位置生成一个实体，使用 "Click Param" 指定实体类名。</li>
+<li><b>8 </b> : 传送 : 将指定的实体传送到被点击的位置，使用 "Click Param" 指定实体的 targetname。</li>
+<li><b>9 </b> : 传送离开 : 将被点击的实体传送到指定位置，使用 "Click Param" 指定位置：targetname、destination（未测试）或 coordinates（未测试）。</li>
+<li><b>10 </b> : 创建爆炸 : 在被点击的 surface/entity 上创建爆炸效果，不造成伤害。</li>
+<li><b>11 </b> : 拖动 : 拖动实体四处移动。</li>
+<li><b>255 </b> : 退出镜头（仅非强制） : 关闭镜头视图，离开镜头并返回游戏（仅在未选中 "Force View" 标记时有效）。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>中键单击参数</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_2_0</kbd> : 上方的键值中的某些动作可以指定参数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>中键单击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_2_0</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-6" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-6">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>左键双击动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_0_1</kbd> : 玩家用鼠标左键双击时要执行的动作。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-7" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-7">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无操作 : 不执行操作（禁用此功能）。</li>
+<li><b>1 </b> : 以关闭触发 : 以 'Off' 使用类型触发被点击的实体。</li>
+<li><b>2 </b> : 以开启触发 : 以 'On' 使用类型触发被点击的实体。</li>
+<li><b>3 </b> : 以切换触发 : 以 'Toggle' 使用类型触发被点击的实体。</li>
+<li><b>4 </b> : 移除 : 移除（作为移除目标）被点击的实体。</li>
+<li><b>5 </b> : 伤害 : 对被点击的实体造成伤害，使用 "Click Param" 指定伤害量。</li>
+<li><b>6 </b> : 治疗 : 治疗被点击的实体，使用 "Click Param" 指定治疗量。</li>
+<li><b>7 </b> : 生成 : 在被点击的位置生成一个实体，使用 "Click Param" 指定实体类名。</li>
+<li><b>8 </b> : 传送 : 将指定的实体传送到被点击的位置，使用 "Click Param" 指定实体的 targetname。</li>
+<li><b>9 </b> : 传送离开 : 将被点击的实体传送到指定位置，使用 "Click Param" 指定位置：targetname、destination（未测试）或 coordinates（未测试）。</li>
+<li><b>10 </b> : 创建爆炸 : 在被点击的 surface/entity 上创建爆炸效果，不造成伤害。</li>
+<li><b>11 </b> : 拖动 : 拖动实体四处移动。</li>
+<li><b>255 </b> : 退出镜头（仅非强制） : 关闭镜头视图，离开镜头并返回游戏（仅在未选中 "Force View" 标记时有效）。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>左键双击参数</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_0_1</kbd> : 上方的键值中的某些动作可以指定参数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>左键双击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_0_1</kbd> : 启用 "Mouse Cursor" 时，阻止在按住鼠标按键并移动鼠标期间重复触发动作，例如仅靠按住鼠标按键并稍微晃动鼠标，就不断 open/close 门。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-8" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-8">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>右键双击动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_1_1</kbd> : 玩家用鼠标右键双击时要执行的动作。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-9" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-9">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无操作 : 不执行操作（禁用此功能）。</li>
+<li><b>1 </b> : 以关闭触发 : 以 'Off' 使用类型触发被点击的实体。</li>
+<li><b>2 </b> : 以开启触发 : 以 'On' 使用类型触发被点击的实体。</li>
+<li><b>3 </b> : 以切换触发 : 以 'Toggle' 使用类型触发被点击的实体。</li>
+<li><b>4 </b> : 移除 : 移除（作为移除目标）被点击的实体。</li>
+<li><b>5 </b> : 伤害 : 对被点击的实体造成伤害，使用 "Click Param" 指定伤害量。</li>
+<li><b>6 </b> : 治疗 : 治疗被点击的实体，使用 "Click Param" 指定治疗量。</li>
+<li><b>7 </b> : 生成 : 在被点击的位置生成一个实体，使用 "Click Param" 指定实体类名。</li>
+<li><b>8 </b> : 传送 : 将指定的实体传送到被点击的位置，使用 "Click Param" 指定实体的 targetname。</li>
+<li><b>9 </b> : 传送离开 : 将被点击的实体传送到指定位置，使用 "Click Param" 指定位置：targetname、destination（未测试）或 coordinates（未测试）。</li>
+<li><b>10 </b> : 创建爆炸 : 在被点击的 surface/entity 上创建爆炸效果，不造成伤害。</li>
+<li><b>11 </b> : 拖动 : 拖动实体四处移动。</li>
+<li><b>255 </b> : 退出镜头（仅非强制） : 关闭镜头视图，离开镜头并返回游戏（仅在未选中 "Force View" 标记时有效）。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>右键双击参数</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_1_1</kbd> : 上方的键值中的某些动作可以指定参数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>右键双击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_1_1</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-10" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-10">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>中键双击动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_action_2_1</kbd> : 玩家用鼠标中键双击时要执行的动作。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-11" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-11">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无操作 : 不执行操作（禁用此功能）。</li>
+<li><b>1 </b> : 以关闭触发 : 以 'Off' 使用类型触发被点击的实体。</li>
+<li><b>2 </b> : 以开启触发 : 以 'On' 使用类型触发被点击的实体。</li>
+<li><b>3 </b> : 以切换触发 : 以 'Toggle' 使用类型触发被点击的实体。</li>
+<li><b>4 </b> : 移除 : 移除（作为移除目标）被点击的实体。</li>
+<li><b>5 </b> : 伤害 : 对被点击的实体造成伤害，使用 "Click Param" 指定伤害量。</li>
+<li><b>6 </b> : 治疗 : 治疗被点击的实体，使用 "Click Param" 指定治疗量。</li>
+<li><b>7 </b> : 生成 : 在被点击的位置生成一个实体，使用 "Click Param" 指定实体类名。</li>
+<li><b>8 </b> : 传送 : 将指定的实体传送到被点击的位置，使用 "Click Param" 指定实体的 targetname。</li>
+<li><b>9 </b> : 传送离开 : 将被点击的实体传送到指定位置，使用 "Click Param" 指定位置：targetname、destination（未测试）或 coordinates（未测试）。</li>
+<li><b>10 </b> : 创建爆炸 : 在被点击的 surface/entity 上创建爆炸效果，不造成伤害。</li>
+<li><b>11 </b> : 拖动 : 拖动实体四处移动。</li>
+<li><b>255 </b> : 退出镜头（仅非强制） : 关闭镜头视图，离开镜头并返回游戏（仅在未选中 "Force View" 标记时有效）。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>中键双击参数</b></span> <kbd class="tooltip" data-tooltip="string">mouse_param_2_1</kbd> : 上方的键值中的某些动作可以指定参数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>中键双击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">mouse_block_drag_2_1</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-12" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-12">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>鼠标数字动作重置时间</b></span> <kbd class="tooltip" data-tooltip="string">mouse_digital_action_reset</kbd> : 启用“鼠标光标”时，更改每次数字鼠标动作之间的 wait/reset 时间，不过最小值仍为 0.01（10ms）。数字鼠标动作包括单击、双击和滚轮 up/down. 这不适用于移动或拖动等模拟动作。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>AS 鼠标事件回调名称</b></span> <kbd class="tooltip" data-tooltip="string">m_iszASMouseEventCallbackName</kbd> : 在镜头鼠标事件中调用的 AngelScript 方法名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>AS 按键输入回调名称</b></span> <kbd class="tooltip" data-tooltip="string">m_iszASKeyInputCallbackName</kbd> : 在镜头输入事件中调用的 AngelScript 方法名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>设置玩家 targetname</b></span> <kbd class="tooltip" data-tooltip="string">m_iszOverridePlayerTargetname</kbd> : 当玩家使用镜头时，将玩家的 targetname 设为新值，并在其使用完毕后恢复这些更改。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>玩家开始使用时的目标</b></span> <kbd class="tooltip" data-tooltip="string">m_iszTargetWhenPlayerStartsUsing</kbd> : 玩家开始使用此摄像机时要触发的目标。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>玩家停止使用时的目标</b></span> <kbd class="tooltip" data-tooltip="string">m_iszTargetWhenPlayerStopsUsing</kbd> : 玩家停止使用此摄像机时要触发的目标。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>关闭时的目标</b></span> <kbd class="tooltip" data-tooltip="string">m_iszTurnedOffTarget</kbd> : 镜头关闭时（例如镜头保持时间到期时）要触发的目标。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最大玩家数</b></span> <kbd class="tooltip" data-tooltip="integer">max_player_count</kbd> : 同一时间可以使用此镜头的最大玩家数量，仅在禁用 "All players" 标记时适用。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>目标：玩家尝试使用，但已达到最大玩家数</b></span> <kbd class="tooltip" data-tooltip="string">max_player_target</kbd> : 当玩家尝试使用镜头但已达到 "Max players" 上限时要触发的实体。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>HUD: 生命值和电池</b></span> <kbd class="tooltip" data-tooltip="choices">hud_health</kbd> : 指定在镜头视图期间是否隐藏生命值和电池计数器的 HUD 元素。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-13" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-13">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 显示生命值和电池</li>
+<li><b>1 </b> : 隐藏生命值和电池</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>HUD：手电筒</b></span> <kbd class="tooltip" data-tooltip="choices">hud_flashlight</kbd> : 指定在摄像机视角期间是否应隐藏手电筒指示器 HUD 元素。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-14" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-14">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 显示手电筒</li>
+<li><b>1 </b> : 隐藏手电筒</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>HUD: 武器</b></span> <kbd class="tooltip" data-tooltip="choices">hud_weapons</kbd> : 指定在镜头视图期间是否隐藏武器带和弹药条的 HUD 元素。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-15" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-15">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 显示武器</li>
+<li><b>1 </b> : 隐藏武器</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自定义光标（精灵）</b></span> <kbd class="tooltip" data-tooltip="sprite">cursor_sprite</kbd> : 在摄像机视角期间用作鼠标光标的自定义精灵名称。</p>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1</b> : <span style="color:#9fc5e8;">Start At Player</span> : 摄像机从玩家位置开始，之后会逐渐切换到 path_corner 路线。如果未指定 path_corner，摄像机会沿着玩家当时所看的方向移动，直到保持时间达到上限才会停止。</p>
+</li>
+<li class="imagepadding">
+<p><b>2</b> : <span style="color:#9fc5e8;">Follow Player</span> : 将玩家（!activator，即激活者）作为注视的目标。</p>
+</li>
+<li class="imagepadding">
+<p><b>4</b> : <span style="color:#9fc5e8;">Freeze Player</span> : 在镜头移动结束之前，玩家无法移动。</p>
+</li>
+<li class="imagepadding">
+<p><b>8</b> : <span style="color:#9fc5e8;">All Players</span> : 所有玩家都会受到 trigger_camera 的影响（而不只是激活者 !activator）。</p>
+</li>
+<li class="imagepadding">
+<p><b>16</b> : <span style="color:#9fc5e8;">Force View</span> : 无论玩家是否死亡，都强制使用镜头视图。</p>
+</li>
+<li class="imagepadding">
+<p><b>32</b> : <span style="color:#9fc5e8;">No Instant Turn</span> : 若选中，镜头不会从起始角度平滑旋转到面向目标（FROM TO），而是瞬间转向。若选中了 "Start at Player"，玩家的朝向就是镜头的起始角度。若未选中此标记，镜头在开始时就会面向其目标，旋转速度不起作用。若未指定 "Target"，此标记无效。</p>
+</li>
+<li class="imagepadding">
+<p><b>64</b> : <span style="color:#9fc5e8;">Instant Move</span> : 若选中，镜头在各条路径之间移动时没有任何运动平滑。</p>
+</li>
+<li class="imagepadding">
+<p><b>128</b> : <span style="color:#9fc5e8;">Mouse Cursor</span> : 启用鼠标光标。现在所有 <a href="../../entity-guide/trigger_cameratarget/index.html">trigger_cameratarget</a> 实体都可以被点击（直到保持时间结束）。</p>
+</li>
+<li class="imagepadding">
+<p><b>256</b> : <span style="color:#9fc5e8;">Player Invulnerable</span> : 切换视角时玩家不会受到伤害。请尽可能经常使用，以免过场动画播放期间怪物攻击你。</p>
+</li>
+<li class="imagepadding">
+<p><b>512</b> : <span style="color:#9fc5e8;">Ignore Hold Time</span> : 摄像机忽略保持时间，并会在重新触发时关闭。</p>
+</li>
+</ul>
+</div>
+<div class="notices blue">
+<p>让摄像机旋转的最佳方法是将“目标”设为一个实体。摄像机会朝向“目标”字段中指定的实体，该实体可以是 <a href="../../entity-guide/info_target/index.html">info_target</a>、怪物，甚至另一列列车。如果你让一列列车沿着与 trigger_camera 相同的路径移动，但在路径上稍稍靠前一点，摄像机就会始终朝向它移动的方向。</p>
+</div>
+<div class="notices blue">
+<p>当以 func_train 或其他基于笔刷的实体作为目标时，需要与其绑定的 ORIGIN 笔刷。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/trigger_camera" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

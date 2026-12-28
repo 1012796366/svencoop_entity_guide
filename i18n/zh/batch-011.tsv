@@ -1,0 +1,85 @@
+u0846	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来喷出血液（若有可用位置）。所有触发使用类型的作用方式都相同。可被作为移除目标。
+u0847	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 与单纯的血液飞溅不同，由多个粒子组成的血流会在空中飞过。基本上，这意味着更多的血液。
+u0848	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，血液飞溅将不会使用由 ⟦2⟧ 的角度设定的方向，而是使用随机方向。
+u0849	<b>0 </b> : 红色（人类）
+u0850	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，血液飞溅将生成在激活玩家头部附近的某处。
+u0851	点实体，触发时会在其原点处产生血液飞溅，可在附近的墙壁、天花板和地板上留下血液贴花。
+u0852	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，血液会出现在附近的墙壁、天花板或地板上。
+u0853	<b>1 </b> : 黄色（外星）
+u0854	<span style="color:#9fc5e8;"><b>血液量（要模拟的伤害）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 数值越大，越容易出现贴花、出现更多血液，且血液飞得更快。超过 255 后，血液不会再飞得更快。基本上，数值越大模拟的伤害越高。
+u0855	<span style="color:#9fc5e8;"><b>血液颜色</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 从两种令人兴奋的颜色中选择一种。
+u0856	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : ⟦2⟧ 实体初始处于关闭状态。
+u0857	笔刷实体，会在自身内部随机位置生成气泡，这些气泡无论在水中还是空气中都会上浮，并且只有在碰到水面或固体墙壁时才会被移除。气泡的大小和上升速度会略有随机变化。
+u0858	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来启用或禁用气泡。取决于触发使用类型：“开启”——⟦3⟧ 气泡，“切换”——切换气泡，“关闭”——禁用气泡。可被作为移除目标。
+u0859	<span style="color:#9fc5e8;"><b>气泡频率</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 每秒创建由“气泡密度”设定的气泡数量的频率。最大值为 20。
+u0860	<span style="color:#9fc5e8;"><b>气泡密度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 每个间隔要创建的气泡数量。
+u0861	<span style="color:#9fc5e8;"><b>水流速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 设置气泡的水平移动速度，以模拟它们处于水流中的效果。方向由 ⟦2⟧ 的偏航角决定。你无法通过尝试将实体倒置来让气泡向下移动。
+u0862	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，爆炸不会显示火球。
+u0863	点实体，触发时会创建爆炸，对其周围所有可受到伤害的事物造成伤害。
+u0864	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来创建爆炸。所有触发使用类型的作用方式都相同。可被作为移除目标。
+u0865	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，爆炸不会显示烟雾。
+u0866	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，爆炸不会造成伤害。
+u0867	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，爆炸不会产生贴花。
+u0868	<span style="color:#9fc5e8;"><b>强度</b></span> <kbd class="tooltip" data-tooltip="Integer">⟦1⟧</kbd> : 爆炸强度。数值越大，爆炸范围和伤害越大。请注意，已知大于 200 的爆炸伤害值会穿墙造成伤害。
+u0869	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，⟦2⟧ 实体在被触发后不会被移除，因此你可以再次使用它。
+u0870	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，爆炸不会产生火花。
+u0871	<span style="color:#9fc5e8;"><b>淡出透明度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 设置峰值（保持淡出）时效果的 ⟦2⟧ 程度。0 表示透明，255 表示不透明。
+u0872	<span style="color:#9fc5e8;"><b>淡出颜色 (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : 要使用的颜色。
+u0873	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来开始淡出效果。所有触发使用类型的作用方式都相同。触发正在进行的淡出会重新开始淡出。可被作为移除目标，但淡出效果会播放到结束。
+u0874	<span style="color:#9fc5e8;"><b>保持淡出（秒）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 已完全 ⟦2⟧ 但尚未淡出的状态所保持的时间（秒）。
+u0875	<span style="color:#9fc5e8;"><b>持续时间（秒）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 效果淡出 ⟦2⟧ 的时间（秒）。
+u0876	点实体，触发时会在玩家屏幕上覆盖一层淡入或淡出的颜色。通过循环重新触发该实体，可以实现静态的屏幕颜色调制。
+u0877	“持续时间”与“保持淡出”时间之和最长为约 18 秒，之后 ⟦1⟧ 就会结束。多次触发它以延长保持时间；如果你需要第一个用于颜色过渡、第二个用于保持目标颜色，请使用多个 ⟦2⟧。
+u0878	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，只有激活此实体的玩家才会受其影响。
+u0879	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，屏幕将不会淡入到指定的颜色，而是从该颜色淡出，这意味着颜色会突然生效。适合用于闪光弹效果。
+u0880	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，设置的颜色不会作为颜色层覆盖在屏幕上，而是用作颜色过滤器。例如，当你将颜色设为纯绿色时，玩家屏幕上的所有红色和蓝色都会被去除。
+u0881	实体，会在其周围特定区域内创建雾效。遗憾的是，雾效只会对在选项设置中启用了它的玩家显示。
+u0882	<span style="color:#9fc5e8;"><b>雾颜色 (⟦2⟧)</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : 雾的颜色。
+u0883	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来控制雾效。取决于触发使用类型：“开启”——启用雾效，“关闭”——禁用雾效，“切换”——切换雾效。可被作为移除目标，这也会移除雾效。
+u0884	<span style="color:#9fc5e8;"><b>起始距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 雾开始可见的距离，以单位计。该值必须大于零。
+u0885	雾效仅在 OpenGL 图形模式下有效。
+u0886	“渲染模式”设置为“普通”以外（包括精灵）的实体不受 ⟦1⟧ 影响。
+u0887	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : ⟦2⟧ 实体初始为禁用状态，需要触发后才能显示雾效。
+u0888	<span style="color:#9fc5e8;"><b>结束距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 雾呈现为不透明的距离，以单位计。该值必须大于起始距离。
+u0889	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，粒子不再看起来像是被吸入一个点，而是会从这个点向外被吹出，就像粒子爆炸一样。
+u0890	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来创建漏斗效果。所有触发使用类型的作用方式都相同。触发正在进行的淡出会重新开始淡出。可被作为移除目标，但漏斗会一直发射到结束。
+u0891	触发时，会创建一个大型传送门漏斗粒子效果，绿色的粒子被吸入一个点，就像 Half-Life 单人游戏模式中 Black Mesa 实验事故场景里看到的那样。这会创建许多临时实体，并且该实体在使用后会被移除。粒子会出现在 ⟦1⟧ 上方的大片区域内并被吸入其中。你可以通过改变 ⟦2⟧ 的角度来调整效果的旋转。该效果完全是视觉上的。
+u0892	<span style="color:#9fc5e8;"><b>自定义精灵</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : 允许你设置自定义精灵。
+u0893	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，⟦2⟧ 可以被多次触发。
+u0894	<b>0 </b> : 关闭
+u0895	<b>1 </b> : 开启
+u0896	<b>2 </b> : 失效
+u0897	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来设置全局状态。所有触发使用类型的作用方式都相同。可被作为移除目标。
+u0898	<span style="color:#9fc5e8;"><b>初始状态</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设置了“设置初始状态”标记，给定的全局状态将被设为此处指定的状态。“失效”会在全局状态存在时将其移除，并且应在任何实体能读取其全局状态之前生效，这样实体就不会读取到任何内容，从而表现为默认行为。出于某种原因，“切换”在这里不是可选项，可能是因为当要求一个不存在/“未初始化”的全局状态进行切换时，其情况是未定义的。
+u0899	<span style="color:#9fc5e8;"><b>要设置的全局状态</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要设置的全局状态名称。如果它不存在，将会被创建。
+u0900	⟦2⟧ 实体提供了让实体之间能够跨地图交互的决定性功能。更准确地说，它允许你以自己选择的名称 ⟦3⟧ 一个全局变量。全局变量被设为使用类型“开启”或“关闭”，随后可被某些实体用作它们的状态。例如，<a href="/entity-guide/multisource">⟦1⟧</a> 实体可以在地图加载时被设置为从全局变量读取状态，除非你有触发指向它。例如，这可以用来让在某张地图中收集的某扇门的钥匙能够打开另一张地图中的特定门。
+u0901	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，给定的全局状态将在地图加载时被设为指定的初始状态。
+u0902	<b>3 </b> : 切换
+u0903	<span style="color:#9fc5e8;"><b>触发模式</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如何设置全局状态。是将其设为“开启”、“关闭”，还是切换其当前状态？如果指定“失效”，则会在该全局状态存在时将其删除。
+u0904	<span style="color:#9fc5e8;"><b>精灵名称</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : 设置要显示的精灵。路径从模组文件夹内开始。
+u0905	⟦2⟧ 是 <a href="/entity-guide/env_sprite">⟦1⟧</a> 的精简版，功能有所削减。请改用后者以获得更多功能。
+u0906	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 无法被触发，请为此使用 <a href="/entity-guide/env_sprite">⟦2⟧</a>。可被作为移除目标。
+u0907	<span style="color:#9fc5e8;"><b>缩放</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 设置精灵效果的缩放。未设置时默认为 0.25。
+u0908	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来 ⟦3⟧ 激光。取决于触发使用类型：“开启”——启用激光，“关闭”——禁用激光，“切换”——切换激光。可被作为移除目标。
+u0909	<a href="/entity-guide/env_beam">⟦1⟧</a> 的简化版本。在自身与其目标之间创建可切换的激光。
+u0910	噪点值不会影响施加伤害的区域。伤害区域仅取决于起点、终点和激光的宽度。
+u0911	如果有多个实体与“激光目标”中指定的名称匹配，⟦1⟧ 实体将随机选择一个。
+u0912	<span style="color:#9fc5e8;"><b>激光目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 光束结束处的实体。
+u0913	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，火花将发射到激光的目标处。
+u0914	设置“渲染⟦1⟧”不会产生任何变化。
+u0915	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，每当光束击中表面时都会创建一个弹孔贴花。
+u0916	与你可能在其他地方读到的相反，无法改变激光的精细程度，也就是说，无法改变它由多少段组成。
+u0917	<span style="color:#9fc5e8;"><b>末端精灵</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : 此精灵会放置在激光束结束的位置。
+u0918	这个实体唯一比 ⟦1⟧ 多出的东西就是“末端精灵”。除非你需要它，否则最好改用 ⟦2⟧。
+u0919	<span style="color:#9fc5e8;"><b>贴图滚动速率 (0-100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 激光的贴图不应以静止方式显示。设置贴图滚动速率可以产生实际流动的电流的视觉效果。你在此处设置的值指定贴图每秒按其自身高度滚动的次数。
+u0920	<span style="color:#9fc5e8;"><b>每秒伤害</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 激光平均每秒造成的伤害。
+u0921	<span style="color:#9fc5e8;"><b>精灵名称</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : 设置用于显示光束的精灵。路径从模组文件夹内开始。
+u0922	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使激光从地图加载起即被激活。
+u0923	<span style="color:#9fc5e8;"><b>光束宽度（像素<em>0.1 0-255）</em></b></span><em> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 设置 ⟦2⟧ 的宽度（单位为英寸） </em> 0.25。请注意，Valve Hammer Editor 中的一个单位等于一英寸，而你使用的光束贴图两侧可能完全透明，因此光束看起来可能比预期略细。
+u0924	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，火花将从 ⟦2⟧ 发射。
+u0925	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 所有人都会看到消息，而不仅仅是激活者（!activator）。
+u0926	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 消息只能显示一次。
+u0927	<b>0 </b> : 小半径
+u0928	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来显示消息。
+u0929	<span style="color:#9fc5e8;"><b>音量 0-10</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 播放音效的音量，范围为 0 到 10。
+u0930	<span style="color:#9fc5e8;"><b>音效半径</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 可以听到音效的半径范围。

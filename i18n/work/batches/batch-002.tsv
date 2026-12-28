@@ -1,0 +1,85 @@
+u0086	<b>1</b> : Play Once : Always play once. '⟦1⟧'-flag will be ignored.
+u0087	This entity is used to play sound-files. They can be looping or not. You can use this to play music as well but <a href="/entity-guide/ambient_music">⟦1⟧</a> fits more for this purpose.
+u0088	<b>3</b> : Random
+u0089	<b>4</b> : Saw Tooth Wave
+u0090	<b>11</b> : Oscillator
+u0091	<span style="color:#9fc5e8;"><b>Start Volume</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Start volume for fade-in; between 0.0 and 10.0.
+u0092	<b>3</b> : Machine
+u0093	<b>7</b> : Slow Pulse
+u0094	<span style="color:#9fc5e8;"><b>Play Mode</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : This is the new way of setting whether a sound will loop or not. If a value other than 'Default' is selected, the '⟦2⟧'-flag will be ignored and this option will be referenced to instead. You can also enable linear rolloff with this option, to allow you to setup your own radius. Note that linear rolloff isn't true to how sound works in real life, so it might ⟦3⟧ odd.
+u0095	<b>15</b> : Low pitch
+u0096	<span style="color:#9fc5e8;"><b>Spin up time (0-100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Time, in seconds, over which a spinup sound-effect (consecutive fade-ins) shall be applied as the sound starts playing.
+u0097	<b>5</b> : Fade in
+u0098	If no sound radius is set, 'Medium radius' is used as a default. You should set only one sound radius, or 'Play everywhere'.
+u0099	<b>2</b> : Triangle Wave
+u0100	<b>21</b> : Random pitch
+u0101	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The sound will play everywhere.
+u0102	<b>22</b> : Random pitch fast
+u0103	<span style="color:#9fc5e8;"><b>⟦2⟧ mod vol (0-100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how much the ⟦3⟧ shall affect the sound's volume.
+u0104	<b>10</b> : Slow Oscillator
+u0105	<b>13</b> : Grunge pitch
+u0106	<b>16</b> : High pitch
+u0107	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Non-linear huge sound radius.
+u0108	<b>27</b> : Haunted
+u0109	<b>5</b> : Sine Wave
+u0110	<b>0</b> : Default : Looping /on/off set to default for sound.
+u0111	<span style="color:#9fc5e8;"><b>Start Pitch</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Initial sound playback speed, in per-cent. Changes towards "Pitch" within fade in time.
+u0112	Looped sounds that starts enabled ("Start silent" flag unchecked) should use other than default play mode (preferably ⟦2⟧) or they need to be triggered by ⟦1⟧ after short delay (e.g. one second) with "Start silent" flag selected. This is because ⟦3⟧ with default play mode are not correctly processed at map start, and works only after triggered.
+u0113	<b>2</b> : Loop : Always loop. '⟦1⟧'-flag will be ignored
+u0114	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Non-linear big sound radius.
+u0115	<b>9</b> : Quick pulse
+u0116	<b>25</b> : Bizzare
+u0117	<span style="color:#9fc5e8;"><b>Fade in time (0-100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Time, in seconds, till the sound will reach "Volume"-value after being triggered on, starting from "Start volume"-value.
+u0118	<b>64 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The sound will only be audible to the activator of this entity when triggered. If "Play everywhere" flag is set, the sound will be audible to everyone at their own position.
+u0119	<b>18</b> : Screaming pitch
+u0120	<b>32 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The sound will play once when triggered. If triggered while playing, the sound will stop and restart immediately.
+u0121	<span style="color:#9fc5e8;"><b>Linear End Radius</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : When you set the play mode to use linear rolloff, the value set here will be used as the maximum sound radius, meaning the sound cannot be heard outside of this radius around the ⟦2⟧. You may only choose one of these preset values, as the volume curves need to be precalculated for performance reasons.
+u0122	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to play sound. Depending on trigger use-type: 'Off'- stop the sound, 'Toggle'- ⟦3⟧ sound interchangeably, 'On'- start the sound but it's working only when any other signal was received previously. Kill-targeting this entity will stop sound from playing.
+u0123	<b>16 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, this sound will start off. Only makes sense for looped sounds. This is usually left unchecked for ambient looping sounds, however only with other than default play mode. See notes for more info.
+u0124	<b>23</b> : Incremental Spinup
+u0125	<b>17</b> : Very high pitch
+u0126	<span style="color:#9fc5e8;"><b>Pitch (&gt; 100 = higher)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Sound playback speed, in per-cent.
+u0127	<b>4</b> : Slow Fade in
+u0128	<span style="color:#9fc5e8;"><b>Volume (10 = loudest)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how loud the sound shall be in a range from 0 (not audible) to 10 (normal). Note that this is linear, while the human hearing sense is logarithmic. That means, 10 people talking sound two times as loud as one person talking. 100 people talking sound three times as loud as one person talking. So, a value of '1' will make the sound sound only half as loud as a value of '10' would. A value of '0.1' would make it a third as loud as a value of '10' would. So, if you want your sound to actually be quiet, you are likely to set a value below 1.0.
+u0129	<span style="color:#9fc5e8;"><b>⟦2⟧ mod pitch (0-100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how much the ⟦3⟧ shall affect the sound's pitch.
+u0130	<b>1</b> : Huge Machine
+u0131	<span style="color:#9fc5e8;"><b>Incremental spinup count</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how many consecutive ⟦2⟧ shall be applied to spin-up and spin-down sound-effect.
+u0132	<b>8</b> : Pulse
+u0133	<span style="color:#9fc5e8;"><b>⟦2⟧ rate (0-1000)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Rate, in Hertz, at which the ⟦3⟧ oscillates. You'll usually want to put low values like 0.3.
+u0134	<b>24</b> : Alien
+u0135	<b>6</b> : Linear / Loop : Always loop and use linear rolloff- "Linear minimum radius" and "Linear maximum radius". '⟦1⟧'-flag will be ignored
+u0136	<span style="color:#9fc5e8;"><b>Dynamic Presets</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Allows you to specify a dynamic preset to enhance the sound. Used for sounds like machines warmup as it will repeatedly play a sound changing it's pitch and other parameters. You should probably experiment with these to find something that sounds good, if you don't want to stick with the default.
+u0137	<span style="color:#9fc5e8;"><b>⟦2⟧ type</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Allows you to set up a low frequency oscillator to modify volume ⟦3⟧ pitch over time, as the sound plays.
+u0138	<span style="color:#9fc5e8;"><b>Sound File</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : Name of the sound file to play. Supported formats are: ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧, M3U, ⟦9⟧, ⟦10⟧, ⟦11⟧, ⟦12⟧, ⟦13⟧, S3M, ⟦14⟧, ⟦15⟧, ⟦16⟧, ⟦17⟧. Hammer will only let you select ⟦18⟧-files, but other formats do work as they are fully supported by the game's sound engine. Type the path in manually in that case. File Path starts in the 'sound'-folder, example: '⟦2⟧'. Alternatively, a sentence can be played using the ! prefix followed by a sentence name for the keyvalue, e.g. "!C1A2_0". Check the ⟦3⟧.txt file for options.
+u0139	<b>5</b> : Linear / Play Once : Always play once and use linear rolloff- "Linear minimum radius" and "Linear maximum radius". '⟦1⟧'-flag will be ignored
+u0140	<span style="color:#9fc5e8;"><b>Spin down time (0-100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Time, in seconds, over which a spindown sound-effect (consecutive fade-outs) shall be applied as the sound is turned off.
+u0141	<b>20</b> : Pulse ⟦1⟧
+u0142	<span style="color:#9fc5e8;"><b>Linear Min Radius</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : When you set the play mode to use linear rolloff, the value set here will be used as the minimum sound radius, meaning the sound will be heard at full volume within this radius around the ⟦2⟧. You may only choose one of these preset values, as the volume curves need to be precalculated for performance reasons.
+u0143	<b>12</b> : Quick Oscillator
+u0144	<span style="color:#9fc5e8;"><b>Fade out time (0-100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Time, in seconds, till the sound will have faded out completely after being triggered off.
+u0145	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Non-linear extra-huge sound radius.
+u0146	<b>6</b> : Quick Fade in
+u0147	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to play music. Depending on trigger use-type: 'Off'- stop the music, 'Toggle'- ⟦3⟧ music interchangeably, 'On'- start the music. Kill-targeting this entity will stop music from playing.
+u0148	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The sound will play looped when triggered.
+u0149	Entity that allows to play sounds, designed to play music clips which volume can be adjusted in option menu (with 'Music Volume' slider), separately from normal game audio effects. Audio played with this entity are not affected by it's position.
+u0150	<span style="color:#9fc5e8;"><b>Volume (10 = loudest)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how loud the sound shall be in a range from 0 (not audible) to 10 (normal).
+u0151	Music will be playing even for players who just connected to the server, it will start playing on appropriate offset.
+u0152	<span style="color:#9fc5e8;"><b>Sound File</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : Name of the sound file to play. Supported formats are: ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, M3U, ⟦8⟧, ⟦9⟧, ⟦10⟧, ⟦11⟧, ⟦12⟧, S3M, ⟦13⟧, ⟦14⟧, ⟦15⟧, ⟦16⟧. Hammer will only let you select ⟦17⟧-files, but other formats do work as they are fully supported by the game's sound engine. Type the path in manually in that case. File Path starts in the 'sound'-folder, example: '⟦2⟧'.
+u0153	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Music will be heard only by player who is an activator of script (e.g. he pressed a button that triggers this entity).
+u0154	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Entity need to be triggered to start playing music.
+u0155	<b>2048 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Obsolete in Sven Co-op. Makes the entity don't appear in Multiplayer Games.
+u0156	<b>1</b> : Slow Pulse : Transparency slow fading in and out in a loop.
+u0157	<b>8</b> : Fast Become Solid : Not working. Fading in quickly from invisible to fully visible. Works once when entity spawns or have changed it's "Render ⟦2⟧" at a runtime (e.g. through ⟦1⟧). Requires low or zero "⟦3⟧ Amount"
+u0158	<b>14</b> : Constant Glow : Sprites with 'Glow' render mode only. Disables sprite resizing.
+u0159	<b>7</b> : Slow Become Solid : Not working. Fading in slowly from invisible to fully visible. Works once when entity spawns or have changed it's "Render ⟦2⟧" at a runtime (e.g. through ⟦1⟧). Requires low or zero "⟦3⟧ Amount"
+u0160	<b>4</b> : Fast Wide Pulse : Transparency fast fading in and out widely in a loop.
+u0161	<b>13</b> : Fast Flicker : Random fast ⟦1⟧
+u0162	<b>11</b> : Faster Strobe : Regular very fast ⟦1⟧
+u0163	<b>12</b> : Slow Flicker : Random slow ⟦1⟧
+u0164	<span style="color:#9fc5e8;"><b>Render ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Set custom render ⟦3⟧ effect. Only works when "Render Mode" is set to different than 'Normal'
+u0165	<b>6</b> : Fast Fade Away : Not working. Fading out quickly until reaching invisibility. Works once when entity spawns or have changed it's "Render ⟦2⟧" at a runtime (e.g. through ⟦1⟧). Requires high "⟦3⟧ Amount"
+u0166	<b>10</b> : Fast Strobe : Regular fast ⟦1⟧
+u0167	<b>9</b> : Slow Strobe : Regular slow ⟦1⟧
+u0168	<b>3</b> : Slow Wide Pulse : Transparency slow fading in and out widely in a loop.
+u0169	<b>2</b> : Fast Pulse : Transparency fast fading in and out in a loop.
+u0170	<b>15</b> : Distort : Random distortion, looped.

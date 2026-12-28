@@ -1,0 +1,85 @@
+u1016	<b>13</b> : 明亮 大型
+u1017	<span style="color:#9fc5e8;"><b>Room Type</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 在此选择环境效果。共有 29 个选项。
+u1018	<b>6 </b> : 隧道 中型
+u1019	<b>22</b> : 最大的房间
+u1020	<b>5 </b> : 隧道 小型
+u1021	<b>28</b> : 怪诞 - 精神错乱
+u1022	<b>24</b> : 洞穴 中型
+u1023	<b>11</b> : 明亮 小型
+u1024	<b>15</b> : 水体 中型
+u1025	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它，从而对半径内的实体施加音效——仅在使用 'Use only' 和 'Radius' 时有效。所有触发使用类型的作用方式都相同。可被指定为移除目标，但已施加的效果会持续存在。
+u1026	<b>21</b> : 较大的房间
+u1027	<b>7 </b> : 隧道 大型
+u1028	<b>1 </b> : 通用
+u1029	<b>20</b> : 大房间
+u1030	当玩家在 ⟦1⟧ 的半径内生成时，不会受到影响。
+u1031	<b>19</b> : 混凝土 大型
+u1032	允许你设置特定的环境效果，以增强音效体验并使其与地图的视觉效果保持一致。
+u1033	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，⟦2⟧ 实体将在开始时处于启用状态。仅与上方的 'Toggle' 标记配合使用时才有意义。
+u1034	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它，以产生火花；若使用了 'Toggle' 标记，则切换火花。所有触发使用类型的作用方式都相同。可被指定为移除目标。
+u1035	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 启用后，⟦2⟧ 不再在每次触发时只发出一个火花，而是在激活期间自动连续发出多个火花，且各火花之间有一段延迟。
+u1036	⟦1⟧ 实体用于发出火花的视觉效果和音效，常用来表现断裂的电缆、损坏的按钮和故障的机械。
+u1037	<span style="color:#9fc5e8;"><b>Max Delay</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置启用 'Toggle' 标记时火花之间的最大延迟（以秒为单位）。否则此项多余。
+u1038	<b>0</b> : 默认 : 默认设置。
+u1039	目前尚无键值可用于设置 ⟦2⟧ 绘制时的初始帧。必须通过 <a href="/entity-guide/trigger_changevalue">⟦1⟧</a> 手动更改 ⟦3⟧ 的 "frame" 键。
+u1040	<b>4</b> : 定向 : 定向：精灵朝向世界，使用其自身角度，且不会旋转。
+u1041	<span style="color:#9fc5e8;"><b>Draw Type / Orientation</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 允许覆盖精灵视口显示方式的功能。
+u1042	<span style="color:#9fc5e8;"><b>Scale</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置精灵效果的缩放。未设置时默认为 0.25。
+u1043	精灵的对齐方式也可以通过精灵本身来设置。为此，请使用 ⟦1⟧ 编辑器修改精灵文件中偏移量 8 处的字节（即第 9 个字节）：00：精灵固定在垂直轴上——⟦2⟧；01：不支持——⟦3⟧；02：正常行为，精灵始终面向你——⟦4⟧；03：精灵固定在空间中，可以使用角度将其旋转——⟦5⟧；04：与 ⟦6⟧ 相同，但精灵可以使用角度相对于视角进行旋转——⟦7⟧。
+u1044	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若设置，精灵动画不会循环，而是在播放完所有帧一次后结束。如果精灵没有动画，则只会短暂显示第一帧。
+u1045	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使 ⟦2⟧ 效果从地图加载起就可见。当 ⟦3⟧ 带有 targetname 时很有用。与 "Play Once" 组合使用时几乎没有意义。
+u1046	<span style="color:#9fc5e8;"><b>Framerate</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 精灵帧率。
+u1047	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 与 "Play once" 一同设置时，会使 ⟦2⟧ 实体在播放完毕后从游戏中移除。有助于节省一些实体。
+u1048	<b>5</b> : 平行定向 : 平行定向：将精灵旋转至 ⟦1⟧ 的角度。
+u1049	为使精灵正常工作，请使用 "Render Mode" 以及可选的 "⟦1⟧ Amount"。大多数精灵可以使用 'Glow' 或 'Additive' 渲染模式（大多数精灵采用 'additive' 格式），但 'alphatest' 精灵在 'Texture' 模式下效果最佳（背景被移除，图像不透明），而 'indexalpha' 精灵只有在 'Solid' 和 'Texture' 模式下才能正确渲染，在其他任何模式下外观都不正确。如果不确定，可以使用 Sprite Explorer 等第三方工具检查精灵格式，或查阅此精灵列表来检查每个精灵的格式类型。
+u1050	<b>3</b> : 平行 : 平行：始终面向玩家。
+u1051	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它以启用或禁用精灵。根据触发使用类型：'On'——显示精灵，'Off'——隐藏精灵，'Toggle'——切换精灵。可被指定为移除目标。
+u1052	<b>2</b> : 朝向直立 : 朝向直立：⟦1⟧。
+u1053	定向模式精灵在 Hammer 中处理角度坐标时常常出问题，因此最好手动设置角度，从 [180,180,180] 而不是 [0,0,0] 开始。此外不要使用负数，而应从 360 中减去；也要用 360 代替 0，并注意 Hammer 变换的使用，因为它可能给出在 Hammer 中看起来正常、但在游戏内无效的数值。如果你仍然遇到角度无法在地图中显示的问题，我在页面底部的示例文件下载中附带了一个示例 ⟦2⟧（名为 "⟦1⟧.rmf"）。摘自：<a href="http://www.the303.org/tutorials/gold_sprite.htm">http://www.⟦3⟧</a>。
+u1054	<b>1</b> : 平行直立 : 平行直立：精灵围绕垂直轴旋转以始终面向玩家，但固定在该轴上。
+u1055	⟦1⟧ 实体允许你渲染精灵，它们是常见的 2D 图形，除非另有指定，否则会始终保持对齐并面向你。
+u1056	<b>0</b> : 无音效
+u1057	<b>1</b> : 是
+u1058	<b>0</b> : 否
+u1059	<span style="color:#9fc5e8;"><b>移动音效循环？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置 "Move Sound" 在移动期间是否循环播放，直至停止。
+u1060	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="freight elev stop"><source src="/user/pages/03.entity-guide/audio/freight-elev-stop.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1061	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rail elev"><source src="/user/pages/03.entity-guide/audio/rail-elev.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1062	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="odd elev 2"><source src="/user/pages/03.entity-guide/audio/odd-elev-2.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1063	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rack stop"><source src="/user/pages/03.entity-guide/audio/rack-stop.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1064	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="squeek stop"><source src="/user/pages/03.entity-guide/audio/squeek-stop.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1065	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="freight elev 1"><source src="/user/pages/03.entity-guide/audio/freight-elev-1.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1066	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev 2"><source src="/user/pages/03.entity-guide/audio/big-elev-2.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1067	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="tech elev 2"><source src="/user/pages/03.entity-guide/audio/tech-elev-2.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1068	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="freight elev 2"><source src="/user/pages/03.entity-guide/audio/freight-elev-2.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1069	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="heavy elev"><source src="/user/pages/03.entity-guide/audio/heavy-elev.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1070	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rail stop"><source src="/user/pages/03.entity-guide/audio/rail-stop.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1071	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="tech elev 3"><source src="/user/pages/03.entity-guide/audio/tech-elev-3.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1072	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="odd elev 1"><source src="/user/pages/03.entity-guide/audio/odd-elev-1.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1073	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev stop1"><source src="/user/pages/03.entity-guide/audio/big-elev-stop-1.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1074	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="tech elev 1"><source src="/user/pages/03.entity-guide/audio/tech-elev-1.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1075	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="heavy elev stop"><source src="/user/pages/03.entity-guide/audio/heavy-elev-stop.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1076	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="squeek elev"><source src="/user/pages/03.entity-guide/audio/squeek-elev.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1077	<span style="color:#9fc5e8;"><b>音效音量 0.0 - 1.0</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 移动音效和停止音效的音量。
+u1078	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="quick stop"><source src="/user/pages/03.entity-guide/audio/quick-stop.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1079	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev 1"><source src="/user/pages/03.entity-guide/audio/big-elev-1.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1080	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rack elev"><source src="/user/pages/03.entity-guide/audio/rack-elev.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1081	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev stop2"><source src="/user/pages/03.entity-guide/audio/big-elev-stop-2.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1082	<span style="color:#9fc5e8;"><b>速度（单位每秒）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 移动速度，以每秒单位数计。
+u1083	<b>1</b> : 是 : 'On'——开始移动，'Off'——停止移动，'Toggle'——切换移动状态。
+u1084	<span style="color:#9fc5e8;"><b>Sound Replacement File</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 允许你为 ⟦3⟧ 的音效设置音效替换文件。路径从 '⟦4⟧' 开始，其中 'mapname' 是你的地图名称。你可以使用 '../' 进入上级目录。有效的音效替换文件包含一行或多行，每行有两个以空格分隔并用引号包裹的音效路径。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始，此时不能使用 '../' 进入上级目录。这些音效不需要使用 <a href="/entity-guide/custom_precache">⟦2⟧</a> 点实体进行预缓存。
+u1085	<b>0</b> : 否 : 'Off'、'On' 和 'Toggle'——切换 ⟦1⟧ 的移动。
+u1086	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它以开始或停止精灵的移动。根据触发使用类型：'On'——开始移动，'Off'——停止移动，'Toggle'——切换移动状态。可被指定为移除目标，但精灵不会被移除，只有 'train' 部分会被移除。
+u1087	<span style="color:#9fc5e8;"><b>移动音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : ⟦2⟧ 移动时要使用的音效文件。当你不想使用默认音效列表中的音效时很有用。此项会覆盖默认的 "Move Sound" 音效。注意，即使编辑器的音效浏览器只允许选择 ⟦16⟧ 文件，也可以使用其他音效格式（⟦3⟧、⟦4⟧、⟦5⟧、⟦6⟧、⟦7⟧、M3U、⟦8⟧、⟦9⟧、⟦10⟧、⟦11⟧、⟦12⟧、S3M、⟦13⟧、⟦14⟧、⟦15⟧）。
+u1088	⟦4⟧ 实体类似于 <a href="/entity-guide/env_sprite">⟦1⟧</a>，后者可以沿 <a href="/entity-guide/path_corner">⟦2⟧</a> 实体移动，就像 <a href="/entity-guide/func_train">⟦3⟧</a> 那样。曾想过让火焰沿着导火索一路烧向炸弹吗？这个实体正适合你。
+u1089	<span style="color:#9fc5e8;"><b>精灵缩放</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 精灵的缩放系数。未设置时默认为 0.25。
+u1090	<span style="color:#9fc5e8;"><b>停止音效</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : ⟦2⟧ 停止移动时播放一次的音效。
+u1091	<span style="color:#9fc5e8;"><b>移动音效</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : ⟦2⟧ 移动时播放的音效。
+u1092	<span style="color:#9fc5e8;"><b>精灵名称</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : 在此处设置精灵。路径从模组的文件夹开始。
+u1093	Spritetrain 对网络代码的效率较低。应尽可能少用，并且只临时使用。
+u1094	<span style="color:#9fc5e8;"><b>遵循触发模式</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 控制 ⟦2⟧ 在不同使用类型触发时的行为。
+u1095	<span style="color:#9fc5e8;"><b>停止音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : ⟦2⟧ 停止移动时要使用的音效文件。当你不想使用默认音效列表中的音效时很有用。此项会覆盖默认的 "Stop Sound" 音效。注意，即使编辑器的音效浏览器只允许选择 ⟦16⟧ 文件，也可以使用其他音效格式（⟦3⟧、⟦4⟧、⟦5⟧、⟦6⟧、⟦7⟧、M3U、⟦8⟧、⟦9⟧、⟦10⟧、⟦11⟧、⟦12⟧、S3M、⟦13⟧、⟦14⟧、⟦15⟧）。
+u1096	<span style="color:#9fc5e8;"><b>首个停靠目标</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 第一个 <a href="/entity-guide/path_corner">⟦2⟧</a> 的名称（即列车开始的位置）。地图开始时，⟦3⟧ 会被传送到此位置，无论它被放置在哪里。
+u1097	<b>5</b> : 平行定向
+u1098	<b>4</b> : 定向
+u1099	<b>3</b> : 平行
+u1100	<b>2</b> : 朝向直立

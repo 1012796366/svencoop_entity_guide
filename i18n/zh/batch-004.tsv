@@ -1,0 +1,80 @@
+u0256	为 <a href="/entity-guide/weapon_rpg">⟦1⟧</a>（火箭推进榴弹发射器）提供 2 发火箭弹。补给上限：5
+u0257	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0258	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0259	<b>0</b> : 落到地面（仅限 ⟦1⟧ 地图）
+u0260	一种可放置在任何表面的有机装置，每隔 x 秒为 <a href="/entity-guide/weapon_sporelauncher">⟦1⟧</a>（孢子发射器）提供 1 枚孢子。补给上限：30
+u0261	<b>8</b> : 悬浮在空中，忽略笔刷碰撞
+u0262	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0263	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，这会使物品被玩家 '!activator' 拾取。将此实体设为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u0264	<b>5</b> : 悬浮在空中
+u0265	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0266	<span style="color:#9fc5e8;"><b>触发前延迟</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0267	<span style="color:#9fc5e8;"><b>重力设置</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 重复？
+u0268	<b>-1</b> : 无法移动
+u0269	为 <a href="/entity-guide/weapon_sporelauncher">⟦1⟧</a>（孢子发射器）提供 1 枚孢子手雷。补给上限：30
+u0270	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0271	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0272	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，这会使物品被玩家 '!activator' 拾取。将此实体设为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u0273	<span style="color:#9fc5e8;"><b>触发前延迟</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0274	<span style="color:#9fc5e8;"><b>触发前延迟</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0275	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，这会使物品被玩家 '!activator' 拾取。将此实体设为移除目标会移除 ⟦3⟧ 并阻止其重生。
+u0276	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0277	为 <a href="/entity-guide/weapon_9mmhandgun">⟦1⟧</a>（Glock）、<a href="/entity-guide/weapon_9mmar">⟦2⟧</a>（⟦5⟧）、<a href="/entity-guide/weapon_uzi">⟦3⟧</a>（Uzi）和 <a href="/entity-guide/weapon_uziakimbo">⟦4⟧</a>（双持 Uzi）提供 32 发子弹。补给上限：250
+u0278	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u0279	<b>1 </b> : 是
+u0280	<b>0 </b> : 否（默认）
+u0281	<b>1</b> : 开启
+u0282	<b>0 </b> : 默认 : 保持默认碰撞。
+u0283	<span style="color:#9fc5e8;"><b>⟦2⟧ 嵌入光照贴图分辨率</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 取值为 2 的幂，用于控制透明贴图所嵌入光照贴图的分辨率（见上方键值）。数值越高，优化效果越好。默认且推荐的值为 4。
+u0284	<span style="color:#9fc5e8;"><b>⟦2⟧ 不可见</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 仅限笔刷实体。决定实体是否可见。
+u0285	<b>1 </b> : 不可见
+u0286	<b>0 </b> : 可见（默认）
+u0287	<span style="color:#9fc5e8;"><b>⟦2⟧ 禁用裁剪</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 启用或禁用实体的碰撞。
+u0288	<span style="color:#9fc5e8;"><b>⟦3⟧ 从目标复制光照</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 对于笔刷实体：从指定实体复制光照信息。当我们希望此实体以与地图中其他实体相似的方式被照亮时，这会很有用。例如，地图上有几个 ⟦6⟧，它们的光照各不相同，但它们可以移动（而动态实体上的光照不会更新），看起来可能会很粗糙。借助此键值，我们可以避免这种情况，让所有 ⟦7⟧ 以相同的方式接收光照。另一个例子：走廊里有几扇窗户（例如 ⟦8⟧），它们的光照都还可以接受，但最后一扇窗户从另一个房间接收到了一部分光线，破坏了整体氛围。我们可以把这扇窗户的“从目标复制光照”设为任意另一扇窗户来修复。请注意，这也可以用于完全不同的实体，因此我们也可以把光照从 ⟦4⟧ 复制到 ⟦5⟧。对于基于模型的点实体：如果你对模型光照不满意（例如太暗），可以在此指定一个实体的名称，以复制它的光照数值——它可以是另一个基于模型的实体，或者干脆是 <a href="/entity-guide/info_target">⟦2⟧</a>。
+u0289	<b>1 </b> : 始终非固体 : 这会使实体变为非固体——该实体的所有碰撞信息都会被忽略。当实体没有内置的禁用碰撞能力（例如在 ⟦1⟧ 中选择“Passable”标记），而你非常希望禁用此实体的碰撞时，可以使用它。
+u0290	<span style="color:#9fc5e8;"><b>⟦2⟧ 嵌入光照贴图（半透明时）</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 仅限透明笔刷实体。将其设为 'Yes'，这个透明实体会从周围环境获取光照，看起来会自然得多。当实体（例如由 ⟦3⟧ 表示的玻璃）忽略周围的光照时，可以使用它。请注意，这开销很大，因此不应过于频繁地使用，但这些光照贴图的分辨率可以通过下方说明的键值来控制。
+u0291	<span style="color:#9fc5e8;"><b>⟦2⟧ 自定义阴影（不透明时）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 仅限不透明笔刷实体。如果此实体的“⟦3⟧ 光照标记”使用了任何含 'Opaque' 一词的选项，就可以自定义该实体投下的阴影。数值格式：[0 - 1.0] [0 - 1.0] [0 - 1.0]，三个值表示颜色，或只用一个值表示透明度。
+u0292	<span style="color:#9fc5e8;"><b>⟦2⟧ 模板模型目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 对于笔刷实体：设置此实体的笔刷模型模板。将其设为另一个笔刷实体（现称为模板）的名称，就会改用该实体的笔刷模型。模板可以通过“复制”单个笔刷实体（按名称标识的模板）并在多处使用来节省服务器资源（可用于桌子、柱子、桶、汽车等实体）。此外，编译地图时，无论有多少实体引用某个模板，该模板都只占用一个实体槽位。对于基于模型的点实体：复制指定实体的显示模型，以改用它的模型。在大多数情况下，使用“自定义模型”更为合适，但如果无法使用，请使用“⟦3⟧ 从目标复制光照”。
+u0293	<b>0 </b> : 默认 : 让实体自行决定光照设置。
+u0294	<b>3 </b> : 不透明 + 嵌入修复 : 同时采用 'Opaque' 和 'Embedded Fix' 两项设置。
+u0295	<b>6 </b> : 不透明 + 凹面修复 : 你可以使用 'Concave Fix' 来代替 'Embedded Fix'。它通常用于曲面实体，当你发现曲面（拱形）实体上出现黑色接缝时就可以使用。
+u0296	<span style="color:#9fc5e8;"><b>⟦2⟧ 光照标记</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 仅限笔刷实体。更改投射或接收光照的设置。
+u0297	<b>1 </b> : 嵌入修复 : 对指定实体禁用渗色修复。有时实体穿墙后，某一侧的光照可能会出错。出现此问题时使用该标记。
+u0298	<b>2 </b> : 不透明（阻挡光线） : 对于 ⟦1⟧ 或 ⟦2⟧ 生成阴影可能很有用。也可以在透明 '{' 贴图上以 'Solid' 渲染模式（量：255）生成阴影。请注意，阴影锐度取决于编译参数 '-blur' 的值。上方地图的模糊值为 0.5（默认为 1.5）。
+u0299	<span style="color:#9fc5e8;"><b>⟦4⟧ 光照原点目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 将其设为 <a href="/entity-guide/info_target">⟦2⟧</a> 的名称，此实体将从指定的 <a href="/entity-guide/info_target">⟦3⟧</a> 位置而非自身位置接收光照。由于许多实体可以移动，而光照不会动态更新，因此你可以选择实体在游戏中的受光方式（例如电梯、可推动物体等）。现在，你不必为了获得理想的外观而在地图起始时把整个实体放进光照充足的房间了。
+u0300	<b>2</b> : 设置
+u0301	<b>3</b> : 切换
+u0302	<span style="color:#9fc5e8;"><b>使用类型</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置按钮触发其目标时使用的使用类型。默认为 'Toggle'。
+u0303	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 在 Sven Co-op 中已弃用。
+u0304	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 暂时禁用此 ⟦3⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦4⟧ 将无法工作。当 multisource 实体被所有可能的输入触发（⟦6⟧）时，⟦5⟧ 将启用并准备好被按下。当 multisource 至少失去一个输入信号时，这些实体会再次被禁用。
+u0305	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，玩家使用 ⟦2⟧ 时也可以激活它。此选项默认启用！
+u0306	一种笔刷实体，本质上与 <a href="/entity-guide/func_button">⟦1⟧</a> 类似，但它的设计初衷是仅在受到伤害时触发，除非另有设置。它受到的伤害多少无关紧要。
+u0307	button_target 可以拥有名称（即使它未列在属性中）。你可以在禁用 ⟦1⟧ 模式的情况下添加 "targetname" 键来设置它。现在实体可以被移除；被触发时，其行为取决于使用类型：'On'——按下按钮开启，'Off'——按下按钮关闭，'Toggle'——切换按钮。
+u0308	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 每次按下按钮时要触发的实体。触发使用类型在“使用类型”键值中定义。
+u0309	<b>0 </b> : 否
+u0310	<span style="color:#9fc5e8;"><b>全局实体名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 实体的全局名称，允许在多个地图中拥有同一个实体（例如 map1 和 map2 中的电梯具有相同的“全局实体名称”，这会告诉引擎将这些实体视为同一个实体，因此所有电梯设置、位置、动作等都会在地图切换的瞬间复制到另一个地图）。
+u0311	简介
+u0312	<span style="color:#9fc5e8;"><b>消息</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要在屏幕上显示的文本，或 titles.txt 文件中用于屏幕标题（大多是游戏章节信息或制作人员名单）的条目名称，例如用 'C2A5TITLE' 表示“Surface Tension”章节的标题。请注意，此文件专为 Sven Co-op 调整过，其中各种参数可以编辑，但不应以任何方式更改。不支持自定义 titles.txt 文件。请使用预设消息、纯文本，或直接使用 ⟦2⟧ 实体。
+u0313	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 这始终指代相关实体的标识符。如果你把一扇门命名为 "douchebag"，并让一个按钮指向 "douchebag"，那么按下该按钮时门就会移动。当然，把门命名为 "douchebag" 并不明智，因为那无助于你理清地图中各实体代表什么、有什么作用。许多实体不需要名称，或者其行为会因是否有名称而有所不同。
+u0314	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 与目标相同，不同之处在于它应当会将指定的 ⟦3⟧ 从游戏中移除。并非所有带有要触发的目标的实体都会处理 killtarget。你可能需要使用 ⟦2⟧ 来确保其生效。
+u0315	<span style="color:#9fc5e8;"><b>显示 ⟦2⟧ 信息</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 自 5.0 版本起，任何实体都支持此键值。将其设为 'Yes'，实体信息便会显示在屏幕上。有些实体将此作为生成标记来支持。请注意，并非 ⟦3⟧ 实体都能通过玩家视角对准来显示信息，或者根本无法工作。关于支持哪些实体的详细信息（以及是否需要标记或键值？）并未提供。
+u0316	<span style="color:#9fc5e8;"><b>触发前延迟</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在通用键值中不起作用。
+u0317	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 这始终是一个用来填写实体名称的字段。具体涉及哪个函数取决于相应的实体。大多数实体只会触发其目标，而其他实体会对目标执行操作，或将目标用作其他活动的参照。同一名称下的多个实体常常可以同时被指向。大多数实体不需要目标，但对多数逻辑实体和基本触发系统来说，设置目标是必不可少的。
+u0318	本指南通常不会解释常见键值的含义，例如（但不限于）"targetname"、"target" 和 "angles"。因此，下面给出最基本键值的简要指南；既然你已经读过实体渲染相关内容，我就不必在这里再解释任何与渲染有关的键值了。
+u0319	常见键值说明
+u0320	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 暂时禁用此实体、使其无法使用的 multisource 实体名称。如果指定了主控，按钮、门、触发器等都将被禁用（或被锁定——某些实体（如 ⟦2⟧）可能处于 'locked' 状态，因此在解锁前无法工作，并且会播放锁定音效和语句）。当 multisource 实体被所有可能的输入触发（⟦3⟧）时，以此 multisource 作为主控的实体会被解锁。当 multisource 至少失去一个输入信号时，这些实体又会重新锁定。
+u0321	设置自定义键值
+u0322	什么是向量：简单来说，就是一组 3 个浮点数，要么用于表示俯仰、偏航和翻滚，从而在三维空间中定义一个角度；要么表示 x、y、z 三个方向上的范围，用来在三维空间中定义方向和距离。例如，当你从摩天大楼顶部助跑起跳时，你会得到很大的负 ⟦1⟧ 和一些 ⟦2⟧，但基本没有 ⟦3⟧，例如 "0.0 300.0 -1800.0"（不含引号），其中各个数值表示沿对应维度每秒多少单位的速度。
+u0323	自定义键值被实现的主要目的，是为地图制作者提供一个替代方案，用少数几个未使用的基础键值在实体上存储数据。以下是几个可能的使用场景，供你参考：<br><br>玩家身上的键 "$⟦1⟧"：存储一个数值，表示剩余的喷气背包燃料。<br>玩家身上的键 "$⟦2⟧"：存储一个数值，表示该玩家有权访问哪一级别的安全门。<br>怪物身上的键 "$⟦3⟧"：浮点数，用于全局性地确定每秒恢复多少生命值。<br>⟦4⟧ 上的键 "$⟦5⟧"：浮点数，用于累加移动过的距离，当你在特定时间内使用过多次时会导致断电。
+u0324	<strong>"$i_"</strong> 使自定义键值成为整数（-2147483648 到 2147483647）<br> <strong>"$f_"</strong> 使自定义键值成为浮点数<br> <strong>"$v_"</strong> 使自定义键值成为三维向量，由 3 个浮点数组成<br> <strong>"$s_"</strong> 使自定义键值成为字符串<br>
+u0325	自定义键值是 Sven Co-op 4.6 引入的新功能。借助自定义键值，你可以在任何实体上以任何你想要的名称存储任意多的信息。普通键值会被读入实体的内部数据结构，未知键值则会被丢弃；而自定义键值只会简单地存储在相应实体上。实体本身并不关心你设置了什么。自定义键值以美元符号（'$'）开头，后跟类型说明符。
+u0326	设置自定义键值有不同的方法。最直接的方式是在 Valve Hammer Editor 中查看实体的属性，禁用 Smart-Edit 模式并手动添加键，例如键 "$⟦6⟧"、值 "50"。你也可以通过 ⟦1⟧ 和 ⟦2⟧ 设置自定义键值，或将它们作为来源写入另一个键值（在 ⟦3⟧ 中）。你可以通过 ⟦4⟧ 将它们彼此比较，或与普通键值比较。你还可以在使用 ⟦5⟧ 创建实体时设置它们。自定义键值非常灵活，可以按需存储任何内容，并以任何你需要的方式对其进行操作。
+u0327	关于浮点数据类型的说明：该数据类型可以表示小数点前超过 30 位的巨大数值，正数和负数范围皆然。然而，数值离 0.0 越远，其表示的精度就越低。例如，在浮点数据类型中，10.4 与实际值的接近程度足以让你认为它们几乎相同，但 10000.4 实际上会变成约 10000.400391。这一点通常无关紧要，取决于你需要多高的精度。
+u0328	示例："<em>$⟦1⟧</em>"、"<em>$⟦2⟧</em>"、"<em>$⟦3⟧</em>"、"<em>$⟦4⟧</em>"。
+u0329	当访问未设置的自定义键值时，游戏会读取类型说明符，将变量初始化为整数（整数）、浮点数（小数）、向量（3 个浮点数的三元组）或字符串（⟦1⟧ 个字符），并为所有数值类型初始化默认值 0，为字符串类型初始化为空字符串。存在以下 4 种类型说明符，其中下划线是它们的一部分：
+u0330	动机
+u0331	<span style="color:#9fc5e8;"><b>模型 6</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 要预缓存的模型 #6。
+u0332	<span style="color:#9fc5e8;"><b>天空盒 2</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 天空 #2。
+u0333	<span style="color:#9fc5e8;"><b>音效 8</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 要预缓存的音效 #8。
+u0334	<span style="color:#9fc5e8;"><b>天空盒 8</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 天空 #8
+u0335	<span style="color:#9fc5e8;"><b>音效 3</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 要预缓存的音效 #3。

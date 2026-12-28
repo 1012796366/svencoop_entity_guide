@@ -1,0 +1,3826 @@
+[
+ [
+  "Yes",
+  446
+ ],
+ [
+  "Normal",
+  369
+ ],
+ [
+  "No",
+  346
+ ],
+ [
+  "Slow Pulse",
+  182
+ ],
+ [
+  "Fast Pulse",
+  181
+ ],
+ [
+  "Slow Wide Pulse",
+  181
+ ],
+ [
+  "Fast Wide Pulse",
+  181
+ ],
+ [
+  "Slow Strobe",
+  181
+ ],
+ [
+  "Fast Strobe",
+  181
+ ],
+ [
+  "Faster Strobe",
+  181
+ ],
+ [
+  "Slow Flicker",
+  181
+ ],
+ [
+  "Fast Flicker",
+  181
+ ],
+ [
+  "Slow Fade Away",
+  181
+ ],
+ [
+  "Fast Fade Away",
+  181
+ ],
+ [
+  "Slow Become Solid",
+  181
+ ],
+ [
+  "Fast Become Solid",
+  181
+ ],
+ [
+  "Constant Glow",
+  181
+ ],
+ [
+  "Distort",
+  181
+ ],
+ [
+  "Hologram (Distort + fade)",
+  181
+ ],
+ [
+  "Color",
+  179
+ ],
+ [
+  "Texture",
+  179
+ ],
+ [
+  "Glow",
+  179
+ ],
+ [
+  "Solid",
+  179
+ ],
+ [
+  "Additive",
+  179
+ ],
+ [
+  "Glow Shell",
+  178
+ ],
+ [
+  "0",
+  131
+ ],
+ [
+  "None",
+  122
+ ],
+ [
+  "Dead Player (DONT USE!)",
+  121
+ ],
+ [
+  "Explode (Garg Like)",
+  121
+ ],
+ [
+  "ClampMinScale (Sprites)",
+  121
+ ],
+ [
+  "Default",
+  101
+ ],
+ [
+  "Machine",
+  83
+ ],
+ [
+  "Player",
+  82
+ ],
+ [
+  "Human Passive",
+  82
+ ],
+ [
+  "Human Military",
+  82
+ ],
+ [
+  "Alien Military",
+  82
+ ],
+ [
+  "Alien Passive",
+  82
+ ],
+ [
+  "Alien Monster",
+  82
+ ],
+ [
+  "Alien Prey",
+  82
+ ],
+ [
+  "Alien Predator",
+  82
+ ],
+ [
+  "Insect",
+  82
+ ],
+ [
+  "Player Ally",
+  82
+ ],
+ [
+  "Player Hornet/Snark",
+  82
+ ],
+ [
+  "Alien Hornet/Snark",
+  82
+ ],
+ [
+  "X-Race",
+  82
+ ],
+ [
+  "X-Race: Shocktrooper/Voltigore",
+  82
+ ],
+ [
+  "Team 1",
+  82
+ ],
+ [
+  "Team 2",
+  82
+ ],
+ [
+  "Team 3",
+  82
+ ],
+ [
+  "Team 4",
+  82
+ ],
+ [
+  "Object Default",
+  81
+ ],
+ [
+  "No Trigger",
+  68
+ ],
+ [
+  "See Player, Mad at Player",
+  68
+ ],
+ [
+  "Take Damage",
+  68
+ ],
+ [
+  "50% Health Remaining",
+  68
+ ],
+ [
+  "Death",
+  68
+ ],
+ [
+  "Hear World",
+  68
+ ],
+ [
+  "Hear Player",
+  68
+ ],
+ [
+  "Hear Combat",
+  68
+ ],
+ [
+  "See Player Unconditional",
+  68
+ ],
+ [
+  "See Player, Not In Combat",
+  68
+ ],
+ [
+  "Monster Default",
+  68
+ ],
+ [
+  "No Blood",
+  68
+ ],
+ [
+  "Red",
+  68
+ ],
+ [
+  "Yellow",
+  68
+ ],
+ [
+  "Map Default",
+  68
+ ],
+ [
+  "Never",
+  68
+ ],
+ [
+  "Always",
+  68
+ ],
+ [
+  "Off",
+  64
+ ],
+ [
+  "On",
+  63
+ ],
+ [
+  "Toggle",
+  62
+ ],
+ [
+  "No (Default)",
+  60
+ ],
+ [
+  "No (default)",
+  59
+ ],
+ [
+  "Unmoveable",
+  58
+ ],
+ [
+  "Hover in the air",
+  58
+ ],
+ [
+  "Hover in the air, ignore brush collision",
+  58
+ ],
+ [
+  "Always non-solid",
+  58
+ ],
+ [
+  "Fall to the ground (default)",
+  57
+ ],
+ [
+  "Visible (default)",
+  56
+ ],
+ [
+  "Invisible",
+  56
+ ],
+ [
+  "Ally",
+  56
+ ],
+ [
+  "Friend",
+  56
+ ],
+ [
+  "No Relation",
+  56
+ ],
+ [
+  "Dislike",
+  56
+ ],
+ [
+  "Hate",
+  56
+ ],
+ [
+  "Nemesis",
+  56
+ ],
+ [
+  "[ Unset ]",
+  50
+ ],
+ [
+  "Exclude",
+  44
+ ],
+ [
+  "Include",
+  44
+ ],
+ [
+  "Embedded Fix",
+  31
+ ],
+ [
+  "Opaque + Embedded fix",
+  31
+ ],
+ [
+  "Opaque + Concave Fix",
+  31
+ ],
+ [
+  "Opaque (blocks light)",
+  30
+ ],
+ [
+  "No Sound",
+  27
+ ],
+ [
+  "Random",
+  15
+ ],
+ [
+  "Blast Door",
+  12
+ ],
+ [
+  "Fire Door",
+  12
+ ],
+ [
+  "Chemical Door",
+  12
+ ],
+ [
+  "Radiation Door",
+  12
+ ],
+ [
+  "Gen. Containment",
+  12
+ ],
+ [
+  "No Action",
+  12
+ ],
+ [
+  "Trigger Off",
+  12
+ ],
+ [
+  "Trigger On",
+  12
+ ],
+ [
+  "Trigger Toggle",
+  12
+ ],
+ [
+  "Remove",
+  12
+ ],
+ [
+  "Hurt",
+  12
+ ],
+ [
+  "Heal",
+  12
+ ],
+ [
+  "MP5",
+  11
+ ],
+ [
+  "Add",
+  11
+ ],
+ [
+  "Subtract",
+  11
+ ],
+ [
+  "Shotgun",
+  10
+ ],
+ [
+  "No change",
+  10
+ ],
+ [
+  "MP5 + HG",
+  9
+ ],
+ [
+  "M16 + GL",
+  9
+ ],
+ [
+  "Crowbar",
+  8
+ ],
+ [
+  "Desert Eagle",
+  8
+ ],
+ [
+  "Fluorescent flicker",
+  8
+ ],
+ [
+  "Slow, strong pulse",
+  8
+ ],
+ [
+  "Gentle pulse",
+  8
+ ],
+ [
+  "Flicker A",
+  8
+ ],
+ [
+  "Flicker B",
+  8
+ ],
+ [
+  "Candle A",
+  8
+ ],
+ [
+  "Candle B",
+  8
+ ],
+ [
+  "Candle C",
+  8
+ ],
+ [
+  "Fast strobe",
+  8
+ ],
+ [
+  "Slow strobe",
+  8
+ ],
+ [
+  "Yes (Default)",
+  8
+ ],
+ [
+  "Glass",
+  7
+ ],
+ [
+  "Wood",
+  7
+ ],
+ [
+  "Metal",
+  7
+ ],
+ [
+  "Flesh",
+  7
+ ],
+ [
+  "Yes (not recommended)",
+  7
+ ],
+ [
+  "repel_repel",
+  7
+ ],
+ [
+  "On stomach",
+  7
+ ],
+ [
+  "Teleport",
+  7
+ ],
+ [
+  "Walk",
+  6
+ ],
+ [
+  "Run",
+  6
+ ],
+ [
+  "Cinder Block",
+  6
+ ],
+ [
+  "Ceiling Tile",
+  6
+ ],
+ [
+  "Computer",
+  6
+ ],
+ [
+  "Unbreakable Glass",
+  6
+ ],
+ [
+  "Rocks",
+  6
+ ],
+ [
+  "Crowbar (Electric Only)",
+  6
+ ],
+ [
+  "Pipe Wrench",
+  6
+ ],
+ [
+  "Random direction; no velocity",
+  6
+ ],
+ [
+  "Relative to attack/dmg./mat.",
+  6
+ ],
+ [
+  "Gen. Access Denied",
+  6
+ ],
+ [
+  "Security Lockout",
+  6
+ ],
+ [
+  "Maintenance Door",
+  6
+ ],
+ [
+  "Broken Shut Door",
+  6
+ ],
+ [
+  "Gen. Access Granted",
+  6
+ ],
+ [
+  "Security Disengaged",
+  6
+ ],
+ [
+  "Maintenance area",
+  6
+ ],
+ [
+  "Default (0)",
+  6
+ ],
+ [
+  "On side",
+  6
+ ],
+ [
+  "Shotgun + HG",
+  6
+ ],
+ [
+  "Spawn",
+  6
+ ],
+ [
+  "Teleport Away",
+  6
+ ],
+ [
+  "Create Explosion",
+  6
+ ],
+ [
+  "Drag",
+  6
+ ],
+ [
+  "Exit Camera (Non-forced only)",
+  6
+ ],
+ [
+  "Set",
+  5
+ ],
+ [
+  "Slow pulse, noblack",
+  5
+ ],
+ [
+  "Sniper Rifle",
+  5
+ ],
+ [
+  "idle1",
+  5
+ ],
+ [
+  "Seated",
+  5
+ ],
+ [
+  "9mm Handgun",
+  4
+ ],
+ [
+  "Pushables (1)",
+  4
+ ],
+ [
+  "No clients (2)",
+  4
+ ],
+ [
+  "1 + 2",
+  4
+ ],
+ [
+  "Everything else (4)",
+  4
+ ],
+ [
+  "1 + 4",
+  4
+ ],
+ [
+  "2 + 4",
+  4
+ ],
+ [
+  "1 + 2 + 4",
+  4
+ ],
+ [
+  "Yes, even when currently moving",
+  4
+ ],
+ [
+  "Perfect Shot",
+  4
+ ],
+ [
+  "Small cone",
+  4
+ ],
+ [
+  "Medium cone",
+  4
+ ],
+ [
+  "Large cone",
+  4
+ ],
+ [
+  "Extra-large cone",
+  4
+ ],
+ [
+  "Sniper Rifle + HG",
+  4
+ ],
+ [
+  "locked_door",
+  4
+ ],
+ [
+  "retina",
+  4
+ ],
+ [
+  "On back",
+  4
+ ],
+ [
+  "lying_on_back",
+  4
+ ],
+ [
+  "lying_on_stomach",
+  4
+ ],
+ [
+  "Glasses",
+  4
+ ],
+ [
+  "Einstein",
+  4
+ ],
+ [
+  "Luther",
+  4
+ ],
+ [
+  "Slick",
+  4
+ ],
+ [
+  "Parallel",
+  3
+ ],
+ [
+  "Parallel Upright",
+  3
+ ],
+ [
+  "Parallel Orientated",
+  3
+ ],
+ [
+  "Facing Upright",
+  3
+ ],
+ [
+  "Orientated",
+  3
+ ],
+ [
+  "Battery",
+  3
+ ],
+ [
+  "Crossbow Bolts",
+  3
+ ],
+ [
+  "Minigun",
+  3
+ ],
+ [
+  "Antidote",
+  3
+ ],
+ [
+  "Grouped",
+  3
+ ],
+ [
+  "Underwater",
+  3
+ ],
+ [
+  "{ Textures",
+  3
+ ],
+ [
+  "All Textures",
+  3
+ ],
+ [
+  "Named Texture",
+  3
+ ],
+ [
+  "Reset",
+  3
+ ],
+ [
+  "Inverse Linear",
+  3
+ ],
+ [
+  "Inverse Square",
+  3
+ ],
+ [
+  "Slow pulse, no black",
+  3
+ ],
+ [
+  "Underwater mutation",
+  3
+ ],
+ [
+  "light",
+  3
+ ],
+ [
+  "light_spot",
+  3
+ ],
+ [
+  "sitlookleft",
+  3
+ ],
+ [
+  "sitlookright",
+  3
+ ],
+ [
+  "sitscared",
+  3
+ ],
+ [
+  "sitting2",
+  3
+ ],
+ [
+  "sitting3",
+  3
+ ],
+ [
+  "wave",
+  3
+ ],
+ [
+  "Saw",
+  3
+ ],
+ [
+  "Gas Mask",
+  3
+ ],
+ [
+  "Beret",
+  3
+ ],
+ [
+  "Ops Mask",
+  3
+ ],
+ [
+  "Bandana White",
+  3
+ ],
+ [
+  "Bandana Black",
+  3
+ ],
+ [
+  "Rocket Launcher",
+  3
+ ],
+ [
+  "Rocket Launcher + HG",
+  3
+ ],
+ [
+  "dead_sitting",
+  3
+ ],
+ [
+  "Instantaneous",
+  2
+ ],
+ [
+  "No - Turn to Face",
+  2
+ ],
+ [
+  "1 - 256 units",
+  2
+ ],
+ [
+  "2 - 512 units",
+  2
+ ],
+ [
+  "3 - 768 units",
+  2
+ ],
+ [
+  "4 - 1,024 units",
+  2
+ ],
+ [
+  "5 - 1,280 units",
+  2
+ ],
+ [
+  "6 - 1,536 units",
+  2
+ ],
+ [
+  "7 - 1,792 units",
+  2
+ ],
+ [
+  "8 - 2,048 units",
+  2
+ ],
+ [
+  "9 - 2,304 units",
+  2
+ ],
+ [
+  "10 - 2,560 units",
+  2
+ ],
+ [
+  "11 - 2,816 units",
+  2
+ ],
+ [
+  "12 - 3,072 units",
+  2
+ ],
+ [
+  "13 - 3,328 units",
+  2
+ ],
+ [
+  "14 - 3,584 units",
+  2
+ ],
+ [
+  "15 - 3,840 units",
+  2
+ ],
+ [
+  "16 - 4,096 units",
+  2
+ ],
+ [
+  "Dead",
+  2
+ ],
+ [
+  "Small Radius",
+  2
+ ],
+ [
+  "Medium Radius",
+  2
+ ],
+ [
+  "Large  Radius",
+  2
+ ],
+ [
+  "Play Everywhere",
+  2
+ ],
+ [
+  "Nothing",
+  2
+ ],
+ [
+  "Healthkit",
+  2
+ ],
+ [
+  "9mm Clip",
+  2
+ ],
+ [
+  "Machine Gun",
+  2
+ ],
+ [
+  "Machine Gun Clip",
+  2
+ ],
+ [
+  "Machine Gun Grenades",
+  2
+ ],
+ [
+  "Shotgun Shells",
+  2
+ ],
+ [
+  "Crossbow",
+  2
+ ],
+ [
+  "357",
+  2
+ ],
+ [
+  "357 Clip",
+  2
+ ],
+ [
+  "RPG",
+  2
+ ],
+ [
+  "RPG Clip",
+  2
+ ],
+ [
+  "Gauss Clip",
+  2
+ ],
+ [
+  "Hand grenade",
+  2
+ ],
+ [
+  "Tripmine",
+  2
+ ],
+ [
+  "Satchel Charge",
+  2
+ ],
+ [
+  "Snark",
+  2
+ ],
+ [
+  "Hornet Gun",
+  2
+ ],
+ [
+  "Pipewrench",
+  2
+ ],
+ [
+  "Sniperrifle",
+  2
+ ],
+ [
+  "Sniperrifle ammo",
+  2
+ ],
+ [
+  "M16 Rifle",
+  2
+ ],
+ [
+  "M249 Squad Automatic Weapon",
+  2
+ ],
+ [
+  "556 Ammo Box",
+  2
+ ],
+ [
+  "Sporelauncher",
+  2
+ ],
+ [
+  "Spore Clip",
+  2
+ ],
+ [
+  "9mm Box",
+  2
+ ],
+ [
+  "Uzi",
+  2
+ ],
+ [
+  "Uzi akimbo",
+  2
+ ],
+ [
+  "Barnacle Grapple",
+  2
+ ],
+ [
+  "Medkit (portable)",
+  2
+ ],
+ [
+  "HEV Suit",
+  2
+ ],
+ [
+  "Water",
+  2
+ ],
+ [
+  "Yes, fast mode",
+  2
+ ],
+ [
+  "32-bit",
+  2
+ ],
+ [
+  "World machinery",
+  2
+ ],
+ [
+  "World blinking light",
+  2
+ ],
+ [
+  "World human blood",
+  2
+ ],
+ [
+  "World alien blood",
+  2
+ ],
+ [
+  "Idle",
+  2
+ ],
+ [
+  "Guard",
+  2
+ ],
+ [
+  "Fly",
+  2
+ ],
+ [
+  "Swim",
+  2
+ ],
+ [
+  "Hop",
+  2
+ ],
+ [
+  "Leap",
+  2
+ ],
+ [
+  "Fall",
+  2
+ ],
+ [
+  "Land",
+  2
+ ],
+ [
+  "Strafe left",
+  2
+ ],
+ [
+  "Strafe right",
+  2
+ ],
+ [
+  "Roll left",
+  2
+ ],
+ [
+  "Roll right",
+  2
+ ],
+ [
+  "Turn left",
+  2
+ ],
+ [
+  "Turn Right",
+  2
+ ],
+ [
+  "Crouch",
+  2
+ ],
+ [
+  "Crouch idle",
+  2
+ ],
+ [
+  "Stand up from crouch",
+  2
+ ],
+ [
+  "Use",
+  2
+ ],
+ [
+  "Signal 1",
+  2
+ ],
+ [
+  "Signal 2",
+  2
+ ],
+ [
+  "Signal 3",
+  2
+ ],
+ [
+  "Twitch",
+  2
+ ],
+ [
+  "Cower",
+  2
+ ],
+ [
+  "Small flinch",
+  2
+ ],
+ [
+  "Big flinch",
+  2
+ ],
+ [
+  "Range attack 1",
+  2
+ ],
+ [
+  "Range attack 2",
+  2
+ ],
+ [
+  "Melee attack 1",
+  2
+ ],
+ [
+  "Melee attack 2",
+  2
+ ],
+ [
+  "Reload",
+  2
+ ],
+ [
+  "Arm",
+  2
+ ],
+ [
+  "Disarm",
+  2
+ ],
+ [
+  "Eat",
+  2
+ ],
+ [
+  "Die simple",
+  2
+ ],
+ [
+  "Die backward",
+  2
+ ],
+ [
+  "Die forward",
+  2
+ ],
+ [
+  "Die violent",
+  2
+ ],
+ [
+  "Barnacle hit",
+  2
+ ],
+ [
+  "Barnacle pull",
+  2
+ ],
+ [
+  "Barnacle chomp",
+  2
+ ],
+ [
+  "Barnacle chew",
+  2
+ ],
+ [
+  "Sleep",
+  2
+ ],
+ [
+  "Inspect floor",
+  2
+ ],
+ [
+  "Inspect wall",
+  2
+ ],
+ [
+  "Idle angry",
+  2
+ ],
+ [
+  "Walk hurt",
+  2
+ ],
+ [
+  "Run hurt",
+  2
+ ],
+ [
+  "Hover",
+  2
+ ],
+ [
+  "Glide",
+  2
+ ],
+ [
+  "Fly left",
+  2
+ ],
+ [
+  "Fly right",
+  2
+ ],
+ [
+  "Detect scent",
+  2
+ ],
+ [
+  "Sniff",
+  2
+ ],
+ [
+  "Bite",
+  2
+ ],
+ [
+  "Threat display",
+  2
+ ],
+ [
+  "Fear display",
+  2
+ ],
+ [
+  "Excited",
+  2
+ ],
+ [
+  "Special attack 1",
+  2
+ ],
+ [
+  "Special attack 2",
+  2
+ ],
+ [
+  "Combat idle",
+  2
+ ],
+ [
+  "Walk scared",
+  2
+ ],
+ [
+  "Run scared",
+  2
+ ],
+ [
+  "Victory dance",
+  2
+ ],
+ [
+  "Die head shot",
+  2
+ ],
+ [
+  "Die chest shot",
+  2
+ ],
+ [
+  "Die gut shot",
+  2
+ ],
+ [
+  "Die back shot",
+  2
+ ],
+ [
+  "Flinch head",
+  2
+ ],
+ [
+  "Flinch chest",
+  2
+ ],
+ [
+  "Flinch stomach",
+  2
+ ],
+ [
+  "Flinch left arm",
+  2
+ ],
+ [
+  "Flinch right arm",
+  2
+ ],
+ [
+  "Flinch left leg",
+  2
+ ],
+ [
+  "Flinch right leg",
+  2
+ ],
+ [
+  "Hollow",
+  2
+ ],
+ [
+  "Touch on edge, non-blocking (default)",
+  2
+ ],
+ [
+  "Touch on edge, blocking (requires hull sizes!)",
+  2
+ ],
+ [
+  "Opposite (1)",
+  2
+ ],
+ [
+  "No Weapons",
+  2
+ ],
+ [
+  "Sniper - No drop",
+  2
+ ],
+ [
+  "barn_Wave",
+  2
+ ],
+ [
+  "beat_grunt",
+  2
+ ],
+ [
+  "beat_gruntidle",
+  2
+ ],
+ [
+  "flashlight",
+  2
+ ],
+ [
+  "stuffed_in_vent",
+  2
+ ],
+ [
+  "cprbarney",
+  2
+ ],
+ [
+  "cprbarneyrevive",
+  2
+ ],
+ [
+  "barney_dragvent",
+  2
+ ],
+ [
+  "dying_barney",
+  2
+ ],
+ [
+  "dying_barneyidle",
+  2
+ ],
+ [
+  "dying_friend",
+  2
+ ],
+ [
+  "dying_friendidle",
+  2
+ ],
+ [
+  "c1a3_bidle",
+  2
+ ],
+ [
+  "intropush",
+  2
+ ],
+ [
+  "fence",
+  2
+ ],
+ [
+  "unlatch",
+  2
+ ],
+ [
+  "relaxstand",
+  2
+ ],
+ [
+  "trackswitch",
+  2
+ ],
+ [
+  "pepsiswing",
+  2
+ ],
+ [
+  "pepsipush",
+  2
+ ],
+ [
+  "buttonpush",
+  2
+ ],
+ [
+  "lying_on_side",
+  2
+ ],
+ [
+  "eye_wipe",
+  2
+ ],
+ [
+  "pull_needle",
+  2
+ ],
+ [
+  "return_needle",
+  2
+ ],
+ [
+  "give_shot",
+  2
+ ],
+ [
+  "console",
+  2
+ ],
+ [
+  "dryhands",
+  2
+ ],
+ [
+  "tieshoe",
+  2
+ ],
+ [
+  "whiteboard",
+  2
+ ],
+ [
+  "studycart",
+  2
+ ],
+ [
+  "lean",
+  2
+ ],
+ [
+  "pondering",
+  2
+ ],
+ [
+  "pondering2",
+  2
+ ],
+ [
+  "pondering3",
+  2
+ ],
+ [
+  "buysoda",
+  2
+ ],
+ [
+  "push_button",
+  2
+ ],
+ [
+  "converse1",
+  2
+ ],
+ [
+  "converse2",
+  2
+ ],
+ [
+  "talkleft",
+  2
+ ],
+ [
+  "talkright",
+  2
+ ],
+ [
+  "deskidle",
+  2
+ ],
+ [
+  "coffee",
+  2
+ ],
+ [
+  "franticbutton",
+  2
+ ],
+ [
+  "cprscientist",
+  2
+ ],
+ [
+  "cprscientistrevive",
+  2
+ ],
+ [
+  "cowering_in_corner",
+  2
+ ],
+ [
+  "sstruggleidle",
+  2
+ ],
+ [
+  "sstruggle",
+  2
+ ],
+ [
+  "headcrabbed",
+  2
+ ],
+ [
+  "c1a0_catwalkidle",
+  2
+ ],
+ [
+  "c1a0_catwalk",
+  2
+ ],
+ [
+  "ceiling_dangle",
+  2
+ ],
+ [
+  "ventpull1",
+  2
+ ],
+ [
+  "ventpull2",
+  2
+ ],
+ [
+  "ventpullidle1",
+  2
+ ],
+ [
+  "ventpullidle2",
+  2
+ ],
+ [
+  "sitidle",
+  2
+ ],
+ [
+  "sitstand",
+  2
+ ],
+ [
+  "keypad",
+  2
+ ],
+ [
+  "lookwindow",
+  2
+ ],
+ [
+  "pulldoor",
+  2
+ ],
+ [
+  "beatdoor",
+  2
+ ],
+ [
+  "fallingloop",
+  2
+ ],
+ [
+  "crawlwindow",
+  2
+ ],
+ [
+  "divewindow",
+  2
+ ],
+ [
+  "push_button2",
+  2
+ ],
+ [
+  "unlock_door",
+  2
+ ],
+ [
+  "handrailidle",
+  2
+ ],
+ [
+  "handrail",
+  2
+ ],
+ [
+  "hanging_idle",
+  2
+ ],
+ [
+  "fall",
+  2
+ ],
+ [
+  "scientist_get_pulled",
+  2
+ ],
+ [
+  "hanging_idle2",
+  2
+ ],
+ [
+  "fall_elevator",
+  2
+ ],
+ [
+  "scientist_idlewall",
+  2
+ ],
+ [
+  "ickyjump_sci",
+  2
+ ],
+ [
+  "haulscientist",
+  2
+ ],
+ [
+  "c1a4_wounded_idle",
+  2
+ ],
+ [
+  "c1a4_dying_speech",
+  2
+ ],
+ [
+  "tentacle_grab",
+  2
+ ],
+ [
+  "helicack",
+  2
+ ],
+ [
+  "windive",
+  2
+ ],
+ [
+  "scicrashidle",
+  2
+ ],
+ [
+  "scicrash",
+  2
+ ],
+ [
+  "onguard",
+  2
+ ],
+ [
+  "seeya",
+  2
+ ],
+ [
+  "rocketcrawl",
+  2
+ ],
+ [
+  "portal",
+  2
+ ],
+ [
+  "gluonshow",
+  2
+ ],
+ [
+  "kneel",
+  2
+ ],
+ [
+  "MP",
+  2
+ ],
+ [
+  "White",
+  2
+ ],
+ [
+  "Black",
+  2
+ ],
+ [
+  "Hypodermic Needle",
+  2
+ ],
+ [
+  "Blow Torch",
+  2
+ ],
+ [
+  "Floor Mount",
+  2
+ ],
+ [
+  "Ceiling Mount",
+  2
+ ],
+ [
+  "dead_table1",
+  2
+ ],
+ [
+  "dead_table2",
+  2
+ ],
+ [
+  "dead_table3",
+  2
+ ],
+ [
+  "Stop",
+  2
+ ],
+ [
+  "Track 1",
+  2
+ ],
+ [
+  "Track 2",
+  2
+ ],
+ [
+  "Track 3",
+  2
+ ],
+ [
+  "Track 4",
+  2
+ ],
+ [
+  "Track 5",
+  2
+ ],
+ [
+  "Track 6",
+  2
+ ],
+ [
+  "Track 7",
+  2
+ ],
+ [
+  "Track 8",
+  2
+ ],
+ [
+  "Track 9",
+  2
+ ],
+ [
+  "Track 10",
+  2
+ ],
+ [
+  "Track 11",
+  2
+ ],
+ [
+  "Track 12",
+  2
+ ],
+ [
+  "Track 13",
+  2
+ ],
+ [
+  "Track 14",
+  2
+ ],
+ [
+  "Track 15",
+  2
+ ],
+ [
+  "Track 16",
+  2
+ ],
+ [
+  "Track 17",
+  2
+ ],
+ [
+  "Track 18",
+  2
+ ],
+ [
+  "Track 19",
+  2
+ ],
+ [
+  "Track 20",
+  2
+ ],
+ [
+  "Track 21",
+  2
+ ],
+ [
+  "Track 22",
+  2
+ ],
+ [
+  "Track 23",
+  2
+ ],
+ [
+  "Track 24",
+  2
+ ],
+ [
+  "Track 25",
+  2
+ ],
+ [
+  "Track 26",
+  2
+ ],
+ [
+  "Track 27",
+  2
+ ],
+ [
+  "Track 28",
+  2
+ ],
+ [
+  "Track 29",
+  2
+ ],
+ [
+  "Track 30",
+  2
+ ],
+ [
+  "Replace (= source)",
+  2
+ ],
+ [
+  "Add (= old + source)",
+  2
+ ],
+ [
+  "Mul (= old * source)",
+  2
+ ],
+ [
+  "Sub (= old - source)",
+  2
+ ],
+ [
+  "Div (= old / source)",
+  2
+ ],
+ [
+  "Pow (= old ^ source)",
+  2
+ ],
+ [
+  "Mod (= old % source)",
+  2
+ ],
+ [
+  "AND (= old & source)",
+  2
+ ],
+ [
+  "OR (= old | source)",
+  2
+ ],
+ [
+  "XOR (= old ^ source)",
+  2
+ ],
+ [
+  "NAND (= !(old & source))",
+  2
+ ],
+ [
+  "NOR (= !(old | source))",
+  2
+ ],
+ [
+  "NXOR (= !(old ^ source))",
+  2
+ ],
+ [
+  "Append (String concatenation)",
+  2
+ ],
+ [
+  "Sin (= sin(source))",
+  2
+ ],
+ [
+  "Cos (= cos(source))",
+  2
+ ],
+ [
+  "Tan (= tan(source))",
+  2
+ ],
+ [
+  "Cot (= cot(source))",
+  2
+ ],
+ [
+  "Arcsin (= arcsin(source))",
+  2
+ ],
+ [
+  "Arccos (= arccos(source))",
+  2
+ ],
+ [
+  "Arctan (= arctan(source))",
+  2
+ ],
+ [
+  "Arccot (= arccot(source))",
+  2
+ ],
+ [
+  "Degrees in (out for arc.)",
+  2
+ ],
+ [
+  "Radian measure in (out for arc.)",
+  2
+ ],
+ [
+  "GENERIC",
+  2
+ ],
+ [
+  "CRUSH",
+  2
+ ],
+ [
+  "BULLET",
+  2
+ ],
+ [
+  "SLASH",
+  2
+ ],
+ [
+  "BURN",
+  2
+ ],
+ [
+  "FREEZE",
+  2
+ ],
+ [
+  "FALL",
+  2
+ ],
+ [
+  "BLAST",
+  2
+ ],
+ [
+  "CLUB",
+  2
+ ],
+ [
+  "SHOCK",
+  2
+ ],
+ [
+  "SONIC",
+  2
+ ],
+ [
+  "ENERGYBEAM",
+  2
+ ],
+ [
+  "DROWN",
+  2
+ ],
+ [
+  "PARALYSE",
+  2
+ ],
+ [
+  "NERVEGAS",
+  2
+ ],
+ [
+  "POISON",
+  2
+ ],
+ [
+  "RADIATION",
+  2
+ ],
+ [
+  "DROWNRECOVER",
+  2
+ ],
+ [
+  "CHEMICAL",
+  2
+ ],
+ [
+  "SLOWBURN",
+  2
+ ],
+ [
+  "SLOWFREEZE",
+  2
+ ],
+ [
+  "Default AI",
+  1
+ ],
+ [
+  "Ambush",
+  1
+ ],
+ [
+  "Play Once",
+  1
+ ],
+ [
+  "Loop",
+  1
+ ],
+ [
+  "Linear / Play Once",
+  1
+ ],
+ [
+  "Linear / Loop",
+  1
+ ],
+ [
+  "Huge Machine",
+  1
+ ],
+ [
+  "Big Machine",
+  1
+ ],
+ [
+  "Slow Fade in",
+  1
+ ],
+ [
+  "Fade in",
+  1
+ ],
+ [
+  "Quick Fade in",
+  1
+ ],
+ [
+  "Pulse",
+  1
+ ],
+ [
+  "Quick pulse",
+  1
+ ],
+ [
+  "Slow Oscillator",
+  1
+ ],
+ [
+  "Oscillator",
+  1
+ ],
+ [
+  "Quick Oscillator",
+  1
+ ],
+ [
+  "Grunge pitch",
+  1
+ ],
+ [
+  "Very low pitch",
+  1
+ ],
+ [
+  "Low pitch",
+  1
+ ],
+ [
+  "High pitch",
+  1
+ ],
+ [
+  "Very high pitch",
+  1
+ ],
+ [
+  "Screaming pitch",
+  1
+ ],
+ [
+  "Oscillate spinup/down",
+  1
+ ],
+ [
+  "Pulse spinup/down",
+  1
+ ],
+ [
+  "Random pitch",
+  1
+ ],
+ [
+  "Random pitch fast",
+  1
+ ],
+ [
+  "Incremental Spinup",
+  1
+ ],
+ [
+  "Alien",
+  1
+ ],
+ [
+  "Bizzare",
+  1
+ ],
+ [
+  "Planet X",
+  1
+ ],
+ [
+  "Haunted",
+  1
+ ],
+ [
+  "Square Wave",
+  1
+ ],
+ [
+  "Triangle Wave",
+  1
+ ],
+ [
+  "Saw Tooth Wave",
+  1
+ ],
+ [
+  "Sine Wave",
+  1
+ ],
+ [
+  "0 - 0 units",
+  1
+ ],
+ [
+  "Fall to the ground (OP4 maps only)",
+  1
+ ],
+ [
+  "Coca-Cola",
+  1
+ ],
+ [
+  "Sprite",
+  1
+ ],
+ [
+  "Diet Coke",
+  1
+ ],
+ [
+  "Orange",
+  1
+ ],
+ [
+  "Surge",
+  1
+ ],
+ [
+  "Moxie",
+  1
+ ],
+ [
+  "Red (Human)",
+  1
+ ],
+ [
+  "Yellow (Alien)",
+  1
+ ],
+ [
+  "Concrete",
+  1
+ ],
+ [
+  "Normal (off)",
+  1
+ ],
+ [
+  "Generic",
+  1
+ ],
+ [
+  "Metal Small",
+  1
+ ],
+ [
+  "Metal Medium",
+  1
+ ],
+ [
+  "Metal Large",
+  1
+ ],
+ [
+  "Tunnel Small",
+  1
+ ],
+ [
+  "Tunnel Medium",
+  1
+ ],
+ [
+  "Tunnel Large",
+  1
+ ],
+ [
+  "Chamber Small",
+  1
+ ],
+ [
+  "Chamber Medium",
+  1
+ ],
+ [
+  "Chamber Large",
+  1
+ ],
+ [
+  "Bright Small",
+  1
+ ],
+ [
+  "Bright Medium",
+  1
+ ],
+ [
+  "Bright Large",
+  1
+ ],
+ [
+  "Water Small",
+  1
+ ],
+ [
+  "Water Medium",
+  1
+ ],
+ [
+  "Water Large",
+  1
+ ],
+ [
+  "Concrete Small",
+  1
+ ],
+ [
+  "Concrete Medium",
+  1
+ ],
+ [
+  "Concrete Large",
+  1
+ ],
+ [
+  "Big Room",
+  1
+ ],
+ [
+  "Bigger Room",
+  1
+ ],
+ [
+  "Biggest Room",
+  1
+ ],
+ [
+  "Cavern Small",
+  1
+ ],
+ [
+  "Cavern Medium",
+  1
+ ],
+ [
+  "Cavern Large",
+  1
+ ],
+ [
+  "Weirdo - Drugged",
+  1
+ ],
+ [
+  "Weirdo - Dizzy",
+  1
+ ],
+ [
+  "Weirdo - Psychotic",
+  1
+ ],
+ [
+  "Empty",
+  1
+ ],
+ [
+  "Volumetric Light",
+  1
+ ],
+ [
+  "Start Off",
+  1
+ ],
+ [
+  "Activator",
+  1
+ ],
+ [
+  "Table",
+  1
+ ],
+ [
+  "Vertical",
+  1
+ ],
+ [
+  "Horizontal",
+  1
+ ],
+ [
+  "Stays pressed",
+  1
+ ],
+ [
+  "9mm",
+  1
+ ],
+ [
+  "12mm",
+  1
+ ],
+ [
+  "Slime",
+  1
+ ],
+ [
+  "Lava",
+  1
+ ],
+ [
+  "CURRENT_0",
+  1
+ ],
+ [
+  "CURRENT_90",
+  1
+ ],
+ [
+  "CURRENT_180",
+  1
+ ],
+ [
+  "CURRENT_270",
+  1
+ ],
+ [
+  "CURRENT_UP",
+  1
+ ],
+ [
+  "CURRENT_DOWN",
+  1
+ ],
+ [
+  "TRANSLUCENT",
+  1
+ ],
+ [
+  "Give items",
+  1
+ ],
+ [
+  "Modify inventory",
+  1
+ ],
+ [
+  "Set items",
+  1
+ ],
+ [
+  "Add items",
+  1
+ ],
+ [
+  "Subtract items",
+  1
+ ],
+ [
+  "Remove items",
+  1
+ ],
+ [
+  "Restock items",
+  1
+ ],
+ [
+  "Limit items",
+  1
+ ],
+ [
+  "Fade In/Out",
+  1
+ ],
+ [
+  "Credits",
+  1
+ ],
+ [
+  "Scan Out",
+  1
+ ],
+ [
+  "Channel 1",
+  1
+ ],
+ [
+  "Channel 2",
+  1
+ ],
+ [
+  "Channel 3",
+  1
+ ],
+ [
+  "Channel 4",
+  1
+ ],
+ [
+  "Error",
+  1
+ ],
+ [
+  "Warning",
+  1
+ ],
+ [
+  "Info",
+  1
+ ],
+ [
+  "Fluff",
+  1
+ ],
+ [
+  "Spam",
+  1
+ ],
+ [
+  "Mega spam",
+  1
+ ],
+ [
+  "Low",
+  1
+ ],
+ [
+  "High",
+  1
+ ],
+ [
+  "Yes, entity updates only mode",
+  1
+ ],
+ [
+  "Smallest",
+  1
+ ],
+ [
+  "Normalized",
+  1
+ ],
+ [
+  "Simple (most compact)",
+  1
+ ],
+ [
+  "Precise (recommended)",
+  1
+ ],
+ [
+  "Legacy",
+  1
+ ],
+ [
+  "Yes, leak only mode",
+  1
+ ],
+ [
+  "Yes, full mode",
+  1
+ ],
+ [
+  "Yes, extra mode",
+  1
+ ],
+ [
+  "Normal (65,536 patch limit)",
+  1
+ ],
+ [
+  "Sparse",
+  1
+ ],
+ [
+  "None (slowest but most accurate lighting)",
+  1
+ ],
+ [
+  "16-bit",
+  1
+ ],
+ [
+  "8-bit",
+  1
+ ],
+ [
+  "96-bit",
+  1
+ ],
+ [
+  "48-bit",
+  1
+ ],
+ [
+  "24-bit",
+  1
+ ],
+ [
+  "Hull 1",
+  1
+ ],
+ [
+  "Hull 2",
+  1
+ ],
+ [
+  "Hull 3",
+  1
+ ],
+ [
+  "No enemy",
+  1
+ ],
+ [
+  "No enemy/Enemy occluded",
+  1
+ ],
+ [
+  "Ignore enemy",
+  1
+ ],
+ [
+  "Goal closer than enemy",
+  1
+ ],
+ [
+  "G.C.T.E./Enemy occluded",
+  1
+ ],
+ [
+  "Stop only if can attack",
+  1
+ ],
+ [
+  "No filter",
+  1
+ ],
+ [
+  "Default (no gap)",
+  1
+ ],
+ [
+  "0.0 - no gap",
+  1
+ ],
+ [
+  "3.0 - small gap",
+  1
+ ],
+ [
+  "12.0 - large gap",
+  1
+ ],
+ [
+  "Auto",
+  1
+ ],
+ [
+  "Hivehand Only",
+  1
+ ],
+ [
+  "Hivehand + Snarks",
+  1
+ ],
+ [
+  "Melee-Only",
+  1
+ ],
+ [
+  "Melee-Only + Snarks",
+  1
+ ],
+ [
+  "c1a3_ventb",
+  1
+ ],
+ [
+  "c1a3_emergeidle",
+  1
+ ],
+ [
+  "c1a3_emerge",
+  1
+ ],
+ [
+  "haulbarney",
+  1
+ ],
+ [
+  "sit1",
+  1
+ ],
+ [
+  "almostidle",
+  1
+ ],
+ [
+  "almost",
+  1
+ ],
+ [
+  "laseridle",
+  1
+ ],
+ [
+  "laser_top",
+  1
+ ],
+ [
+  "laser_bottom",
+  1
+ ],
+ [
+  "barneyfallidle",
+  1
+ ],
+ [
+  "barneyfall",
+  1
+ ],
+ [
+  "c3a2_draw",
+  1
+ ],
+ [
+  "assassinated",
+  1
+ ],
+ [
+  "Pistol",
+  1
+ ],
+ [
+  "Akimbo Uzis",
+  1
+ ],
+ [
+  "germandeath",
+  1
+ ],
+ [
+  "scientist_throwna",
+  1
+ ],
+ [
+  "scientist_thrownb",
+  1
+ ],
+ [
+  "scientist_beatwindow",
+  1
+ ],
+ [
+  "scientist_zombiefear",
+  1
+ ],
+ [
+  "teleport_fidget",
+  1
+ ],
+ [
+  "On Table",
+  1
+ ],
+ [
+  "deadback",
+  1
+ ],
+ [
+  "deadsitting",
+  1
+ ],
+ [
+  "deadstomach",
+  1
+ ],
+ [
+  "deadtable",
+  1
+ ],
+ [
+  "Grunt with Gun",
+  1
+ ],
+ [
+  "Commander with Gun",
+  1
+ ],
+ [
+  "Grunt no Gun",
+  1
+ ],
+ [
+  "Commander no Gun",
+  1
+ ],
+ [
+  "Major",
+  1
+ ],
+ [
+  "Beret (Black)",
+  1
+ ],
+ [
+  "Dead On Back",
+  1
+ ],
+ [
+  "Dead On Stomach",
+  1
+ ],
+ [
+  "Head Crabbed",
+  1
+ ],
+ [
+  "M16",
+  1
+ ],
+ [
+  "Random Pistol",
+  1
+ ],
+ [
+  "Glock",
+  1
+ ],
+ [
+  "357 Python",
+  1
+ ],
+ [
+  "Yes (on death)",
+  1
+ ],
+ [
+  "Ski Mask White",
+  1
+ ],
+ [
+  "Ski Mask Black",
+  1
+ ],
+ [
+  "Night Goggles",
+  1
+ ],
+ [
+  "Human Grunts (default)",
+  1
+ ],
+ [
+  "Opposing Force Grunts",
+  1
+ ],
+ [
+  "Random + HWGrunt",
+  1
+ ],
+ [
+  "Random + HWGrunt/Sniper",
+  1
+ ],
+ [
+  "Gun Holstered",
+  1
+ ],
+ [
+  "Gun Drawn",
+  1
+ ],
+ [
+  "Donut",
+  1
+ ],
+ [
+  "Bald Head",
+  1
+ ],
+ [
+  "Head with hair",
+  1
+ ],
+ [
+  "cowering",
+  1
+ ],
+ [
+  "candygrab",
+  1
+ ],
+ [
+  "Stuffed in Vent",
+  1
+ ],
+ [
+  "Dead Sitting",
+  1
+ ],
+ [
+  "checktie",
+  1
+ ],
+ [
+  "On Stomach",
+  1
+ ],
+ [
+  "Sitting",
+  1
+ ],
+ [
+  "Hanging",
+  1
+ ],
+ [
+  "Table1",
+  1
+ ],
+ [
+  "Table2",
+  1
+ ],
+ [
+  "Table3",
+  1
+ ],
+ [
+  "Silo",
+  1
+ ],
+ [
+  "Dirt",
+  1
+ ],
+ [
+  "getup",
+  1
+ ],
+ [
+  "pause",
+  1
+ ],
+ [
+  "busting_through_wall",
+  1
+ ],
+ [
+  "kick_punch_wall",
+  1
+ ],
+ [
+  "bust_window",
+  1
+ ],
+ [
+  "soda",
+  1
+ ],
+ [
+  "slideidle",
+  1
+ ],
+ [
+  "slidewall",
+  1
+ ],
+ [
+  "ventclimbidle",
+  1
+ ],
+ [
+  "ventclimb",
+  1
+ ],
+ [
+  "deadidle",
+  1
+ ],
+ [
+  "deadwall",
+  1
+ ],
+ [
+  "freakdie",
+  1
+ ],
+ [
+  "freak",
+  1
+ ],
+ [
+  "eatbodytable",
+  1
+ ],
+ [
+  "eatbody",
+  1
+ ],
+ [
+  "eatbodystand",
+  1
+ ],
+ [
+  "ripdoor",
+  1
+ ],
+ [
+  "zombie_pull_scientist",
+  1
+ ],
+ [
+  "zombie_eating",
+  1
+ ],
+ [
+  "eat_to_stand",
+  1
+ ],
+ [
+  "vent_zidle",
+  1
+ ],
+ [
+  "vent_c1a3",
+  1
+ ],
+ [
+  "haulzombie",
+  1
+ ],
+ [
+  "c2a3_snack_getup",
+  1
+ ],
+ [
+  "zombie_fight",
+  1
+ ],
+ [
+  "crush",
+  1
+ ],
+ [
+  "crushed",
+  1
+ ],
+ [
+  "spazhard",
+  1
+ ],
+ [
+  "spaz",
+  1
+ ],
+ [
+  "compthrow_idle",
+  1
+ ],
+ [
+  "compthrow",
+  1
+ ],
+ [
+  "iceslip",
+  1
+ ],
+ [
+  "get_run_over",
+  1
+ ],
+ [
+  "Start Waypoint",
+  1
+ ],
+ [
+  "Nearest Waypoint to NPC",
+  1
+ ],
+ [
+  "Random Waypoint",
+  1
+ ],
+ [
+  "None (Default)",
+  1
+ ],
+ [
+  "Use This Origin",
+  1
+ ],
+ [
+  "Enemy",
+  1
+ ],
+ [
+  "Dead Enemy",
+  1
+ ],
+ [
+  "Sound",
+  1
+ ],
+ [
+  "Scent",
+  1
+ ],
+ [
+  "Near Hiding Spot",
+  1
+ ],
+ [
+  "Far Hiding Spot",
+  1
+ ],
+ [
+  "Named Entity",
+  1
+ ],
+ [
+  "Entity by Key:Value",
+  1
+ ],
+ [
+  "First Found (Default)",
+  1
+ ],
+ [
+  "Nearest to NPC",
+  1
+ ],
+ [
+  "Turn to Face",
+  1
+ ],
+ [
+  "Don't Move",
+  1
+ ],
+ [
+  "Play Wait Animation (default)",
+  1
+ ],
+ [
+  "Look around",
+  1
+ ],
+ [
+  "Investigate Area",
+  1
+ ],
+ [
+  "Use AI",
+  1
+ ],
+ [
+  "Respawn all outside",
+  1
+ ],
+ [
+  "Respawn all inside",
+  1
+ ],
+ [
+  "Activator only (default)",
+  1
+ ],
+ [
+  "All players",
+  1
+ ],
+ [
+  "All players except activator",
+  1
+ ],
+ [
+  "C1A0 Announcer",
+  1
+ ],
+ [
+  "C1A1 Announcer",
+  1
+ ],
+ [
+  "C1A2 Announcer",
+  1
+ ],
+ [
+  "C1A3 Announcer",
+  1
+ ],
+ [
+  "C1A4 Announcer",
+  1
+ ],
+ [
+  "C2A1 Announcer",
+  1
+ ],
+ [
+  "C2A2 Announcer",
+  1
+ ],
+ [
+  "C2A4 Announcer",
+  1
+ ],
+ [
+  "C3A1 Announcer",
+  1
+ ],
+ [
+  "C3A2 Announcer",
+  1
+ ],
+ [
+  "Legacy, no special handling",
+  1
+ ],
+ [
+  "Block, spawn as soon as clear",
+  1
+ ],
+ [
+  "Force spawn, never block",
+  1
+ ],
+ [
+  "Default / No setting",
+  1
+ ],
+ [
+  "Shotgun / Sniper Rifle",
+  1
+ ],
+ [
+  "Shotgun / Sniper Rifle + HG",
+  1
+ ],
+ [
+  "SAW (human_grunt_ally only!)",
+  1
+ ],
+ [
+  "No Weapons (male_assassin only!)",
+  1
+ ],
+ [
+  "Sniper Rifle (human_grunt only!)",
+  1
+ ],
+ [
+  "Sniper Rifle + HG (human_grunt only!)",
+  1
+ ],
+ [
+  "Don't drop weapon (HWG etc)",
+  1
+ ],
+ [
+  "Show Health and Battery",
+  1
+ ],
+ [
+  "Hide Health and Battery",
+  1
+ ],
+ [
+  "Show Flashlight",
+  1
+ ],
+ [
+  "Hide Flashlight",
+  1
+ ],
+ [
+  "Show Weapons",
+  1
+ ],
+ [
+  "Hide Weapons",
+  1
+ ],
+ [
+  "9mm Rounds",
+  1
+ ],
+ [
+  ".357 Rounds",
+  1
+ ],
+ [
+  "Uranium Ammo",
+  1
+ ],
+ [
+  "Hornets",
+  1
+ ],
+ [
+  "5.56 Rounds",
+  1
+ ],
+ [
+  "AR Grenades",
+  1
+ ],
+ [
+  "Health (Medkit Ammo)",
+  1
+ ],
+ [
+  "Rockets",
+  1
+ ],
+ [
+  "Shotgun Ammo",
+  1
+ ],
+ [
+  "Sniper Rifle Ammo",
+  1
+ ],
+ [
+  "Spore Launcher Ammo",
+  1
+ ],
+ [
+  "Snarks",
+  1
+ ],
+ [
+  "== (Equal)",
+  1
+ ],
+ [
+  "!= (Not equal)",
+  1
+ ],
+ [
+  "< (Less)",
+  1
+ ],
+ [
+  "> (Greater)",
+  1
+ ],
+ [
+  "<= (Less or equal)",
+  1
+ ],
+ [
+  ">= (Greater or equal)",
+  1
+ ],
+ [
+  "& (Logical AND)",
+  1
+ ],
+ [
+  "Fire true/false alternatingly",
+  1
+ ],
+ [
+  "Only wait after false",
+  1
+ ],
+ [
+  "Only wait after true",
+  1
+ ],
+ [
+  "Always fire for both",
+  1
+ ],
+ [
+  "Direction to Angles",
+  1
+ ],
+ [
+  "Angles to Direction",
+  1
+ ],
+ [
+  "6 decimal places (Default)",
+  1
+ ],
+ [
+  "5 d. p., rounded to 5 d. p.",
+  1
+ ],
+ [
+  "4 d. p., rounded to 4 d. p.",
+  1
+ ],
+ [
+  "3 d. p., rounded to 3 d. p.",
+  1
+ ],
+ [
+  "2 d. p., rounded to 2 d. p.",
+  1
+ ],
+ [
+  "1 d. p., rounded to 1 d. p.",
+  1
+ ],
+ [
+  "Integer, rounded",
+  1
+ ],
+ [
+  "Integer, rounded up",
+  1
+ ],
+ [
+  "Integer, rounded down",
+  1
+ ],
+ [
+  "No Filter (default)",
+  1
+ ],
+ [
+  "Only Living Entities",
+  1
+ ],
+ [
+  "Only Dead Entities",
+  1
+ ],
+ [
+  "Run Once",
+  1
+ ],
+ [
+  "Run Once; Multi-threaded",
+  1
+ ],
+ [
+  "Toggle On/Off",
+  1
+ ],
+ [
+  "Trigger",
+  1
+ ],
+ [
+  "Think",
+  1
+ ],
+ [
+  "Allow players to throw banana bombs.",
+  1
+ ],
+ [
+  "Deny players to use weapons whilst caught by a Barnacle.",
+  1
+ ],
+ [
+  "Deny players to use the auto-climb feature.",
+  1
+ ],
+ [
+  "Deny players to use the Barnacle grapple on each other.",
+  1
+ ],
+ [
+  "Deny monsters to be gibed (ripped apart) when killed with explosives.",
+  1
+ ],
+ [
+  "NPC's will drop their weapon upon death.",
+  1
+ ],
+ [
+  "sk_* (see skill.cfg)",
+  1
+ ],
+ [
+  "The speed players accelerate while on ground.",
+  1
+ ],
+ [
+  "The speed players accelerate while in the air.",
+  1
+ ],
+ [
+  "The amount of friction created by the ground.",
+  1
+ ],
+ [
+  "The amount of gravity (maximum units/second).",
+  1
+ ],
+ [
+  "The speed players accelerate while underwater.",
+  1
+ ],
+ [
+  "Whether friction also applies to water.",
+  1
+ ],
+ [
+  "All",
+  1
+ ],
+ [
+  "Engine",
+  1
+ ],
+ [
+  "Angelscript",
+  1
+ ],
+ [
+  "Normal (flat)",
+  1
+ ],
+ [
+  "Realistic (tilted)",
+  1
+ ],
+ [
+  "Default (weaponmode_displacer)",
+  1
+ ],
+ [
+  "Disable",
+  1
+ ],
+ [
+  "Enable",
+  1
+ ],
+ [
+  "No, keep current",
+  1
+ ],
+ [
+  "Yes, clear previous levels",
+  1
+ ],
+ [
+  "Fewest Players",
+  1
+ ],
+ [
+  "First Team",
+  1
+ ],
+ [
+  "5.25 Patch",
+  1
+ ],
+ [
+  "5.24 Patch",
+  1
+ ],
+ [
+  "5.23 Patch",
+  1
+ ],
+ [
+  "5.22 Patch",
+  1
+ ],
+ [
+  "5.21 Patch",
+  1
+ ],
+ [
+  "5.20 Patch",
+  1
+ ],
+ [
+  "5.19 Patch",
+  1
+ ],
+ [
+  "5.18 Patch",
+  1
+ ],
+ [
+  "5.17 Patch",
+  1
+ ],
+ [
+  "5.16 Patch",
+  1
+ ],
+ [
+  "5.15 Patch",
+  1
+ ],
+ [
+  "5.14 Patch",
+  1
+ ],
+ [
+  "5.13 Patch",
+  1
+ ],
+ [
+  "5.12 Patch",
+  1
+ ],
+ [
+  "5.11 Patch",
+  1
+ ],
+ [
+  "5.10 Patch",
+  1
+ ],
+ [
+  "5.09 Patch",
+  1
+ ],
+ [
+  "5.08 Patch",
+  1
+ ],
+ [
+  "5.07 Patch",
+  1
+ ],
+ [
+  "5.06 Patch",
+  1
+ ],
+ [
+  "5.05 Patch",
+  1
+ ],
+ [
+  "5.04 Patch",
+  1
+ ],
+ [
+  "5.03 Patch",
+  1
+ ],
+ [
+  "5.02 Patch",
+  1
+ ],
+ [
+  "5.01 Patch",
+  1
+ ],
+ [
+  "5.0 Milestone",
+  1
+ ],
+ [
+  "4.8 Update",
+  1
+ ],
+ [
+  "4.7 Update",
+  1
+ ],
+ [
+  "4.6 Update",
+  1
+ ],
+ [
+  "4.5 Update",
+  1
+ ],
+ [
+  "4.07 Hotfix",
+  1
+ ],
+ [
+  "4.06 Hotfix",
+  1
+ ],
+ [
+  "4.05 Hotfix",
+  1
+ ],
+ [
+  "4.0b1 Milestone",
+  1
+ ],
+ [
+  "4.0 Internal",
+  1
+ ],
+ [
+  "3.0 (or earlier)",
+  1
+ ],
+ [
+  "Security Card",
+  1
+ ],
+ [
+  "Suit",
+  1
+ ]
+]

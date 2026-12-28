@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>light_surface · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="允许你以比 info_texlights 更高级的方式创建贴图灯光（会发光的贴图）。所有键值均为默认值，只需更改“贴图名称”键值，它就会发出该贴图颜色、功率为 80 的光。其余所有键值和标记都是可选的。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/light_surface">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>light_surface</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>允许你以比 <a href="../../entity-guide/info_texlights/index.html">info_texlights</a> 更高级的方式创建贴图灯光（会发光的贴图）。所有键值均为默认值，只需更改“贴图名称”键值，它就会发出该贴图颜色、功率为 80 的光。其余所有键值和标记都是可选的。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>贴图名称</b></span> <kbd class="tooltip" data-tooltip="string">_tex</kbd> : 要发光的贴图名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>过滤最大距离</b></span> <kbd class="tooltip" data-tooltip="string">_frange</kbd> : 排除中心距离此 light_surface 较远的面。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>过滤到平面的最大距离</b></span> <kbd class="tooltip" data-tooltip="string">_fdist</kbd> : 同上，但检查到整个贴图平面的距离（而不是面中心）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>过滤实体 classname</b></span> <kbd class="tooltip" data-tooltip="string">_fclass</kbd> : 与“传入类名过滤”相同，使用 <unknown>过滤类型</unknown>。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>过滤实体名称</b></span> <kbd class="tooltip" data-tooltip="string">_fname</kbd> : 与“传入名称过滤”相同，但使用 <unknown>过滤类型</unknown>。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>贴图亮度</b></span> <kbd class="tooltip" data-tooltip="color255">_light</kbd> : 贴图的亮度。工作方式与 <a href="../../entity-guide/light/index.html">light</a> 和 <a href="../../entity-guide/light_spot/index.html">light_spot</a> 中相同。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>颜色（替换贴图颜色）</b></span> <kbd class="tooltip" data-tooltip="color255">_texcolor</kbd> : 留空，颜色会根据贴图颜色自动生成。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>内（明亮）角度（默认 90）</b></span> <kbd class="tooltip" data-tooltip="string">_cone</kbd> : 与 <a href="../../entity-guide/light_spot/index.html">light_spotlight</a> 中类似，用于模拟聚光灯的自定义数值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>外圈（渐隐）角度（默认 90）</b></span> <kbd class="tooltip" data-tooltip="string">_cone2</kbd> : 与 <a href="../../entity-guide/light_spot/index.html">light_spotlight</a> 中一样，用于模拟聚光灯的自定义值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>调整发射缩放（默认 1.0）</b></span> <kbd class="tooltip" data-tooltip="string">_scale</kbd> : 模拟 <a href="../../entity-guide/light_spot/index.html">light_spotlight</a> 时，这是光发射的缩放值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>采样网格大小</b></span> <kbd class="tooltip" data-tooltip="string">_chop</kbd> : 采样网格大小。不过光照贴图网格无法更改。此键值的功能非常有限。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>texlight 前方的暗区间隙</b></span> <kbd class="tooltip" data-tooltip="choices">_texlightgap</kbd> : 将光源从贴图中向外移出几个单位（可指定数量或从预设值中选择）。当光线从笔刷中泄漏到与光照相反的方向时，这会很有用。示例：<img alt="" src="../../assets/user/pages/03.entity-guide/light_surface/light_surface.jpg"></p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>""</b> : 默认（无间隙）</li>
+<li><b>"0.0"</b> : 0.0 - 无间隙</li>
+<li><b>"3.0"</b> : 3.0 - 小间隙</li>
+<li><b>"12.0"</b> : 12.0 - 大间隙</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>快速</b></span> <kbd class="tooltip" data-tooltip="choices">_fast</kbd> : 决定光照是否使用 '-fast' 编译参数。如果亮度低且面较大，请将其设为 'Yes'。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>""</b> : 自动</li>
+<li><b>1</b> : 是</li>
+<li><b>2</b> : 否</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>游戏内 classname</b></span> <kbd class="tooltip" data-tooltip="choices">convertto</kbd> : 供编译器使用。你无需设置此项。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>"light" </b> : light</li>
+<li><b>"light_spot" </b> : light_spot</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 light_surface 的名称，以便其他实体触发它以开启或关闭贴图灯光。取决于触发的使用类型：'On'——开启灯光；'Off'——关闭灯光；'Toggle'——切换灯光。用 killtarget 移除此实体将移除 light_surface，但不会移除光照样式（你可能只想将其关闭）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>外观（不允许名称）</b></span> <kbd class="tooltip" data-tooltip="choices">style</kbd> : 允许你选择一种光照样式。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>"" </b> : 普通</li>
+<li><b>10</b> : 荧光灯闪烁</li>
+<li><b>2 </b> : 慢速强脉冲</li>
+<li><b>11</b> : 慢速脉冲，无黑</li>
+<li><b>5 </b> : 柔和脉冲</li>
+<li><b>1 </b> : 闪烁 A</li>
+<li><b>6 </b> : 闪烁 B</li>
+<li><b>3 </b> : 烛光 A</li>
+<li><b>7 </b> : 烛光 B</li>
+<li><b>8 </b> : 烛光 C</li>
+<li><b>4 </b> : 快速频闪</li>
+<li><b>9 </b> : 慢速频闪</li>
+<li><b>12 </b> : 水下变异</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自定义外观</b></span> <kbd class="tooltip" data-tooltip="string">pattern</kbd> : 允许你设置自定义的光照外观。为此，你需要输入由 1 到 64 个字母（'a' 到 'z'）组成的字符串，其中 'a' 表示最暗，'z' 表示最亮。普通灯光外观使用 'm'。Craig "CRAZG" McLaren 编写的程序 <a href="https://twhl.info/wiki/page/VERC:_Custom_Lightstyle_Generator_v1.0">自定义光照样式生成器</a> 可能对你有帮助。你输入的任何序列都会以约 8 赫兹的速率逐步循环。只有在设置了 targetname 时才会生效。注意，一张地图中影响某个面的光照样式最多只能有 4 种。否则，多余的光照样式会被丢弃，极端情况下会导致不真实的光照。</p>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1 </b> : <span style="color:#9fc5e8;">Initially dark</span> : 如果设置，贴图发出的光将在地图开始时关闭。只有在设置了 targetname 时才会生效。这会计为一种额外的光照样式。如果你有多个同名灯光，它们只算作一种额外的光照样式，即使其中一些灯最初是暗的而另一些不是。注意，一张地图中影响某个面的光照样式最多只能有 4 种。否则，多余的光照样式会被丢弃，极端情况下会导致不真实的光照。</p>
+</li>
+<li class="imagepadding">
+<p><b>2048 </b> : <span style="color:#9fc5e8;">Not in Deathmatch</span> : 在 Sven Co-op 中已废弃。使该实体不出现在多人游戏中。</p>
+</li>
+</ul>
+</div>
+<div class="notices blue">
+<p>其亮度的工作方式与“info_texlight”中的不同（它不会随贴图大小缩放），因此你不需要为了获得足够的亮度而乘以“贴图亮度”值。</p>
+</div>
+<div class="notices blue">
+<p>当你想要将某些值设为“0”时，需要将它们设为“0.0”。编辑器会忽略原始的“0”值。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/light_surface" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

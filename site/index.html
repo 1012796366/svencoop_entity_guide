@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>首页 · Sven Co-op Manor 中文实体指南</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sven Co-op Manor 实体指南中文离线版：Sven Co-op（GoldSrc 引擎）地图实体文档、触发系统与键值参考。">
+    <link rel="icon" type="image/png" href="assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/">
+    <link href="assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="index.html" class="navbar-brand mr-10">
+                            <img src="assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="index.html" class="active">首页</a></li>
+  <li><a href="entity-guide/index.html" class="">实体指南</a>
+    <ul>
+<li><a href="entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <p><img title="customLogoWide" alt="customLogoWide" src="assets/user/pages/01.home/customLogoWide.png"></p>
+<h3>欢迎来到全新的 Sven Co-op Manor 网站！</h3>
+<p>好久不见，我们回来了：全新的实体指南现已上线 <a href="entity-guide/index.html">here</a>！</p>
+<p>由于 Google 决定不再支持 Classic Google Sites，原版 Sven Co-op Manor 及其他所有 Google 站点都已被移除。我创建了新网站，在这里我拥有完全控制权，有更多可能性，也不必再为 Google 的支持而头疼。</p>
+<p>实体指南现在使用我的自定义程序来解析 Sven Co-op GFD 并为每个实体生成数据。之后，它将我的文档绑定到每个实体的数据上，并自动创建实体指南网页。这使我能够保持实体描述的一致性，缩短编辑和添加新实体的时间，而且必将大大加快未来的更新。它还让我能够添加一些很酷的功能。</p>
+<p>以下是改动列表：</p>
+<ul>
+<li>文档并非简单地从旧网站复制，而是经过审查、修正，并在必要时加以改进</li>
+<li>键值描述更加一致，文档结构扎实，有文档的键值也多了很多</li>
+<li>“target”键值为每个实体单独提供文档，说明目标在何时、由哪种使用类型触发</li>
+<li>“targetname”键值也为每个实体单独提供文档，说明实体被触发时会发生什么，或者实体是否无法被作为移除目标</li>
+<li>选择类型的键值会放入下拉列表中，你可以看到每个选项，晦涩的选项现已配有文档说明</li>
+<li>带有音效选项的键值（例如 func_door 中的移动音效）中的音频现在可以直接在该键值描述中播放</li>
+<li>每个键值现在都有正确的“原始”键值名称，将鼠标悬停其上会显示其变量类型</li>
+<li>更新实体指南会快得多，对共享键值的任何编辑现在都会自动反映到每个实体中</li>
+</ul>
+<p>尽管付出了很多努力，网站仍在完善之中，旧版 Sven Co-op Manor 的教程、作弊码、天空盒列表等内容还有待重新添加。我会在空闲时间尽力添加。当然，我仍然乐于听取关于如何改进 Sven Co-op Manor 的建议，你仍可以报告发现的任何问题。如果我最近没有回复，很抱歉，我很难抽出空闲时间。</p>
+<p><strong>Sven Co-op Manor 已经浴火重生，所以开始干活吧！祝你制图愉快！</strong></p>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="index.html" class="navbar-brand mr-10">
+                    <img src="assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="index.html" class="active">首页</a></li>
+  <li><a href="entity-guide/index.html" class="">实体指南</a>
+    <ul>
+<li><a href="entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "";</script>
+    <script src="assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="assets/user/themes/darkquark/js/site.js"></script>
+    <script src="assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="assets/site/search-index.js"></script>
+    <script src="assets/site/search-local.js"></script>
+</body>
+</html>

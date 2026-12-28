@@ -1,0 +1,85 @@
+u2950	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它开始绳降。所有触发使用类型的效果都相同。可通过“移除目标”移除。
+u2951	<b>66 </b> : 火箭发射器 + ⟦1⟧
+u2952	<b>64 </b> : 火箭发射器
+u2953	<b>130 </b> : 狙击步枪 + ⟦1⟧
+u2954	<b>128 </b> : 狙击步枪
+u2955	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它开始绳降。所有触发使用类型的效果都相同。可通过“移除目标”移除。
+u2956	<b>50 </b> : ⟦1⟧ : 用于绳降的序列。
+u2957	被触发时会以绳降方式出现的士兵。<br>分类：人类军方。
+u2958	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2959	<span style="color:#9fc5e8;"><b>自定义模型</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 自定义手榴弹模型。
+u2960	<span style="color:#9fc5e8;"><b>爆炸前延迟</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 手榴弹生成后爆炸前的延迟秒数。
+u2961	手榴弹会在生成一段时间后爆炸。
+u2962	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2963	外星怪物，会寻找潜在的猎物，在最意想不到的时刻发起攻击。<br>分类：外星猎物。
+u2964	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2965	<b>1 </b> : 坐姿
+u2966	<b>3 </b> : 在桌上
+u2967	<b>179 </b> : deadstomach
+u2968	<b>180 </b> : deadtable
+u2969	<b>177 </b> : deadback
+u2970	非固体的 HEV 防护服尸体。
+u2971	<b>178 </b> : deadsitting
+u2972	<b>0 </b> : 俯卧
+u2973	<b>2 </b> : 坐姿
+u2974	<b>3 </b> : 指挥官（无枪）
+u2975	非固体的 <a href="/entity-guide/monster_human_grunt">⟦1⟧</a> 尸体。
+u2976	<b>47 </b> : 侧卧
+u2977	<b>2 </b> : 士兵（无枪）
+u2978	<b>0 </b> : 士兵（持枪）
+u2979	<b>46 </b> : 俯卧
+u2980	<span style="color:#9fc5e8;"><b>身体</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 用于设置要使用哪个身体。在模型文件中，不同的身体对应不同的 ⟦2⟧。并非所有模型都有多个身体。“-1”表示随机。
+u2981	<b>1 </b> : 指挥官（持枪）
+u2982	<b>48 </b> : 坐姿
+u2983	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2984	像小狗一样的生物，会对敌人使用声波。成群时力量更强。<br>分类：外星怪物。
+u2985	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2986	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2987	拥有忍者般的能力，不易被击败。敏捷致命的杀手，能跳到令人难以想象的高度。<br>分类：人类军方。
+u2988	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2989	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2990	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2991	士兵可以使用不同类型的武器，并会成群协作消灭目标。<br>分类：人类军方。
+u2992	盟友士兵。<br>分类：玩家盟友。
+u2993	<b>32 </b> : 无
+u2994	<b>7 </b> : 贝雷帽（黑色）
+u2995	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2996	<b>6 </b> : 少校
+u2997	<span style="color:#9fc5e8;"><b>使用语句</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 当玩家使用 ⟦3⟧ 使其跟随时要播放的音频或语句名称。选中“Pre-Disaster”标记时无效。使用“⟦6⟧.txt”中的语句名称，或使用自定义语句文件（可在地图属性中添加）。语句名称对应的音效文件来自 ⟦7⟧.txt。要使用音效文件，请先写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于“⟦4⟧”中的文件，请输入 '+⟦5⟧'）。请记住，你需要预缓存这个音效！为此，请放置 <a href="/entity-guide/custom_precache">⟦2⟧</a>，并在任意一个“sound”键值中写入 '⟦8⟧'。
+u2998	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2999	<span style="color:#9fc5e8;"><b>取消使用语句</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 当玩家使用 ⟦3⟧ 使其停止跟随时要播放的音频或语句名称。选中“Pre-Disaster”标记时无效。使用“⟦6⟧.txt”中的语句名称，或使用自定义语句文件（可在地图属性中添加）。语句名称对应的音效文件来自 ⟦7⟧.txt。要使用音效文件，请先写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于“⟦4⟧”中的文件，请输入 '+⟦5⟧'）。请记住，你需要预缓存这个音效！为此，请放置 <a href="/entity-guide/custom_precache">⟦2⟧</a>，并在任意一个“sound”键值中写入 '⟦8⟧'。
+u3000	非固体的 <a href="/entity-guide/monster_human_grunt_ally">盟友士兵</a> 尸体。
+u3001	<b>46 </b> : 坐姿
+u3002	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它。
+u3003	<b>4 </b> : 死亡（俯卧）
+u3004	<b>44 </b> : 俯卧
+u3005	<b>5 </b> : 被猎头蟹寄生
+u3006	<b>45 </b> : 侧卧
+u3007	<b>3 </b> : 死亡（仰卧）
+u3008	<span style="color:#9fc5e8;"><b>武器</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 你可以选择怪物手中持有的武器。
+u3009	<b>1 </b> : 沙漠之鹰
+u3010	<b>2 </b> : 9mm 手枪
+u3011	<b>1 </b> : 黑色
+u3012	<b>4 </b> : 皮下注射针
+u3013	<b>0 </b> : 白色
+u3014	<span style="color:#9fc5e8;"><b>使用语句</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 当玩家使用 ⟦3⟧ 使其跟随时要播放的音频或语句名称。选中“Pre-Disaster”标记时无效。使用“⟦6⟧.txt”中的语句名称，或使用自定义语句文件（可在地图属性中添加）。语句名称对应的音效文件来自 ⟦7⟧.txt。要使用音效文件，请先写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于“⟦4⟧”中的文件，请输入 '+⟦5⟧'）。请记住，你需要预缓存这个音效！为此，请放置 <a href="/entity-guide/custom_precache">⟦2⟧</a>，并在任意一个“sound”键值中写入 '⟦8⟧'。
+u3015	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u3016	为其小队提供治疗。<br>分类：玩家盟友。
+u3017	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u3018	<span style="color:#9fc5e8;"><b>取消使用语句</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 当玩家使用 ⟦3⟧ 使其停止跟随时要播放的音频或语句名称。选中“Pre-Disaster”标记时无效。使用“⟦6⟧.txt”中的语句名称，或使用自定义语句文件（可在地图属性中添加）。语句名称对应的音效文件来自 ⟦7⟧.txt。要使用音效文件，请先写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于“⟦4⟧”中的文件，请输入 '+⟦5⟧'）。请记住，你需要预缓存这个音效！为此，请放置 <a href="/entity-guide/custom_precache">⟦2⟧</a>，并在任意一个“sound”键值中写入 '⟦8⟧'。
+u3019	<b>2 </b> : 喷灯
+u3020	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u3021	支援士兵小队。背上有可燃烧的罐体，被击中时会爆炸。<br>分类：玩家盟友。
+u3022	<span style="color:#9fc5e8;"><b>使用语句</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 当玩家使用 ⟦3⟧ 使其跟随时要播放的音频或语句名称。选中“Pre-Disaster”标记时无效。使用“⟦6⟧.txt”中的语句名称，或使用自定义语句文件（可在地图属性中添加）。语句名称对应的音效文件来自 ⟦7⟧.txt。要使用音效文件，请先写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于“⟦4⟧”中的文件，请输入 '+⟦5⟧'）。请记住，你需要预缓存这个音效！为此，请放置 <a href="/entity-guide/custom_precache">⟦2⟧</a>，并在任意一个“sound”键值中写入 '⟦8⟧'。
+u3023	<span style="color:#9fc5e8;"><b>取消使用语句</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 当玩家使用 ⟦3⟧ 使其停止跟随时要播放的音频或语句名称。选中“Pre-Disaster”标记时无效。使用“⟦6⟧.txt”中的语句名称，或使用自定义语句文件（可在地图属性中添加）。语句名称对应的音效文件来自 ⟦7⟧.txt。要使用音效文件，请先写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于“⟦4⟧”中的文件，请输入 '+⟦5⟧'）。请记住，你需要预缓存这个音效！为此，请放置 <a href="/entity-guide/custom_precache">⟦2⟧</a>，并在任意一个“sound”键值中写入 '⟦8⟧'。
+u3024	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u3025	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u3026	<b>3 </b> : 357 蟒蛇
+u3027	<span style="color:#9fc5e8;"><b>次要武器</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 你可以选择怪物使用哪种武器。
+u3028	<b>1 </b> : 格洛克
+u3029	极其耐打的士兵，手持转管机枪。伤害极高，精度致命。<br>分类：人类军方。
+u3030	<b>0 </b> : 随机手枪
+u3031	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u3032	<span style="color:#9fc5e8;"><b>禁用转管机枪掉落</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 如果设为“是”，转管机枪将不会被掉落，因此玩家无法在士兵死亡后使用它。
+u3033	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u3034	<b>256 </b> : 否

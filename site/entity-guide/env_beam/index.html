@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>env_beam · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="env_beam 实体用于在两个实体之间创建电弧。实际生成的光束，其类名为 &quot;beam&quot;。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/env_beam">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>env_beam</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>env_beam 实体用于在两个实体之间创建电弧。实际生成的光束，其类名为 "beam"。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 env_beam 的名称，以便其他实体触发它来 enable/disable 光束。取决于触发使用类型：'On'——启用光束，'Off'——禁用光束，'Toggle'——切换光束。可被设为移除目标。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>起始实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">LightningStart</kbd> : 光束起始的实体。如果此项和 "End Entity" 都未设置，env_beam 实体将投射一道随机电弧，击中其自身周围指定半径内的固体表面。除非从 env_beam 实体出发、指定半径内的每个方向都有固体表面，否则无法保证生效。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>结束实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">LightningEnd</kbd> : 光束结束于其上的实体。如果未设置此项，env_beam 实体将投射一道随机电弧，击中起始实体指定半径内的固体表面。除非从起始实体出发、指定半径内的每个方向都有固体表面，否则无法保证生效。</p>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<span style="color:#cae4fc;"><b>渲染键值</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染 FX</b></span> <kbd class="tooltip" data-tooltip="choices">renderfx</kbd> : 设置自定义渲染 FX 效果。仅当“渲染模式”设置为 'Normal' 以外的值时有效</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 默认渲染。</li>
+<li><b>1</b> : 慢速脉冲 : 透明度在循环中缓慢地淡入淡出。</li>
+<li><b>2</b> : 快速脉冲 : 透明度在循环中快速地淡入淡出。</li>
+<li><b>3</b> : 慢速宽脉冲 : 透明度在循环中缓慢地大幅度淡入淡出。</li>
+<li><b>4</b> : 快速宽脉冲 : 透明度在循环中快速地大幅度淡入淡出。</li>
+<li><b>9</b> : 慢速频闪 : 规则地慢速 appearing/dissapearing.</li>
+<li><b>10</b> : 快速频闪 : 规则地快速 appearing/dissapearing.</li>
+<li><b>11</b> : 更快频闪 : 规则地极快 appearing/dissapearing.</li>
+<li><b>12</b> : 慢速闪烁 : 随机慢速 appearing/dissapearing.</li>
+<li><b>13</b> : 快速闪烁 : 随机快速 appearing/dissapearing.</li>
+<li><b>5</b> : 慢速淡出消失 : 不起作用。缓慢淡出直至完全隐形。仅在实体生成时，或在运行时更改了它的“渲染 FX”（例如通过 env_render）时生效一次。需要较高的“FX 特效量”</li>
+<li><b>6</b> : 快速淡出消失 : 不起作用。快速淡出直至完全不可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较高的“FX 量”</li>
+<li><b>7</b> : 慢速变为固体 : 不起作用。从不可见缓慢淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>8</b> : 快速变为固体 : 不起作用。从不可见快速淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>14</b> : 恒定辉光 : 仅适用于 'Glow' 渲染模式的精灵。禁用精灵缩放。</li>
+<li><b>15</b> : 扭曲 : 随机扭曲，循环。</li>
+<li><b>16</b> : 全息（扭曲 + 淡出） : 应用“随机扭曲”+“脉冲”，循环播放。</li>
+<li><b>17</b> : 死亡玩家（DONT USE！）</li>
+<li><b>18</b> : 爆炸（类似 Garg）</li>
+<li><b>19</b> : 辉光壳层 : 为模型添加漂亮的动态辉光壳层。可以应用颜色。“FX 特效量”控制辉光壳层的大小。</li>
+<li><b>20</b> : ClampMinScale（精灵）</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>亮度 (1 - 255)</b></span> <kbd class="tooltip" data-tooltip="integer">renderamt</kbd> : 设置光束的 bright/visible/transparent 程度，范围从 '0'（不可见）到 '255'（非常明亮）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>光束颜色 (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">rendercolor</kbd> : 设置光束的颜色。请注意，由于电弧是叠加渲染的，颜色越深意味着透明度越高。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>半径</b></span> <kbd class="tooltip" data-tooltip="integer">Radius</kbd> : 从起始实体或 env_beam（取决于你的设置方式）到随机打击目的地的最大距离。请注意，这种随机打击与标记 'Random strike' 毫无关系，后者只影响时机。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>寿命（秒，0 = 无限）</b></span> <kbd class="tooltip" data-tooltip="string">life</kbd> : beam/bolt 在被触发后保持可见的时间（秒）。值为 '0' 时永久持续。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>光束宽度（像素<em>0.1 0-255）</em></b></span><em> <kbd class="tooltip" data-tooltip="integer">BoltWidth</kbd> : 设置以英寸为单位的 bolt-/beam-texture 宽度 </em> 0.25。请注意，Valve Hammer Editor 中的一个单位等于一英寸，而你使用的光束贴图两侧可能完全透明，所以光束看起来可能比预期的略细。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>噪点量 (0-255)</b></span> <kbd class="tooltip" data-tooltip="integer">NoiseAmplitude</kbd> : 设置电弧抖动的程度，范围从 0（完全不抖动）到 255（抖动非常剧烈）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>精灵名称</b></span> <kbd class="tooltip" data-tooltip="sprite">texture</kbd> : 设置用于显示电弧的精灵。路径从模组的文件夹开始。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>贴图滚动速率 (0-100)</b></span> <kbd class="tooltip" data-tooltip="integer">TextureScroll</kbd> : 光束的贴图不应静止显示。设置贴图滚动速率可以营造出真实流动的电流的视觉效果。你在此设置的值指定了贴图每秒滚动其自身高度长度的次数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>每 10 秒帧数</b></span> <kbd class="tooltip" data-tooltip="integer">framerate</kbd> : 设置电弧贴图在十秒内应更新多少次。现已正确支持。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>起始帧</b></span> <kbd class="tooltip" data-tooltip="integer">framestart</kbd> : 设置精灵开始播放动画的帧编号。这很少派上用场，例如当你旁边有两条完全相同的光束，却需要让它们看起来略有不同时。在这里设为 '0' 是安全的。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>再次打击时间（秒）</b></span> <kbd class="tooltip" data-tooltip="string">StrikeTime</kbd> : 当设置了 'Toggle' 标记时，env_beam 实体在一道电弧结束后、创建下一道电弧前的空闲时间（秒）。负值可以让下一道光束在当前光束结束前发射。然而，如果设置的负值导致下一道光束在当前光束创建的瞬间就被创建，就会产生无限多的光束，最终导致溢出。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>每秒伤害</b></span> <kbd class="tooltip" data-tooltip="string">damage</kbd> : 无限寿命光束的每秒平均伤害。临时光束则是在创建瞬间造成伤害。</p>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1 </b> : <span style="color:#9fc5e8;">Start On</span> : 使光束从地图加载起就处于激活状态。只有与下方的 'Toggle' 标记组合时才有意义。</p>
+</li>
+<li class="imagepadding">
+<p><b>2 </b> : <span style="color:#9fc5e8;">Toggle</span> : 使 env_beam 实体可切换，而不是在被触发时只产生一道临时光束。</p>
+</li>
+<li class="imagepadding">
+<p><b>4 </b> : <span style="color:#9fc5e8;">Random Strike</span> : 如果同时设置了 'Toggle' 标记，则会使 env_beam 再次打击前的延迟成为 0 到你所指定的 'Strike again time' 值之间的随机数。</p>
+</li>
+<li class="imagepadding">
+<p><b>8 </b> : <span style="color:#9fc5e8;">Ring</span> : 设置后将形成环形光束，以起点和终点作为环的交点，环心位于两者正中间。这要求起始实体和结束实体都是笔刷实体。鼓励使用两个带 origin 笔刷的 func_trains，Half-Life 单人游戏里就见过这种做法！无论从两个点中的哪一点沿 z 轴望向另一点，环始终会自行对齐到该视角的地平面上。</p>
+</li>
+<li class="imagepadding">
+<p><b>16</b> : <span style="color:#9fc5e8;">StartSparks</span> : 如果设置，将在起始实体处迸发火花。</p>
+</li>
+<li class="imagepadding">
+<p><b>32</b> : <span style="color:#9fc5e8;">EndSparks</span> : 如果设置，将在结束实体处迸发火花。</p>
+</li>
+<li class="imagepadding">
+<p><b>64</b> : <span style="color:#9fc5e8;">Decal End</span> : 如果设置，每当光束击中表面时都会创建一个弹孔贴花。</p>
+</li>
+<li class="imagepadding">
+<p><b>128</b> : <span style="color:#9fc5e8;">Shade Start</span> : 如果设置，光束会朝起点逐渐淡出至不可见。</p>
+</li>
+<li class="imagepadding">
+<p><b>256</b> : <span style="color:#9fc5e8;">Shade End</span> : 如果设置，光束会朝终点逐渐淡出至不可见。</p>
+</li>
+</ul>
+</div>
+<div class="notices blue">
+<p>如果有多个实体与起始实体及/或结束实体（start- and/or end-entity）中指定的名称匹配，则每创建一道光束，env_beam 实体都会随机挑选一个。</p>
+</div>
+<div class="notices blue">
+<p>在 'Shade start' 和 'Shade end' 这两个标记中，你最多只能选择其中一个，也可以都不选。同时使用两者时，只有一个会生效。</p>
+</div>
+<div class="notices blue">
+<p>按设计，环形光束不能使用 'Shade start' 或 'Shade end'。</p>
+</div>
+<div class="notices blue">
+<p>与你可能在其他地方读到的相反，无法改变光束的精细程度，也就是它由多少个分段组成。</p>
+</div>
+<div class="notices blue">
+<p>噪点值不影响施加伤害的区域。伤害区域只取决于起点、终点和光束宽度。</p>
+</div>
+<div class="notices blue">
+<p>关闭可切换的 env_beam 实体时，其电弧会保持激活，直到用完指定的寿命为止，除非寿命是无限的。重新激活时，下一道新光束会立即创建，无论上一道是什么时候创建的。</p>
+</div>
+<div class="notices blue">
+<p>将 "Sprite name" 设为 'sprite_01.spr' 并搭配适中的 "Amount of Noise"，会让它看起来像一只魔法（但不太漂亮）的仙子。</p>
+</div>
+<div class="notices red">
+<p>无限寿命的环形光束在被触发关闭时不会作出反应。</p>
+</div>
+<div class="notices red">
+<p>如果设置了 'Ring' 标记，伤害仍会像光束是直线时那样施加。（仅限起点与终点之间的连线上）</p>
+</div>
+<div class="notices red">
+<p>寿命无限的静止环形光束偶尔会在特定客户端上完全消失。将寿命设为例如一秒，并将 'Strike again time' 值设为 '0'，就会遇到此问题。</p>
+</div>
+<div class="notices red">
+<p>环形光束始终像临时光束那样造成伤害。（在创建的瞬间）</p>
+</div>
+<div class="notices red">
+<p>寿命有限的光束不能使用 'Shade start' 或 'Shade end'。</p>
+</div>
+<div class="notices red">
+<p>不可切换的 env_beams 与可切换的 env_beams 行为相同，只是它们永远无法再次关闭。</p>
+</div>
+<div class="notices red">
+<p>设置渲染 FX 完全不会产生任何变化。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/env_beam" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

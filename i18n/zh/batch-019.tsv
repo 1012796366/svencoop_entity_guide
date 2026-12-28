@@ -1,0 +1,85 @@
+u1495	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，此 ⟦2⟧ 不会与同名的 ⟦3⟧ 同步移动。当你想用同一个名称触发多个速度不同或移动长度不同的 ⟦4⟧ 时，这很有用。如果未设置，同名的 ⟦5⟧ 实体将分别调整各自的速度，以便同时 ⟦7⟧，并以游戏引擎找到的第一个相关 ⟦6⟧ 在时间上的表现为准。
+u1496	<span style="color:#9fc5e8;"><b>标准百分比 (0 - 100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 100 为默认的地面摩擦力，数值越小，地面越不滑。
+u1497	Func_friction 支持拥有名称（即使它未列在物体属性中）。你可以在禁用 ⟦1⟧ 模式的情况下添加“targetname”键来设置它。可被“移除目标”移除。
+u1498	⟦1⟧ 实体会修改在其内部移动的所有玩家的地面摩擦。⟦2⟧ 本身是非固体且不可见的。例如，此实体可用于模拟湿滑表面以及难以穿行的泥浆。你可以为此实体手动添加 targetname。
+u1499	<b>1 </b> : 始终非固体 : 这会使实体变为非固体——此实体的所有碰撞信息都将被忽略。
+u1500	⟦2⟧ 在地图编译时会变成固体的世界笔刷。它的存在只是为了在旧版本的 Hammer 编辑器中（当时它还叫 Worldcraft）能够对物体进行编组。不过，你仍可以将 ⟦3⟧ 用于 Vluzacn 的编译操作（例如编辑 cliphull），但强烈建议为此使用 <a href="/entity-guide/func_detail">⟦1⟧</a>。
+u1501	<span style="color:#9fc5e8;"><b>禁用裁剪</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 启用或禁用实体的碰撞。
+u1502	<span style="color:#9fc5e8;"><b>面重叠时的优先级</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 防止 z-fighting。当两个笔刷的面重叠时，此值决定这些笔刷的面中哪一个具有渲染优先级。
+u1503	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来开始移动。只接受“开启”和“切换”触发使用类型。可通过“移除目标”移除。
+u1504	<span style="color:#9fc5e8;"><b>首个停靠目标</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 第一个 <a href="/entity-guide/path_corner">⟦2⟧</a> 的名称（列车的起点）。无论 ⟦3⟧ 放置在哪里，它都会在地图开始时被传送到此位置。
+u1505	<span style="color:#9fc5e8;"><b>承受伤害</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : guntarget 在触发“受伤时触发”中指定的实体之前需要承受的伤害点数。不应为 0。
+u1506	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u1507	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，此 ⟦2⟧ 启动时处于启用状态。
+u1508	Func_guntarget 是一种 <a href="/entity-guide/func_train">⟦1⟧</a>，在受到指定量的伤害后可以触发其目标一次。它需要被开启（以使其移动）才能受到伤害。一旦被激活，除非被“移除”，否则它不会停止移动。此实体无法通过触发来停止，也无法重新激活。它在 Half-Life 训练课程中用作枪靶，因此得名。
+u1509	移动时，⟦1⟧ 可以像普通的可破坏实体那样受到伤害，但当它停下来时，其行为就像普通的 ⟦2⟧——某些抛射物会从它的表面弹开。
+u1510	<span style="color:#9fc5e8;"><b>受伤时触发</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 当 ⟦2⟧ 受到“承受伤害”中指定量的伤害时要触发的实体。触发使用类型为“切换”。
+u1511	<span style="color:#9fc5e8;"><b>自定义循环音效</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 充能进行时（紧接在“自定义启动音效”之后）循环播放的音效文件。
+u1512	<span style="color:#9fc5e8;"><b>耗尽时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 充能耗尽时要触发的实体。触发使用类型为“切换”。
+u1513	<span style="color:#9fc5e8;"><b>自定义充能量</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 自定义的最大充能数量。“0”表示默认。
+u1514	<span style="color:#9fc5e8;"><b>自定义拒绝音效</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 当 ⟦2⟧ 不再有充能、但玩家仍在尝试继续消耗时要播放的自定义音效文件覆盖。
+u1515	<span style="color:#9fc5e8;"><b>充能完成时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当 ⟦2⟧ 耗尽并等待“自定义充能时间”后自行重新充能时要触发的实体。触发使用类型为“切换”。
+u1516	一旦玩家将生命值重新补充至其最大生命值，医疗包就会重新填充；要让此功能生效，healthcharger 仍需要有剩余的生命值。
+u1517	⟦1⟧ #（默认：80, 80, 80）：设置 healthcharger 存储的生命值点数。
+u1518	<span style="color:#9fc5e8;"><b>自定义充能时间</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : ⟦2⟧ 补充其充能所需的时间（以秒为单位）。“0”表示默认。
+u1519	为医疗包充能不会消耗 healthcharger。
+u1520	<span style="color:#9fc5e8;"><b>音效替换文件</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 允许你为 ⟦3⟧ 的音效设置一个音效替换文件。路径从 '⟦4⟧' 开始，其中的 'mapname' 即你的地图名称。你可以使用 '../' 进入上级目录。一个有效的音效替换文件包含一行或多行，每行有两个由空格分隔并用引号括起来的音效路径。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始。在这种情况下，你不能使用 '../' 进入上级目录。这些音效无需使用 <a href="/entity-guide/custom_precache">⟦2⟧</a> 点实体进行预缓存。
+u1521	<span style="color:#9fc5e8;"><b>自定义启动音效</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 当玩家开始使用 ⟦2⟧ 时要播放的自定义音效文件覆盖。
+u1522	⟦2⟧ 是一种可见的固体实体，使用方式与 <a href="/entity-guide/func_button">⟦1⟧</a> 相同，并会在使用时每秒恢复 15 点生命值。多名玩家可以同时使用它，但每秒恢复的 ⟦3⟧ 会在他们之间平均分配。healthcharger 在被耗尽 30 秒后会自行重新填充。你可以为此实体手动添加 targetname。CVars：
+u1523	Func_healthcharger 支持拥有名称（即使它未列在物体属性中）。你可以在禁用 ⟦1⟧ 模式的情况下添加“targetname”键来设置它。现在，该实体可以被移除，也可以被触发来为激活者治疗 1 点生命值。
+u1524	<b>5 </b> : 柔和脉冲
+u1525	<b>7 </b> : 烛光 B
+u1526	<b>1 </b> : 闪烁 A
+u1527	<b>9 </b> : 慢速频闪
+u1528	<b>4 </b> : 快速频闪
+u1529	<b>6 </b> : 闪烁 B
+u1530	<b>10</b> : 荧光灯闪烁
+u1531	<b>3 </b> : 烛光 A
+u1532	<b>2 </b> : 慢速强脉冲
+u1533	<b>8 </b> : 烛光 C
+u1534	<b>0 </b> : 普通
+u1535	<b>11</b> : 慢速脉冲，无黑
+u1536	<b>12</b> : 水下
+u1537	<b>-3</b> : 成组 : 允许你的 texlight 变为可切换。要使用它，请创建一个与此笔刷实体同名的光源实体。开启和关闭该光源时，texlight 也会随之开启和关闭。
+u1538	<span style="color:#9fc5e8;"><b>Texlight 样式</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 为此笔刷的 texlight 应用样式（texlight 是在 <a href="/entity-guide/info_texlights">⟦2⟧</a> 中指定的贴图；使用 <a href="/entity-guide/light_surface">⟦3⟧</a> 时不需要此项）。
+u1539	<span style="color:#9fc5e8;"><b>内容</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 用于更改此笔刷的“contents”。
+u1540	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称。无法被触发。可通过“移除目标”移除。
+u1541	<b>-7</b> : 体积光 : 模拟水的行为。
+u1542	本质上是一个完全非固体的 ⟦1⟧。如果它有可切换的贴图，这些贴图会在实体被触发时进行切换。
+u1543	<b>-1</b> : 空 : 默认，空内容。穿过 ⟦1⟧ 时不会发生任何特殊效果。
+u1544	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 将使用其角度（俯仰 偏航 翻滚）。这需要一个与其绑定的 origin 笔刷，否则它将采用世界原点。
+u1545	即使是非固体，此实体仍会添加 clipnode。将“⟦2⟧ 禁用裁剪”设为“始终非固体”可以阻止这一点，或者添加值为 1 的 ⟦1⟧ 键。或者，在实体上带有该贴图的面改用 ⟦3⟧ 贴图，而不是 ⟦4⟧。
+u1546	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来启用或禁用它。根据触发的使用类型：“开启”会启用梯子，“切换”会切换梯子，“关闭”会禁用梯子。可通过“移除目标”移除。
+u1547	<b>1</b> : 初始关闭 : 梯子初始为禁用状态，必须再次触发才能启用。
+u1548	<span style="color:#9fc5e8;"><b></b></span> <kbd class="tooltip" data-tooltip="flags">⟦1⟧</kbd> : Keyvalue_Description_here
+u1549	不可见的笔刷实体，玩家触碰其表面即可攀爬。除非跳下或从梯子表面向侧面离开，否则玩家不会停止使用梯子。安装在天花板上的梯子也能工作。倾斜的梯子效果不理想，不应使用。在下落时触碰梯子会消除玩家的速度，并使其免受坠落伤害。通常与带有梯子贴图的 <a href="/entity-guide/func_illusionary">⟦1⟧</a> 搭配使用，作为视觉上的对应物。
+u1550	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 显示内容每两帧才更新一次，而不是每帧更新，这能提升性能。
+u1551	<b>0 </b> : { 贴图 : 在所有表面上应用显示内容。
+u1552	<span style="color:#9fc5e8;"><b>贴图模式</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置此笔刷上的哪些贴图会被显示内容替换。
+u1553	<b>1 </b> : 所有贴图 : 所有透明贴图，即名称以“{”字符开头的贴图。
+u1554	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 启用碰撞。
+u1555	<b>2 </b> : 指定贴图 : 名称在下方“贴图名称”键值中指定的贴图。
+u1556	<span style="color:#9fc5e8;"><b>贴图名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要应用显示内容的贴图名称。仅当“贴图模式”设为“指定贴图”时有效。
+u1557	<span style="color:#9fc5e8;"><b>缩放</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 缩放 ⟦2⟧ 正在显示的图像。
+u1558	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来启用或禁用它。根据触发的使用类型：“开启”会启用镜子，“切换”会切换镜子，“关闭”会禁用镜子。可通过“移除目标”移除。
+u1559	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u1560	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果选中，⟦2⟧ 需要被启用。
+u1561	镜子可以通过 <a href="/entity-guide/trigger_setorigin">⟦1⟧</a> 进行移动和旋转。在这种情况下，请记得将 origin 笔刷绑定到 ⟦2⟧。
+u1562	<span style="color:#9fc5e8;"><b>最小渲染距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : ⟦2⟧ 进行渲染的最小距离。留空或设为 0 表示不设最小距离阈值。
+u1563	<span style="color:#9fc5e8;"><b>最大 ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 此 ⟦3⟧ 渲染的目标每秒帧数。降低该值可提升性能。
+u1564	Func_mirror 是一种实验性实体，可在带有你自选贴图的笔刷表面上模拟镜子。此实体可以自由触发，以 ⟦2⟧ 渲染。镜子还支持任何移动类型（通过 <a href="/entity-guide/trigger_setorigin">⟦1⟧</a>）。
+u1565	<span style="color:#9fc5e8;"><b>最大渲染距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : ⟦2⟧ 进行渲染的最大距离。留空或设为 0 表示无限。
+u1566	笔刷实体，在选定的表面上显示目标 <a href="/entity-guide/trigger_camera">⟦1⟧</a> 的画面，将其变成显示屏。此实体可以自由触发，以 ⟦2⟧ 渲染。
+u1567	<span style="color:#9fc5e8;"><b>缩放</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 缩放 ⟦2⟧ 正在显示的图像。
+u1568	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来启用或禁用它。根据触发的使用类型：“开启”会启用监视器，“切换”会切换监视器，“关闭”会禁用监视器。被禁用的监视器仍会渲染该笔刷。可通过“移除目标”移除。
+u1569	<span style="color:#9fc5e8;"><b>宽度（分辨率）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 分辨率（宽度）。最好保持较低。
+u1570	<span style="color:#9fc5e8;"><b>高度（分辨率）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 分辨率（高度）。最好保持较低。
+u1571	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果选中，⟦2⟧ 需要被启用。
+u1572	<span style="color:#9fc5e8;"><b>最小渲染距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : ⟦2⟧ 进行渲染的最小距离。留空或设为 0 表示不设最小距离阈值。
+u1573	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 指定要显示其画面的 <a href="/entity-guide/trigger_camera">⟦2⟧</a>。
+u1574	<span style="color:#9fc5e8;"><b>最大 ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 此 ⟦3⟧ 渲染的目标每秒帧数。降低该值可提升性能。
+u1575	<span style="color:#9fc5e8;"><b>最大渲染距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : ⟦2⟧ 进行渲染的最大距离。留空或设为 0 表示无限。
+u1576	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来启用或禁用怪物裁剪。根据触发的使用类型：“开启”会启用裁剪，“切换”会切换裁剪，“关闭”会禁用裁剪。可通过“移除目标”移除。
+u1577	这是一个不可见的实体，会阻挡所有启用了“⟦3⟧”生成标记的怪物。它初始为启用状态，但可以通过触发来切换其开启与关闭。要让 ⟦2⟧ 在开始时处于禁用状态，请使用 <a href="/entity-guide/trigger_auto">⟦1⟧</a>。
+u1578	<span style="color:#9fc5e8;"><b>散布半径</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 迫击炮的散布半径，炸弹会在指定半径内随机生成。
+u1579	<b>0 </b> : 随机 : 使迫击炮在 ⟦1⟧ 的体积范围内随机生成。

@@ -1,0 +1,79 @@
+u2542	<span style="color:#9fc5e8;"><b>目标：无法丢弃时（自身）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当物品丢弃失败时触发指定目标（使用“切换”触发状态）。丢弃物品失败的玩家会作为 '!activator' 传入。
+u2543	<span style="color:#9fc5e8;"><b>效果：速度修正 (%)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要更改的玩家速度百分比。Weapon_minigun 不影响此值。
+u2544	<span style="color:#9fc5e8;"><b>持有者：持有时间上限（0 = 永不）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 物品可被持有的最长时间，之后若有可能就会归还。
+u2545	<span style="color:#9fc5e8;"><b>拾取：组内不能拥有的物品数量 (0 = 全部)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 属于指定组、会阻止从地面拾取此物品的物品总数。请在上方键值中指定组名。
+u2546	<span style="color:#9fc5e8;"><b>拾取：需要物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 拾取此物品所需的物品名称（需在物品栏中持有）。
+u2547	<b>0 </b> : 无过滤 : 保持默认。
+u2548	<span style="color:#9fc5e8;"><b>目标：自身激活时（他人）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 与上文相同，但会将除该玩家以外的所有其他对象作为 '!activator' 传入。
+u2549	<span style="color:#9fc5e8;"><b>目标：拾取时（自身）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当物品成功被拾取时触发指定目标（使用“切换”触发状态）。拾取了该物品的玩家会作为 '!activator' 传入。
+u2550	<span style="color:#9fc5e8;"><b>物品组名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 你可以将此物品分配到组中。你也可以在其他与物品相关的键值中引用该物品组。
+u2551	<span style="color:#9fc5e8;"><b>自定义模型</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 你需要指定 ⟦2⟧ 的模型。
+u2552	<span style="color:#9fc5e8;"><b>拾取：已移动的物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 仅当指定的 ⟦2⟧ 尚未被重新放置时（并且不在任何人的物品栏中）才允许拾取此物品。
+u2553	<span style="color:#9fc5e8;"><b>目标：无法拾取时（他人）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 与上文相同，但会将除该玩家以外的所有其他对象作为 '!activator' 传入。
+u2554	<span style="color:#9fc5e8;"><b>持有者：磨损触发时间（0 = 无）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在“持有者：持有时间上限”到达极限前多久触发“目标：磨损时”键值中指定的目标。例如，将其设为 4，它会在该物品的“持有者：持有时间上限”结束前 4 秒触发目标。如果你想触发音效或 <a href="/entity-guide/game_text">⟦2⟧</a> 来通知玩家物品即将磨损，这会很有用。示例：玩家拾取了一个强化物品，其“持有者：持有时间上限”设为 10，“持有者：磨损触发时间”设为 3；那么在物品从玩家身上移除前 3 秒（换句话说，在“持有者：持有时间上限”结束前），“目标：磨损时”中指定的 ⟦3⟧ 会被触发，并显示消息“警告！增益效果还有 3 秒结束！”。
+u2555	你可以在所有触发字段中指定一组受影响的玩家，从而为不同玩家设置不同的动作。
+u2556	<span style="color:#9fc5e8;"><b>目标：归还后实体化时</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当物品在丢弃或归还后实体化时触发指定目标（使用“切换”触发状态）。
+u2557	<span style="color:#9fc5e8;"><b>目标：无法拾取时（队伍）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 与上文相同，但会将整个队伍（该玩家所属的队伍，包括该玩家本人）作为 '!activator' 传入。
+u2558	<span style="color:#9fc5e8;"><b>目标：丢弃时（他人）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 与上文相同，但会将除该玩家以外的所有其他对象作为 '!activator' 传入。
+u2559	<span style="color:#9fc5e8;"><b>拾取：不能拥有物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 玩家物品栏中会阻止从地面拾取此物品的物品名称。
+u2560	<span style="color:#9fc5e8;"><b>收集上限（0 = 无限）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 玩家在其物品栏中最多能持有多少个此物品的副本。“0”表示没有限制。
+u2561	<span style="color:#9fc5e8;"><b>目标：被触发使用时（他人）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 与上文相同，但会将除该玩家以外的所有其他对象作为 '!activator' 传入。
+u2562	<span style="color:#9fc5e8;"><b>持有者：允许自身激活</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 将其设为“是”后，玩家可以从物品栏菜单中自行激活此物品。
+u2563	长跳模块让玩家能够跃过很远的距离和间隙，并以快得多的速度移动，还能爬到比没有它时稍高的物体上。使用方法：向前走，开始下蹲（保持向前奔跑），在完全蹲下之前起跳。
+u2564	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它。只接受“开启”和“切换”触发使用类型，这会使物品被玩家 '!activator' 拾取。对此实体使用“移除目标”会移除 ⟦3⟧ 并阻止其重生。
+u2565	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u2566	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它。
+u2567	其工作方式与 <a href="/entity-guide/item_generic">⟦1⟧</a> 完全相同，只是此实体在被触碰时会自动从游戏中移除，因此你可以通过指定自定义模型名称来创建自定义的收集品。
+u2568	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u2569	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它。只接受“开启”和“切换”触发使用类型，这会使物品被玩家 '!activator' 拾取。对此实体使用“移除目标”会移除 ⟦3⟧ 并阻止其重生。
+u2570	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 更短的 H.E.V. 防护服（⟦2⟧）语音助手。
+u2571	危险环境（H.E.V.）防护服，它允许玩家使用 <a href="/entity-guide/item_battery">⟦1⟧</a>，并为玩家提供瞄准准星和功能齐全的平视显示器（⟦2⟧），其中包含生命值、护甲、弹药、伤害和手电筒电量指示。私有标记：
+u2572	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u2573	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它。只接受“开启”和“切换”触发使用类型，这会使物品被玩家 '!activator' 拾取。对此实体使用“移除目标”会移除 ⟦3⟧ 并阻止其重生。
+u2574	<b>1 </b> : 反比线性
+u2575	<span style="color:#9fc5e8;"><b>⟦2⟧ 光照衰减</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 此选项可以将直接光照层中常规的反比平方光照衰减改为反比衰减。
+u2576	<b>2 </b> : 反比平方
+u2577	<span style="color:#9fc5e8;"><b>⟦2⟧ 光照淡出</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 控制光照传播距离。你可以让光照变短（使用大于 1.0 的较大值）或变长（使用接近 0.0 的较小值）。默认值为 1.0。
+u2578	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，该光源会在地图开始时关闭。这仅在设置了 targetname 时才有效。这会被计为一个额外的光照样式。如果你有多个同名的光源，即使其中一些最初是暗的而另一些不是，它们也会被算作一个额外的光照样式。请注意，一张面上最多只能受到 4 种不同光照样式的影响。否则，光照样式会从该面上被丢弃，在极端情况下会导致不真实的光照。
+u2579	<span style="color:#9fc5e8;"><b>外观</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 允许你选择一种光照样式。仅当 targetname ⟦2⟧ 被设置时才有效。请注意，在你地图中，一张面上最多只能受到 4 种不同光照样式的影响。否则，光照样式会从该面上被丢弃，在极端情况下会导致不真实的光照。
+u2580	<span style="color:#9fc5e8;"><b>自定义外观</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 允许你为未命名的光源设置自定义外观。为此，你需要输入 1 到 64 个字母（'a' 到 'z'），其中 'a' 代表很暗，'z' 代表很亮。普通光源的外观使用 'm'。Craig "⟦3⟧" ⟦2⟧ 编写的程序 <a href="https://twhl.info/wiki/page/VERC:_Custom_Lightstyle_Generator_v1.0">自定义光照样式生成器</a> 可能对你有所帮助。你输入的任何序列都会以约 8 赫兹的频率依次播放。这仅在设置了 targetname 时才有效。请注意，在你地图中，一张面上最多只能受到 4 种不同光照样式的影响。否则，光照样式会从该面上被丢弃，在极端情况下会导致不真实的光照。
+u2581	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span>
+u2582	点光源。
+u2583	始终更推荐使用 texlight，因为它们通常能产生更真实的光照。
+u2584	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置光源的名称，使其他实体可以触发它来开启和关闭光源。根据触发的使用类型：“开启”会打开光源，“关闭”会关闭光源，“切换”会切换光源。对此实体使用“移除目标”会移除光源，但不会移除光照样式（你可能只想把它关掉）。
+u2585	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在光源上不起作用，但必须留空才能使光源可切换。
+u2586	<b>11</b> : 慢速脉冲，无黑
+u2587	<b>"light" </b> : light
+u2588	<span style="color:#9fc5e8;"><b>游戏内 classname</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 供编译器使用。你无需设置此项。
+u2589	<b>12 </b> : 水下变异
+u2590	<span style="color:#9fc5e8;"><b>目标固体实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 其反弹光照将被切换的目标固体实体。
+u2591	<span style="color:#9fc5e8;"><b>自定义外观</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 未在 ⟦2⟧ 中测试。
+u2592	用作 <a href="/entity-guide/light_shadow">⟦1⟧</a> 的补充。light_bounce 可以动态切换来自目标实体的光照反弹。其工作方式与 ⟦2⟧ 相同——触发此实体会切换来自目标实体的反弹光照。请注意，目标实体需要在“⟦4⟧ 光照标记”中选中“不透明”。不支持多个或可切换的 ⟦3⟧。
+u2593	<span style="color:#9fc5e8;"><b>外观（不允许名称）</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 未在 ⟦2⟧ 中测试。
+u2594	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 反弹光照在开始时处于 ⟦3⟧ 状态（开始时应当恢复为 ⟦2⟧）。当笔刷在开始时可见时，请确保选中此项。
+u2595	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来切换“目标固体实体”上的光照反弹。
+u2596	<span style="color:#9fc5e8;"><b>阳光扩散</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 你可以控制 ⟦2⟧ 的阴影。当你想要根据光照类型添加更真实的阴影时，这会很有用——晴天时阴影更锐利，而多云或雨天时阴影更模糊：<img alt="" src="/user/pages/03.entity-guide/light_environment/light_environment.jpg">
+u2597	<span style="color:#9fc5e8;"><b>环境光颜色</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : 天空环境光的颜色和强度——来自天空本身的光，而非直接来自光源。例如，晴朗无云天气的环境光颜色会是浅蓝色。它主要影响处于阴影中的位置。
+u2598	此实体会让光从地图中所有带天空贴图的表面发出。可以用它来表现阳光、淡蓝色的月光，或地图环境中可能有的任何其他光线。它发出的光线和亮度应与你的地图环境相匹配，才能看起来正确。在物体属性中使用俯仰值和偏航罗盘来设置光照的目标。请注意，使用“⟦1⟧”贴图的笔刷不能有混合的面内容（整个天空笔刷都必须使用该贴图）。
+u2599	当使用 ⟦2⟧ 时，模型会忽略光源和 ⟦1⟧，只使用来自天空的光照。你可以使用将“是否为天空”键值设为“是”的 ⟦3⟧ 来解决这个问题，但仅在你需要时（例如你的地图很暗，模型无法获得点光源的光照）。
+u2600	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它。
+u2601	<span style="color:#9fc5e8;"><b>外观（不允许名称）</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 未在 ⟦2⟧ 中测试。
+u2602	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来切换“目标固体实体”上的阴影。
+u2603	<span style="color:#9fc5e8;"><b>目标固体实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 其投射的阴影将被切换的目标固体实体。
+u2604	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 阴影在开始时处于 ⟦3⟧ 状态（开始时应当恢复为 ⟦2⟧）。当笔刷在开始时可见时，请确保选中此项。
+u2605	允许地图制作者在所有会投射阴影的 ⟦3⟧ 实体之间切换阴影。与 ⟦1⟧ 搭配使用时效果最佳。要使用此实体，请将其放置在地图上的任意位置，并将其目标设为将在游戏内动态 ⟦4⟧ 的实体。将目标设为 ⟦2⟧ 会切换阴影。请注意，实体需要在“⟦6⟧ 光照标记”中选中“不透明”才能投射阴影。不支持多个或可切换的 ⟦5⟧。
+u2606	<span style="color:#9fc5e8;"><b>自定义外观</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 未在 ⟦2⟧ 中测试。
+u2607	<span style="color:#9fc5e8;"><b>内（明亮）角度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 以英寸为单位的角度，在此角度内光锥被完全照亮。它独立于外角度工作，因此你可以同时使用这两个键值，也可以只使用其中一个。
+u2608	<span style="color:#9fc5e8;"><b>外（渐隐）角度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 以英寸为单位的角度，光锥在此范围内（内角度之外）逐渐淡出。它独立于内角度工作，因此你可以同时使用这两个键值，也可以只使用其中一个。
+u2609	<span style="color:#9fc5e8;"><b>俯仰</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 俯仰决定光照方向：“0”为水平，“90”为从顶部垂直向下，“-90”为从底部垂直向上。你也可以改用 ⟦2⟧ 作为光照目标。
+u2610	其工作方式与 <a href="/entity-guide/light">⟦1⟧</a> 相同，只是发出的光会被限制在一个光锥内。你可以自定义光锥的大小和亮度。非常适合探照灯、车灯、路灯等。它比点光源更有氛围感，不过光锥内部的区域可能得不到足够的照明（提高 '-bounce' hlrad 编译参数的数值可能会略微增加 ⟦2⟧ 外的亮度）。
+u2611	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 聚光灯将指向的地图中实体的名称（最好是 <a href="/entity-guide/info_null">⟦2⟧</a>）。这会覆盖聚光灯的角度。
+u2612	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来开启和关闭光源。根据触发的使用类型：“开启”会打开光源，“关闭”会关闭光源，“切换”会切换光源。对此实体使用“移除目标”会移除 ⟦3⟧，但不会移除光照样式（你可能只想把它关掉）。
+u2613	<span style="color:#9fc5e8;"><b>是否为天空</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 使 ⟦3⟧ 模拟 <a href="/entity-guide/light_environment">⟦2⟧</a>，它会从所有天空贴图发出光线。这对于黑暗的地图很有用，模型在光照和 ⟦4⟧ 实体内会正确显示；而在普通的 ⟦5⟧ 中，所有模型的光照都来自天空，⟦6⟧ 光源会被忽略。
+u2614	其亮度的工作方式与“⟦1⟧”中的不同（它不会随贴图大小缩放），因此你不需要为了获得足够的亮度而乘以“贴图亮度”值。
+u2615	当你想要将某些值设为“0”时，需要将它们设为“0.0”。编辑器会忽略原始的“0”值。
+u2616	<span style="color:#9fc5e8;"><b>内（明亮）角度（默认 90）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 与 <a href="/entity-guide/light_spotlight">⟦2⟧</a> 中类似，用于模拟聚光灯的自定义数值。
+u2617	<span style="color:#9fc5e8;"><b>颜色（替换贴图颜色）</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : 留空，颜色会根据贴图颜色自动生成。
+u2618	<span style="color:#9fc5e8;"><b>过滤最大距离</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 排除中心距离此 ⟦2⟧ 较远的面。
+u2619	<span style="color:#9fc5e8;"><b>过滤实体 classname</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 与“传入类名过滤”相同，使用 <unknown>过滤类型</unknown>。
+u2620	<span style="color:#9fc5e8;"><b>texlight 前方的暗区间隙</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 将光源从贴图中向外移出几个单位（可指定数量或从预设值中选择）。当光线从笔刷中泄漏到与光照相反的方向时，这会很有用。示例：<img alt="" src="/user/pages/03.entity-guide/light_surface/light_surface.jpg">

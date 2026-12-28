@@ -1,0 +1,85 @@
+u1970	<span style="color:#9fc5e8;"><b>开始打开时触发</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当 ⟦2⟧ 开始打开时要触发的实体。触发使用类型可在下方指定。
+u1971	<span style="color:#9fc5e8;"><b>被阻挡时造成的伤害</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 对试图阻挡 ⟦2⟧ 的实体施加的伤害。
+u1972	多个 ⟦1⟧ 实体边缘相接时，除非相接的角都对齐到 64 单位网格，否则它们无法正确融合。
+u1973	<b>-13</b> : ⟦1⟧ : 将实体向上推动的水。
+u1974	<span style="color:#9fc5e8;"><b>触发时的消息</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 无实际作用。
+u1975	<b>-11</b> : ⟦1⟧ : 将实体向西推动的水。
+u1976	<span style="color:#9fc5e8;"><b>解锁语句覆盖</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当 ⟦2⟧ 打开时使用的语句，来自 "⟦3⟧.txt" 或自定义语句文件（可在地图属性中添加）。当你想用自己的语句覆盖锁定语句时很有用。
+u1977	<span style="color:#9fc5e8;"><b>解锁音效</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果 ⟦2⟧ 在未锁定时被 ⟦3⟧，则播放此音效。
+u1978	<b>1</b> : 可推动物体 (1) : ⟦1⟧ 和玩家可以打开此 ⟦2⟧
+u1979	<span style="color:#9fc5e8;"><b>碎块的方向与速度</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果“可破坏”设为 'Yes'，你可以选择碎块是相对于攻击来源、所受伤害和材质飞散（例如混凝土碎块飞散的速度较慢），还是随机飞散。这对通过触发摧毁的 ⟦2⟧ 没有效果。注意：把东西炸得满天飞，可比像什么都没发生一样只是掉在地上好玩多了。
+u1980	<b>-5</b> : 熔岩 : 会造成伤害的熔岩。
+u1981	<span style="color:#9fc5e8;"><b>对客户端免疫</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 需要将“可破坏”设为 'Yes'。可破坏的 ⟦2⟧ 可以被任何人或任何事物伤害，但如果玩家应属于这个特权群体，你可以禁用此设置。
+u1982	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，⟦2⟧ 会将其预定的打开和关闭位置对调，也就是说，它一开始处于打开位置，但会将其视为关闭位置。当你希望 ⟦3⟧ 一开始就处于打开状态并仍能获得正常光照，或在关闭 ⟦4⟧ 之前让节点图正常生成时，这会很有用。
+u1983	此实体用于创建水。游戏中，此实体的笔刷的每个平面都会按指定距离上下起伏。组成它的笔刷必须是长方体，最好对齐到 64 单位网格。它需要液态（'!'）贴图才能产生起伏效果。Func_water 也是一种门，可以像 <a href="/entity-guide/func_door">⟦1⟧</a> 一样被触发打开和关闭——这对 ⟦4⟧ 水很有用。Func_water 无论是关闭还是打开时都应接触地面，否则可能产生奇怪的错误或变得不可见。Func_water 与其他门类型一样具有可破坏功能（如果启用），但它无法被直接攻击（⟦5⟧）摧毁，不过你仍可以通过爆炸或范围攻击（例如 ⟦3⟧）摧毁 ⟦2⟧。
+u1984	<b>-12</b> : ⟦1⟧ : 将实体向南推动的水。
+u1985	<span style="color:#9fc5e8;"><b>仅爆炸物</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 需要将“可破坏”设为 'Yes'。通过此设置，你可以让 ⟦2⟧ 只对爆炸伤害作出反应。
+u1986	<span style="color:#9fc5e8;"><b>触发时破坏</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 需要将“可破坏”设为 'Yes'。你可以让 ⟦2⟧ 通过触发来破坏。这并不是上方键值的重复项。
+u1987	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，此 ⟦2⟧ 不会与同名的 ⟦3⟧ 同步移动。当你用同一个名称触发许多速度不同或移动距离不同的 ⟦4⟧ 时，这会很有用。如果不设置，同名的 ⟦5⟧ 实体会调整各自的速度，以同时⟦7⟧，在时间上以游戏引擎找到的第一个相关 ⟦6⟧ 的行为为准。
+u1988	<span style="color:#9fc5e8;"><b>移动音效</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : ⟦2⟧ 移动时播放的音效。
+u1989	<b>-3</b> : 水 : 简单的默认水。
+u1990	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 每当水完全“打开”或“关闭”时要触发的实体。触发使用类型为 'Toggle'。
+u1991	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 会（暂时）锁定此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用，并会播放锁定音效和语句。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体由所有可能的输入触发 ⟦8⟧ 时，⟦7⟧ 将被解锁。当 <a href="/entity-guide/multisource">⟦4⟧</a> 失去至少一个输入信号时，实体会再次被锁定。
+u1992	<b>512</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，怪物无法使此 ⟦2⟧ 移动。否则它们可以使其移动，即使它是一扇只能通过使用或只能通过触发的门，所以需要时别忘了设置此项！
+u1993	<b>-10</b> : ⟦1⟧ : 将实体向北推动的水。
+u1994	<span style="color:#9fc5e8;"><b>初始值</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 实体的起始值。通过 <a href="/entity-guide/trigger_copyvalue">⟦2⟧</a> 等其他实体访问它时，这也是当前值。
+u1995	这是一个逻辑实体，在被触发指定次数后会触发其目标。切换触发和开启触发会使计数加 1，关闭触发会使计数减 1。通过 <a href="/entity-guide/trigger_condition">⟦1⟧</a> 和 <a href="/entity-guide/trigger_condition">⟦2⟧</a> 可以创建与之等效的实体。
+u1996	<span style="color:#9fc5e8;"><b>限制值</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 触发目标所需的数值。
+u1997	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来增加或减少计数器。根据触发使用类型：'On' 或 'Toggle' 会使计数器加一，'Off' 会使计数器减一。可以被“移除目标”指定。
+u1998	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 触发后移除实体。
+u1999	当目标设为 ⟦1⟧ 时，⟦2⟧ 需要接收正常情况两倍的输入，除非选中“超过限制时触发”生成标记。
+u2000	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 当初始值高于限制值时触发目标。
+u2001	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 会（暂时）锁定此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用，被触发时不会计数 ⟦7⟧。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体由所有可能的输入触发 ⟦9⟧ 时，⟦8⟧ 将被解锁。当 <a href="/entity-guide/multisource">⟦4⟧</a> 失去至少一个输入信号时，实体会再次被锁定。
+u2002	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当计数器达到限制值，或选中“超过限制时触发”标记而超过该限制时要触发的实体。触发使用类型为 'Toggle'。
+u2003	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 触发后将实体重置为初始值。
+u2004	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当计数器达到限制值时要移除的实体。
+u2005	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 会（暂时）锁定此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用并且不会工作。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体由所有可能的输入触发 ⟦9⟧ 时，⟦7⟧ 将再次工作，并可以设置 ⟦8⟧ 的值。当 <a href="/entity-guide/multisource">⟦4⟧</a> 失去至少一个输入信号时，实体会再次被锁定。
+u2006	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来设置其目标 ⟦3⟧ 的值。所有触发使用类型的效果相同。可以被“移除目标”指定。
+u2007	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 要设置其值的 ⟦2⟧ 的名称。
+u2008	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 设置值时移除的实体。
+u2009	<span style="color:#9fc5e8;"><b>新值</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 要设置为 ⟦2⟧ 的值的数值。请注意，如果目标 ⟦3⟧ 设置为超过该值时触发，那么它也会被触发。
+u2010	允许你设置 <a href="/entity-guide/game_counter">⟦1⟧</a> 的值，并在所设值匹配 ⟦2⟧ 的目标值时使其触发。
+u2011	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : ⟦2⟧ 在触发后会从游戏中移除。
+u2012	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 会（暂时）锁定此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用并且不会工作。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体由所有可能的输入触发 ⟦8⟧ 时，⟦7⟧ 将再次工作，并可在被触发时结束游戏。当 <a href="/entity-guide/multisource">⟦4⟧</a> 失去至少一个输入信号时，实体会再次被锁定。
+u2013	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来结束地图。所有触发使用类型的效果相同。可以被“移除目标”指定。
+u2014	该实体在被触发时会结束地图，随后会加载地图循环中的下一张地图。一旦它被触发，所有实体都会停止运作。
+u2015	<span style="color:#9fc5e8;"><b>最大目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 达到“最大值”时要触发的目标。触发使用类型为 'On'。
+u2016	此实体会追踪当前在服务器上或正在连接服务器的玩家总数。达到“最小值”时，它会触发其“最小目标”；达到“最大值”时，会触发其“最大目标”。你不必同时使用最小值和最大值及其目标。实际上它们完全无关，之所以这样命名，只是为了提示预期用法：根据玩家数量阈值切换地图中的某些内容。你可以使用 "dmg" 键获取当前玩家数量，例如通过 <a href="/entity-guide/trigger_copyvalue">⟦1⟧</a> 或 <a href="/entity-guide/trigger_condition">⟦2⟧</a>。
+u2017	你可以通过引用 "dmg" 键值来访问此实体的当前玩家数值。
+u2018	此实体部分损坏，例如在地图切换后无法正常工作，而且你无法用它访问当前已连接的玩家数量。你可以改用 ⟦1⟧ 和 ⟦2⟧ 来替代此实体的行为。
+u2019	<span style="color:#9fc5e8;"><b>最大值</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 触发“最大目标”所需的玩家数量。
+u2020	<span style="color:#9fc5e8;"><b>最小值</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 触发“最小目标”所需的玩家数量。
+u2021	<span style="color:#9fc5e8;"><b>过滤玩家 targetname</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 设置后，只有具有该 targetname 的玩家才会让 ⟦2⟧ 计数 ⟦3⟧ 在玩家连接之前无法为其设置 targetname，所以别问我要怎么用这个功能。
+u2022	<span style="color:#9fc5e8;"><b>最小目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 达到“最小值”时要触发的实体。触发使用类型为 'On'
+u2023	与其他实体不同，⟦1⟧ 发送的是 'On' 输出而不是 'Toggle' 输出。
+u2024	<b>4</b> : 补充物品 : 仅当给定值大于当前值时设置物品。
+u2025	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，⟦2⟧ 实体不会为重生中的玩家配备装备，而只会响应直接触发，为其激活者配备装备。这使其主控失效。
+u2026	<b>1</b> : 修改物品栏 : 允许更改 .cfg 文件中的物品栏，并启用“物品栏模式”。
+u2027	<span style="color:#9fc5e8;"><b>装备模式</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置装备模式。
+u2028	<b>0</b> : 给予物品 : 按上文所述为玩家提供 ⟦1⟧。
+u2029	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 如果设置了 'Filter playername' 标记，则将要接收此 ⟦2⟧ 装备的唯一玩家的 targetname 设为此值。这可用于创建角色扮演地图（与设为 '0' 的 CVar ⟦4⟧ 配合使用时），或防止玩家每条命多次使用同一个可触发的 ⟦3⟧ 实体。
+u2030	<span style="color:#9fc5e8;"><b>队伍主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 目前无法使用。
+u2031	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 应用装备时要移除的实体。
+u2032	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果选中，还会给予此地图配置文件（mapname.cfg）中指定的武器，而不是忽略它。
+u2033	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来应用物品栏更改。所有触发使用类型的效果相同。可以被“移除目标”指定。
+u2034	<span style="color:#9fc5e8;"><b>物品栏模式</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 允许进行高级物品栏操作，并会在玩家重生时更改其装备。
+u2035	<b>0</b> : 设置物品 : 用给定物品覆盖物品栏。
+u2036	<b>3</b> : 移除物品 : 从物品栏中移除给定物品（如果存在）。
+u2037	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，⟦2⟧ 实体将移除触发玩家身上的所有 ⟦3⟧，然后重新为其配备装备。这可用于防止前述溢出问题。
+u2038	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果选中，此 ⟦2⟧ 只会为具有 'Player targetname' 的玩家配备装备（见下文）。
+u2039	<b>2</b> : 减少物品 : 从物品栏中减少给定物品。如果物品已存在，则从其数值中减去给定值。
+u2040	<b>1</b> : 增加物品 : 向物品栏中添加给定物品。如果物品已存在，则将数值相加。
+u2041	<b>5</b> : 限制物品 : 仅当给定值小于当前值时设置物品。
+u2042	⟦1⟧ 实体是管理玩家 ⟦10⟧ 装备配置的强大工具。随着地图推进，你可以逐步启用越来越多的 ⟦2⟧ 实体来扩充玩家的武器库，也可以允许玩家直接触发它。此实体在使用不当时会表现出奇怪的行为，因此请小心设置：基本上，在 Valve Hammer Editor 中查看其属性时，你需要禁用智能编辑模式，然后添加新的键值，其中键的名称是要提供的 ⟦11⟧ 的名称，值则是每个玩家应获得的数量。提供 uzi 时，请提供 ⟦3⟧ 或 ⟦4⟧ 之一，绝不要同时提供两者。对于武器数量，始终设为 1。提供的数量绝不能超过玩家可拾取 ⟦12⟧ 如果至少启用了一个 ⟦5⟧ 实体，则地图配置文件中的默认武器和弹药配置将被完全忽略。因此，如果你的地图使用了 ⟦6⟧ 实体，你可能需要一个始终启用的 ⟦7⟧ 实体来提供默认配置。某个 ⟦8⟧ 实体是否启用取决于其主控的状态。如果未设置主控，则它始终启用。当 ⟦9⟧ 被正常触发时，会为激活的玩家配备装备。请小心处理，因为给玩家无法拾取的东西 ⟦13⟧ 会生成并留在原地直到被拾取，可能导致服务器被大量物品淹没。
+u2043	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : ⟦2⟧ 使用一次后会从游戏中移除。
+u2044	点实体，会对它的激活者施加伤害。功能更丰富的版本请参阅 <a href="/entity-guide/trigger_hurt_remote">⟦1⟧</a>。
+u2045	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它对激活者施加伤害。所有触发使用类型的效果相同。可以被“移除目标”指定。
+u2046	<span style="color:#9fc5e8;"><b>施加的伤害</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置要施加的伤害量。可以杀死激活者。可以为负数，但不会将生命值治疗到超过 100，除非 'starthealth' 大于该值。
+u2047	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 会（暂时）锁定此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用，并且不会对玩家造成伤害。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体由所有可能的输入触发 ⟦8⟧ 时，⟦7⟧ 将被解锁。当 <a href="/entity-guide/multisource">⟦4⟧</a> 失去至少一个输入信号时，实体会再次被锁定。
+u2048	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 造成伤害时要移除的实体。
+u2049	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 造成伤害时要触发的实体。触发使用类型与接收到的类型相同。
+u2050	与其他实体不同，⟦1⟧ 发送与接收到类型相同的输出，而不是 'Toggle'。
+u2051	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :
+u2052	最初由 Valve 创建，在只有一个队伍的 Sven Co-op 中无法工作。你仍可以使用 <a href="/entity-guide/trigger_changevalue">⟦1⟧</a> 创建队伍，并更改激活者对应的 !activator 的 "classify" 键。
+u2053	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它。
+u2054	<span style="color:#9fc5e8;"><b>要使用的 ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :

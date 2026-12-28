@@ -1,0 +1,85 @@
+u0001	choice-type keyvalues are put into dropdown lists where you can see each option, cryptic ones are now documented
+u0002	updating entity guide would be so much quicker, any edit for shared keyvalues are now automatically reflected in every entity
+u0003	Since Google decided to drop support for Classic Google Sites, the original Sven Co-op Manor and all others google sites have been removed. I created new website where I have full control, more possibilities and no more headache with Google support.
+u0004	Entity Guide is now using my custom program that parses Sven Co-op ⟦1⟧ and generates data for each entity. After that, it binds my documentation to each of entity data and creates entity guide webpages automatically. This allowed me to keep entities description consistent, improved time of editing and adding new entities, and it will surely speed up future updates a lot. It also allowed me to add some cool features.
+u0005	keyvalues descriptions are much more consistent, the structure of documentation is solid, much more keyvalues are documented
+u0006	Welcome to brand new Sven Co-op Manor website!
+u0007	every keyvalue have now proper "raw" keyvalue name, hovering over it displays its variable type
+u0008	"target" keyvalue is documented for each entity separately, telling when the target is triggered and by which use-type
+u0009	documentation was not simply copied from older website but reviewed, fixed and improved when needed
+u0010	It's been a while, but here we go: brand new Entity Guide available <a href="/entity-guide">⟦1⟧</a>!
+u0011	audio in keyvalues that have sound choice (like moving sounds in ⟦1⟧) can now be easily played from within this keyvalue description
+u0012	<strong>Sven Co-op Manor has risen from the ashes, so get to work! Happy mapping!</strong>
+u0013	And here is a list of changes:
+u0014	Despite a lot of efforts, the website is still in progress and there are still things to be re-added from old Sven Co-op Manor including tutorials, cheat codes, list of skyboxes and others. I'll do my best to add them in a free time. Of course, I'm still open for suggestions on how to improve Sven Co-op Manor, you still can report any issues you find. Sorry if I didn't respond lately, had tough time finding free time.
+u0015	"targetname" keyvalue is also documented for each entity separately, telling what happens when entity is triggered, or if entity cannot be kill-targeted
+u0016	This site is created with great help of community. Thanks to Silencer - member of the ⟦1⟧ team who created original early version of entity guide, Trempler- member of the ⟦2⟧ team who helped me a lot with building entity guide, Outerbeast- for making a lot of effort finding all these errors and typos in documentation. Also all thanks to community for helping, expanding and keeping Sven Co-op Manor alive!
+u0017	Feel free to contact me whenever you have some questions, suggestions or found any problems with SCManor:
+u0018	<a href="https://discordapp.com/users/.banan2288">⟦1⟧</a> / <a href="https://steamcommunity.com/id/2288_banan/">⟦2⟧</a> / <a href="https://www.moddb.com/members/banan2288">⟦3⟧</a>
+u0019	As for support, I'd like to encourage you to donate to Sven Co-op Manor. Unfortunately, after the removal of Classic Google Sites, I was forced to buy my own hosting service. The good side of this is that Entity Guide was completely overhauled, I have more control over website look and content, and I'm happy that I can bring you documentation, tutorials and help you in creating worlds for Sven Co-op and other ⟦1⟧ games.
+u0020	You can also contribute by improving entity guide using ⟦2⟧ repository: <a href="https://github.com/CodeCaster28/SCManorDocs">⟦1⟧</a>
+u0021	Sven Co-op Manor - extensive entity guide and tutorials.
+u0022	<a href="/entity-guide/common_keyvalues"><img alt="Common Keyvalues" src="/user/pages/03.entity-guide/keyvalues.png"></a> <a href="/entity-guide/common_keyvalues">Common Keyvalues</a>
+u0023	<a href="/entity-guide/material_sounds"><img alt="Material Sounds" src="/user/pages/03.entity-guide/temp-guide.png"></a> <a href="/entity-guide/material_sounds">Material Sounds</a>
+u0024	<a href="/entity-guide/zhlt_keyvalues"><img alt="ZHLT Keyvalues" src="/user/pages/03.entity-guide/zhltbulb.png"></a> <a href="/entity-guide/zhlt_keyvalues">⟦1⟧ Keyvalues</a>
+u0025	<a href="/entity-guide/triggering_system"><img alt="Triggering System" src="/user/pages/03.entity-guide/triggersystem.png"></a> <a href="/entity-guide/triggering_system">Triggering System</a>
+u0026	<a href="https://wiki.svencoop.com/Class_Relationship_Table"><img alt="Monster Relations" src="/user/pages/03.entity-guide/monsters.png"></a> <a href="https://wiki.svencoop.com/Class_Relationship_Table">Monster Relations</a>
+u0027	<a href="/entity-guide/trigger_filtering"><img alt="Trigger Filtering" src="/user/pages/03.entity-guide/filtering.png"></a> <a href="/entity-guide/trigger_filtering">Trigger Filtering</a>
+u0028	Entity Guide
+u0029	<a href="/entity-guide/entity_cvars"><img alt="Entity CVARs" src="/user/pages/03.entity-guide/cvars.png"></a> <a href="/entity-guide/entity_cvars">Entity CVARs</a>
+u0030	<a href="/entity-guide/entity_sounds"><img alt="Entity Sounds" src="/user/pages/03.entity-guide/temp-guide.png"></a> <a href="/entity-guide/entity_sounds">Entity Sounds</a>
+u0031	<a href="/entity-guide/triggering_reference"><img alt="I/O Reference" src="/user/pages/03.entity-guide/inputoutput.png"></a> <a href="/entity-guide/triggering_reference">⟦1⟧ Reference</a>
+u0032	<a href="/entity-guide/entity_rendering"><img alt="Entity Rendering" src="/user/pages/03.entity-guide/rendering.png"></a> <a href="/entity-guide/entity_rendering">Entity Rendering</a>
+u0033	<a href="/entity-guide/entity_keyvalues"><img alt="Entity Keyvalues" src="/user/pages/03.entity-guide/flags.png"></a> <a href="/entity-guide/entity_keyvalues">Entity Keyvalues</a>
+u0034	<a href="/entity-guide/custom_keyvalues"><img alt="Custom Keyvalues" src="/user/pages/03.entity-guide/customkey.png"></a> <a href="/entity-guide/custom_keyvalues">Custom Keyvalues</a>
+u0035	Keyvalues
+u0036	<input type="checkbox" id="displaycommon"><label for="displaycommon"> Display Common Keyvalues</label>
+u0037	<span style="color:#9fc5e8;"><b>⟦2⟧ Function</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of the function to use from already parsed .as script files when entity is destroyed (killed) in any way. If the function belongs to namespace, you must use prefix with the namespace name (e.g. mynamespace::⟦3⟧) for the keyvalue.
+u0038	Flags
+u0039	<span style="color:#9fc5e8;"><b>Pitch Yaw Roll (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Where Z means Y and Y means Z, that is, when you're thinking Hammer-grid. (Hammer uses Z for height and Y for depth, while every other sane 3D-application does this the other way round; nonetheless this keyvalue description has the letters in the conventional order) This, technically, is a 3D-vector containing Euler-angles to describe either the entity's rotation or direction of effect. E.g. a ⟦2⟧ will use this as its initial rotation, while a ⟦3⟧ will keep its original alignment and use this for the direction of its push-effect instead. Euler-angles are a hierarchical system to determine an object's orientation in 3D-space. A yaw-value of 0 would mean the entity would face east. (right in top-down view) 90 would mean it would face north. (up in top-down-view) After yaw, pitch is applied. Think aiming ⟦4⟧ with your character in first person. At last, the roll-value is applied. Think your character falling over sideways in first person. Some entities, mostly point entities, do not use the angles keyvalue for any purpose.
+u0040	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Delay before trigger entity specified in "Target".
+u0041	If 'Move to position' is set to 'Instantaneous' and you have an action animation set, the monster may freeze up and no longer react.
+u0042	<span style="color:#9fc5e8;"><b>Search Radius</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Radius, in units, in which to search for a valid target monster. This will only work if you specified a monster classname for 'Target monster'.
+u0043	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If the action animation is a death animation, causing the monster to die, the corpse will not fade out.
+u0044	<span style="color:#9fc5e8;"><b>Repeat Rate ms</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Delay, in milliseconds, between checks for whether a valid target monster is within search radius or not. Set this to a large value if not used, as the game even does the check when the 'Search radius' is zero. Setting zero here means that it will check every server frame.
+u0045	<span style="color:#9fc5e8;"><b>Target Monster</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of the monster which shall do the sequence. When referencing multiple monsters, only one will react. If you want to make use of the search radius, you can also set a monster classname here.
+u0046	<span style="color:#9fc5e8;"><b>⟦2⟧ Schedule when done</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Allows you to have the monster's ⟦3⟧ schedule change when the sequence is done.
+u0047	<b>5 </b> : No - Turn to Face : Monster will end the sequence with looking in the same direction as the ⟦1⟧
+u0048	<b>4 </b> : Instantaneous : The monster will be teleported to the ⟦1⟧'s position instantly.
+u0049	<b>1 </b> : Ambush : Monster will be in an attentive state and encounter enemies more actively.
+u0050	<span style="color:#9fc5e8;"><b>Move to Radius</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : When the monster hits the supplied radius around the script, it'll stop moving and start its sequence. Useful when the area around the ⟦2⟧ is hard to navigate or you want your monster to stop in a distance from the ⟦3⟧ no matter from which direction the monster comes.
+u0051	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The ⟦2⟧ won't be removed after finishing, allowing to use it again.
+u0052	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to play animation. Every trigger use-type works uniformly. Kill-targeting this entity will remove it from map but won't stop animation.
+u0053	<span style="color:#9fc5e8;"><b>Action Animation</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of the animation to play when the monster arrives at the ⟦2⟧'s location. Animation names and animations vary between monsters. A model viewer like Jed's Half-Life Model Viewer allows you to look at the animations of a Half-Life model file. The action animation is optional.
+u0054	<b>2 </b> : Run : Run to position. Requires run animation in monster model.
+u0055	<b>1 </b> : Walk : Walk to position. Requires move animation in monster model.
+u0056	<span style="color:#9fc5e8;"><b>Move to Position</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Here, you can set in which manner the monster will move to the ⟦2⟧, or to not have it move there at all.
+u0057	<b>0 </b> : No : Don't move.
+u0058	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger when animation ends. Trigger use-type is 'Toggle'.
+u0059	<b>0 </b> : Default ⟦1⟧ : Nothing changes.
+u0060	Same as <a href="/entity-guide/scripted_sequence">⟦1⟧</a>, except that this always overrides the ⟦2⟧ and never allows any interruptions.
+u0061	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0062	<b>0</b> : Off
+u0063	<b>0</b> : None
+u0064	<b>8</b> : 8 - 2,048 units
+u0065	<b>6</b> : 6 - 1,536 units
+u0066	<b>3</b> : 3 - 768 units
+u0067	<b>1</b> : 1 - 256 units
+u0068	<b>11</b> : 11 - 2,816 units
+u0069	<b>9</b> : 9 - 2,304 units
+u0070	<b>16</b> : 16 - 4,096 units
+u0071	<b>7</b> : 7 - 1,792 units
+u0072	<b>2</b> : 2 - 512 units
+u0073	<b>5</b> : 5 - 1,280 units
+u0074	<b>13</b> : 13 - 3,328 units
+u0075	<b>12</b> : 12 - 3,072 units
+u0076	<b>14</b> : 14 - 3,584 units
+u0077	<b>10</b> : 10 - 2,560 units
+u0078	<b>15</b> : 15 - 3,840 units
+u0079	<b>4</b> : 4 - 1,024 units
+u0080	<b>1</b> : Square Wave
+u0081	<b>2</b> : Big Machine
+u0082	<b>14</b> : Very low pitch
+u0083	<b>19</b> : Oscillate ⟦1⟧
+u0084	<b>26</b> : Planet X
+u0085	<b>0</b> : 0 - 0 units

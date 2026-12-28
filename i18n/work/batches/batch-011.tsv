@@ -1,0 +1,85 @@
+u0846	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to emit blood (if place available). Every trigger use-type works uniformly. Can be kill-targeted.
+u0847	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Instead of a mere blood splash, a blood stream from multiple particles will fly through the air. Basically, this means more blood.
+u0848	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, instead of the direction set by the ⟦2⟧'s angles, a random direction will be used into which the blood splash will splatter.
+u0849	<b>0 </b> : Red (Human)
+u0850	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the blood splash will be created somewhere at the activating player's head.
+u0851	Point entity which, when triggered, creates a blood splash at its origin, which can cause blood decals on nearby walls, ceiling and floor.
+u0852	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, blood will appear on a nearby wall, ceiling or floor.
+u0853	<b>1 </b> : Yellow (Alien)
+u0854	<span style="color:#9fc5e8;"><b>Amount of blood (damage to simulate)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Greater amount causes the decal to be more likely to appear, more blood to appear and the blood to fly faster. Above 255, blood won't fly faster anymore. Basically, greater values simulate greater damage.
+u0855	<span style="color:#9fc5e8;"><b>Blood Color</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Choose from one of two exciting colors.
+u0856	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The ⟦2⟧ entity will start off.
+u0857	A brush entity which creates bubbles at random positions inside it, which float up regardless of whether being in water or air and only are removed when hitting a water surface or solid wall. The bubbles sizes and rising-speed will vary slightly randomly.
+u0858	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to enable or disable bubbles. Depending on trigger use-type: 'On'- ⟦3⟧ bubbles, 'Toggle'- toggle bubbles, 'Off'- disable bubbles. Can be kill-targeted.
+u0859	<span style="color:#9fc5e8;"><b>Bubble frequency</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : How often the amount of bubbles set by "Bubble Density" shall be created per second. Maximum is 20.
+u0860	<span style="color:#9fc5e8;"><b>Bubble density</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : The amount of bubbles to create per interval.
+u0861	<span style="color:#9fc5e8;"><b>Speed of Current</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Sets the horizontal movement speed of the bubbles, to simulate them being in a current. The direction is set by the ⟦2⟧'s yaw. You cannot make the bubbles move downwards by trying to rotate the entity upside down.
+u0862	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the explosion shows no fireball.
+u0863	Point entity which, when triggered, creates an explosion which damages everything damageable around it.
+u0864	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to create explosion. Every trigger use-type works uniformly. Can be kill-targeted.
+u0865	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the explosion shows no smoke.
+u0866	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the explosion deals no damage.
+u0867	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the explosion causes no decal.
+u0868	<span style="color:#9fc5e8;"><b>Magnitude</b></span> <kbd class="tooltip" data-tooltip="Integer">⟦1⟧</kbd> : Explosion magnitude. Greater values mean bigger explosion size and damage. Note that explosion damage values above 200 are known to cause damage even through walls.
+u0869	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the ⟦2⟧ entity won't be removed after being triggered, so you can use it again.
+u0870	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the explosion creates no sparks.
+u0871	<span style="color:#9fc5e8;"><b>Fade Alpha</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how ⟦2⟧ the effect is at its peak (Hold fade). 0 means transparent. 255 means opaque.
+u0872	<span style="color:#9fc5e8;"><b>Fade Color (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : The color to use.
+u0873	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to start fade effect. Every trigger use-type works uniformly. Triggering fade that is in progress restarts fade. Can be kill-targeted but fade effect will play to it's end.
+u0874	<span style="color:#9fc5e8;"><b>Hold Fade (seconds)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Time, in seconds, the fully ⟦2⟧ yet faded-out state will stay.
+u0875	<span style="color:#9fc5e8;"><b>Duration (seconds)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Time, in seconds, the effect will fade ⟦2⟧
+u0876	Point entity which, when triggered, causes the players' screens to have an in- or out-fading color to be drawn over them. It's possible to create static screen color modulation by retriggering this entity in a loop.
+u0877	Sum of "Duration" and "Hold Fade" time can be maximum ~18 seconds long, then ⟦1⟧ ends. Trigger it multiple times to keep it for longer time, use more than one ⟦2⟧ if you need first one for color transition, and second one for still target color.
+u0878	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, only the player who activated this entity will be affected by it.
+u0879	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, instead of fading to the color specified, the screen will fade out from it, meaning the color will apply suddenly. Good for a flashbang effect.
+u0880	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, instead of drawing the color layer over the screen, the color you set will be used as a color filter. E.g., when you set the color to pure green, any red and blue will be removed from the player's screen.
+u0881	Entity which creates a fog effect within a specific area around it. Fog, unfortunately, will only show to players who have it enabled in their options.
+u0882	<span style="color:#9fc5e8;"><b>Fog Color (⟦2⟧)</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : The color of the fog.
+u0883	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to control fog. Depending on trigger use-type: 'On'- enable fog, 'Off'- disable fog, 'Toggle'- toggle fog. Can be kill-targeted which removes fog effect as well.
+u0884	<span style="color:#9fc5e8;"><b>Start Distance</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Distance, in units, at which the fog starts to be visible. This needs to be greater than zero.
+u0885	Fog works only for OpenGL graphics mode.
+u0886	Entities with 'Render mode' set to other than 'Normal' (including sprites) are not affected by ⟦1⟧.
+u0887	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The ⟦2⟧ entity will start disabled and needs to be triggered in order for fog to show.
+u0888	<span style="color:#9fc5e8;"><b>End Distance</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Distance, in units, at which the fog appears opaque. This needs to be greater than the start distance.
+u0889	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, instead of particles appearing to be sucked into one point, they will be blown out of this point, like particle-explosion.
+u0890	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to create funnel effect. Every trigger use-type works uniformly. Triggering fade that is in progress restarts fade. Can be kill-targeted but funnel will emmit it's end.
+u0891	When triggered, this creates a large portal funnel particle effect of green particles being sucked into one point as can be seen in Half-Life's single player mode in the Black Mesa experiment accident scene. This creates many temporary entities and the entity is removed after use. The particles will appear in a large area above the ⟦1⟧ and be sucked into it. You can adjust the effect's rotation by changing the ⟦2⟧'s angles. This effect is purely visual.
+u0892	<span style="color:#9fc5e8;"><b>Custom sprite</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : Allows you to set a custom sprite.
+u0893	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the ⟦2⟧ can be triggered multiple times.
+u0894	<b>0 </b> : Off
+u0895	<b>1 </b> : On
+u0896	<b>2 </b> : Dead
+u0897	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to set global state. Every trigger use-type works uniformly. Can be kill-targeted.
+u0898	<span style="color:#9fc5e8;"><b>Initial State</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : If the 'Set initial state'-flag is set, the given global state will be set to the state specified here. 'Dead' removes the global state in case it exists and should act before any entities can read its global state and won't read anything at all, resulting in default behaviour. For some reason, 'Toggle' is not an option here, possibly because of the undefined case of a non-existing/'uninitialized' global state being told to toggle.
+u0899	<span style="color:#9fc5e8;"><b>Global State to Set</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of the global state to set. If it does not exist, it will be created.
+u0900	The ⟦2⟧ entity provides the decisive functionality for allowing entity-interaction between maps. More accurately, it allows you to ⟦3⟧ a global variable by a name of your choice. Global variables are set to a use-type of 'On' or 'Off', which can then be used by some entities as their state. E.g. the <a href="/entity-guide/multisource">⟦1⟧</a> entity can be set to read its state from a global variable at map load, unless you are having triggers targeting it. This could, for example, be used to make a key for some door collected in one map allow a specific door to be opened in another map.
+u0901	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the given global state will be set to the given initial state on map load.
+u0902	<b>3 </b> : Toggle
+u0903	<span style="color:#9fc5e8;"><b>Trigger Mode</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : How to set the global state. Shall it be set to 'On', 'Off', or shall its current state be toggled? If you specify 'Dead', that will delete the global state if it exists.
+u0904	<span style="color:#9fc5e8;"><b>Sprite Name</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : Set a sprite to be displayed. Path start in modification's folder.
+u0905	The ⟦2⟧ is a castrated <a href="/entity-guide/env_sprite">⟦1⟧</a>. Use that instead for more features.
+u0906	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Can't be triggered, use <a href="/entity-guide/env_sprite">⟦2⟧</a> for this. Can be kill-targeted.
+u0907	<span style="color:#9fc5e8;"><b>Scale</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set the scale of the sprite effect. This defaults to 0.25 if not set.
+u0908	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to ⟦3⟧ laser. Depending on trigger use-type: 'On'- enable laser, 'Off'- disable laser, 'Toggle'- toggle laser. Can be kill-targeted.
+u0909	A less advanced version of <a href="/entity-guide/env_beam">⟦1⟧</a>. Creates a toggleable laser between itself and its target.
+u0910	The noise-value does not affect the area in which damage will be applied. The damage area only depends on starting point, ending point and the laser's width.
+u0911	In case multiple entities match the name specified under "Target of Laser", the ⟦1⟧ entity will pick one randomly.
+u0912	<span style="color:#9fc5e8;"><b>Target of Laser</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity at which the beam ends.
+u0913	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, sparks will be emitted at the target of the laser.
+u0914	Setting a "Render ⟦1⟧" makes no change whatsoever.
+u0915	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, a bullethole decal will be created whenever the beam hits a surface.
+u0916	Contrary to what you may have read elsewhere, it is not possible to alter how fine a laser will be, as in, of how many segments it will consist.
+u0917	<span style="color:#9fc5e8;"><b>End Sprite</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : This sprite is placed where the laser beam ends.
+u0918	The only thing this entity has that the ⟦1⟧ doesn't is "End Sprite". Unless you need this, it's probably best to use ⟦2⟧ instead.
+u0919	<span style="color:#9fc5e8;"><b>Texture Scroll Rate (0-100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : The texture of the laser is not supposed to be displayed statically. Setting a texture scroll rate gives a visual effect of an actual, moving electric current. The value you set here specifies how often the texture will scroll for the length of its own height per second.
+u0920	<span style="color:#9fc5e8;"><b>Damage / second</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Average damage per second for the laser.
+u0921	<span style="color:#9fc5e8;"><b>Sprite Name</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : Set the sprite to use to display the bolt. Path starts in mod-folder.
+u0922	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Causes the laser to be activated from map load onwards.
+u0923	<span style="color:#9fc5e8;"><b>Width of beam (pixels<em>0.1 0-255)</em></b></span><em> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set the width of the ⟦2⟧ in inches </em> 0.25. Note that one unit in Valve Hammer Editor equals one inch and the beam texture you are using possibly has entirely transparent sides, so the beam may appear a bit thinner than expected.
+u0924	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, sparks will be emitted at the ⟦2⟧.
+u0925	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Everyone will see the message, instead of only the !activator.
+u0926	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The message can show up only once.
+u0927	<b>0 </b> : Small Radius
+u0928	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to display message.
+u0929	<span style="color:#9fc5e8;"><b>Volume 0-10</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : The volume, from 0 to 10, to play the sound at.
+u0930	<span style="color:#9fc5e8;"><b>Sound Radius</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : The radius in which the sound can be heard.

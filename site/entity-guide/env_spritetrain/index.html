@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>env_spritetrain · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="env_spritetrain 实体类似于 env_sprite，后者可以沿 path_corner 实体移动，就像 func_train 那样。曾想过让火焰沿着导火索一路烧向炸弹吗？这个实体正适合你。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/env_spritetrain">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>env_spritetrain</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>env_spritetrain 实体类似于 <a href="../../entity-guide/env_sprite/index.html">env_sprite</a>，后者可以沿 <a href="../../entity-guide/path_corner/index.html">path_corner</a> 实体移动，就像 <a href="../../entity-guide/func_train/index.html">func_train</a> 那样。曾想过让火焰沿着导火索一路烧向炸弹吗？这个实体正适合你。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 env_spritetrain 的名称，使其他实体可以触发它以开始或停止精灵的移动。根据触发使用类型：'On'——开始移动，'Off'——停止移动，'Toggle'——切换移动状态。可被指定为移除目标，但精灵不会被移除，只有 'train' 部分会被移除。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>全局实体名称</b></span> <kbd class="tooltip" data-tooltip="string">globalname</kbd> : 实体的全局名称，允许在多个地图中拥有同一个实体（例如 map1 和 map2 中的电梯具有相同的“全局实体名称”，这会告诉引擎将这些实体视为同一个实体，因此所有电梯设置、位置、动作等都会在地图切换的瞬间复制到另一个地图）。</p>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<span style="color:#cae4fc;"><b>渲染键值</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染 FX</b></span> <kbd class="tooltip" data-tooltip="choices">renderfx</kbd> : 设置自定义渲染 FX 效果。仅当“渲染模式”设置为 'Normal' 以外的值时有效</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 默认渲染。</li>
+<li><b>1</b> : 慢速脉冲 : 透明度在循环中缓慢地淡入淡出。</li>
+<li><b>2</b> : 快速脉冲 : 透明度在循环中快速地淡入淡出。</li>
+<li><b>3</b> : 慢速宽脉冲 : 透明度在循环中缓慢地大幅度淡入淡出。</li>
+<li><b>4</b> : 快速宽脉冲 : 透明度在循环中快速地大幅度淡入淡出。</li>
+<li><b>9</b> : 慢速频闪 : 规则地慢速 appearing/dissapearing.</li>
+<li><b>10</b> : 快速频闪 : 规则地快速 appearing/dissapearing.</li>
+<li><b>11</b> : 更快频闪 : 规则地极快 appearing/dissapearing.</li>
+<li><b>12</b> : 慢速闪烁 : 随机慢速 appearing/dissapearing.</li>
+<li><b>13</b> : 快速闪烁 : 随机快速 appearing/dissapearing.</li>
+<li><b>5</b> : 慢速淡出消失 : 不起作用。缓慢淡出直至完全隐形。仅在实体生成时，或在运行时更改了它的“渲染 FX”（例如通过 env_render）时生效一次。需要较高的“FX 特效量”</li>
+<li><b>6</b> : 快速淡出消失 : 不起作用。快速淡出直至完全不可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较高的“FX 量”</li>
+<li><b>7</b> : 慢速变为固体 : 不起作用。从不可见缓慢淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>8</b> : 快速变为固体 : 不起作用。从不可见快速淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>14</b> : 恒定辉光 : 仅适用于 'Glow' 渲染模式的精灵。禁用精灵缩放。</li>
+<li><b>15</b> : 扭曲 : 随机扭曲，循环。</li>
+<li><b>16</b> : 全息（扭曲 + 淡出） : 应用“随机扭曲”+“脉冲”，循环播放。</li>
+<li><b>17</b> : 死亡玩家（DONT USE！）</li>
+<li><b>18</b> : 爆炸（类似 Garg）</li>
+<li><b>19</b> : 辉光壳层 : 为模型添加漂亮的动态辉光壳层。可以应用颜色。“FX 特效量”控制辉光壳层的大小。</li>
+<li><b>20</b> : ClampMinScale（精灵）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染模式</b></span> <kbd class="tooltip" data-tooltip="choices">rendermode</kbd> : 渲染模式决定此实体的渲染方式。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 普通渲染。实体将接受光照，但精灵除外。使用此项时“FX 特效量”不再适用。</li>
+<li><b>1</b> : 颜色 : 仅限笔刷实体：此实体不会渲染贴图，而是整体显示为一种颜色，由“FX 特效颜色”设置。“FX 特效量”设置透明度。0 表示不可见，255 表示完全不透明。</li>
+<li><b>2</b> : 贴图 : 仅渲染贴图。实体不会接受光照，而是按贴图原样渲染。“FX 特效量”用于设置透明度。0 表示不可见，255 表示完全不透明。这用于窗户等透明物体。提示：如果只用单个实体制作一扇隔开暗室与亮室的窗户，可以给从暗室看到的一侧应用比从亮室看到的一侧更亮的玻璃贴图。这样，从两侧看窗户的亮度都会显得真实，而不只是其中一侧。通常，越暗的房间需要越低的渲染量，让玻璃更加透明，否则窗户会亮得不合常理。</li>
+<li><b>3</b> : 辉光 : 仅限精灵。无论你与它的距离如何，精灵看起来大小都相同。此外，你离它越远，它就越不明显（在约 500 个单位远时已几乎不可见）。适合用于灯光光晕。此模式以叠加模式渲染精灵。</li>
+<li><b>4</b> : 固体 : 仅笔刷实体。笔刷实体中所有以 '{' 开头的贴图，其调色板的最后一种颜色（通常为蓝色、黑色或紫色）会被渲染为完全透明。这用于带镂空部分的贴图，例如格栅和栏杆。需要将“FX 特效量”设置为大于 0 的值，通常为 255。</li>
+<li><b>5</b> : 叠加 : 与“渲染模式”的“贴图”作用相同，只不过实体的外观会叠加到背景上，而不是取平均值。这意味着贴图中的黑色像素会完全透明，而全亮像素则以“FX 特效量”除以 255 的系数叠加。这常用于表示发光亮点的精灵，以及用覆盖层 func_illusionaries 让计算机贴图呈现出许多细小的发光灯、屏幕及其他元素的外观。渲染量为 255 时很明亮，0 时不可见。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>FX 特效量 (1 - 255)</b></span> <kbd class="tooltip" data-tooltip="integer">renderamt</kbd> : 当使用的“渲染模式”不是“普通”时采用的渲染量。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>FX 特效颜色 (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">rendercolor</kbd> : 与“渲染模式”的“颜色”和“辉光”配合使用，用于设置颜色。也会设置“辉光壳层”渲染模式下的颜色。</p>
+</div>
+</div>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<span style="color:#cae4fc;"><b>移动与停止音效</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>移动音效</b></span> <kbd class="tooltip" data-tooltip="choices">movesnd</kbd> : env_spritetrain 移动时播放的音效。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 无音效</li>
+<li><b>1</b> : 大型电梯 1<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev 1"><source src="../../assets/user/pages/03.entity-guide/audio/big-elev-1.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>2</b> : 大型电梯 2<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev 2"><source src="../../assets/user/pages/03.entity-guide/audio/big-elev-2.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>3</b> : 科技电梯 1<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="tech elev 1"><source src="../../assets/user/pages/03.entity-guide/audio/tech-elev-1.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>4</b> : 科技电梯 2<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="tech elev 2"><source src="../../assets/user/pages/03.entity-guide/audio/tech-elev-2.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>5</b> : 科技电梯 3<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="tech elev 3"><source src="../../assets/user/pages/03.entity-guide/audio/tech-elev-3.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>6</b> : 货运电梯 1<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="freight elev 1"><source src="../../assets/user/pages/03.entity-guide/audio/freight-elev-1.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>7</b> : 货运电梯 2<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="freight elev 2"><source src="../../assets/user/pages/03.entity-guide/audio/freight-elev-2.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>8</b> : 重型电梯<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="heavy elev"><source src="../../assets/user/pages/03.entity-guide/audio/heavy-elev.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>9</b> : 齿条电梯<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rack elev"><source src="../../assets/user/pages/03.entity-guide/audio/rack-elev.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>10</b> : 导轨电梯<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rail elev"><source src="../../assets/user/pages/03.entity-guide/audio/rail-elev.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>11</b> : 吱嘎电梯<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="squeek elev"><source src="../../assets/user/pages/03.entity-guide/audio/squeek-elev.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>12</b> : 异形电梯 1<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="odd elev 1"><source src="../../assets/user/pages/03.entity-guide/audio/odd-elev-1.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>13</b> : 异形电梯 2<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="odd elev 2"><source src="../../assets/user/pages/03.entity-guide/audio/odd-elev-2.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>移动音效循环？</b></span> <kbd class="tooltip" data-tooltip="choices">movesnd_loop</kbd> : 设置 "Move Sound" 在移动期间是否循环播放，直至停止。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-6" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-6">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 否</li>
+<li><b>1</b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>停止音效</b></span> <kbd class="tooltip" data-tooltip="choices">stopsnd</kbd> : env_spritetrain 停止移动时播放一次的音效。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-7" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-7">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 无音效</li>
+<li><b>1</b> : 大型电梯停止 1<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev stop1"><source src="../../assets/user/pages/03.entity-guide/audio/big-elev-stop-1.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>2</b> : 大型电梯停止 2<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="big elev stop2"><source src="../../assets/user/pages/03.entity-guide/audio/big-elev-stop-2.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>3</b> : 货运电梯停止<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="freight elev stop"><source src="../../assets/user/pages/03.entity-guide/audio/freight-elev-stop.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>4</b> : 重型电梯停止<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="heavy elev stop"><source src="../../assets/user/pages/03.entity-guide/audio/heavy-elev-stop.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>5</b> : 齿条停止<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rack stop"><source src="../../assets/user/pages/03.entity-guide/audio/rack-stop.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>6</b> : 导轨停止<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="rail stop"><source src="../../assets/user/pages/03.entity-guide/audio/rail-stop.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>7</b> : 吱嘎停止<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="squeek stop"><source src="../../assets/user/pages/03.entity-guide/audio/squeek-stop.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>8</b> : 快速停止<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="quick stop"><source src="../../assets/user/pages/03.entity-guide/audio/quick-stop.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>移动音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">noise</kbd> : env_spritetrain 移动时要使用的音效文件。当你不想使用默认音效列表中的音效时很有用。此项会覆盖默认的 "Move Sound" 音效。注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>停止音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">noise1</kbd> : env_spritetrain 停止移动时要使用的音效文件。当你不想使用默认音效列表中的音效时很有用。此项会覆盖默认的 "Stop Sound" 音效。注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>音效音量 0.0 - 1.0</b></span> <kbd class="tooltip" data-tooltip="string">volume</kbd> : 移动音效和停止音效的音量。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Sound Replacement File</b></span> <kbd class="tooltip" data-tooltip="string">soundlist</kbd> : 允许你为 env_spritetrain 的音效设置音效替换文件。路径从 'svencoop/sound/mapname' 开始，其中 'mapname' 是你的地图名称。你可以使用 '../' 进入上级目录。有效的音效替换文件包含一行或多行，每行有两个以空格分隔并用引号包裹的音效路径。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始，此时不能使用 '../' 进入上级目录。这些音效不需要使用 <a href="../../entity-guide/custom_precache/index.html">custom_precache</a> 点实体进行预缓存。</p>
+</div>
+</div>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>首个停靠目标</b></span> <kbd class="tooltip" data-tooltip="target_source">target</kbd> : 第一个 <a href="../../entity-guide/path_corner/index.html">path_corner</a> 的名称（即列车开始的位置）。地图开始时，env_spritetrain 会被传送到此位置，无论它被放置在哪里。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>速度（单位每秒）</b></span> <kbd class="tooltip" data-tooltip="integer">speed</kbd> : 移动速度，以每秒单位数计。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>遵循触发模式</b></span> <kbd class="tooltip" data-tooltip="choices">m_iObeyTriggerMode</kbd> : 控制 env_spritetrain 在不同使用类型触发时的行为。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-8" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-8">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 否 : 'Off'、'On' 和 'Toggle'——切换 env_spritetrain 的移动。</li>
+<li><b>1</b> : 是 : 'On'——开始移动，'Off'——停止移动，'Toggle'——切换移动状态。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>精灵名称</b></span> <kbd class="tooltip" data-tooltip="sprite">model</kbd> : 在此处设置精灵。路径从模组的文件夹开始。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>精灵缩放</b></span> <kbd class="tooltip" data-tooltip="string">scale</kbd> : 精灵的缩放系数。未设置时默认为 0.25。</p>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>2048 </b> : <span style="color:#9fc5e8;">Not in Deathmatch</span> : 在 Sven Co-op 中已废弃。使该实体不出现在多人游戏中。</p>
+</li>
+</ul>
+</div>
+<div class="notices blue">
+<p>Spritetrain 对网络代码的效率较低。应尽可能少用，并且只临时使用。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/env_spritetrain" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>自定义键值 · 实体指南 · Sven Co-op Manor 中文</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="自定义键值：06-Jul-2023">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/custom_keyvalues">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="active">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>Custom Keyvalues</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>06-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<h3>简介</h3>
+<hr>
+<p>自定义键值是 Sven Co-op 4.6 引入的新功能。借助自定义键值，你可以在任何实体上以任何你想要的名称存储任意多的信息。普通键值会被读入实体的内部数据结构，未知键值则会被丢弃；而自定义键值只会简单地存储在相应实体上。实体本身并不关心你设置了什么。自定义键值以美元符号（'$'）开头，后跟类型说明符。</p>
+<p>当访问未设置的自定义键值时，游戏会读取类型说明符，将变量初始化为整数（整数）、浮点数（小数）、向量（3 个浮点数的三元组）或字符串（text/text-fragment/array 个字符），并为所有数值类型初始化默认值 0，为字符串类型初始化为空字符串。存在以下 4 种类型说明符，其中下划线是它们的一部分：</p>
+<p><strong>"$i_"</strong> 使自定义键值成为整数（-2147483648 到 2147483647）<br> <strong>"$f_"</strong> 使自定义键值成为浮点数<br> <strong>"$v_"</strong> 使自定义键值成为三维向量，由 3 个浮点数组成<br> <strong>"$s_"</strong> 使自定义键值成为字符串<br></p>
+<p>示例："<em>$i_donutseaten</em>"、"<em>$f_healthreserve</em>"、"<em>$v_vectortoenemy</em>"、"<em>$s_infotext</em>"。</p>
+<p>关于浮点数据类型的说明：该数据类型可以表示小数点前超过 30 位的巨大数值，正数和负数范围皆然。然而，数值离 0.0 越远，其表示的精度就越低。例如，在浮点数据类型中，10.4 与实际值的接近程度足以让你认为它们几乎相同，但 10000.4 实际上会变成约 10000.400391。这一点通常无关紧要，取决于你需要多高的精度。</p>
+<p>什么是向量：简单来说，就是一组 3 个浮点数，要么用于表示俯仰、偏航和翻滚，从而在三维空间中定义一个角度；要么表示 x、y、z 三个方向上的范围，用来在三维空间中定义方向和距离。例如，当你从摩天大楼顶部助跑起跳时，你会得到很大的负 z-/height-velocity 和一些 y-/forward-velocity，但基本没有 x-/right-velocity，例如 "0.0 300.0 -1800.0"（不含引号），其中各个数值表示沿对应维度每秒多少单位的速度。</p>
+<h3>设置自定义键值</h3>
+<hr>
+<p>设置自定义键值有不同的方法。最直接的方式是在 Valve Hammer Editor 中查看实体的属性，禁用 Smart-Edit 模式并手动添加键，例如键 "$i_energy"、值 "50"。你也可以通过 trigger_changevalue 和 trigger_copyvalue 设置自定义键值，或将它们作为来源写入另一个键值（在 trigger_copyvalue 中）。你可以通过 trigger_condition 将它们彼此比较，或与普通键值比较。你还可以在使用 trigger_createentity 创建实体时设置它们。自定义键值非常灵活，可以按需存储任何内容，并以任何你需要的方式对其进行操作。</p>
+<h3>动机</h3>
+<hr>
+<p>自定义键值被实现的主要目的，是为地图制作者提供一个替代方案，用少数几个未使用的基础键值在实体上存储数据。以下是几个可能的使用场景，供你参考：<br><br>玩家身上的键 "$i_fuel"：存储一个数值，表示剩余的喷气背包燃料。<br>玩家身上的键 "$i_keycardlevel"：存储一个数值，表示该玩家有权访问哪一级别的安全门。<br>怪物身上的键 "$f_healthreg"：浮点数，用于全局性地确定每秒恢复多少生命值。<br>func_train 上的键 "$f_distance"：浮点数，用于累加移动过的距离，当你在特定时间内使用过多次时会导致断电。</p>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/custom_keyvalues" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="active">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+u3545	<b>13 </b> : 轨道 13
+u3546	<b>30 </b> : 轨道 30
+u3547	<b>4 </b> : 轨道 4
+u3548	<b>-1 </b> : 停止
+u3549	<b>18 </b> : 轨道 18
+u3550	<b>22 </b> : 轨道 22
+u3551	<b>21 </b> : 轨道 21
+u3552	<b>12 </b> : 轨道 12
+u3553	<b>25 </b> : 轨道 25
+u3554	<b>19 </b> : 轨道 19
+u3555	<b>27 </b> : 轨道 27
+u3556	<b>23 </b> : 轨道 23
+u3557	<b>11 </b> : 轨道 11
+u3558	<b>29 </b> : 轨道 29
+u3559	<b>8 </b> : 轨道 8
+u3560	<b>16 </b> : 轨道 16
+u3561	<b>10 </b> : 轨道 10
+u3562	<b>7 </b> : 轨道 7
+u3563	<b>24 </b> : 轨道 24
+u3564	<b>1 </b> : 轨道 1
+u3565	<b>6 </b> : 轨道 6
+u3566	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它播放音频轨道。所有触发使用类型的作用方式都相同。对此实体使用移除目标并不会停止音频播放。
+u3567	此实体被触发时会播放从预定义轨道列表中选择的音乐轨道。
+u3568	<b>1 </b> : 开启 : 触发使用类型 'On'。
+u3569	<b>2 </b> : 切换 : 触发使用类型 'Toggle'。
+u3570	<span style="color:#9fc5e8;"><b>要读取的全局状态</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 读取一个全局状态变量（来自 ⟦2⟧），将其用作 ⟦3⟧。
+u3571	<b>0 </b> : 关闭 : 触发使用类型 'Off'。
+u3572	Trigger_auto 是一个简单的点实体，它会在地图加载完成后的服务器第一帧触发。由于一些实体在服务器第一帧仍在进行自身的正确设置，建议设置约 0.5 秒的小延迟，这样 ⟦1⟧ 就会在稍后的帧中触发，不会出现意外行为。
+u3573	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在地图开始时触发的实体。触发使用类型在 "Trigger State" 键值中定义。
+u3574	<span style="color:#9fc5e8;"><b>触发状态</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 更改触发目标时使用的触发使用类型。
+u3575	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在地图开始时移除的实体。
+u3576	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 触发完成后移除此实体。出于性能考虑，应始终选中此项。
+u3577	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : （暂时）锁定此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。若指定了主控，则 ⟦6⟧ 将被禁用，不会保存游戏。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体被所有可能的输入触发（⟦8⟧）时，⟦7⟧ 将被解锁。当 <a href="/entity-guide/multisource">⟦4⟧</a> 失去至少一个输入信号时，这些实体将再次被锁定。
+u3578	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它。
+u3579	在 Sven Co-op 中已过时。在 Half-Life 中曾用于创建自动存档。
+u3580	<b>0 </b> : 无操作 : 不执行操作（禁用此功能）。
+u3581	<b>3 </b> : 以切换触发 : 以 'Toggle' 使用类型触发被点击的实体。
+u3582	<b>11 </b> : 拖动 : 拖动实体四处移动。
+u3583	<b>10 </b> : 创建爆炸 : 在被点击的 ⟦1⟧ 上创建爆炸效果，不造成伤害。
+u3584	<b>1 </b> : 以关闭触发 : 以 'Off' 使用类型触发被点击的实体。
+u3585	<b>4 </b> : 移除 : 移除（作为移除目标）被点击的实体。
+u3586	<b>5 </b> : 伤害 : 对被点击的实体造成伤害，使用 "Click Param" 指定伤害量。
+u3587	<b>7 </b> : 生成 : 在被点击的位置生成一个实体，使用 "Click Param" 指定实体类名。
+u3588	<b>2 </b> : 以开启触发 : 以 'On' 使用类型触发被点击的实体。
+u3589	<b>8 </b> : 传送 : 将指定的实体传送到被点击的位置，使用 "Click Param" 指定实体的 targetname。
+u3590	<b>255 </b> : 退出镜头（仅非强制） : 关闭镜头视图，离开镜头并返回游戏（仅在未选中 "Force View" 标记时有效）。
+u3591	<b>6 </b> : 治疗 : 治疗被点击的实体，使用 "Click Param" 指定治疗量。
+u3592	<b>9 </b> : 传送离开 : 将被点击的实体传送到指定位置，使用 "Click Param" 指定位置：targetname、destination（未测试）或 coordinates（未测试）。
+u3593	<span style="color:#9fc5e8;"><b>中键双击参数</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 上方的键值中的某些动作可以指定参数。
+u3594	<span style="color:#9fc5e8;"><b>右键单击参数</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 上方的键值中的某些动作可以指定参数。
+u3595	<span style="color:#9fc5e8;"><b>右键双击参数</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 上方的键值中的某些动作可以指定参数。
+u3596	<span style="color:#9fc5e8;"><b>中键单击参数</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 上方的键值中的某些动作可以指定参数。
+u3597	<span style="color:#9fc5e8;"><b>左键单击参数</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 上方的键值中的某些动作可以指定参数。
+u3598	<span style="color:#9fc5e8;"><b>左键双击参数</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 上方的键值中的某些动作可以指定参数。
+u3599	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若选中，镜头不会从起始角度平滑旋转到面向目标（⟦2⟧ ⟦3⟧），而是瞬间转向。若选中了 "Start at Player"，玩家的朝向就是镜头的起始角度。若未选中此标记，镜头在开始时就会面向其目标，旋转速度不起作用。若未指定 "Target"，此标记无效。
+u3600	<span style="color:#9fc5e8;"><b>目标：玩家尝试使用，但已达到最大玩家数</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当玩家尝试使用镜头但已达到 "Max players" 上限时要触发的实体。
+u3601	<b>1 </b> : 隐藏手电筒
+u3602	<span style="color:#9fc5e8;"><b>左键双击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 启用 "Mouse Cursor" 时，阻止在按住鼠标按键并移动鼠标期间重复触发动作，例如仅靠按住鼠标按键并稍微晃动鼠标，就不断 ⟦2⟧ 门。
+u3603	<span style="color:#9fc5e8;"><b>初始速度</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 镜头移动时的起始速度。
+u3604	<span style="color:#9fc5e8;"><b>保持时间</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 镜头控制玩家视角的秒数。之后玩家会恢复自己的视角，所有镜头效果都会被清除。
+u3605	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 镜头保持时间到期时要移除的实体。
+u3606	<span style="color:#9fc5e8;"><b>关闭时的目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 镜头关闭时（例如镜头保持时间到期时）要触发的目标。
+u3607	<span style="color:#9fc5e8;"><b>右键单击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 玩家单击鼠标右键时要执行的动作。
+u3608	<span style="color:#9fc5e8;"><b>⟦2⟧ 按键输入回调名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在镜头输入事件中调用的 ⟦3⟧ 方法名称。
+u3609	<b>0 </b> : 显示生命值和电池
+u3610	<span style="color:#9fc5e8;"><b>停止减速 ⟦2⟧^2</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 镜头（在移动时）每秒加速的单位数。此项并非必需，镜头的移动实际上已经非常平滑。选中 "Instant Move" 时无效。
+u3611	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 无论玩家是否死亡，都强制使用镜头视图。
+u3612	<b>1 </b> : 隐藏生命值和电池
+u3613	<span style="color:#9fc5e8;"><b>⟦2⟧: 生命值和电池</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 指定在镜头视图期间是否隐藏生命值和电池计数器的 HUD 元素。
+u3614	<span style="color:#9fc5e8;"><b>中键单击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 玩家单击鼠标中键时要执行的动作。
+u3615	<span style="color:#9fc5e8;"><b>设置玩家 targetname</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当玩家使用镜头时，将玩家的 targetname 设为新值，并在其使用完毕后恢复这些更改。
+u3616	<b>256</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 切换视角时玩家不会受到伤害。请尽可能经常使用，以免过场动画播放期间怪物攻击你。
+u3617	<span style="color:#9fc5e8;"><b>最大玩家数</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 同一时间可以使用此镜头的最大玩家数量，仅在禁用 "All players" 标记时适用。
+u3618	<span style="color:#9fc5e8;"><b>⟦2⟧ 鼠标事件回调名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在镜头鼠标事件中调用的 ⟦3⟧ 方法名称。
+u3619	被触发时，会暂时将玩家的视角与镜头的视角互换，并让镜头沿预设的路径移动（如果设置了路径）。这通常用于过场动画。设置镜头目标可使 ⟦3⟧ 注视该目标，例如将其设为 <a href="/entity-guide/func_train">⟦1⟧</a>，镜头就会注视这列 ⟦4⟧（该列车需要 origin 笔刷）；你也可以使用 <a href="/entity-guide/info_target">⟦2⟧</a> 来实现。默认情况下，镜头会沿由 ⟦5⟧ 构成的路径移动，在整个路径上平滑运动，并面向目标（未指定目标时，镜头采用自身角度）。Trigger_camera 还能检测鼠标对不同实体和表面的点击，以执行你选择的操作。当上一个镜头仍在播放时触发另一个镜头，会覆盖第一个镜头。
+u3620	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 在镜头移动结束之前，玩家无法移动。
+u3621	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来显示镜头视图。根据触发使用类型：'On'——启用镜头视图，'Off'——禁用镜头视图，'Toggle'——切换镜头视图。可被指定为移除目标，但如果在玩家使用镜头时将其移除，玩家会卡在镜头视图中！
+u3622	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 将玩家（!activator，即激活者）作为注视的目标。
+u3623	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 主要用于通过指定要注视的实体（<a href="/entity-guide/func_train">⟦2⟧</a> 或 <a href="/entity-guide/info_target">⟦3⟧</a>）来确定镜头视图的目标。在特殊情况下，它也可以用来触发一个实体。对于触发实体的用途，建议改用 "Target when player stops using" 和 "Target when player starts using"。
+u3624	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 所有玩家都会受到 ⟦2⟧ 的影响（而不只是激活者 !activator）。
+u3625	<span style="color:#9fc5e8;"><b>右键单击阻止拖拽重复动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 启用 "Mouse Cursor" 时，阻止在按住鼠标按键并移动鼠标期间重复触发动作，例如仅靠按住鼠标按键并稍微晃动鼠标，就不断 ⟦2⟧ 门。
+u3626	<span style="color:#9fc5e8;"><b>左键单击动作</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 玩家单击鼠标左键时要执行的动作。
+u3627	<span style="color:#9fc5e8;"><b>⟦2⟧: 武器</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 指定在镜头视图期间是否隐藏武器带和弹药条的 HUD 元素。
+u3628	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 若选中，镜头在各条路径之间移动时没有任何运动平滑。
+u3629	<span style="color:#9fc5e8;"><b>加速度 ⟦2⟧^2</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 镜头（在移动时）每秒加速的单位数。选中 "Instant Move" 时无效。

@@ -1,0 +1,85 @@
+u3290	<span style="color:#9fc5e8;"><b>Is Player Ally</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : If this op4mortar is set to fire automatically with "Active" flag enabled, this defines whether it will handle players as enemies or not. Furthermore, this defines whether players can be damaged by the projectile's explosion in the first place. The firing player can always get hurt.
+u3291	<b>0 </b> : No (Default)
+u3292	<span style="color:#9fc5e8;"><b>Horiz ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Maximum rotation to the right from the given yaw-angle.
+u3293	A big static mortar which has the mechanical means to turn ⟦2⟧ and change its pitch in order to acquire its target. Can be set to aim and fire automatically or be controllable by players through <a href="/entity-guide/func_op4mortarcontroller">⟦1⟧</a>. The op4mortar is not solid; you might want to wrap it in a clip brush. It also is indestructible and thus not targeted by its enemies. It shows no ⟦3⟧ information. Its maximum rotation speed is 40 degrees per second for each, pitch and yaw.
+u3294	<span style="color:#9fc5e8;"><b>Velocity</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Speed of the explosive projectile shot by the mortar in units per second. A mortar with high velocity needs to aim higher at the sky than mortars with lower velocity to hit close targets. The mortar won't try using a pitch of less than 45 degrees. A firing angle of 45 degrees provides the greatest distance, under the condition, that there is no air drag and the height at which the object is fired is the same as the height at which the object hits the ground.
+u3295	<span style="color:#9fc5e8;"><b>Max Target Dist</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Maximum distance projectile can travel.
+u3296	<span style="color:#9fc5e8;"><b>Min Target Dist</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Minimum distance projectile can travel.
+u3297	<b>32 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, this op4mortar can be controlled through a <a href="/entity-guide/func_op4mortarcontroller">⟦2⟧</a>. Obsoletes the "Active" flag. Triggering op4mortar will cause it to fire, with respect to its delay between shots.
+u3298	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the mortar will start active and aim and fire automatically. If not set, the op4mortar needs a targetname in order to start off.
+u3299	<span style="color:#9fc5e8;"><b>Delay between shots (seconds)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : The delay between shots, in seconds. Minimum accepted by the game is one second, to avoid spamming.
+u3300	<span style="color:#9fc5e8;"><b>Horiz ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Maximum rotation to the left from the given yaw-angle.
+u3301	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of op4mortar so other entities can trigger it to shoot. Only 'On' trigger use-type is accepted. Can be kill-targeted.
+u3302	<span style="color:#9fc5e8;"><b>Classification</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Set the class of the spawned op4mortar. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href="https://wiki.svencoop.com/Class_Relationship_Table">monster class relation table</a>.
+u3303	<b>16 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the op4mortar will only fire if its target is in direct line of sight. Otherwise, it will fire whenever a target is within range, regardless of whether there is a wall blocking the line ('curve') of fire or not.
+u3304	<b>0 </b> : None (Default)
+u3305	<b>1 </b> : Use This Origin
+u3306	<span style="color:#9fc5e8;"><b>⟦2⟧ Keyvalue Filter</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3307	<b>2 </b> : Enemy
+u3308	<span style="color:#9fc5e8;"><b>⟦2⟧ Trigger Target</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3309	<b>4 </b> : Sound
+u3310	<b>3 </b> : Dead Enemy
+u3311	<b>1 </b> : Nearest Waypoint to ⟦1⟧
+u3312	<b>0 </b> : Start Waypoint
+u3313	<b>9 </b> : Entity by Key:Value
+u3314	<b>7 </b> : Far Hiding Spot
+u3315	<span style="color:#9fc5e8;"><b>Angelscript condition name</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3316	<span style="color:#9fc5e8;"><b>Trigger on Stop Condition</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3317	<span style="color:#9fc5e8;"><b>Conditions (Definition Name)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3318	<span style="color:#9fc5e8;"><b>⟦2⟧ Trigger Interval</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Keyvalue_Description_here
+u3319	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If selected, ⟦2⟧ is disabled at map start, which means it need to be triggered in order to be enabled.
+u3320	<span style="color:#9fc5e8;"><b>Waypoint Selection</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Keyvalue_Description_here
+u3321	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it.
+u3322	<span style="color:#9fc5e8;"><b>Min Distance</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Keyvalue_Description_here
+u3323	<span style="color:#9fc5e8;"><b>Path_Waypoint List</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3324	<b>6 </b> : Near Hiding Spot
+u3325	<b>5 </b> : Scent
+u3326	<span style="color:#9fc5e8;"><b>Pre-Waypoint Parameters</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3327	<span style="color:#9fc5e8;"><b>Start Waypoint</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3328	<span style="color:#9fc5e8;"><b>Pre-Waypoint Destination</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Keyvalue_Description_here
+u3329	<b>8 </b> : Named Entity
+u3330	<span style="color:#9fc5e8;"><b>Delay Interval</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3331	<b>2 </b> : Random Waypoint
+u3332	<span style="color:#9fc5e8;"><b>Max Distance</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Keyvalue_Description_here
+u3333	<span style="color:#9fc5e8;"><b>Priority Level</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Keyvalue_Description_here
+u3334	Path_condition is non-functional entity that awaits future implementation.
+u3335	<b>1 </b> : Random
+u3336	<span style="color:#9fc5e8;"><b>Selection Mode</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Keyvalue_Description_here
+u3337	<span style="color:#9fc5e8;"><b>Path_condition List</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3338	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If selected, this entity is disabled at map start, which means it need to be triggered in order to be enabled.
+u3339	Path_condition_controller is non-functional entity that awaits future implementation.
+u3340	<b>2 </b> : Nearest to ⟦1⟧
+u3341	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it.
+u3342	<b>0 </b> : First Found (Default)
+u3343	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Entity will trigger it's "Fire on Arrive" target once.
+u3344	Entity used to define a path for <a href="/entity-guide/func_train">⟦1⟧</a>. Can be also used to make Monsters go into specified direction (type ⟦2⟧ name into "Target" of monster entity). To make it works, create a set of a ⟦8⟧ entity, and in each ⟦3⟧'s "Next Stop Target" specify a name of next ⟦4⟧ to go to from this ⟦5⟧. If last ⟦6⟧ targeting first ⟦7⟧, the path movement is looped. Note that monsters movement breaks upon combat initiation. Angles values does not affect train, however it's working with monsters like Osprey.
+u3345	<span style="color:#9fc5e8;"><b>New Train rot. Speed</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Overrides train rotation speed after reaching this point (degrees per seconds).
+u3346	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : It requires multiple "Next stop target" ⟦3⟧ with the same name. Picks random ⟦2⟧ from within same named ⟦4⟧ and go into it as a next destination target.
+u3347	<span style="color:#9fc5e8;"><b>New Train Speed</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Overrides train speed after reaching this point.
+u3348	<span style="color:#9fc5e8;"><b>Wait here (secs)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Delay before travel continuation to next ⟦2⟧. The entity will stop here and wait specified amount of time (in seconds), after that it will proceed to next ⟦3⟧ (described in "Next stop target") if there is any.
+u3349	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities (monsters, trains, ⟦4⟧) can link to this. Can be kill-targeted, any object heading this ⟦3⟧ will stop.
+u3350	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The entity stops at this point and won't move until triggered (to continue normal travelling).
+u3351	<span style="color:#9fc5e8;"><b>Next stop target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Name of the next ⟦2⟧ to go after entity reach this ⟦3⟧. Can be kill-targeted, any object heading this ⟦4⟧ will stop.
+u3352	<span style="color:#9fc5e8;"><b>Fire On Arrive</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger when train or ⟦3⟧ reach this ⟦2⟧. Trigger use-type is 'Toggle'.
+u3353	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Entity is teleported to this ⟦2⟧ instead of moving to it. Useful when creating infinite trains that travels the whole path and gets back into first point to repeat.Note that setting this to first ⟦3⟧ (when no loop provided) is useless because train is already teleported to first ⟦4⟧ at map start.
+u3354	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Start disabled. Trigger path to enable it. Branch Path cannot be used with this flag, even with selected Branch Reverse.
+u3355	When deactivating path (by killing it, disabling or branch switching with missing Branch Path) the train won't travel to that point, so it will end it's route at previous ⟦1⟧ (which is now considered dead end)
+u3356	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Swap the branch path and next target on start.
+u3357	<span style="color:#9fc5e8;"><b>New Maximum Speed</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Sets train speed once to this value if it's moving faster than that.
+u3358	<span style="color:#9fc5e8;"><b>Branch Path</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : The name of alternative ⟦2⟧ to go. If ⟦3⟧ is triggered, it's change it's next stop target to the name of "Branch Path" ⟦4⟧. If no "Branch Path" specified, and this ⟦5⟧ is triggered, the train stops at this point instead of going further, and vice-versa- if "Next stop Target" isn't specified, but the "Branch Path" is, the train will treat this point as a dead end, but after triggering this ⟦6⟧ the train will take ⟦7⟧ name specified in a "Branch Path" as a new target.
+u3359	<span style="color:#9fc5e8;"><b>Fire On Pass</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger when track train reach this ⟦2⟧. It won't trigger when train just stops at this point. Trigger use-type is 'Toggle'.
+u3360	If branch path is not defined, and the track was triggered (with Disabled flag not selected) the train won't reach this point- it will stop at the last enabled ⟦1⟧.
+u3361	<span style="color:#9fc5e8;"><b>Next stop target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Name of the next ⟦2⟧ to go after entity reach this ⟦3⟧. Can be kill-targeted, any object heading this ⟦4⟧ will move toward map center coordinates.
+u3362	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Entity triggers it's "Fire on Pass" target once.
+u3363	Train is travelling from point "A" (this ⟦1⟧) to point "B" (next ⟦2⟧), and ⟦3⟧ "B" has been disabled when train was on it's way to point "B" (between "A" and "B"). The train won't reach point "B", and this ⟦4⟧ (point "A") is considered as a dead end, so the trigger is fired.
+u3364	Entity used to define a path for <a href="/entity-guide/func_tracktrain">⟦1⟧</a>. To make it works, create a set of a ⟦7⟧ entity, and in each ⟦2⟧'s "Next Stop Target" specify a name of next ⟦3⟧ to go to from this ⟦4⟧. If last ⟦5⟧ targeting first ⟦6⟧, the path movement is looped.
+u3365	<span style="color:#9fc5e8;"><b>Fire on dead end</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger when ⟦2⟧ reaches this ⟦3⟧ as a last ⟦4⟧ in a chain. This may happen in few cases:
+u3366	<span style="color:#9fc5e8;"><b>New Train Speed</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Overrides train speed after reaching this point. Affects both controllable and non-controllable trains.
+u3367	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : When selected, disables ⟦2⟧ controlling when reaching this point.
+u3368	Next stop target has been disabled and train reaches this point.
+u3369	There is no next stop target specified.
+u3370	<span style="color:#9fc5e8;"><b>New Train Speed (Legacy)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Overrides train speed after reaching this point. Legacy, works only for non-controllable trains.
+u3371	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to enable or disable it or branch path. Depending on trigger use-type: 'On'- enable this path, 'Off'- disable this path, 'Toggle'- toggle this path. If "Branch Path" is specified: every time this ⟦3⟧ is disabled the one specified in branch path is used. Can be kill-targeted.
+u3372	<span style="color:#9fc5e8;"><b>Delay before Return</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : If monster has stopped moving because of a stop condition (E.g. hearing a gunshot), the ⟦3⟧ will wait this long before continuing back to this ⟦2⟧.
+u3373	<span style="color:#9fc5e8;"><b>Alternate Next Path_waypoint</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Alternate Waypoint to use.
+u3374	Multiple monsters proceeding nodes with 'Maximum # Occupant' and animation set (e.g. 'Departure Animation') may cause issues with monster walking animation.

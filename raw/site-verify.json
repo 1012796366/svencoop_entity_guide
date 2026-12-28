@@ -1,0 +1,196 @@
+{
+ "verifiedAt": "2026-12-28T16:58:50.524Z",
+ "pages": 328,
+ "hardFailures": {
+  "brokenLinks": 0,
+  "rootAbsoluteRefs": 0,
+  "leftoverTokens": 0,
+  "wrongLang": 0,
+  "missingTitle": 0,
+  "searchIndexMissingTargets": 0
+ },
+ "terminology": "enforced per translation unit; see raw/translation-check-report.txt",
+ "englishOnlyNodes": 1418,
+ "englishSamples": [
+  {
+   "page": "entity-guide/aiscripted_sequence/index.html",
+   "text": "Leave Corpse"
+  },
+  {
+   "page": "entity-guide/ambient_generic/index.html",
+   "text": ": Planet X"
+  },
+  {
+   "page": "entity-guide/ambient_generic/index.html",
+   "text": "Play Everywhere"
+  },
+  {
+   "page": "entity-guide/ambient_generic/index.html",
+   "text": "Small Radius (~384)"
+  },
+  {
+   "page": "entity-guide/ambient_generic/index.html",
+   "text": "Medium Radius (~768)"
+  },
+  {
+   "page": "entity-guide/ambient_generic/index.html",
+   "text": "Large Radius (~1536)"
+  },
+  {
+   "page": "entity-guide/ambient_generic/index.html",
+   "text": "Start Silent"
+  },
+  {
+   "page": "entity-guide/ambient_generic/index.html",
+   "text": "Un-looped|Cyclic"
+  },
+  {
+   "page": "entity-guide/ambient_generic/index.html",
+   "text": "User Only (+origin)"
+  },
+  {
+   "page": "entity-guide/ambient_music/index.html",
+   "text": "Start Silent"
+  },
+  {
+   "page": "entity-guide/ambient_music/index.html",
+   "text": "Activator Only"
+  },
+  {
+   "page": "entity-guide/ammo_357/index.html",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "entity-guide/ammo_357/index.html",
+   "text": "USE Only"
+  },
+  {
+   "page": "entity-guide/ammo_357/index.html",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "entity-guide/ammo_357/index.html",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "entity-guide/ammo_357/index.html",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "entity-guide/ammo_556/index.html",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "entity-guide/ammo_556/index.html",
+   "text": "USE Only"
+  },
+  {
+   "page": "entity-guide/ammo_556/index.html",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "entity-guide/ammo_556/index.html",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "entity-guide/ammo_556/index.html",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "entity-guide/ammo_556clip/index.html",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "entity-guide/ammo_556clip/index.html",
+   "text": "USE Only"
+  },
+  {
+   "page": "entity-guide/ammo_556clip/index.html",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "entity-guide/ammo_556clip/index.html",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "entity-guide/ammo_556clip/index.html",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "entity-guide/ammo_762/index.html",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "entity-guide/ammo_762/index.html",
+   "text": "USE Only"
+  },
+  {
+   "page": "entity-guide/ammo_762/index.html",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "entity-guide/ammo_762/index.html",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "entity-guide/ammo_762/index.html",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "entity-guide/ammo_9mmar/index.html",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "entity-guide/ammo_9mmar/index.html",
+   "text": "USE Only"
+  },
+  {
+   "page": "entity-guide/ammo_9mmar/index.html",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "entity-guide/ammo_9mmar/index.html",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "entity-guide/ammo_9mmar/index.html",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "entity-guide/ammo_9mmbox/index.html",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "entity-guide/ammo_9mmbox/index.html",
+   "text": "USE Only"
+  },
+  {
+   "page": "entity-guide/ammo_9mmbox/index.html",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "entity-guide/ammo_9mmbox/index.html",
+   "text": "Disable Respawn"
+  }
+ ],
+ "lowCjkPages": 0,
+ "searchItems": 328,
+ "cjkChars": 706553,
+ "textChars": 1305283,
+ "brokenSamples": [],
+ "absRefSamples": [],
+ "perPageCjk": [
+  {
+   "page": "entity-guide/entity_sounds/index.html",
+   "cjk": 131,
+   "letters": 48,
+   "len": 238
+  },
+  {
+   "page": "entity-guide/index.html",
+   "cjk": 185,
+   "letters": 4327,
+   "len": 5301
+  }
+ ]
+}

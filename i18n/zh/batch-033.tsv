@@ -1,0 +1,85 @@
+u2621	<span style="color:#9fc5e8;"><b>自定义外观</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 允许你设置自定义的光照外观。为此，你需要输入由 1 到 64 个字母（'a' 到 'z'）组成的字符串，其中 'a' 表示最暗，'z' 表示最亮。普通灯光外观使用 'm'。Craig "⟦3⟧" ⟦2⟧ 编写的程序 <a href="https://twhl.info/wiki/page/VERC:_Custom_Lightstyle_Generator_v1.0">自定义光照样式生成器</a> 可能对你有帮助。你输入的任何序列都会以约 8 赫兹的速率逐步循环。只有在设置了 targetname 时才会生效。注意，一张地图中影响某个面的光照样式最多只能有 4 种。否则，多余的光照样式会被丢弃，极端情况下会导致不真实的光照。
+u2622	<span style="color:#9fc5e8;"><b>外观（不允许名称）</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 允许你选择一种光照样式。
+u2623	<b>"12.0"</b> : 12.0 - 大间隙
+u2624	<span style="color:#9fc5e8;"><b>贴图亮度</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : 贴图的亮度。工作方式与 <a href="/entity-guide/light">⟦2⟧</a> 和 <a href="/entity-guide/light_spot">⟦3⟧</a> 中相同。
+u2625	<span style="color:#9fc5e8;"><b>贴图名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要发光的贴图名称。
+u2626	允许你以比 <a href="/entity-guide/info_texlights">⟦1⟧</a> 更高级的方式创建贴图灯光（会发光的贴图）。所有键值均为默认值，只需更改“贴图名称”键值，它就会发出该贴图颜色、功率为 80 的光。其余所有键值和标记都是可选的。
+u2627	<b>""</b> : 自动
+u2628	<span style="color:#9fc5e8;"><b>采样网格大小</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 采样网格大小。不过光照贴图网格无法更改。此键值的功能非常有限。
+u2629	<b>"3.0"</b> : 3.0 - 小间隙
+u2630	<b>2</b> : 否
+u2631	<b>"0.0"</b> : 0.0 - 无间隙
+u2632	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，贴图发出的光将在地图开始时关闭。只有在设置了 targetname 时才会生效。这会计为一种额外的光照样式。如果你有多个同名灯光，它们只算作一种额外的光照样式，即使其中一些灯最初是暗的而另一些不是。注意，一张地图中影响某个面的光照样式最多只能有 4 种。否则，多余的光照样式会被丢弃，极端情况下会导致不真实的光照。
+u2633	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它以开启或关闭贴图灯光。取决于触发的使用类型：'On'——开启灯光；'Off'——关闭灯光；'Toggle'——切换灯光。用 killtarget 移除此实体将移除 ⟦3⟧，但不会移除光照样式（你可能只想将其关闭）。
+u2634	<b>""</b> : 默认（无间隙）
+u2635	<span style="color:#9fc5e8;"><b>过滤到平面的最大距离</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 同上，但检查到整个贴图平面的距离（而不是面中心）。
+u2636	<span style="color:#9fc5e8;"><b>外圈（渐隐）角度（默认 90）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 与 <a href="/entity-guide/light_spotlight">⟦2⟧</a> 中一样，用于模拟聚光灯的自定义值。
+u2637	<span style="color:#9fc5e8;"><b>调整发射缩放（默认 1.0）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 模拟 <a href="/entity-guide/light_spotlight">⟦2⟧</a> 时，这是光发射的缩放值。
+u2638	<span style="color:#9fc5e8;"><b>快速</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 决定光照是否使用 '-fast' 编译参数。如果亮度低且面较大，请将其设为 'Yes'。
+u2639	<span style="color:#9fc5e8;"><b>过滤实体名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 与“传入名称过滤”相同，但使用 <unknown>过滤类型</unknown>。
+u2640	<b>"" </b> : 普通
+u2641	⟦1⟧（走过时踩雪发出的嘎吱音效）
+u2642	⟦1⟧（带混响的金属格栅音效）
+u2643	<br> 自定义材质文件可在地图属性中选择。
+u2644	⟦1⟧（玻璃音效（仅命中时））
+u2645	⟦2⟧（干燥的 ⟦1⟧ 音效）
+u2646	⟦1⟧（血肉音效；有点像踩过泥泞的水坑）
+u2647	你可以在自定义材质文件内使用以下 12 字符前缀之一，为你自己的贴图指定材质：
+u2648	⟦2⟧（坚固的 ⟦1⟧ 音效）
+u2649	⟦2⟧（脆弱的 ⟦1⟧ 音效（仅命中时））
+u2650	⟦2⟧（有弹性的 ⟦1⟧ 音效）
+u2651	⟦1⟧（咯吱作响的塑料瓷砖音效）
+u2652	⟦1⟧（木板音效）
+u2653	⟦1⟧（泥浆音效）
+u2654	<b>1 </b> : 是 : 玩家无法破坏此 ⟦1⟧。
+u2655	<span style="color:#9fc5e8;"><b>移动音效</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : ⟦2⟧ 移动时播放的音效。
+u2656	<span style="color:#9fc5e8;"><b>仅触发</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 需要将“可破坏”设为 'Yes'。使 ⟦2⟧ 只能通过触发来破坏。
+u2657	<b>2 </b> : 是，即使当前正在移动 : “切换”标记禁用时——仅 'On' 和 'Toggle' 会在 ⟦1⟧ 关闭时打开它，'Off' 不执行任何操作。“切换”标记启用时：即使正在关闭，'On' 也会打开；即使正在打开，'Off' 也会关闭；'Toggle' 在关闭时打开、在打开时关闭。
+u2658	<span style="color:#9fc5e8;"><b>碎块的方向与速度</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果“可破坏”设为 'Yes'，你可以选择碎块是相对于攻击来源、所受伤害和材质来飞散（例如混凝土碎块飞散速度较低），还是随机飞散。这对通过触发摧毁的 ⟦2⟧ 没有效果。注意：让东西飞出去，比像什么都没发生一样只是掉到地上，要好玩得多。
+u2659	<span style="color:#9fc5e8;"><b>启动时触发</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当 ⟦2⟧ 开始移动时要触发的实体。触发使用类型可在下方指定。
+u2660	<span style="color:#9fc5e8;"><b>被阻挡时造成的伤害</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 对试图阻挡 ⟦2⟧ 的实体造成的伤害。
+u2661	<b>5</b> : 1 + 4 : 基本上所有东西都能打开此 ⟦1⟧。
+u2662	<span style="color:#9fc5e8;"><b>谁可以打开</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 指定谁可以通过 ⟦4⟧ 打开此 ⟦2⟧（前提是它没有 targetname，或已通过“忽略 targetname”将 targetname 设为忽略）。如果设置为非默认值，则通常用于追踪此状态的旧 spawnflags 将被忽略，⟦3⟧ 将仅依据此设置来确定朝向。
+u2663	<span style="color:#9fc5e8;"><b>开始打开时触发</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当 ⟦2⟧ 开始打开时要触发的实体。触发使用类型可在下方指定。
+u2664	<span style="color:#9fc5e8;"><b>立即破坏</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果“可破坏”设为 'Yes'，那么当 ⟦2⟧ 被下方指定的“立即破坏武器”击中时，你可以启用立即破坏。注意，它仍然可以正常受到其他来源的伤害。
+u2665	<b>1</b> : 可推动物体 (1) : ⟦1⟧ 和玩家可以打开此 ⟦2⟧
+u2666	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，门会将其预设的开启和关闭位置视为互换，即它从开启位置开始，但将该位置视为关闭位置。当你希望门一开始就打开且仍能获得正常光照，或在手动关门（如果是可切换的门）之前让节点图正确生成时，这很有用。
+u2667	<span style="color:#9fc5e8;"><b>锁定音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 尝试打开已锁定的 ⟦2⟧ 时使用的音效文件。当你不想使用默认音效列表中的音效时很有用。这会覆盖默认的“锁定音效”。注意，即使编辑器的音效浏览器只允许选择 ⟦16⟧ 文件，也可以使用其他音效格式（⟦3⟧、⟦4⟧、⟦5⟧、⟦6⟧、⟦7⟧、M3U、⟦8⟧、⟦9⟧、⟦10⟧、⟦11⟧、⟦12⟧、S3M、⟦13⟧、⟦14⟧、⟦15⟧）。
+u2668	<span style="color:#9fc5e8;"><b>可破坏</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为 'Yes'，⟦3⟧ 将获得 <a href="/entity-guide/func_breakable">⟦2⟧</a> 实体的功能。当此键设为 'Yes' 时，所有可破坏的键值都会生效。
+u2669	<span style="color:#9fc5e8;"><b>遵循触发模式</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 控制 ⟦2⟧ 被不同使用类型触发时的行为。
+u2670	<span style="color:#9fc5e8;"><b>锁定语句</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 玩家尝试使用 ⟦3⟧ 但因其带有 targetname 或使用了 <a href="/entity-guide/multisource">⟦2⟧</a> 实体而被锁定时播放的语句。语句从 ⟦4⟧ 文件中选取。
+u2671	<b>256</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，此 ⟦2⟧ 可以通过使用来触发，但不能再通过触碰触发。不过，这并不排除通过触发来激活。
+u2672	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : （临时）锁定此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了 master，⟦6⟧ 将被禁用，并播放锁定音效和语句。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体 ⟦8⟧ 被所有可能的输入触发时，⟦7⟧ 将解锁。当 <a href="/entity-guide/multisource">⟦4⟧</a> 丢失至少一个输入信号时，实体将再次被锁定。
+u2673	<span style="color:#9fc5e8;"><b>可修复</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 在“可破坏”设为 'Yes' 时，可用此项指定能否对 ⟦2⟧ 使用 ⟦3⟧ 来修复它。
+u2674	<b>0</b> : 否 : 如果设置了“名称”，则可以通过触发来打开此 ⟦1⟧。
+u2675	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 将完全不具固体性，也不能再通过触碰触发。更理想的做法是将“⟦4⟧ 禁用裁剪”设为“始终非固体”，除非你不希望 ⟦3⟧ 阻挡子弹。
+u2676	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，此 ⟦2⟧ 将不会与同名的 ⟦3⟧ 同步移动。当你通过同一名称触发多个速度或移动长度不同的 ⟦4⟧ 时，这很有用。如果未设置，同名的 ⟦5⟧ 实体将调整各自的速度以同时 ⟦7⟧，时间安排以游戏引擎找到的第一个相关 ⟦6⟧ 的行为为准。
+u2677	<span style="color:#9fc5e8;"><b>触发时的消息</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u2678	<span style="color:#9fc5e8;"><b>停止音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 当 ⟦2⟧ 停止移动时使用的音效文件。当你不想使用默认音效列表中的音效时很有用。这会覆盖默认的“停止音效”。注意，即使编辑器的音效浏览器只允许选择 ⟦16⟧ 文件，也可以使用其他音效格式（⟦3⟧、⟦4⟧、⟦5⟧、⟦6⟧、⟦7⟧、M3U、⟦8⟧、⟦9⟧、⟦10⟧、⟦11⟧、⟦12⟧、S3M、⟦13⟧、⟦14⟧、⟦15⟧）。
+u2679	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来打开或关闭。触发时的行为取决于“遵循触发模式”的值。有关门在不同模式下的行为详情，请参阅“遵循触发模式”。可被 killtarget 移除。
+u2680	<span style="color:#9fc5e8;"><b>门缝</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 从 ⟦2⟧ 预先计算的移动距离中减去的长度（单位）。负值会增加移动距离。
+u2681	<span style="color:#9fc5e8;"><b>锁定语句覆盖</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 从“⟦3⟧.txt”或自定义语句文件（可在“地图属性”中添加）中选取的语句，用于尝试打开已锁定的 ⟦2⟧ 时。当你希望用自己的语句覆盖锁定语句时很有用。
+u2682	<b>1 </b> : 是 : “切换”标记禁用时——仅 'On' 和 'Toggle' 会在 ⟦1⟧ 关闭时打开它，'Off' 不执行任何操作。“切换”标记启用时：'On' 仅在关闭时打开，'Off' 仅在打开时关闭，'Toggle' 在关闭时打开、在打开时关闭。
+u2683	<span style="color:#9fc5e8;"><b>⟦2⟧ 信息名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 需要将“可破坏”设为 'Yes'。如果“显示 ⟦4⟧ 信息”设为 'Yes'，则这是玩家看向此 ⟦3⟧ 时在屏幕上显示的名称。
+u2684	<b>0 </b> : 否 : 所有东西都能伤害此 ⟦1⟧。
+u2685	<span style="color:#9fc5e8;"><b>爆炸强度 (0=无)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 需要将“可破坏”设为 'Yes'。如果大于零，⟦2⟧ 被破坏时会在其位置引发爆炸。强度越大，爆炸造成的伤害越高。注意，已知爆炸伤害值超过 200 时，爆炸伤害甚至会穿墙。
+u2686	<span style="color:#9fc5e8;"><b>停止音效</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : ⟦2⟧ 停止移动时播放一次的音效。
+u2687	<span style="color:#9fc5e8;"><b>材质类型</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果“可破坏”设为 'Yes'，则这是最符合你的 ⟦2⟧ 实际材质的选项。材质类型会影响 ⟦3⟧ 受到伤害时发出的音效，以及被摧毁时生成哪些碎块。如果将材质设为“不可破坏玻璃”，那么无论这有多搞笑，⟦4⟧ 实际上确实无法被破坏。
+u2688	<span style="color:#9fc5e8;"><b>停止时触发</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当 ⟦2⟧ 停止移动时要触发的实体。触发使用类型可在下方指定。
+u2689	<b>512</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，怪物无法使此 ⟦2⟧ 移动。否则它们可以做到，即使这是仅使用或仅触发的门，所以需要时别忘了设置此项！
+u2690	<b>1024</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 不会检查要与之链接的另一个 ⟦3⟧，导致游戏引擎在确定链接朝向时不考虑此门；它仍然可以被其他 ⟦4⟧ 链接。
+u2691	<b>1 </b> : 是 : 只有爆炸能伤害此 ⟦1⟧。
+u2692	<b>1</b> : 是 : 仍然可以通过触碰打开 ⟦1⟧，而“名称”将用于 ⟦2⟧ 以外的用途。
+u2693	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，此 ⟦2⟧ 会忽略其“关闭前延迟”键值；不过，出于某种原因，该键值仍不能为 0。
+u2694	<span style="color:#9fc5e8;"><b>锁定音效</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 玩家尝试使用 ⟦3⟧ 但因其带有 targetname 或使用了 <a href="/entity-guide/multisource">⟦2⟧</a> 实体而被锁定时播放的音效。
+u2695	<span style="color:#9fc5e8;"><b>音效替换文件</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 允许你为 ⟦3⟧ 的音效设置音效替换文件。路径从 '⟦4⟧' 开始，其中 'mapname' 就是你的地图名称。你可以使用 '../' 前往父目录。有效的音效替换文件包含一行或多行，每行有两个音效路径，以空格分隔并用引号括起。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始，这种情况下不能使用 '../' 前往父目录。这些音效不需要通过 <a href="/entity-guide/custom_precache">⟦2⟧</a> 点实体预缓存。
+u2696	<span style="color:#9fc5e8;"><b>对客户端免疫</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 需要将“可破坏”设为 'Yes'。虽然可破坏的 ⟦2⟧ 可以被任何人或任何东西伤害，但你可以禁用玩家造成伤害，即让玩家不享有这个特权群体。
+u2697	<span style="color:#9fc5e8;"><b>触发时破坏</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 需要将“可破坏”设为 'Yes'。你可以允许通过触发使 ⟦2⟧ 被破坏。它与上面的键值并不重复。
+u2698	此门在使用 <a href="/entity-guide/momentary_rot_button">⟦1⟧</a> 时逐渐打开，在停止使用时逐渐关闭，直到完全打开或关闭。打开一次后，它是否保持打开可能取决于实体的设置。与 <a href="/entity-guide/func_door">⟦2⟧</a> 几乎相同。
+u2699	<span style="color:#9fc5e8;"><b>移动音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 当 ⟦2⟧ 移动时使用的音效文件。当你不想使用默认音效列表中的音效时很有用。这会覆盖默认的“移动音效”。注意，即使编辑器的音效浏览器只允许选择 ⟦16⟧ 文件，也可以使用其他音效格式（⟦3⟧、⟦4⟧、⟦5⟧、⟦6⟧、⟦7⟧、M3U、⟦8⟧、⟦9⟧、⟦10⟧、⟦11⟧、⟦12⟧、S3M、⟦13⟧、⟦14⟧、⟦15⟧）。
+u2700	<span style="color:#9fc5e8;"><b>解锁音效</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 当 ⟦2⟧ 未锁定而被 ⟦3⟧ 时播放的音效。
+u2701	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的类别。想一想：僵尸和人类士兵默认都是玩家的敌人，却也会彼此厌恶并互相攻击。这种关系是通过两个实体类型各自的类别建立的。有关不同类别之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物类别关系表</a>。
+u2702	<span style="color:#9fc5e8;"><b>解锁语句覆盖</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 从“⟦3⟧.txt”或自定义语句文件（可在“地图属性”中添加）中选取的语句，用于 ⟦2⟧ 打开时。当你希望用自己的语句覆盖锁定语句时很有用。
+u2703	<span style="color:#9fc5e8;"><b>破坏时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 如果“可破坏”设为 'Yes'，则这是 ⟦2⟧ 被破坏时要触发的实体。触发使用类型为 'Toggle'。
+u2704	<span style="color:#9fc5e8;"><b>仅爆炸物</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 需要将“可破坏”设为 'Yes'。通过此设置，你可以让 ⟦2⟧ 只对爆炸伤害作出反应。
+u2705	<span style="color:#9fc5e8;"><b>忽略 targetname</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置 ⟦2⟧ 是否应忽略其 targetname。当你需要在另一个实体中引用 ⟦3⟧，但仍希望它能通过触碰打开时，这很有用。

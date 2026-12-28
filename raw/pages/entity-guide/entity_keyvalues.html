@@ -1,0 +1,1774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Entity Keyvalues | Sven Coop Manor</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="generator" content="GravCMS" />
+    <meta name="description" content="Sven Co-op Entity Guide and mapping resources" />
+
+    <link rel="icon" type="image/png" href="/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/entity_keyvalues" />
+
+                            
+      
+    <link href="/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+
+    <script src="/user/themes/darkquark/js/checkboxCommon.js"></script>
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+            <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>                    </section>
+                    <section class="navbar-section desktop-menu">
+
+                        <nav class="dropmenu animated">
+                                                    <ul class="langswitcher">
+</ul>                                                                            
+<ul >
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="active">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+                                                </nav>
+
+                        
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+    
+    
+        <section id="start">
+                    <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>Entity Keyvalues</h2></div>
+            <div class="columnwrap entitylastmodified">
+                Modified <p>09-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<h3>Introduction</h3>
+<hr>
+<p>Within Valve Hammer Editor's .rmf- and .map-file formats, all keyvalues are saved as pairs of two strings - the key's name and the value - even if a value is a number. A string is a row/chain of chars, or simply, a piece of text if that is easier for you to grasp, which's end is defined by a byte with all bits set to zero, called the null-terminator. However, this is not continuously the case in game. When the map loads, known keyvalues are parsed into the entities' internal data structures of different types. If a keyvalue is not know, it will be discarded and then can no longer be read after the map has loaded.</p>
+<h3>Entity-specific keyvalues</h3>
+<hr>
+<p>Entity-specific keyvalues are keyvalues which exist for specific entity classes only. They are the direct property of the respective entity and meddling with them from the outside can easily cause undefined behaviour. The entity might rely on an entity-specific keyvalue to manage its internal state, or it only parses it once when it spawns and does not care about it after that. It might also be perfectly safe to change it and work without problems. In short: It depends. If you want to change an entity-specific keyvalue, ask in the SC Forums whether your ambition is safe or not. Some entity-specific keyvalues can be read and written through trigger_changevalue, trigger_copyvalue and trigger_condition; for example, all keyvalues of trigger_entity_iterator are supported. The majority of entity-specific keyvalues is not supported, yet, and can only be replaced directly. I'll spare you from the technical details and let you know the range of supported entity-specific keyvalues is worked on being expanded. Entity-specific keyvalues can often (but not always) be identified through what they read, e.g. "m_isz<em>" (usually a string then), "m_i</em>" (integer), "m_f*" (float), and so forth. However, the underscore may be missing, or the keyvalue may not have any hints like that at all! There is one absolute method to figure out if a keyvalue from the FGD is an entity-specific keyvalue: If it is not a base keyvalue.</p>
+<h3>Base Keyvalues/Private Entity Variables</h3>
+<hr>
+<p>By base keyvalues, I am refering to private entity variables ("PEV") which are inherited by all entities from the entity base class. This means, that no matter what entity you are dealing with, it has the ability to store these basic keyvalues. There is a total of exactly 123 (what a nice number) private entity variables. These values are often kept up to date between server and client and are supposed to cover all sorts of generic information, like position in the map, velocity, visual appearance, health and armor. As a result, not all entities do require all their base keyvalues; not at all. A lot of them are unused for specific entities. Henceforth, despite making no sense until now, a lot of base keyvalues are abused to store information which is unrelated to what they're called, because of programming convenience. This is good for us, because base keyvalues can be read and written from the outside, while entity-specific keyvalues can only be overwritten, and we can easily tell which base keyvalues correspond to what data by switching Smart-Edit-mode in VHE off or by just checking the FGD. Many of these can be touched without second thought, while some will exact vengeance on you if you do.</p>
+<p>Here is a list of all base keyvalues. All entities do have these, even if they do not show up in Valve Hammer Editor. Most of them have an expected functionality/original purpose. However, the exact ways they are used by the respective entities are all up to the game engine.</p>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell"><b>Key name</b></th>
+    <th class="rndt-cell10"><b>Val. type</b></th>
+    <th class="rndt-cell"><b>Description</b></th>
+    <th class="rndt-cell"><b>Example value</b></th>
+  </tr>
+</thead>
+<tbody class="keyst">
+    <td class="rndt-cell">classname</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">Classname of that entity.</td>
+    <td class="rndt-cell">"func_train"</td>
+  
+  <tr>
+    <td class="rndt-cell">globalname</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">Global name used for level transitions.</td>
+    <td class="rndt-cell">"map02_scientist_003"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">origin</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Position of the entity in world coordinates.</td>
+    <td class="rndt-cell">30 60 90</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">oldorigin</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Old position. Always 0 0 0 in engine.</td>
+    <td class="rndt-cell">0 0 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">velocity</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Direction and speed of the entity.</td>
+    <td class="rndt-cell">100 20 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">basevelocity</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Base direction and speed of the entity. (for example if standing on a train)</td>
+    <td class="rndt-cell">100 20 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">clbasevelocity</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Used by client.</td>
+    <td class="rndt-cell">100 20 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">movedir</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Movement direction used by trigger_push or func_rotating.</td>
+    <td class="rndt-cell">0.5 1 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">angles</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Angles of the entity. (pitch, yaw, roll)</td>
+    <td class="rndt-cell">0 90 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">avelocity</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Angular velocity. (rotational speed, degrees per second)</td>
+    <td class="rndt-cell">0 25 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">punchangle</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Auto-decaying view angle adjustment. (e.g. when an alien grunt punches you)</td>
+    <td class="rndt-cell">0 25 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">v_angle</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Viewing angle. (player only)</td>
+    <td class="rndt-cell">0 25 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">endpos</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">End position; used by some moving entities.</td>
+    <td class="rndt-cell">500 100 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">startpos</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Start position, used by some moving entities</td>
+    <td class="rndt-cell">100 0 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">impacttime</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">starttime</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">fixangle</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Value to tell the engine, what to do with the entity angles. 0: nothing; 1: force view angles; 2: add avelocity.</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">idealpitch</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">pitch_speed</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">ideal_yaw</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">yaw_speed</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">modelindex</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Index of the entity model.</td>
+    <td class="rndt-cell">23</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">model</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">Name of the entity model.</td>
+    <td class="rndt-cell">"models/scientist.mdl"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">viewmodel</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Player's viewmodel. (what you see in first person)</td>
+    <td class="rndt-cell">23</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">weaponmodel</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Player's weaponmodel. (what other players see when they look at you)</td>
+    <td class="rndt-cell">23</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">absmin</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Absolute mins; coordinates of the lower left back corner of the entity hull in world space.</td>
+    <td class="rndt-cell">100 100 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">absmax</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Absolute maxs; coordinates of the upper right front corner of the entity hull in world space.</td>
+    <td class="rndt-cell">132 132 32</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">mins</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Entity hull mins; coordinates of the lower left back corner of the entity hull.</td>
+    <td class="rndt-cell">-16 -16 -16</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">maxs</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Entity hull maxs; coordinates of the upper right front corner of the entity hull.</td>
+    <td class="rndt-cell">16 16 16</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">size</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Entity hull size.</td>
+    <td class="rndt-cell">32 32 32</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">ltime</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">nextthink</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Time-value of the entity, telling the engine when to call the "think"-function of the entity next, which may compute and execute several entity functionalities. (e.g. train movement)</td>
+    <td class="rndt-cell">(depends on server time value)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">movetype</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Movetype-value, telling engine how this entity should behave physically. (see movetype value list below)</td>
+    <td class="rndt-cell">1</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">solid</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Solid-value, telling engine how OTHER entities should behave physically when they touch this entity. (see solid value list below)</td>
+    <td class="rndt-cell">1</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">skin</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Skin of this entity. (texture selection for studiomodels)</td>
+    <td class="rndt-cell">1</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">body</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Body of this entity. (sub-model selection for studiomodels)</td>
+    <td class="rndt-cell">1</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">effects</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Effects-flag, telling the engine how to render this entity. (see effects value list below)</td>
+    <td class="rndt-cell">1</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">gravity</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Percentage of "normal" gravity.</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">friction</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Used by engine when movetype is MOVETYPE_BOUNCE (inverse elasticity); used by several entities for friction. (e.g. func_pushable)</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">light_level</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">sequence</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Current animation sequence.</td>
+    <td class="rndt-cell">3</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">gaitsequence</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Movement animation sequence for player. (0 for none)</td>
+    <td class="rndt-cell">2</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">frame</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Percentage of playback position in animation sequences. (0 - 255)</td>
+    <td class="rndt-cell">102</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">animtime</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">World time when frame was set.</td>
+    <td class="rndt-cell">(depends on server time value)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">framerate</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Animation playback rate. (-8x to 8x)</td>
+    <td class="rndt-cell">3</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">controller</td>
+    <td class="rndt-cell">byte[4]</td>
+    <td class="rndt-cell">Bone controller setting. (0 - 255)</td>
+    <td class="rndt-cell">110 20 0 80</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">blending</td>
+    <td class="rndt-cell">byte[2]</td>
+    <td class="rndt-cell">Blending-amount between sub-sequences. (0 - 255)</td>
+    <td class="rndt-cell">200 120</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">scale</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Sprite rendering scale. (0 - 255)</td>
+    <td class="rndt-cell">0.25</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">rendermode</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Render-mode.</td>
+    <td class="rndt-cell">(see list of rendermode modes below)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">renderamt</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Render-amount.</td>
+    <td class="rndt-cell">255</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">rendercolor</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">Render-color for color render-mode.</td>
+    <td class="rndt-cell">255 128 32</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">renderfx</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Render-effect.</td>
+    <td class="rndt-cell">(see list of renderfx modes below)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">health</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Health-points of the entity. Use it in trigger_camera to check if this camera is used (1 for camera is being used, 0 for not).</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">frags</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Frags of the entity.</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">weapons</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Bit-mask for available weapons.</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">takedamage</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Takedamage-value, telling the engine if and how this entity can take damage. (see list of takedamage values below)</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">deadflag</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Deadflag-value, telling the engine what the life/death status of the entity is. (see list of deadflag values below)</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">view_ofs</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">View offset vector.</td>
+    <td class="rndt-cell">8 0 32</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">button</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Button-flags, sent from client telling the server, which buttons are pressed. (see list of button values below)</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">impulse</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">chain</td>
+    <td class="rndt-cell">Entity</td>
+    <td class="rndt-cell">Entity-pointer when linked into a linked list.</td>
+    <td class="rndt-cell">Entity-pointer or NULL.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">dmg_inflictor</td>
+    <td class="rndt-cell">Entity</td>
+    <td class="rndt-cell">Entity-pointer to the entity that did damage to this entity.</td>
+    <td class="rndt-cell">Entity-pointer or NULL.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">enemy</td>
+    <td class="rndt-cell">Entity</td>
+    <td class="rndt-cell">Entity-pointer to the current enemy this entity is focusing on.</td>
+    <td class="rndt-cell">Entity-pointer or NULL.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">aiment</td>
+    <td class="rndt-cell">Entity</td>
+    <td class="rndt-cell">Entity-pointer when movetype is MOVETYPE_FOLLOW.</td>
+    <td class="rndt-cell">Entity-pointer or NULL.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">owner</td>
+    <td class="rndt-cell">Entity</td>
+    <td class="rndt-cell">Entity-pointer when this entity is owned by another entity. Examples: When a func_tank is being used by a player, the tank's owner is that player. An RPG fired by a player is owned by that player. Entities have no collision with their owner and vice versa.</td>
+    <td class="rndt-cell">Entity-pointer or NULL.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">groundentity</td>
+    <td class="rndt-cell">Entity</td>
+    <td class="rndt-cell">Entity-pointer to the entity where this entity is standing on. (includes "worldspawn" for map)</td>
+    <td class="rndt-cell">Entity-pointer or NULL.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">spawnflags</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Spawnflags, set by mapper.</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">flags</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Flags, set by engine. (see list of flags below)</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">colormap</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Low byte topcolor; high byte bottomcolor. This specifies model custom colors, as seen in use on player models.</td>
+    <td class="rndt-cell">57020</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">topcolor</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Top color of player model.</td>
+    <td class="rndt-cell">225</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">bottomcolor</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Bottom color of player model.</td>
+    <td class="rndt-cell">225</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">team</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">classify</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Classification of this entity used in monsters relationship. Can be used with monsters, breakables (including doors) and any other targetable entity (in mean of attack).</td>
+    <td class="rndt-cell">(see list of classify values below)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">max_health</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Maximum health this entity can have.</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">teleport_time</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">armortype</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Maximum armor this entity can have.</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">armorvalue</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Armor points of this entity.</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">waterlevel</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Value to tell the server if the entity is swimming, on dry ground or wading.</td>
+    <td class="rndt-cell">(see list of waterlevel values below)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">watertype</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Watertype. (slime, lava, water)</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">target</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">Name of the target of this entity.</td>
+    <td class="rndt-cell">"top_sprite"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">targetname</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">Name of this entity.</td>
+    <td class="rndt-cell">"trigger_top_sprite_on"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">netname</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">Used in several ways, see FGD or ask someone. For players, this contains their nickname.</td>
+    <td class="rndt-cell">"lalala"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">message</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">Used in several ways, see FGD or ask someone.</td>
+    <td class="rndt-cell">"lalala"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">dmg_take</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">dmg_save</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">dmg</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Amount of damage this entity will inflict on others if it deals damage.</td>
+    <td class="rndt-cell">10</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">dmgtime</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">noise</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">noise1</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">noise2</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">noise3</td>
+    <td class="rndt-cell">String</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">speed</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Speed of this entity (not current speed; that's what velocity is!)</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">air_finished</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">pain_finished</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">radsuit_finished</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">pContainingEntity</td>
+    <td class="rndt-cell">Entity</td>
+    <td class="rndt-cell">Entity-pointer. (?)</td>
+    <td class="rndt-cell">Entity-pointer or NULL</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">playerclass</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">maxspeed</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Maximum speed of this entity.</td>
+    <td class="rndt-cell">200</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">fov</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">Field of view</td>
+    <td class="rndt-cell">90</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">weaponanim</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">pushmsec</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">bInDuck</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">1 if crouching, 0 otherwise.</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">flTimeStepSound</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">Time-delay for step sounds. (?)</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">flSwimTime</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">flDuckTime</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">iStepLeft</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">flFallVelocity</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">gamestate</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">oldbuttons</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">groupinfo</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">iuser1 - iuser4</td>
+    <td class="rndt-cell">Integer</td>
+    <td class="rndt-cell">User-defined integer-values, used by Sven Co-op on several entities in different ways.</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">fuser1 - fuser4</td>
+    <td class="rndt-cell">Float</td>
+    <td class="rndt-cell">User-defined float-values, used by Sven Co-op on several entities in different ways.</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">vuser1 - vuser4</td>
+    <td class="rndt-cell">3D-Vector</td>
+    <td class="rndt-cell">User-defined vectors, used by Sven Co-op on several entities in different ways.</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">euser1 - euser4</td>
+    <td class="rndt-cell">Entity</td>
+    <td class="rndt-cell">User-defined entity-pointers, used by Sven Co-op on several entities in different ways.</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+</tbody>
+</table>
+<p><br>
+What follows is several tables explaining what different values mean for various base keyvalues. Since SC 4.6, you can also write the value name instead of the numeric value, given that it fits the targeted keyvalue type. You then can also put a leading tilde ('~') to perform bitwise negation, which is useful for flags.</p>
+<h3>List of "flags"-flags</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">Flag Value</th>
+    <th class="rndt-cell">Flag Name</th>
+    <th class="rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">FL_FLY</td>
+    <td class="rndt-cell">Entity can fly.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">FL_SWIM</td>
+    <td class="rndt-cell">Entity can swim.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">FL_CONVEYOR</td>
+    <td class="rndt-cell">Entity is a conveyor.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">FL_CLIENT</td>
+    <td class="rndt-cell">Entity is a client/player.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16</td>
+    <td class="rndt-cell">FL_INWATER</td>
+    <td class="rndt-cell">Entity is in water.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32</td>
+    <td class="rndt-cell">FL_MONSTER</td>
+    <td class="rndt-cell">Entity is a monster.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">64</td>
+    <td class="rndt-cell">FL_GODMODE</td>
+    <td class="rndt-cell">Entity is invincible.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">128</td>
+    <td class="rndt-cell">FL_NOTARGET</td>
+    <td class="rndt-cell">Entity won't be attacked by enemies.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">256</td>
+    <td class="rndt-cell">FL_SKIPLOCALHOST</td>
+    <td class="rndt-cell">Don't tell clients abouts this entity; they're predicting this entity by themselves.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">512</td>
+    <td class="rndt-cell">FL_ONGROUND</td>
+    <td class="rndt-cell">Entity is on the ground.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1024</td>
+    <td class="rndt-cell">FL_PARTIALGROUND</td>
+    <td class="rndt-cell">At least one of the 4 corners of this entity's hull does not touch the ground.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2048</td>
+    <td class="rndt-cell">FL_WATERJUMP</td>
+    <td class="rndt-cell">Player jumping out of water.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4096</td>
+    <td class="rndt-cell">FL_FROZEN</td>
+    <td class="rndt-cell">Player is frozen. (Whilst a trigger_camera-sequence)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8192</td>
+    <td class="rndt-cell">FL_FAKECLIENT</td>
+    <td class="rndt-cell">Fake client, simulated server side; don't send network messages to them. (Used for bots)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16384</td>
+    <td class="rndt-cell">FL_DUCKING</td>
+    <td class="rndt-cell">Player is fully crouching.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32768</td>
+    <td class="rndt-cell">FL_FLOAT</td>
+    <td class="rndt-cell">Entity can float on water.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">65536</td>
+    <td class="rndt-cell">FL_NOWEAPONS</td>
+    <td class="rndt-cell">Denies use of player weapon.</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "button"-flags</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">Flag Value</th>
+    <th class="rndt-cell">Flag Name</th>
+    <th class="rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">IN_ATTACK</td>
+    <td class="rndt-cell">Primary-button attack pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">IN_JUMP</td>
+    <td class="rndt-cell">Jump-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">IN_DUCK</td>
+    <td class="rndt-cell">Duck-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">IN_FORWARD</td>
+    <td class="rndt-cell">Forward-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16</td>
+    <td class="rndt-cell">IN_BACK</td>
+    <td class="rndt-cell">Backward-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32</td>
+    <td class="rndt-cell">IN_USE</td>
+    <td class="rndt-cell">Use-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">64</td>
+    <td class="rndt-cell">IN_CANCEL</td>
+    <td class="rndt-cell">&lt;unknown&gt;</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">128</td>
+    <td class="rndt-cell">IN_LEFT</td>
+    <td class="rndt-cell">Turn left-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">256</td>
+    <td class="rndt-cell">IN_RIGHT</td>
+    <td class="rndt-cell">Turn right-button pressed</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">512</td>
+    <td class="rndt-cell">IN_MOVELEFT</td>
+    <td class="rndt-cell">Strafe left-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1024</td>
+    <td class="rndt-cell">IN_MOVERIGHT</td>
+    <td class="rndt-cell">Strafe right-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2048</td>
+    <td class="rndt-cell">IN_ATTACK2</td>
+    <td class="rndt-cell">Secondary attack-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4096</td>
+    <td class="rndt-cell">IN_RUN</td>
+    <td class="rndt-cell">Walk-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8192</td>
+    <td class="rndt-cell">IN_RELOAD</td>
+    <td class="rndt-cell">Reload-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16384</td>
+    <td class="rndt-cell">IN_ALT1</td>
+    <td class="rndt-cell">Left "Alt"-button pressed.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32768</td>
+    <td class="rndt-cell">IN_SCORE</td>
+    <td class="rndt-cell">Scoreboard-button pressed.</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "CommonEntityFlags"-flags</h3>
+<hr>
+<table class="rndt">
+<thead>
+    <th class="rndt-cell">Flag Value</th>
+    <th class="rndt-cell">Flag Name</th>
+    <th class="rndt-cell">Description</th>
+  
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">1024</td>
+    <td class="rndt-cell">SF_NORESPAWN</td>
+    <td class="rndt-cell">Set this bit on guns and stuff that should never respawn.
+.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2048</td>
+    <td class="rndt-cell">SF_DELAYREMOVE</td>
+    <td class="rndt-cell">A weapon will be removed from the map after 60sec.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4096</td>
+    <td class="rndt-cell">SF_CREATEDWEAPON</td>
+    <td class="rndt-cell">This flag indicates that this entity is a weapon created for players,
+as opposed to being created by being placed by a mapper.</td>
+  </tr>
+    <tr>
+    <td class="rndt-cell">8192</td>
+    <td class="rndt-cell">SF_DODAMAGE</td>
+    <td class="rndt-cell">This flag indicates that a player thrown weapon should deal damage to things it hits.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16384</td>
+    <td class="rndt-cell">SF_GIVENITEM</td>
+    <td class="rndt-cell">This item is being given to the player - can't fall out of map.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32768</td>
+    <td class="rndt-cell">SF_NODEFAULTAMMO</td>
+    <td class="rndt-cell">Don't allow default ammo to be set. Prevents players from getting too much ammo from cross map inventory.</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "deadflags"-states</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">State Value</th>
+    <th class="rndt-cell">State Name</th>
+    <th class="rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">DEAD_NO</td>
+    <td class="rndt-cell">Alive.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">DEAD_DYING</td>
+    <td class="rndt-cell">Playing death animation or corpse still falling off of a ledge waiting to hit the ground.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">DEAD_DEAD</td>
+    <td class="rndt-cell">Dead; lying still.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">DEAD_RESPAWNABLE</td>
+    <td class="rndt-cell">&lt;unknown&gt;</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">DEAD_DISCARDBODY</td>
+    <td class="rndt-cell">&lt;unknown&gt;</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "takedamage"-states</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">State Value</th>
+    <th class="rndt-cell">State Name</th>
+    <th class="rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">DAMAGE_NO</td>
+    <td class="rndt-cell">Does not take damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">DAMAGE_YES</td>
+    <td class="rndt-cell">Does take damage.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">DAMAGE_AIM</td>
+    <td class="rndt-cell">Does only take damage from aiming weapons.</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "solid"-states</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">State Value</th>
+    <th class="rndt-cell">State Name</th>
+    <th class="rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">SOLID_NOT</td>
+    <td class="rndt-cell">No interaction with other objects.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">SOLID_TRIGGER</td>
+    <td class="rndt-cell">Notice touch, but don't block.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">SOLID_BBOX</td>
+    <td class="rndt-cell">Touch on edge, block.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">SOLID_SLIDEBOX</td>
+    <td class="rndt-cell">Touch on edge, but not if other is on ground.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">SOLID_BSP</td>
+    <td class="rndt-cell">BSP clip, touch on edge, block.</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "waterlevel"-states</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">State Value</th>
+    <th class="rndt-cell">State Name</th>
+    <th class="rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">WATERLEVEL_DRY</td>
+    <td class="rndt-cell">Not in water.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">WATERLEVEL_FEET</td>
+    <td class="rndt-cell">Feet underwater.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">WATERLEVEL_WAIST</td>
+    <td class="rndt-cell">Waist underwater.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">WATERLEVEL_HEAD</td>
+    <td class="rndt-cell">Head underwater.</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "movetype"-states</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">State Value</th>
+    <th class="rndt-cell">State Name</th>
+    <th class="rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">MOVETYPE_NONE</td>
+    <td class="rndt-cell">Never moves.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">MOVETYPE_WALK</td>
+    <td class="rndt-cell">Player only; moving on the ground.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">MOVETYPE_STEP</td>
+    <td class="rndt-cell">Gravity, special edge handling; monsters use this.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">5</td>
+    <td class="rndt-cell">MOVETYPE_FLY</td>
+    <td class="rndt-cell">No gravity, but still collides with stuff.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">6</td>
+    <td class="rndt-cell">MOVETYPE_TOSS</td>
+    <td class="rndt-cell">Receive gravity and collisions.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">7</td>
+    <td class="rndt-cell">MOVETYPE_PUSH</td>
+    <td class="rndt-cell">No clip to world; push and crush. (e.g. func_train)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">MOVETYPE_NOCLIP</td>
+    <td class="rndt-cell">No gravity; no collisions; still handle velocity and angular velocity.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">9</td>
+    <td class="rndt-cell">MOVETYPE_FLYMISSILE</td>
+    <td class="rndt-cell">Handled as if was larger for monsters. (Collides more easily)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">10</td>
+    <td class="rndt-cell">MOVETYPE_BOUNCE</td>
+    <td class="rndt-cell">Just like "Toss", but reflect velocity when contacting surfaces. (E.g. when dropping weapons/ammo)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">11</td>
+    <td class="rndt-cell">MOVETYPE_ BOUNCEMISSILE</td>
+    <td class="rndt-cell">Like "Bounce", but without gravity.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">12</td>
+    <td class="rndt-cell">MOVETYPE_FOLLOW</td>
+    <td class="rndt-cell">Track movement of aiming entity.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">13</td>
+    <td class="rndt-cell">MOVETYPE_PUSHSTEP</td>
+    <td class="rndt-cell">BSP model that needs gravity and world collisions; uses nearest hull for world collision. (e.g. func_pushable)</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "effects"-states</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell10">Flag Value</th>
+    <th class="rndt-cell">Flag Name</th>
+    <th class="rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">EF_BRIGHTFIELD</td>
+    <td class="rndt-cell">Swirling cloud of yellow particles. (Used when a monster is stuck in wall to receice the level designer's attention)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">EF_MUZZLEFLASH</td>
+    <td class="rndt-cell">Single frame ELIGHT on entity attachment 0.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">EF_BRIGHTLIGHT</td>
+    <td class="rndt-cell">DLIGHT centered at entity origin.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">EF_DIMLIGHT</td>
+    <td class="rndt-cell">Player flashlight.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16</td>
+    <td class="rndt-cell">EF_INVLIGHT</td>
+    <td class="rndt-cell">Get model-lighting from ceiling. (Barnacles have this)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32</td>
+    <td class="rndt-cell">EF_NOINTERP</td>
+    <td class="rndt-cell">Don't interpolate the next frame.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">64</td>
+    <td class="rndt-cell">EF_LIGHT</td>
+    <td class="rndt-cell">Rocket flare pulsing glow sprite.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">128</td>
+    <td class="rndt-cell">EF_NODRAW</td>
+    <td class="rndt-cell">Don't draw entity. (Brush- basedtriggers have this)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">256</td>
+    <td class="rndt-cell">EF_NOANIMTEXTURES</td>
+    <td class="rndt-cell">Never animate a texture on given brush.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">512</td>
+    <td class="rndt-cell">EF_FRAMEANIMTEXTURES</td>
+    <td class="rndt-cell">Never animate a texture on given brush. but if the brush has a "frame" value, the corresponding animating texture is used. </td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1024</td>
+    <td class="rndt-cell">EF_SPRITE_CUSTOM_VP</td>
+    <td class="rndt-cell">Override sprite viewport draw mode with the type specified in key "sequence".</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2048</td>
+    <td class="rndt-cell">EF_NODECALS</td>
+    <td class="rndt-cell">No decals will be drawn on this entity.</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "renderfx"-states</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class=".rndt-cell">Value</th>
+    <th class=".rndt-cell">State Name</th>
+    <th class=".rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">kRenderFxNone</td>
+    <td class="rndt-cell">Normal render mode.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">kRenderFxPulseSlow</td>
+    <td class="rndt-cell">Slow pulse.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">kRenderFxPulseFast</td>
+    <td class="rndt-cell">Fast pulse.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">kRenderFxPulseSlowWide</td>
+    <td class="rndt-cell">Slow wide pulse.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">kRenderFxPulseFastWide</td>
+    <td class="rndt-cell">Fast wide pulse.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">5</td>
+    <td class="rndt-cell">kRenderFxFadeSlow</td>
+    <td class="rndt-cell">Slow fade away.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">6</td>
+    <td class="rndt-cell">kRenderFxFadeFast</td>
+    <td class="rndt-cell">Fast fade away.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">7</td>
+    <td class="rndt-cell">kRenderFxSolidSlow</td>
+    <td class="rndt-cell">Slow become solid.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">kRenderFxSolidFast</td>
+    <td class="rndt-cell">Fast become solid.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">9</td>
+    <td class="rndt-cell">kRenderFxStrobeSlow</td>
+    <td class="rndt-cell">Slow strobe.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">10</td>
+    <td class="rndt-cell">kRenderFxStrobeFast</td>
+    <td class="rndt-cell">Fast strobe.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">11</td>
+    <td class="rndt-cell">kRenderFxStrobeFaster</td>
+    <td class="rndt-cell">Faster strobe.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">12</td>
+    <td class="rndt-cell">kRenderFxFlickerSlow</td>
+    <td class="rndt-cell">Slow flicker.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">13</td>
+    <td class="rndt-cell">kRenderFxFlickerFast</td>
+    <td class="rndt-cell">Fast flicker.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">14</td>
+    <td class="rndt-cell">kRenderFxNoDissipation</td>
+    <td class="rndt-cell">Constant glow.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">15</td>
+    <td class="rndt-cell">kRenderFxDistort</td>
+    <td class="rndt-cell">Distort/scale/translate flicker.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16</td>
+    <td class="rndt-cell">kRenderFxHologram</td>
+    <td class="rndt-cell">kRenderFxDistort + distance fade</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">17</td>
+    <td class="rndt-cell">kRenderFxDeadPlayer</td>
+    <td class="rndt-cell">kRenderAmt is the player index</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">18</td>
+    <td class="rndt-cell">kRenderFxExplode</td>
+    <td class="rndt-cell">Scale up really big!</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">19</td>
+    <td class="rndt-cell">kRenderFxGlowShell</td>
+    <td class="rndt-cell">Glowing Shell</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">20</td>
+    <td class="rndt-cell">kRenderFxClampMinScale</td>
+    <td class="rndt-cell">Keep this sprite from getting very small. (sprites only!)</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "rendermode"-states</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class=".rndt-cell">State Value</th>
+    <th class=".rndt-cell">State Name</th>
+    <th class=".rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class=".rndt-cell">0</td>
+    <td class=".rndt-cell">kRenderNormal</td>
+    <td class=".rndt-cell">Normal render mode.</td>
+  </tr>
+  <tr>
+    <td class=".rndt-cell">1</td>
+    <td class=".rndt-cell">kRenderTransColor</td>
+    <td class=".rndt-cell">Color with transparency render mode.</td>
+  </tr>
+  <tr>
+    <td class=".rndt-cell">2</td>
+    <td class=".rndt-cell">kRenderTransTexture</td>
+    <td class=".rndt-cell">Texture with transparency render mode.</td>
+  </tr>
+  <tr>
+    <td class=".rndt-cell">3</td>
+    <td class=".rndt-cell">kRenderGlow</td>
+    <td class=".rndt-cell">Glow render mode.</td>
+  </tr>
+  <tr>
+    <td class=".rndt-cell">4</td>
+    <td class=".rndt-cell">kRenderTransAlpha</td>
+    <td class=".rndt-cell">Texture with transparency and alpha render mode.<br></td>
+  </tr>
+  <tr>
+    <td class=".rndt-cell">5</td>
+    <td class=".rndt-cell">kRenderTransAdd</td>
+    <td class=".rndt-cell">Additive render mode.</td>
+  </tr>
+</tbody>
+</table>
+<h3>List of "classify"-states</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class=".rndt-cell">Value</th>
+    <th class=".rndt-cell">State Name</th>
+    <th class=".rndt-cell">Description</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">-1</td>
+    <td class="rndt-cell">CLASS_FORCE_NONE</td>
+    <td class="rndt-cell">Forces class override to none.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">CLASS_NONE</td>
+    <td class="rndt-cell">No classification.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">CLASS_MACHINE</td>
+    <td class="rndt-cell">Is machine.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">CLASS_PLAYER</td>
+    <td class="rndt-cell">Is player.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">CLASS_HUMAN_PASSIVE</td>
+    <td class="rndt-cell">Is passive human.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">CLASS_HUMAN_MILITARY</td>
+    <td class="rndt-cell">Is military human.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">5</td>
+    <td class="rndt-cell">CLASS_ALIEN_MILITARY</td>
+    <td class="rndt-cell">Is military alien.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">6</td>
+    <td class="rndt-cell">CLASS_ALIEN_PASSIVE</td>
+    <td class="rndt-cell">Is passive alien.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">7</td>
+    <td class="rndt-cell">CLASS_ALIEN_MONSTER</td>
+    <td class="rndt-cell">Is monster alien.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">CLASS_ALIEN_PREY</td>
+    <td class="rndt-cell">Is prey alien.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">9</td>
+    <td class="rndt-cell">CLASS_ALIEN_PREDATOR</td>
+    <td class="rndt-cell">Is predator alien.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">10</td>
+    <td class="rndt-cell">CLASS_INSECT</td>
+    <td class="rndt-cell">Is insect.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">11</td>
+    <td class="rndt-cell">CLASS_PLAYER_ALLY</td>
+    <td class="rndt-cell">Is player ally.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">12</td>
+    <td class="rndt-cell">CLASS_PLAYER_BIOWEAPON</td>
+    <td class="rndt-cell">Is player bioweapon.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">13</td>
+    <td class="rndt-cell">CLASS_ALIEN_BIOWEAPON</td>
+    <td class="rndt-cell">Is alien bioweapon.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">14</td>
+    <td class="rndt-cell">CLASS_XRACE_PITDRONE</td>
+    <td class="rndt-cell">Is X-Race pitdrone</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">15</td>
+    <td class="rndt-cell">CLASS_XRACE_SHOCK</td>
+    <td class="rndt-cell">Is X-Race shock trooper (also Voltigores)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16</td>
+    <td class="rndt-cell">CLASS_TEAM1</td>
+    <td class="rndt-cell">Is on Team 1 (used to put players into teams to enable special features)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">17</td>
+    <td class="rndt-cell">CLASS_TEAM2</td>
+    <td class="rndt-cell">Is on Team 2 (used to put players into teams to enable special features)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">18</td>
+    <td class="rndt-cell">CLASS_TEAM3</td>
+    <td class="rndt-cell">Is on Team 3 (used to put players into teams to enable special features)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">19</td>
+    <td class="rndt-cell">CLASS_TEAM4</td>
+    <td class="rndt-cell">Is on Team 4 (used to put players into teams to enable special features)</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">99</td>
+    <td class="rndt-cell">CLASS_BARNACLE</td>
+    <td class="rndt-cell">Is Barnacle (used by xen trees/spores, Barnacle is Alien Predator)</td>
+  </tr>
+</tbody>
+</table>
+        </div>
+    </div>
+
+                </section>
+            </section>
+                </section>
+
+    </div>
+
+            <section id="footer" class="section bg-gray">
+    <section class="container grid-lg">
+        <div class="theme-switch">
+   			<div class="switch"></div>
+  		</div>		
+        <p style="float: left">
+			<a href="http://www.svencoop.com/"><img src="https://www.svencoop.com/images/svenbutton.gif" alt="Sven Co-op" /></a>
+			<a href="http://scmapdb.com/"><img src="http://scmapdb.wdfiles.com/local--files/site:images/scmapdb.gif" alt="Sven Co-Op Map Database" /></a>
+			<a href="https://svencoopedia.fandom.com/"><img alt="Sven Co-Opedia" src="/user/pages/images/scpedia.png" /></a>
+		</p>
+    </section>
+</section>    
+        <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>            </div>
+            <nav class="overlay-menu">
+                
+<ul class="tree">
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="active">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+            </nav>
+        </div>
+    </div>
+    
+    <script src="/user/plugins/simplesearch/js/simplesearch.js"></script>
+
+
+</body>
+</html>

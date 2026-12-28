@@ -1,0 +1,85 @@
+u0336	<span style="color:#9fc5e8;"><b>模型 5</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 要预缓存的模型 #5。
+u0337	<span style="color:#9fc5e8;"><b>音效 4</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 要预缓存的音效 #4。
+u0338	<span style="color:#9fc5e8;"><b>模型 1</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 要预缓存的模型 #1。示例路径：⟦2⟧
+u0339	<span style="color:#9fc5e8;"><b>模型 8</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 要预缓存的模型 #8。
+u0340	<span style="color:#9fc5e8;"><b>音效 7</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 要预缓存的音效 #7。
+u0341	<span style="color:#9fc5e8;"><b>音效 5</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 要预缓存的音效 #5。
+u0342	<span style="color:#9fc5e8;"><b>天空地图 9</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 天空 #9
+u0343	<span style="color:#9fc5e8;"><b>天空地图 5</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 天空 #5
+u0344	允许你设置 9 个要预缓存的自定义模型、9 个自定义音效和 9 个自定义天空。请注意，通过模型⟦6⟧音效替换文件完成的模型和音效替换已经会自动预缓存。如果任一类型的 9 个名额不够用，请创建另一个 ⟦1⟧ 实体。模型路径从 Sven Co-op 的目录开始。你应将模型放入 'models' 文件夹。音效路径从 'sound' 文件夹开始。建议以你的地图名称创建子文件夹。至于天空，它允许你添加额外的环境贴图，用于当你将 ⟦2⟧ 或 ⟦3⟧ 作用于 ⟦4⟧ 时（因为 ⟦5⟧ 中的默认目标天空会自动预缓存）
+u0345	<span style="color:#9fc5e8;"><b>模型 7</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 要预缓存的模型 #7。
+u0346	<span style="color:#9fc5e8;"><b>模型 3</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 要预缓存的模型 #3。
+u0347	<span style="color:#9fc5e8;"><b>天空地图 1</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 天空 #1。使用 ⟦2⟧ 时不需要。
+u0348	<span style="color:#9fc5e8;"><b>模型 9</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 要预缓存的模型 #9。
+u0349	<span style="color:#9fc5e8;"><b>音效 1</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 要预缓存的音效 #1。示例路径（从 /sounds 文件夹开始）：⟦2⟧
+u0350	<span style="color:#9fc5e8;"><b>天空地图 7</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 天空 #7
+u0351	<span style="color:#9fc5e8;"><b>天空地图 6</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 天空 #6
+u0352	<span style="color:#9fc5e8;"><b>天空地图 4</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 天空 #4
+u0353	<span style="color:#9fc5e8;"><b>天空地图 3</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 天空 #3
+u0354	<span style="color:#9fc5e8;"><b>音效 9</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 要预缓存的音效 #9。
+u0355	<span style="color:#9fc5e8;"><b>音效 6</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 要预缓存的音效 #6。
+u0356	<span style="color:#9fc5e8;"><b>音效 2</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 要预缓存的音效 #2。
+u0357	<span style="color:#9fc5e8;"><b>模型 2</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 要预缓存的模型 #2。
+u0358	<span style="color:#9fc5e8;"><b>模型 4</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 要预缓存的模型 #4。
+u0359	<span style="color:#9fc5e8;"><b>模型</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 指定要在此处显示的有效模型文件。路径从模组文件夹内开始，例如 '⟦2⟧'
+u0360	cycler 实体用于在地图中显示模型。它的碰撞体对子弹是固体的，并且会溅出黑白相间的血液。cycler 实体每次受到伤害时都会循环播放模型的动画；或者在被触发时，循环播放当前动画的一部分。此实体有一个更好的非固体替代方案：[⟦1⟧](../⟦2⟧]，它允许你使用 clip 贴图或 null 贴图的笔刷来设置自己的碰撞。
+u0361	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 cycler 的名称，以便其他实体触发它⟦2⟧模型。所有触发使用类型的效果都相同。暂停的模型无法通过击中来循环播放动画，而是会跳过当前动画的某些帧。
+u0362	<span style="color:#9fc5e8;"><b>精灵</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : 指定要在此处显示的有效精灵文件。路径从模组文件夹内开始，例如 '⟦2⟧'
+u0363	<span style="color:#9fc5e8;"><b>每秒帧数</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 精灵的帧率。
+u0364	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它暂停精灵动画。所有触发使用类型的效果都相同。
+u0365	⟦2⟧ 实体用于在地图中显示精灵。被击中时，它会跳到下一个动画帧（如果带动画）。它是固体的，因此会阻挡子弹和玩家之类的实体。人们常常错误地用它来显示模型。要显示精灵，建议使用受支持更好的实体 <a href="/entity-guide/env_sprite">⟦1⟧</a>。
+u0366	<b>17</b> : 死亡玩家（⟦1⟧ ⟦2⟧！）
+u0367	<b>20</b> : ⟦1⟧（精灵）
+u0368	<b>18</b> : 爆炸（类似 Garg）
+u0369	<b>-1 </b> : 无
+u0370	<b>17 </b> : 队伍 2 : 用它来分类到自定义队伍。
+u0371	<b>5 </b> : 外星军方
+u0372	<b>6 </b> : 外星被动
+u0373	<b>11 </b> : 玩家盟友
+u0374	<b>3 </b> : 人类被动
+u0375	<b>16 </b> : 队伍 1 : 用它来分类到自定义队伍。
+u0376	<b>8 </b> : 外星猎物
+u0377	<b>15 </b> : X 种族：⟦1⟧
+u0378	<b>14 </b> : X 种族
+u0379	<b>18 </b> : 队伍 3 : 用它来分类到自定义队伍。
+u0380	<b>4 </b> : 人类军方
+u0381	<span style="color:#9fc5e8;"><b>自定义最小碰撞体尺寸 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果设置，将覆盖怪物的默认最小碰撞体尺寸。最小和最大碰撞体尺寸构成一个实心长方体，用以定义怪物的碰撞体。可以把它们看作从怪物原点出发的两个跨度向量。
+u0382	<b>12 </b> : 玩家⟦1⟧
+u0383	<b>10 </b> : 昆虫
+u0384	<b>9 </b> : 外星掠食者
+u0385	<b>13 </b> : 外星⟦1⟧
+u0386	<b>1 </b> : 机械
+u0387	<b>2 </b> : 玩家
+u0388	<span style="color:#9fc5e8;"><b>自定义最大碰撞体尺寸 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果设置，将覆盖怪物的默认最大碰撞体尺寸。最小和最大碰撞体尺寸构成一个实心长方体，用以定义怪物的碰撞体。可以把它们看作从怪物原点出发的两个跨度向量。
+u0389	<b>7 </b> : 外星怪物
+u0390	<b>19 </b> : 队伍 4 : 用它来分类到自定义队伍。
+u0391	<b>0 </b> : 物体默认 : 保留默认分类。
+u0392	<span style="color:#9fc5e8;"><b>自定义模型</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 如果设置，将覆盖怪物的默认模型。这需要使用 <a href="/entity-guide/custom_precache">⟦2⟧</a> 实体来预缓存。
+u0393	<span style="color:#9fc5e8;"><b>自定义生命值</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 如果设置，将覆盖由技能配置管理的怪物默认生命值。
+u0394	<span style="color:#9fc5e8;"><b>不可复活</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为 'Yes'，怪物无法被玩家的 ⟦2⟧ 或其他盟友怪物复活。
+u0395	<b>2 </b> : 始终 : 启用节点漫游。
+u0396	<b>-1 </b> : 无血液
+u0397	<b>0 </b> : 地图默认 : 保留游戏默认值。
+u0398	<b>9 </b> : 听到战斗 : 当怪物听到诸如武器射击或爆炸之类的战斗音效时。
+u0399	<span style="color:#9fc5e8;"><b>路径名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要前往的第一个 <a href="/entity-guide/path_waypoint">⟦2⟧</a> 的名称。
+u0400	<b>1 </b> : 红色
+u0401	<b>4 </b> : 死亡 : 当怪物死亡时。
+u0402	<span style="color:#9fc5e8;"><b>怪物漫游（节点）</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 设置此 squadmaker 生成的怪物是使用节点自由漫游并寻找路径，还是完全不使用节点。
+u0403	<b>2 </b> : 受到伤害 : 当受到伤害时，无论来自盟友、敌人还是触发。
+u0404	<span style="color:#9fc5e8;"><b>守护的实体</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果设置，怪物将尝试跟随并保护（攻击其攻击者）指定的实体。
+u0405	<b>0 </b> : 不触发
+u0406	<b>7 </b> : 听到世界声响 : 当怪物听到门⟦1⟧或玻璃破碎之类的环境音效时。
+u0407	<b>11</b> : 看到玩家，未处于战斗 : 当怪物首次看到玩家，但并未处于任何形式的战斗中时。如果玩家在怪物还没看到自己时就攻击了怪物，此触发也会生效。
+u0408	<b>8 </b> : 听到玩家 : 当怪物首次听到玩家时，例如其脚步声或武器声。请注意，蹲伏会使玩家更难被听到，就像某些较安静的武器也更难被怪物听到一样。盟友在怪物背后移动时可能不会触发听到玩家的效果，但当怪物看到玩家时，此触发仍会生效。
+u0409	<b>0 </b> : 怪物默认
+u0410	<span style="color:#9fc5e8;"><b>血液颜色</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 允许你自定义怪物的血液颜色（或禁用它）。
+u0411	<b>3 </b> : 剩余 50% 生命值 : 当怪物生命值降至 50% 或以下时。
+u0412	<b>1 </b> : 看到玩家，对玩家愤怒 : 当怪物看到敌方玩家，或玩家成为此怪物的敌人时。
+u0413	<b>2 </b> : 黄色
+u0414	<b>10</b> : 无条件看到玩家 : 当怪物首次看到玩家时。
+u0415	<b>1 </b> : 从不 : 禁用节点漫游。
+u0416	<span style="color:#9fc5e8;"><b>触发条件目标</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 当“触发条件目标”中的条件满足时要触发的实体。触发使用类型为 'Toggle'。
+u0417	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使生成的怪物无论盟友设置如何都会成为敌人，但它不会以任何方式攻击或伤害你。
+u0418	<span style="color:#9fc5e8;"><b>游戏内名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果设置，将覆盖怪物的默认游戏内名称；该名称显示在 ⟦4⟧ 怪物信息中，可通过 CVar '⟦3⟧' 来⟦2⟧。你可以在此处使用 '\n' 换行。
+u0419	<span style="color:#9fc5e8;"><b>触发条件</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 为此怪物选择触发条件。当条件满足时，将触发“触发条件目标”中指定的实体。
+u0420	<b>16384</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置生成的怪物彼此之间以及与玩家之间是否表现为固体。

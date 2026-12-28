@@ -1,0 +1,85 @@
+u2220	<span style="color:#9fc5e8;"><b>裁剪碰撞体类型</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 选择裁剪碰撞体的生成方式。
+u2221	<span style="color:#9fc5e8;"><b>全局淡出（数值越大，光照越短）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置全局淡出（数值越大，光照范围越短）。
+u2222	<span style="color:#9fc5e8;"><b>不加载贴图？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> :
+u2223	<b>4 </b> : 旧版
+u2224	<span style="color:#9fc5e8;"><b>⟦3⟧ 线程数（0 表示 ⟦2⟧）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 手动指定要运行的线程数。
+u2225	<span style="color:#9fc5e8;"><b>移除不透明实体周围的黑色区域？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 禁用此项可防止不透明实体上的黑色区域向外渗出。
+u2226	<span style="color:#9fc5e8;"><b>禁用不透明光照标记？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 禁用所有使用 ⟦2⟧ 2 来阻挡光线的实体。
+u2227	<b>2 </b> : 32 位
+u2228	<span style="color:#9fc5e8;"><b>光照数据内存 (KiB)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 设置 lightdata 的自定义上限（⟦2⟧）。
+u2229	<span style="color:#9fc5e8;"><b>⟦2⟧增量传输列表文件？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 使用或创建增量传输列表文件。
+u2230	<b>2 </b> : 警告
+u2231	<span style="color:#9fc5e8;"><b>全局光照缩放</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置全局光照缩放值。
+u2232	<b>16 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 忽略 ⟦2⟧ 参数。
+u2233	<b>1 </b> : 错误
+u2234	<b>1 </b> : 低
+u2235	<b>2 </b> : 8 位
+u2236	<span style="color:#9fc5e8;"><b>添加用于抖动的单色噪点 (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 添加用于抖动的独立颜色噪点。
+u2237	<span style="color:#9fc5e8;"><b>环境世界光 (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置环境世界光（0.0 到 1.0，r g b）。
+u2238	<span style="color:#9fc5e8;"><b>不移除空贴图面？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 禁用 ⟦2⟧ 贴图剔除。
+u2239	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 忽略 ⟦2⟧ 参数。
+u2240	<b>1 </b> : 48 位
+u2241	<span style="color:#9fc5e8;"><b>禁用插值？（改用最近点。）</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 禁用辐射度面片混合的三点多重插值，改用最近点采样。
+u2242	<b>-1 </b> : 是
+u2243	<span style="color:#9fc5e8;"><b>不生成编译日志文件？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 不生成编译日志文件。
+u2244	<span style="color:#9fc5e8;"><b>压缩传输？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> :
+u2245	<b>4 </b> : 繁琐信息
+u2246	<span style="color:#9fc5e8;"><b>不填充空白区域？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 禁用自动填充空白区域。
+u2247	<span style="color:#9fc5e8;"><b>环境阳光阴影贡献</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置室外阴影处环境阳光的贡献量。
+u2248	<span style="color:#9fc5e8;"><b>反射伽马</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 通常，被反弹光照射到的表面的伽马值取决于该光线。默认值为 1.76，可通过此命令自定义。
+u2249	<span style="color:#9fc5e8;"><b>移除多余的裁剪节点？（经济模式。）</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 禁用多余的裁剪节点移除。
+u2250	<span style="color:#9fc5e8;"><b>反弹次数</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 设置辐射度反弹次数。
+u2251	<span style="color:#9fc5e8;"><b>不修正尖锐的贴图光源？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> :
+u2252	<span style="color:#9fc5e8;"><b>开发者消息级别</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 编译时输出开发者消息。
+u2253	<b>2 </b> : 简单（最紧凑）
+u2254	<span style="color:#9fc5e8;"><b>放大光照贴图采样以模糊光照贴图</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 控制阴影的锐利程度。数值越高，阴影越模糊、越平滑。
+u2255	<b>2 </b> : 普通
+u2256	<span style="color:#9fc5e8;"><b>禁用裁剪碰撞体生成？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 不处理裁剪碰撞体（不要用于最终编译）。
+u2257	<b>-1 </b> : 32 位
+u2258	<span style="color:#9fc5e8;"><b>光照贴图文件</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 手动指定要使用的 lights.rad 文件。
+u2259	<span style="color:#9fc5e8;"><b>按颜色通道的光照缩放 (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 为 r、g、b 分别设置不同的 lightscale 值。
+u2260	<span style="color:#9fc5e8;"><b>最终最低光照 (0-255)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 用于确定此地图的最低光照等级，范围为 0 到 255。
+u2261	<span style="color:#9fc5e8;"><b>添加用于抖动的独立颜色噪点 (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 添加用于抖动的单色噪点。
+u2262	<b>3 </b> : 信息
+u2263	无需使用批处理文件即可设置各种地图编译参数，以实现高级编译设置。这让编译设置与地图密不可分，在多名地图制作者参与制作时非常有用。无需额外操作——将实体放在任意位置，调整所需的键值，编译过程中所有参数都会自动应用。每个键值用于为各编译器设置参数；在 spawnflags 中，可以禁用每个编译器的所有参数（⟦1⟧、⟦2⟧、⟦3⟧、⟦4⟧），并为编译器之间共用的参数提供单独的选项。请参阅官方 ⟦5⟧ 参数文档：<a href="http://zhlt.info/command-reference.html">⟦6⟧ 命令参考</a>。你也可以查看我的高级光照教程，其中介绍了编译过程的基础知识，并解释了最重要的参数：高级编译。
+u2264	<span style="color:#9fc5e8;"><b>自动检测 ⟦2⟧？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 启用自动 wad 检测。
+u2265	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 忽略 ⟦2⟧ 参数。
+u2266	<span style="color:#9fc5e8;"><b>直接光照阈值</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置直接光照阈值。
+u2267	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 此 ⟦4⟧ 的名称。需要在 <a href="/entity-guide/func_detail">⟦2⟧</a> 或 <a href="/entity-guide/func_group">⟦3⟧</a> 中指定此名称。
+u2268	<span style="color:#9fc5e8;"><b>设为默认形状</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设置，此笔刷将全局替换玩家的碰撞体形状。
+u2269	<b>2</b> : 碰撞体 1 : 将此笔刷设为玩家站立时的碰撞体（碰撞体 1）。
+u2270	通过在用某些笔刷生成碰撞体时替换玩家的默认长方体形状，可修改玩家站在带尖刺的斜坡上时的行为。你可以将此 ⟦1⟧ 的笔刷形状用作玩家碰撞体。这主要用于“surf”地图，以防止玩家站到弯曲笔刷的顶部。你可以全局设置此形状，也可以仅将其用于某些笔刷。要使用全局碰撞体形状，请使用“设为默认形状”键值。要将碰撞体形状应用到所需笔刷，请按以下步骤操作：首先，必须有两个 '⟦2⟧' 实体，一个为站立玩家的形状，另一个为蹲下玩家的形状。其次，斜坡应绑定到某个笔刷实体，或 ⟦3⟧，或 ⟦4⟧，然后在该实体中设置 '⟦5⟧' 和 '⟦6⟧' 键，以指定该实体站立碰撞体和蹲下碰撞体所使用的玩家形状。注意，蹲下玩家不能比站立玩家更大，否则玩家按下蹲键时会被卡住。如果形状过于复杂，使用此形状的笔刷会比普通笔刷消耗多得多的 clipnode。
+u2271	<b>4</b> : 碰撞体 2 : 将此笔刷设为大怪物的碰撞体（碰撞体 2），但先问问自己——你真的需要改这个吗？
+u2272	<b>8</b> : 碰撞体 3 : 将此笔刷设为玩家蹲下时的碰撞体形状（碰撞体 3）。
+u2273	<b>0</b> : 否 : 否
+u2274	<span style="color:#9fc5e8;"><b>禁用</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 你可以暂时禁用此实体。
+u2275	在 Sven Co-op 中未使用。
+u2276	<b>1 </b> : 奔跑
+u2277	<b>0 </b> : 行走
+u2278	不起作用。请使用 <a href="/entity-guide/path_waypoint">⟦1⟧</a> 来控制怪物。
+u2279	<span style="color:#9fc5e8;"><b>触发前等待</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u2280	<span style="color:#9fc5e8;"><b>移动完成半径</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u2281	<span style="color:#9fc5e8;"><b>优先级</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> :
+u2282	<b>3 </b> : 目标比敌人更近
+u2283	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span>
+u2284	<span style="color:#9fc5e8;"><b>动作动画</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :
+u2285	<b>4 </b> : ⟦1⟧ 被遮挡
+u2286	<b>2 </b> : 忽略敌人
+u2287	<b>16 </b> : <span style="color:#9fc5e8;">⟦1⟧</span>
+u2288	<span style="color:#9fc5e8;"><b>目标敌人</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :
+u2289	<b>32 </b> : <span style="color:#9fc5e8;">⟦1⟧</span>
+u2290	<b>5 </b> : 仅在可以攻击时停止
+u2291	<span style="color:#9fc5e8;"><b>最大所需距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u2292	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。
+u2293	<span style="color:#9fc5e8;"><b>移动类型</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> :
+u2294	<b>1 </b> : 无 ⟦1⟧ 被遮挡
+u2295	<b>0 </b> : 无敌人
+u2296	<span style="color:#9fc5e8;"><b>生命值加成</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u2297	<span style="color:#9fc5e8;"><b>不活跃判定距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u2298	<b>0 </b> : 无
+u2299	<span style="color:#9fc5e8;"><b>提示类型</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 目前不起作用。
+u2300	<b>17 </b> : 蹲下
+u2301	<b>44 </b> : 睡眠
+u2302	<b>74 </b> : 右臂畏缩
+u2303	<b>40 </b> : 被藤壶击中
+u2304	<b>37 </b> : 向后倒下

@@ -1,0 +1,85 @@
+u0591	Notice touch, but don't block.
+u0592	Faster strobe.
+u0593	This flag indicates that a player thrown weapon should deal damage to things it hits.
+u0594	Is X-Race shock trooper (also Voltigores)
+u0595	No classification.
+u0596	Head underwater.
+u0597	Turn left-button pressed.
+u0598	Name of this entity.
+u0599	Entity-pointer or ⟦1⟧
+u0600	Keep this sprite from getting very small. (sprites only!)
+u0601	Render-effect.
+u0602	List of "solid"-states
+u0603	Amount of damage this entity will inflict on others if it deals damage.
+u0604	Sprite rendering scale. (0 - 255)
+u0605	vuser1 - vuser4
+u0606	Entity hull maxs; coordinates of the upper right front corner of the entity hull.
+u0607	List of "classify"-states
+u0608	Slow wide pulse.
+u0609	Time-value of the entity, telling the engine when to call the "think"-function of the entity next, which may compute and execute several entity functionalities. (e.g. train movement)
+u0610	Top color of player model.
+u0611	Skin of this entity. (texture selection for studiomodels)
+u0612	Is passive human.
+u0613	Glowing Shell
+u0614	List of "⟦1⟧"-flags
+u0615	Fast wide pulse.
+u0616	Bone controller setting. (0 - 255)
+u0617	iuser1 - iuser4
+u0618	Is prey alien.
+u0619	Strafe right-button pressed.
+u0620	Forces class override to none.
+u0621	List of "movetype"-states
+u0622	(see list of waterlevel values below)
+u0623	Is passive alien.
+u0624	Button-flags, sent from client telling the server, which buttons are pressed. (see list of button values below)
+u0625	Used in several ways, see ⟦1⟧ or ask someone. For players, this contains their nickname.
+u0626	Value to tell the server if the entity is swimming, on dry ground or wading.
+u0627	(see list of renderfx modes below)
+u0628	Entity won't be attacked by enemies.
+u0629	(see list of rendermode modes below)
+u0630	Base direction and speed of the entity. (for example if standing on a train)
+u0631	⟦1⟧ centered at entity origin.
+u0632	At least one of the 4 corners of this entity's hull does not touch the ground.
+u0633	List of "button"-flags
+u0634	Reload-button pressed.
+u0635	Just like "Toss", but reflect velocity when contacting surfaces. (E.g. when dropping ⟦1⟧)
+u0636	Used by client.
+u0637	Color with transparency render mode.
+u0638	Is X-Race pitdrone
+u0639	Entity is a ⟦1⟧
+u0640	Does only take damage from aiming weapons.
+u0641	Used in several ways, see ⟦1⟧ or ask someone.
+u0642	List of "takedamage"-states
+u0643	Constant glow.
+u0644	kRenderFxDistort + distance fade
+u0645	Blending-amount between sub-sequences. (0 - 255)
+u0646	Slow pulse.
+u0647	Health-points of the entity. Use it in ⟦1⟧ to check if this camera is used (1 for camera is being used, 0 for not).
+u0648	Classname of that entity.
+u0649	Viewing angle. (player only)
+u0650	Fast become solid.
+u0651	Set this bit on guns and stuff that should never respawn. .
+u0652	Single frame ⟦1⟧ on entity attachment 0.
+u0653	Slow fade away.
+u0654	Turn right-button pressed
+u0655	List of "waterlevel"-states
+u0656	kRenderAmt is the player index
+u0657	Direction and speed of the entity.
+u0658	Denies use of player weapon.
+u0659	By base keyvalues, I am refering to private entity variables ("⟦1⟧") which are inherited by all entities from the entity base class. This means, that no matter what entity you are dealing with, it has the ability to store these basic keyvalues. There is a total of exactly 123 (what a nice number) private entity variables. These values are often kept up to date between server and client and are supposed to cover all sorts of generic information, like position in the map, velocity, visual appearance, health and armor. As a result, not all entities do require all their base keyvalues; not at all. A lot of them are unused for specific entities. Henceforth, despite making no sense until now, a lot of base keyvalues are abused to store information which is unrelated to what they're called, because of programming convenience. This is good for us, because base keyvalues can be read and written from the outside, while entity-specific keyvalues can only be overwritten, and we can easily tell which base keyvalues correspond to what data by switching Smart-Edit-mode in ⟦2⟧ off or by just checking the ⟦3⟧. Many of these can be touched without second thought, while some will exact vengeance on you if you do.
+u0660	Entity hull size.
+u0661	Maximum speed of this entity.
+u0662	Never animate a texture on given brush. but if the brush has a "frame" value, the corresponding animating texture is used.
+u0663	No interaction with other objects.
+u0664	Is monster alien.
+u0665	Is military alien.
+u0666	Entity hull mins; coordinates of the lower left back corner of the entity hull.
+u0667	⟦1⟧ flicker.
+u0668	Duck-button pressed.
+u0669	Jump-button pressed.
+u0670	Entity-pointer to the current enemy this entity is focusing on.
+u0671	Bit-mask for available weapons.
+u0672	Is player.
+u0673	End position; used by some moving entities.
+u0674	Slow strobe.
+u0675	User-defined float-values, used by Sven Co-op on several entities in different ways.

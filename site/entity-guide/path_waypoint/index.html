@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>path_waypoint · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Path_waypoint 是一种路径点实体，大部分情况下工作正常，但存在一些小 bug。它需要测试，请记住某些键值可能无法正常工作。此实体最重要的特性是：跟随它的怪物总能完成自己的路线，即使被阻挡、被攻击、被干扰，或在 AI 被覆盖、被复活之后也是如此。使用时，在 monster/squadmaker/monster">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/path_waypoint">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>path_waypoint</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>Path_waypoint 是一种路径点实体，大部分情况下工作正常，但存在一些小 bug。它需要测试，请记住某些键值可能无法正常工作。此实体最重要的特性是：跟随它的怪物总能完成自己的路线，即使被阻挡、被攻击、被干扰，或在 AI 被覆盖、被复活之后也是如此。使用时，在 monster/squadmaker/monstermaker 的“路径名称”键值中指定第一个 path_waypoint 的名称。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 path_waypoint 的名称，以便其他实体可以触发它。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>下一个路径点</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 实体到达此 path_waypoint 后要前往的下一个 path_waypoint 的名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>备用的下一个 Path_waypoint</b></span> <kbd class="tooltip" data-tooltip="target_destination">alternate_target</kbd> : 要使用的备用路径点。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>移动到位置</b></span> <kbd class="tooltip" data-tooltip="Choices">movementtype</kbd> : 怪物将如何移动到该路径点。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 行走</li>
+<li><b>1 </b> : 奔跑</li>
+<li><b>2 </b> : 传送</li>
+<li><b>3 </b> : 转向面对</li>
+<li><b>4 </b> : 不移动</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>在半径内移动</b></span> <kbd class="tooltip" data-tooltip="integer">radius</kbd> : 当进入半径内时，即视为怪物已移动到该路径点。仅适用于行走/奔跑。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>朝向路径点方向</b></span> <kbd class="tooltip" data-tooltip="choices">useangles</kbd> : 如果设为“是”，怪物的 YAW 将逐渐变化，以匹配 path_waypoint 的 YAW</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否（默认）</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>到达时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">trigger_on_arrival</kbd> : 每当怪物到达此处时要触发的实体。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>到达动画</b></span> <kbd class="tooltip" data-tooltip="string">arrival_animation</kbd> : 到达时播放的动画。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>到达动画后触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">trigger_after_arrival</kbd> : 完成到达动画时要触发的实体。如果没有到达动画，则在“到达时触发”被触发之后触发。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>等待活动</b></span> <kbd class="tooltip" data-tooltip="Choices">wait_activity</kbd> : 控制怪物在此 path_waypoint 等待时的行为。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 播放等待动画（默认） : 播放“等待动画”中指定的等待动画。</li>
+<li><b>1 </b> : 环顾四周 : 留在原地，环顾四周。</li>
+<li><b>2 </b> : 调查区域 : 在附近区域走动。</li>
+<li><b>3 </b> : 使用 AI : 等待时让怪物的 AI 接管。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>等待动画</b></span> <kbd class="tooltip" data-tooltip="string">wait_animation</kbd> : 在此路径点等待时播放的动画。（循环播放）如果动画为空，怪物将站在原地。如果等待时间为零，则不使用此项。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>等待时间</b></span> <kbd class="tooltip" data-tooltip="integer">wait_time</kbd> : 到达该位置后，怪物必须等待这段时间才能移动到下一个路径点，并且要等到这段时间之后才会触发任何目标。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>等待主控</b></span> <kbd class="tooltip" data-tooltip="string">wait_master</kbd> : <a href="../../entity-guide/multisource/index.html">Multisource</a> 实体的名称。怪物将在此等待，直到 multisource 被激活。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>等待至满员</b></span> <kbd class="tooltip" data-tooltip="choices">waituntilfull</kbd> : 强制怪物等待，直到此路径点满员后才能前往下一个路径点。如果“最大占用者数量”为 0，将出现地图错误消息。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否（默认）</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>离开动画</b></span> <kbd class="tooltip" data-tooltip="string">departure_animation</kbd> : 离开路径点之前播放的动画。如果存在动画，则在动画完成后触发“离开时目标”。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>离开时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">trigger_on_departure</kbd> : 当怪物完成离开动画时要触发的目标。如果没有离开动画，则在等待结束后立即触发。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>占用者半径</b></span> <kbd class="tooltip" data-tooltip="integer">occupant_radius_check</kbd> : 如果怪物位于此 path_waypoint 的半径内，它就会占用一个占用者名额。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最大占用者数量</b></span> <kbd class="tooltip" data-tooltip="integer">occupant_limit</kbd> : 此路径点一次最多只接受这么多怪物。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>溢出路径点</b></span> <kbd class="tooltip" data-tooltip="string">overflow_waypoint</kbd> : 如果此路径点已满，怪物将转而前往指定的路径点。如果提供的溢出点已被移除或不可用，怪物将停留在上一个路径点或位置，直到有空位。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>强制完成路径点</b></span> <kbd class="tooltip" data-tooltip="Choices">force_complete</kbd> : 强制怪物即使找到更高优先级的路径，也要完成这个特定的 path_waypoint，前提是未满足停止条件。在行程和离开期间，这会禁用对 path_condition / path_condition_controller 的评估。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否（默认）</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>停止条件时触发</b></span> <kbd class="tooltip" data-tooltip="string">stop_trigger</kbd> : 如果此 path_waypoint 因停止条件（例如出现新的敌人）而放走怪物，则可以触发某个目标。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>返回前延迟</b></span> <kbd class="tooltip" data-tooltip="integer">restart_delay</kbd> : 如果怪物因停止条件（例如听到枪声）而停止移动，NPC 会在继续返回此 path_waypoint 之前等待这么久。</p>
+</div>
+</div>
+<div class="notices red">
+<p>当未指定“等待动画”且等待活动设为“播放等待动画”时，怪物会在等待期间播放其最后的移动动画。</p>
+</div>
+<div class="notices red">
+<p>怪物很容易因道路被阻挡、与它们交互等操作而被打断。它们会在处理完干扰后完成路线，但也有可能从头开始整条路径，而不是从上一个节点继续。</p>
+</div>
+<div class="notices red">
+<p>当下一个路径点因 'Maximum # Occupant' 而溢出时，正在等待空位的怪物会出现动画问题。</p>
+</div>
+<div class="notices red">
+<p>多个怪物沿着设置了 'Maximum # Occupant' 和动画（例如 'Departure Animation'）的节点行进时，可能会导致怪物行走动画出现问题。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/path_waypoint" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

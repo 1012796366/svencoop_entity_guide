@@ -1,0 +1,85 @@
+u0931	<b>1 </b> : 中等半径
+u0932	<span style="color:#9fc5e8;"><b>消息名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要显示的 titles.txt 中消息的名称。
+u0933	<b>3 </b> : 全体播放
+u0934	<b>2 </b> : 大半径
+u0935	<span style="color:#9fc5e8;"><b>音效</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 要播放的可选音效。路径从 'sound' 文件夹开始。
+u0936	一种用于在 ⟦2⟧ 上显示 titles.txt 文件中消息的实体。你大概最好改用可定制性高得多的 <a href="/entity-guide/game_text">⟦1⟧</a> 实体。
+u0937	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 不会更改其目标的渲染量。
+u0938	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 不会更改其目标的渲染模式。
+u0939	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 不会更改其目标的渲染特效。
+u0940	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 不会更改其目标的渲染颜色。
+u0941	一种点实体，可让你更改另一个实体的渲染模式、渲染特效、渲染量和渲染颜色。此实体支持使用激活者 !activator 和调用者 !caller。
+u0942	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来应用渲染模式。所有触发使用类型的作用都相同。可被作为移除目标，但已应用的渲染设置会保留。
+u0943	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 会在指定半径内搜索其目标，并定期而不是仅在触发时，对找到的每个有效实体应用更改。
+u0944	<span style="color:#9fc5e8;"><b>半径（0 表示禁用）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置搜索 ⟦2⟧ 目标的半径，以单位计。如果你不需要目标位于特定半径内，而是可以位于地图上的任何位置，请将此值设为 0。
+u0945	<b>128 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使用“要复制的实体”键值，忽略手动输入的渲染值。
+u0946	一旦应用，受影响玩家的实体外观不会改变，即使玩家以新的 targetname 重生。
+u0947	行为类似 <a href="/entity-guide/env_render">⟦1⟧</a> 的实体，但应用的渲染设置只会被特定玩家看到。这使你可以让不同玩家看到不同的实体（例如只对部分玩家可见）。
+u0948	<span style="color:#9fc5e8;"><b>要影响的实体</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要更改外观的实体。
+u0949	<span style="color:#9fc5e8;"><b>要复制的实体</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要从中复制渲染值的实体，这些值将应用到目标实体。必须选中“使用要复制的实体”标记才会生效。
+u0950	<span style="color:#9fc5e8;"><b>要影响的玩家</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 将看到此实体效果的玩家的 targetname。
+u0951	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 在地图开始时应用设置。
+u0952	如果应用渲染的 ⟦1⟧ 从游戏中移除（例如通过 killtarget），外观被更改的实体将恢复为原始渲染设置。
+u0953	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 不起作用。
+u0954	<b>64 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 不作用于“target”字段中指定 targetname 的玩家，而是作用于激活脚本的玩家（例如通过按钮或触发）。
+u0955	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来应用渲染模式。根据触发使用类型的不同：'On' 或 'Toggle' 应用渲染设置，'Off' 恢复渲染设置。可被作为移除目标，且已应用的渲染设置会被恢复。
+u0956	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 公告只会被作为脚本激活者的玩家听到（例如他按下了触发此实体的按钮）。
+u0957	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 语句开始时触发的实体。触发使用类型与收到的类型相同。
+u0958	此实体可以被反复触发，导致同一语句在同一时刻被朗读多次。
+u0959	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来播放语句。所有触发使用类型的作用都相同。多次触发会使语句重叠播放。可被作为移除目标，但在播放完毕之前语句不会停止。
+u0960	与其他实体不同，⟦1⟧ 发送与收到的相同的输出类型，而不是 'Toggle'。
+u0961	⟦1⟧ 实体让你可以发布公告。可以把它想象成 Half-Life 单人游戏模式中 Black Mesa 的播音员在向玩家播报。
+u0962	<span style="color:#9fc5e8;"><b>语句</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在这里填入以空格分隔的 ⟦3⟧ 文件名列表，这些文件来自 '⟦2⟧' 文件夹，不要带 '.wav' 扩展名。填入句点表示停顿，例如在句子末尾。例如 "unlocked maximum power.get out of hazard zone immediately"。
+u0963	播音员在整个地图范围内都能被听到，音量为满，且相对于 ⟦1⟧ 的位置没有立体声或 3D 音效效果。
+u0964	可以在震动仍在进行时安全地触发 env_shakes，新震动会完全覆盖旧的震动。
+u0965	使附近玩家的屏幕震动。用于模拟地震。
+u0966	<span style="color:#9fc5e8;"><b>效果半径（非全局时）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 实体周围使震动影响玩家的半径。越靠近半径边缘，效果越不明显。
+u0967	<span style="color:#9fc5e8;"><b>持续时间（秒；淡出）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 震动持续的时间，以秒计。这包括线性淡出：震动以设定的振幅开始，随着持续时间结束而逐渐减弱。
+u0968	<span style="color:#9fc5e8;"><b>频率（Hz；0-255）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 震动的频率。值为 10 表示你的屏幕每秒上下震动十次。
+u0969	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它来应用屏幕震动。所有触发使用类型的作用都相同。多次触发会覆盖先前的震动。可被作为移除目标，但在结束之前震动不会停止。
+u0970	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : ⟦2⟧ 将同等影响整个地图，而不是只影响其周围的半径范围。
+u0971	<span style="color:#9fc5e8;"><b>振幅（度；0-16）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 范围为 0.0 到 16.0，设置以度为单位的振幅。
+u0972	<b>3</b> : 血肉
+u0973	<b>0</b> : 玻璃
+u0974	<b>1</b> : 木材
+u0975	<b>2</b> : 金属
+u0976	碎块也会从玩家身上弹开。
+u0977	<span style="color:#9fc5e8;"><b>碎块速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 发射碎块的速度，以单位每秒计。
+u0978	<span style="color:#9fc5e8;"><b>碎块寿命</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 碎块可见直至从世界中淡出并被移除的时间，以秒计。实际上每个碎块的这个时间都会随机上下浮动 5%。
+u0979	<span style="color:#9fc5e8;"><b>射击间隔</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置各个碎块发射之间的延迟，以秒计。
+u0980	<span style="color:#9fc5e8;"><b>轨迹偏差</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 对每个碎块，该值会与 3 个 -1 到 1 之间的随机数相乘，形成一个向量，并加到归一化的碎块方向向量上。像 100 这样的大数值会使碎块方向几乎完全随机。你可以把它想象成 0 到 1 之间的值对应 0 到 180 度的轨迹锥，尽管这并不完全准确，只是一种近似。
+u0981	碎块不会彼此卡住。
+u0982	<span style="color:#9fc5e8;"><b>碎块数量</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 设置触发时要发射的碎块数量。
+u0983	<span style="color:#9fc5e8;"><b>模型或精灵名称</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 设置要发射的模型或精灵，最好使用模型。路径从模组的目录开始，例如模型使用 '⟦3⟧'，精灵使用 '⟦4⟧'。精灵路径必须手动指定或从其他地方复制，例如 ⟦2⟧。
+u0984	如果你的两次射击之间的延迟为 0，游戏会显著增大它；不过 0.01 是可行的。
+u0985	⟦1⟧ 实体允许你发射所选模型或精灵，以一定速度将其射向特定方向（俯仰 偏航 翻滚）。不过精灵并未得到专门支持。
+u0986	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 可以被多次使用。
+u0987	发射精灵时，它们经常出现在世界原点。
+u0988	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它开始发射精灵或模型。所有触发使用类型的作用都相同。当 ⟦3⟧ 发射进行中时无法触发。可被作为移除目标，但碎块会保留。
+u0989	<span style="color:#9fc5e8;"><b>碎块缩放</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 所发射模型和精灵的缩放系数。
+u0990	<b>-1</b> : 无
+u0991	<span style="color:#9fc5e8;"><b>碎块皮肤</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 要使用的模型子皮肤。如果没有子皮肤，请保持为 0。
+u0992	动画精灵不会播放动画。模型动画也不会播放。
+u0993	<span style="color:#9fc5e8;"><b>材质音效</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 碎块与其他物体碰撞时使用的音效集。
+u0994	<b>4</b> : 混凝土
+u0995	可以使用渲染模式和渲染量，将其应用到碎块上。
+u0996	<b>18</b> : 混凝土中等
+u0997	<b>27</b> : 怪异 - 眩晕
+u0998	<b>12</b> : 明亮中等
+u0999	<b>0 </b> : 普通（关闭）
+u1000	<b>8 </b> : 腔室小
+u1001	<b>10</b> : 腔室大
+u1002	<b>23</b> : 洞穴小
+u1003	在 ⟦1⟧ 中停留时间过短不会使效果应用到玩家身上。
+u1004	<b>17</b> : 混凝土小
+u1005	<span style="color:#9fc5e8;"><b>半径</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 玩家必须处于其中的半径（以游戏内距离计），进入后环境效果会针对他发生变化。离开半径后环境效果会保持，直到进入另一个 ⟦2⟧。如果设为 0，则不使用半径，这在实体为“仅使用”时很有用。
+u1006	地图切换后，⟦1⟧ 效果不会重置为正常状态。如果你不想在地图中使用 ⟦2⟧，至少应在其起始位置周围添加几个，以正确重置效果。
+u1007	<b>2 </b> : 金属小
+u1008	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果选中，⟦2⟧ 会直接应用音效（如果半径为 0），或者在每次被触发时检查一次该半径内的玩家。
+u1009	<b>3 </b> : 金属中等
+u1010	<b>4 </b> : 金属大
+u1011	<b>14</b> : 水小
+u1012	<b>26</b> : 怪异 - 迷醉
+u1013	<b>25</b> : 洞穴大
+u1014	<b>9 </b> : 腔室中等
+u1015	<b>16</b> : 水大

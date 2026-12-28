@@ -1,0 +1,85 @@
+u1101	<b>0</b> : 默认
+u1102	<b>1</b> : 平行直立
+u1103	<span style="color:#9fc5e8;"><b>飞溅精灵绘制类型 / 朝向</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> :
+u1104	<span style="color:#9fc5e8;"><b>精灵（或模型）名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :
+u1105	<span style="color:#9fc5e8;"><b>飞溅精灵缩放</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :
+u1106	<span style="color:#9fc5e8;"><b>精灵缩放</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :
+u1107	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。
+u1108	不起作用。最初的想法是创建一个带有天气效果的实体，但它的优化程度太低，因此未能加入游戏。
+u1109	<span style="color:#9fc5e8;"><b>飞溅精灵（或模型）名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :
+u1110	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span>
+u1111	<span style="color:#9fc5e8;"><b>精灵绘制类型 / 朝向</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> :
+u1112	<span style="color:#9fc5e8;"><b>密度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u1113	<span style="color:#9fc5e8;"><b>速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u1114	<span style="color:#9fc5e8;"><b>角度偏差</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u1115	<span style="color:#9fc5e8;"><b>速度偏差</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> :
+u1116	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来生成怪物（若有可用空间）。所有触发使用类型的效果都相同。可通过“移除目标”移除。队列中的怪物（那些因空间不足而无法生成的怪物）不会生成。
+u1117	<span style="color:#9fc5e8;"><b>光束颜色</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : 设置光束的颜色。请注意，由于光束采用叠加渲染，颜色越暗意味着透明度越高。
+u1118	<span style="color:#9fc5e8;"><b>光束 Alpha</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 光束的 Alpha 值。255 表示完全不透明的光束。
+u1119	<span style="color:#9fc5e8;"><b>精灵1 帧率</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 第一个动画精灵的帧显示速率。
+u1120	<span style="color:#9fc5e8;"><b>光束半径（最大）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 光束的最大命中半径。
+u1121	<span style="color:#9fc5e8;"><b>精灵2 缩放</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 第二个精灵的缩放。
+u1122	<span style="color:#9fc5e8;"><b>光照半径</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 生成怪物时出现的光照半径。
+u1123	<span style="color:#9fc5e8;"><b>精灵2 颜色</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : 第二个精灵的颜色覆盖。
+u1124	如果未设置 monstertype 类型，游戏将崩溃并报出“生成了一个 ⟦1⟧ 实体！”的错误，即使已设置“No Spawn”标记也是如此。
+u1125	<span style="color:#9fc5e8;"><b>光束数量</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 单个光束实例的数量。
+u1126	<span style="color:#9fc5e8;"><b>精灵1 颜色</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : 第一个精灵的颜色覆盖。
+u1127	<span style="color:#9fc5e8;"><b>精灵1 Alpha</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 第一个精灵的 Alpha 值，255 表示完全不透明的精灵。
+u1128	将 ⟦1⟧ 用作 squadmaker 的特效模板时，你可能需要确保它在实体列表中的位置排在其对应的 squadmaker 之后，以避免地图加载时崩溃。为此，请按以下步骤操作：在你的地图中选中所有 ⟦2⟧ 并将它们编组。执行特殊粘贴或克隆拖拽（按住 Shift），使副本与其原始位置完全重合。隐藏副本。删除原来的组。取消隐藏副本并取消编组。保存你的地图。
+u1129	⟦3⟧ 可以借助传送和光束效果生成怪物。你可以将它设为 <a href="/entity-guide/squadmaker">⟦1⟧</a> 的生成特效数据模板，从而把这种生成效果与 <a href="/entity-guide/squadmaker">⟦2⟧</a> 实体的可定制特性搭配使用。
+u1130	<span style="color:#9fc5e8;"><b>光照颜色</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : 生成怪物时出现的光照颜色。
+u1131	<span style="color:#9fc5e8;"><b>怪物类型</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要在此处生成的怪物类型的实体 classname。即使设置了“No Spawn”标记也必须设置此项，否则游戏会崩溃并报出“生成了一个 ⟦2⟧ 实体！”的错误信息。
+u1132	<span style="color:#9fc5e8;"><b>精灵2 Alpha</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 第二个精灵的 Alpha 值，255 表示完全不透明的精灵。
+u1133	<span style="color:#9fc5e8;"><b>精灵2 帧率</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 第二个动画精灵的帧显示速率。
+u1134	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，此 ⟦2⟧ 不会生成任何东西。当你只需要视觉和听觉效果时使用此项。你仍必须在“怪物类型”键值中指定要生成的怪物，否则游戏会崩溃。
+u1135	<span style="color:#9fc5e8;"><b>精灵1 缩放</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 第一个精灵的缩放。
+u1136	同时使用多个 ⟦1⟧ 会叠加它们发出的音效，使其变得非常响亮。这算不上真正的缺陷，但效果非常令人不适。
+u1137	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 被触发时只会尝试生成一次，而不是等到生成区域不再被遮挡。
+u1138	精灵不起作用。
+u1139	<span style="color:#9fc5e8;"><b>最低光照等级</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 设置最低光照等级。如果实体在编译后的地图中过暗，请设置此值。对于计算机屏幕或全息影像等也很有用。默认值为 0，最大值为 1。
+u1140	<b>20</b> : 管钳
+u1141	<b>8</b> : 岩石
+u1142	<b>1</b> : 相对于 ⟦1⟧
+u1143	<b>19</b> : 撬棍（仅电击）
+u1144	<b>4</b> : 煤渣砖
+u1145	<b>0</b> : 随机方向；无速度
+u1146	<b>7</b> : 不可破坏玻璃
+u1147	<b>6</b> : 计算机
+u1148	<b>1</b> : 撬棍
+u1149	<b>5</b> : 天花板砖
+u1150	<b>34</b> : 双持乌兹
+u1151	<b>22</b> : 撬棍
+u1152	<b>25</b> : 狙击步枪弹药
+u1153	<b>29</b> : 556 弹药箱
+u1154	<b>8</b> : 霰弹枪
+u1155	<b>24</b> : 狙击步枪
+u1156	<b>13</b> : 357 弹匣
+u1157	<b>33</b> : 乌兹
+u1158	<b>18</b> : 绊雷
+u1159	<b>17</b> : 手榴弹
+u1160	<b>0</b> : 无
+u1161	<b>23</b> : 管钳
+u1162	<b>36</b> : 藤壶抓钩
+u1163	<b>32</b> : 9mm 弹药箱
+u1164	<b>7</b> : 机枪榴弹
+u1165	<b>35</b> : 沙漠之鹰
+u1166	<b>30</b> : 孢子发射器
+u1167	<b>21</b> : 黄蜂枪
+u1168	<b>26</b> : M16 步枪
+u1169	<b>9</b> : 霰弹枪弹药
+u1170	<b>20</b> : 斯纳克
+u1171	<b>19</b> : 炸药包
+u1172	<span style="color:#9fc5e8;"><b>碎块模型</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : 破碎实体部件的自定义模型。包含多个“Submodels”的模型会将所有子模型用于碎块。如果“材质类型”设为“玻璃”，则生成的碎块是透明的。
+u1173	<b>1</b> : 电池
+u1174	<b>15</b> : ⟦1⟧ 弹匣
+u1175	<b>11</b> : 弩箭
+u1176	<span style="color:#9fc5e8;"><b>立即破坏武器</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 允许你指定撬棍以外的立即破坏武器。需要选中“立即破坏”标记。
+u1177	<b>3</b> : 9mm 手枪
+u1178	<b>28</b> : 转管机枪
+u1179	<b>27</b> : M249 班用自动武器
+u1180	<b>10</b> : 弩
+u1181	<b>31</b> : 孢子弹匣
+u1182	<b>4</b> : 9mm 弹匣
+u1183	<b>16</b> : 高斯弹匣
+u1184	<b>6</b> : 机枪弹匣
+u1185	<b>5</b> : 机枪

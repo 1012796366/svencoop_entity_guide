@@ -1,0 +1,85 @@
+u3800	<span style="color:#9fc5e8;"><b>'false' 情况的目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当条件为假时要触发的目标。触发使用类型为“切换”。
+u3801	<b>3 </b> : 两者都始终触发 : 无论上一次结果如何，每个间隔都会触发。
+u3802	<span style="color:#9fc5e8;"><b>受监控的键</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 其值要与比较键的值进行比较的键的名称。
+u3803	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : ⟦2⟧ 初始为关闭状态，必须手动触发开启才能工作。当选中 "Cyclic" 标记时会自动如此。
+u3804	<b>3 </b> : &gt;（大于）
+u3805	<b>1 </b> : 仅在结果为假后等待 : 只在结果为假后才等待结果为真的情况。
+u3806	<b>16 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使用 ⟦2⟧ 时，将忽略第四个数组。
+u3807	<span style="color:#9fc5e8;"><b>比较器；监控值 -&gt; 比较值</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置受监控键值与其他比较值之间的比较类型。
+u3808	<span style="color:#9fc5e8;"><b>比较值（备选）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果你不想将受监控键值与另一个实体的键值进行比较，可以直接在此处指定一个值。这种情况下请将 "Compare-entity" 留空。
+u3809	<span style="color:#9fc5e8;"><b>常量模式触发行为</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果 ⟦2⟧ 使用 ⟦3⟧，此选项指定它如何触发其真目标和假目标。
+u3810	<b>2 </b> : 仅在结果为真后等待 : 只在结果为真后才等待结果为假的情况。
+u3811	<b>2 </b> : &lt;（小于）
+u3812	Trigger_condition 支持在“受监控的实体”和“比较实体”字段中使用 "!activator" 与 "!caller"。
+u3813	<span style="color:#9fc5e8;"><b>比较键</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要与受监控键的值进行比较的键的名称。
+u3814	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使用 ⟦2⟧ 时，将忽略第三个数组。
+u3815	这是一种默认可切换的实体，激活后会使用指定的比较器，将任意实体的任意键值与指定的值或另一个实体的键值进行比较，并在条件结果发生变化时（默认）或手动激活 ⟦1⟧ 实体的瞬间，根据结果（真或假）触发其对应目标。激活期间，⟦2⟧ 默认每 0.1 秒检查一次其条件。支持<a href="/entity-guide/custom_keyvalues">自定义键值</a>。
+u3816	<b>4 </b> : &lt;=（小于或等于）
+u3817	比较的类型可能取决于受监控键值和比较键值的类型。例如，将受监控键值中的字符串 "0 0 0" 与向量 { 0.0 0.0 0.0 } 进行比较时，向量会被转换为字符串 "0.000000 0.000000 0.000000"。"0 0 0" 与 "0.000000 0.000000 0.000000" 并不相等。然而，将受监控键值中的向量 { 0.0 0.0 0.0 } 与字符串 "0 0 0" 进行比较时，字符串会被解析为另一个向量 { 0.0 0.0 0.0 }，随后便与受监控键值中的向量相等。
+u3818	<span style="color:#9fc5e8;"><b>'true' 情况的目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当条件为真时要触发的目标。触发使用类型为“切换”。
+u3819	<b>0 </b> : ==（等于）
+u3820	<b>1 </b> : !=（不等于）
+u3821	<b>32 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 将 ⟦2⟧ 的行为改为单次触发行为。设置此标记后，实体将根据其条件结果触发一次目标，然后进入空闲状态，直到再次被触发。
+u3822	<b>64 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 由于 ⟦2⟧ 的默认行为，考虑到激活 ⟦4⟧ 与其条件结果发生变化之间预期会有延迟，对原始激活者的引用会被 ⟦3⟧ 本身覆盖；在此延迟期间，原始激活者可能已被移除，从而在使用时造成意外行为。因此，你必须显式启用此标记，激活者才能被正常传递。仅当由 ⟦5⟧ 触发的实体会期望该激活者指向一个有效实体时，这样使用才有危险。
+u3823	<span style="color:#9fc5e8;"><b>检查间隔（秒）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果 ⟦2⟧ 是 ⟦3⟧，此选项指定检查间隔之间的延迟，以秒计。设为 0.0 表示每个服务器帧都检查。默认值为 0.1 秒。
+u3824	<b>5 </b> : &gt;=（大于或等于）
+u3825	<b>6 </b> : &amp;（逻辑 ⟦1⟧）
+u3826	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使用 ⟦2⟧ 时，将忽略第一个数组。
+u3827	<span style="color:#9fc5e8;"><b>受监控的实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 要监控其某个键值的实体的名称。目标实体可能会在过程中被移除。同名的实体应当只存在一个。
+u3828	<span style="color:#9fc5e8;"><b>追加空格（用于字符串）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 当目标键值是字符串且你正在设置或追加它时，此选项指定要在新字符串末尾追加多少个空格。之所以这样实现，是因为 Valve Hammer Editor 会截掉键值末尾的空格。
+u3829	<b>4 </b> : 4 位小数，四舍五入到 4 位小数
+u3830	<span style="color:#9fc5e8;"><b>源键</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 源实体的键值名称，也就是在操作中处于后一个位置的键值。
+u3831	<b>16 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使此实体从关卡加载开始便处于启用状态；这仅在与 "Constant" 组合时才有意义。
+u3832	<span style="color:#9fc5e8;"><b>源实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 为操作提供源键值的实体的名称。
+u3833	<b>0 </b> : 6 位小数（默认）
+u3834	<span style="color:#9fc5e8;"><b>目标实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 要修改其键值的那个实体的名称。
+u3835	<span style="color:#9fc5e8;"><b>复制间隔（秒）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 使用常量模式时，用此项指定 ⟦2⟧ 执行操作的间隔之间的延迟，以秒计。默认为 0.0 秒，即每个服务器帧一次。
+u3836	<b>10 </b> : 角度转方向
+u3837	提供对某实体的键值进行运算的选项，可结合另一个实体的另一个键值。这是 <a href="/entity-guide/trigger_changevalue">⟦1⟧</a> 的增强版本。支持<a href="/entity-guide/custom_keyvalues">自定义键值</a>。
+u3838	<b>18 </b> : 整数，向下取整
+u3839	目前，向字符串写入会持续消耗服务器内存，这是 Valve 在 Goldsource 引擎中处理字符串“管理”的方式所致；这意味着你设置的字符串会留在服务器内存中，除非服务器重启，最终会导致内存占满并使服务器关闭。虽然这已经相当过时（字符串并不需要太多内存），但尽量不要 ⟦1⟧ 频繁地写入它们，例如在常量模式下不要每个服务器帧都写，而是至少间隔 0.3 秒，尤其是在拼接较大的字符串时。
+u3840	用于排除向量维度的 spawnflags 会同时影响源键值和目标键值。当你将浮点数或整数的值设置给向量时，只有未被排除的向量分量会被设为 ⟦1⟧ 的值
+u3841	<b>10 </b> : 2 位小数，四舍五入到 2 位小数
+u3842	<span style="color:#9fc5e8;"><b>⟦2⟧ 转换</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 指定浮点数应如何写入字符串或转换为整数。
+u3843	<b>1 </b> : 5 位小数，四舍五入到 5 位小数
+u3844	“方向转角度”和“角度转方向”在你想要让某物沿其朝向移动，或强制玩家看向其所乘列车的方向时很有用。当你想要将一个实体附着到另一个实体上并让它围绕后者旋转时，它也非常有用。输出的方向向量是归一化的，即总长度恰好为 1。
+u3845	<span style="color:#9fc5e8;"><b>动作后触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 操作完成后要触发的实体。当你需要一连串逻辑操作来实现特定效果时（例如为 ⟦2⟧ 实体拼接一条要显示的消息），这非常有用。在常量模式下设置后，每个间隔也会触发它。触发使用类型为“切换”。
+u3846	你不能将模型从一个笔刷实体复制到另一个笔刷实体，因为那需要额外的操作才能生效。请改用 <a href="/entity-guide/trigger_changemodel">⟦1⟧</a>。
+u3847	<b>13 </b> : 1 位小数，四舍五入到 1 位小数
+u3848	<b>16 </b> : 整数，四舍五入
+u3849	<b>128 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使 ⟦2⟧ 影响所有目标实体，而不仅仅找到的第一个。
+u3850	带有 "Start On" 的常量模式不起作用。请改用带延迟的 <a href="/entity-guide/trigger_auto">⟦1⟧</a> 来在地图开始时激活此实体。
+u3851	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使 ⟦2⟧ 可切换，并在其激活期间，在每个更新间隔（参见下方的 "Copy-interval (seconds)"）对目标键值执行指定的操作。
+u3852	<b>9 </b> : 方向转角度
+u3853	当源键值类型为向量而目标键值类型为浮点数或整数时，将使用向量的长度进行运算。被 spawnflags 排除的向量分量不会计入长度。如果只使用一个向量分量，则会直接传递它，即原始值，而不是它的 ⟦1⟧ 值。
+u3854	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来应用值更改（或在勾选 "Constant" 标记时启用常量复制器）。启用 "Constant" 标记时，行为取决于触发使用类型：'On'——开启常量复制器，'Off'——关闭常量复制器，'Toggle'——切换常量复制器。未启用 "Constant" 标记时，接受所有使用类型以复制一次。可设为 Kill 目标。
+u3855	<b>7 </b> : 3 位小数，四舍五入到 3 位小数
+u3856	<span style="color:#9fc5e8;"><b>目标键</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要写入目标实体的键值名称。
+u3857	<b>17 </b> : 整数，向上取整
+u3858	<span style="color:#9fc5e8;"><b>三角函数 ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 使用三角函数或反三角函数时，用此项指定你使用的输入度量，或你期望的输出度量（使用反三角函数时）。
+u3859	<span style="color:#9fc5e8;"><b>消息（同时设置音效！）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 无实际功能。
+u3860	<span style="color:#9fc5e8;"><b>目标路径</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 无实际功能。
+u3861	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，<a href="/entity-guide/func_pushable">⟦2⟧</a> 实体可以触发此实体。
+u3862	<span style="color:#9fc5e8;"><b>允许小型怪物（⟦2⟧）</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 如果设为 'Yes'，蟑螂之类的怪物也能像其他怪物一样触发此实体。
+u3863	<span style="color:#9fc5e8;"><b>音效样式</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 无实际功能。
+u3864	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，玩家将无法触发此实体。
+u3865	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，除怪物、客户端和可推动物体之外的所有东西都可以触发此实体。不排除上述内容。
+u3866	大多数键值都不会起作用，它们继承自体积触发，即使它的行为并不像笔刷实体。别问我为什么，告诉过你它是个已废弃的实体。
+u3867	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当计数器达到 "count" 值时要移除的实体。
+u3868	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 不适用于 ⟦2⟧——它在进入时就已经会被触发！
+u3869	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，将不显示还有多少次输入要进行的消息。
+u3870	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : （临时）锁定此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用且无法工作。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体被所有可能的输入 ⟦8⟧ 触发时，⟦7⟧ 将重新工作，并可再次被触发以使用计数器。当 <a href="/entity-guide/multisource">⟦4⟧</a> 至少丢失一个输入信号时，这些实体将再次被锁定。
+u3871	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当计数器达到 "count" 值时触发的实体。触发使用类型为“切换”。
+u3872	你也许更愿意使用 <a href="/entity-guide/game_counter">⟦1⟧</a>。它统计 ⟦2⟧ 被触发的次数，并显示还有多少次输入要进行的消息 "Only X more to go..."。在被触发 "count" 次后，它会触发其目标。此实体的 ⟦3⟧ 无关紧要，因为它的行为类似点实体。
+u3873	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，⟦2⟧ 会在进入它的东西离开它时立即触发，而不是在东西进入它的瞬间触发。
+u3874	<span style="color:#9fc5e8;"><b>激活前计数</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 此实体需要被触发多少次才会触发其 "Target"。
+u3875	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它。
+u3876	如果你尝试创建笔刷实体，请确保你有另一个笔刷实体可供复制其模型。还要确保那个实体绑定了原点笔刷，否则你的新实体生成时会带有一个偏移：从坐标系中心到你所复制模型的实体的偏移。
+u3877	<span style="color:#9fc5e8;"><b>子项 targetname</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要在生成的实体上设置的新 targetname。这是可选项。你也可以使用上文说明的方法复制另一个实体的 targetname，并将此项留空。
+u3878	Spawnflags 实际上是一个名为 spawnflags 的键值，因此你必须使用它，而不能直接在 ⟦1⟧ 自身设置 spawnflags。值为 1 表示勾选第 1 个复选框；值为 2 表示勾选第 2 个复选框；值为 4 表示勾选第 3 个复选框；值为 8 表示勾选第 4 个复选框。如你所见，每增加一个复选框，数值就会翻倍。要组合 spawnflags，请将各数值相加。例如，值为 5 表示勾选第 1 个和第 3 个复选框，因为它仅由 1（第 1 个复选框）加上 4（第 3 个复选框）组成。
+u3879	请注意，最终生成所创建实体的调用发生在所有键值设置完成之后，这与游戏引擎中通常的情况相同。如果你设置的键值要求预缓存尚未预缓存的模型文件，游戏将会关闭。例如，当你生成带有某种材质的 ⟦1⟧，而该材质要求预缓存金属碎块，但地图中此前没有检测到需要它们时，就可能发生这种情况。这种情况下，你必须用 ⟦2⟧ 实体预缓存它们，或者确保至少有一个材质类型为 "metal" 的 ⟦3⟧。
+u3880	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它生成实体。所有触发使用类型的效果都相同。可设为 Kill 目标，但已经生成的实体会保留下来。
+u3881	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 每当有实体生成时要触发的实体。触发使用类型为“切换”。
+u3882	<span style="color:#9fc5e8;"><b>子项 classname</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 用于确定要生成哪种类型实体的实体类名称。此项为必填。
+u3883	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 出于某种原因，这由生成的实体处理。指定当任何使用此 ⟦2⟧ 生成的实体被触发时要移除的实体。
+u3884	此实体允许你在运行时通过触发它来创建任意实体。设置所需的 classname 和新的 targetname（如需要），然后关闭 Valve Hammer Editor 的智能编辑模式，以设置用于初始化待生成实体的键值。对于键，写入一个减号（'-'）后跟你想要设置的键名；对于值，填入你希望该键被设为的值。另外，你也可以从另一个实体复制键值。为此，请改用加号（'+'）作为前缀而不是减号，并在值的位置写入要复制的实体名称，而不是值本身。你不能复制实体特定的键值，因为这些键值无法从外部读取。例如：键 "-health" 的值为 "50.0"，即可将生命值键值设为 50.0；键 "-message" 的值为 "Hello world!"，即可将 message 键值设为 "Hello world!"；键 "+model" 的值为 "⟦1⟧"，即可将 targetname 为 "⟦2⟧" 的实体的模型键值复制到生成的实体的模型键值。

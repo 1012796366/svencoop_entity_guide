@@ -1,0 +1,85 @@
+u3375	<b>2 </b> : Teleport
+u3376	<span style="color:#9fc5e8;"><b>Overflow Waypoint</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : If this waypoint is full, monsters will go to the specified waypoint instead. If the provided overflow point is removed or not available, monster will remain at the previous waypoint or position until room is available.
+u3377	<b>4 </b> : Don't Move
+u3378	<b>2 </b> : Investigate Area : Wal around close area.
+u3379	<span style="color:#9fc5e8;"><b>Force Waypoint Completion</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Forces monster to finish this particular ⟦2⟧ even if a higher priority path is found, provided that the stop conditions are not met. This disables ⟦3⟧ / ⟦4⟧ evaluation during the extent of the trip and departure.
+u3380	<span style="color:#9fc5e8;"><b>Wait Master</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of the <a href="/entity-guide/multisource">⟦2⟧</a> entity. Monsters will wait here until multisource is activated.
+u3381	<span style="color:#9fc5e8;"><b>Trigger on Departure</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Target to trigger when monster finishes the Departure Animation. If no Departure Animation, trigger immediately after waiting.
+u3382	<span style="color:#9fc5e8;"><b>Trigger on Stop Condition</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : If this ⟦2⟧ releases monster because of a stop condition, (e.g. a new enemy appears) something can be triggered.
+u3383	<span style="color:#9fc5e8;"><b>Departure Animation</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Animation to play before leaving waypoint. "Target On Departure" is triggered after animation completes if animation is present.
+u3384	<b>1 </b> : Look around : Stay in place, look around.
+u3385	<span style="color:#9fc5e8;"><b>Occupant Radius</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : If an monster is within the radius of this ⟦2⟧, it takes up an occupant slot.
+u3386	<span style="color:#9fc5e8;"><b>Trigger after Arrival Animation</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger upon completing the arrival animation. If no arrival animation, trigger after Trigger on Arrival is triggered.
+u3387	<span style="color:#9fc5e8;"><b>Move to Position</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : How monster will move to this waypoint.
+u3388	Path_waypoint is a waypointing entity, mostly works correctly but suffers from few minor bugs. Need to be tested, keep in mind that some keyvalues might not work properly. The most important feature of this entity is that monster following it would always finish his route, even when blocked, attacked, disturbed, after overriding his ⟦3⟧ or revived. Use entity by specifying name of first ⟦1⟧ in the ⟦2⟧ "Path Name" keyvalue.
+u3389	<b>0 </b> : Play Wait Animation (default) : Play wait animation specified in "Wait Animation".
+u3390	<span style="color:#9fc5e8;"><b>Maximum # Occupants</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : This point only accepts this number of monsters at a time.
+u3391	Monsters can be easily interrupted by blocking their way, interacting with them e.t.c. they will finish their route after dealing with interruptions, but there is also possibility that they will start whole path from beginning instead of continuing from last node.
+u3392	<span style="color:#9fc5e8;"><b>Wait Time</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : After the position is reached, the monster must wait this long before moving to the next waypoint, and before any targets are triggered.
+u3393	<span style="color:#9fc5e8;"><b>Next Path_waypoint</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Name of the next ⟦2⟧ to go after entity reach this ⟦3⟧.
+u3394	<span style="color:#9fc5e8;"><b>Face Waypoint Direction</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : If set to yes, monster's ⟦3⟧ will change gradually to match the ⟦2⟧'s ⟦4⟧
+u3395	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it.
+u3396	When 'Wait Animation' is not specified, and wait activity is set to 'Play Wait Animation', monster will be playing it's last movement animation during wait time.
+u3397	<span style="color:#9fc5e8;"><b>Trigger on Arrival</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger whenever monster arrives here.
+u3398	<b>3 </b> : Turn to Face
+u3399	<span style="color:#9fc5e8;"><b>Wait Animation</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Animation to play when waiting at this waypoint. (Looped) If animation is blank, the monster will stand in place. If wait time is zero, this is not used.
+u3400	<span style="color:#9fc5e8;"><b>Wait Here Until Full</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Force monsters to wait until this waypoint is full before proceeding to the next waypoint. If Maximum Occupants is 0, a level error message will occur.
+u3401	<span style="color:#9fc5e8;"><b>Move within Radius</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : When in radius, monster has finished moving to the waypoint. Only works for Walk / Run.
+u3402	<span style="color:#9fc5e8;"><b>Wait Activity</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Controls monster behaviour when waiting at this ⟦2⟧.
+u3403	<b>3 </b> : Use ⟦1⟧ : Let the monster ⟦2⟧ take over while waiting.
+u3404	<span style="color:#9fc5e8;"><b>Arrival Animation</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Animation to play on arrival.
+u3405	When next waypoint is overflowed by 'Maximum # Occupant' monster that are waiting for free slot have problems with their animations.
+u3406	Player_loadsaved is used to restart map after screen fade and custom on-screen message.
+u3407	<span style="color:#9fc5e8;"><b>Reload delay</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Delay after triggering this entity to restart level. Note that this time is not calculated after screen finished fading so by setting this value you should consider "Fade Duration" and "Hold Fade Time". E.g. "Fade Duration" is 2 and "Hold Fade Time" is 1.5. Preferable value for reload delay would be 2 + 1.5 = 3.5.
+u3408	<span style="color:#9fc5e8;"><b>Show Message delay</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Delay after triggering this entity to display text.
+u3409	<span style="color:#9fc5e8;"><b>Fade Duration (seconds)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Time, in seconds, the fade effect will fade in.
+u3410	<span style="color:#9fc5e8;"><b>Hold Fade (seconds)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Time, in seconds, the fully faded-in screen will stay.
+u3411	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger this to restart map.
+u3412	<span style="color:#9fc5e8;"><b>Message To Display</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Text to show on screen.
+u3413	<span style="color:#9fc5e8;"><b>Fade Color (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : Fade color to use.
+u3414	This brush entity functions the same as <a href="/entity-guide/trigger_respawn">⟦1⟧</a> which respawns players to any active spawn point when triggered, but only filters for players in or outside the zone in the moment of triggering. Player's inventory is left unmodified.
+u3415	<span style="color:#9fc5e8;"><b>Zone Type</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Set whether to respawn all players that are inside or outside of this entity when it is triggered.
+u3416	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to respawn players. Every trigger use-type works uniformly. Can be kill-targeted.
+u3417	<b>0</b> : Respawn all outside : Only players outside the ⟦1⟧ brush are respawned at the time of trigger, players within the brush are ignored.
+u3418	<b>1</b> : Respawn all inside : Only players outside the ⟦1⟧ brush are respawned at the time of trigger, players within the brush are ignored.
+u3419	<b>1 </b> : All players : Strip everyone on map.
+u3420	<b>2 </b> : All players except activator : Strip everyone except the !activator of the script- e.g. strip everyone except player who pressed a button that targeted this entity.
+u3421	<b>0 </b> : Activator only (default) : Strip only !activator of the script e.g. player who pressed a button that targeted this entity.
+u3422	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : (Also) remove ⟦2⟧ suit.
+u3423	<span style="color:#9fc5e8;"><b>Players to strip</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Allows to change which players will be affected by ⟦2⟧.
+u3424	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to remove player's weapons. Every trigger use-type works uniformly. Can be kill-targeted.
+u3425	Removes all weapons and ammo from player. It's possible to also remove ⟦1⟧ suit.
+u3426	<span style="color:#9fc5e8;"><b>Listener Type</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : The name of entity the monster will look at when "speaking" a sentence.
+u3427	<b>1 </b> : Medium Radius : About ~768 units.
+u3428	<b>0 </b> : Small Radius : About ~384 units.
+u3429	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Can be activated only once.
+u3430	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Speak only if this monster is following player (by '⟦2⟧' follow command).
+u3431	<span style="color:#9fc5e8;"><b>Sound Radius</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Custom sound radius (just like radius flags in <a href="/entity-guide/ambient_generic">⟦2⟧</a>).
+u3432	<span style="color:#9fc5e8;"><b>Volume 0-10</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Audibility of speaker.
+u3433	<span style="color:#9fc5e8;"><b>Delay Before Refire</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Time interval between playing sentence. When sentence have a name this feature is disabled.
+u3434	<b>3 </b> : Play Everywhere : The sound will play everywhere.
+u3435	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger on sentence play. Trigger use-type is 'Toggle'.
+u3436	Allows any monster to speak a pre-assembled sentence or a custom audio file. Does automatic lip-syncing based on the file contents. If sentence have no given name, it will be activated on map start or when search radius is reached.
+u3437	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to remove on sentence play.
+u3438	<span style="color:#9fc5e8;"><b>Sentence Time</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Duration of monster speaking, in seconds. Best value is a sound file duration.
+u3439	Sound files are precached automatically (unlike sentences in monster classes).
+u3440	<span style="color:#9fc5e8;"><b>Speaker Type</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name ⟦2⟧ classname of monster who will "speak" this sentence. If classname is specified, the search radius is used (sentence is activated when monster with specified classname reach radius).
+u3441	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to play a sentence. This will only work if "Search Radius" is set to '0'. Every trigger use-type works uniformly. Can be kill-targeted.
+u3442	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : This sentence cannot be played among other sentences (pick random sentence from those which are called at the moment). Also override any other sentences (like interrupt speech but works globally) except default sentences of other monsters.
+u3443	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Override current speech on affected monster (including default ones). Still some monsters interactions can break this sentence.
+u3444	<span style="color:#9fc5e8;"><b>Sentence Name</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Name of sentence from "sentences.txt" or sound file to play. Lip syncing is automatic when sound file is typed. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in "⟦2⟧", type '+⟦3⟧'.
+u3445	<b>2 </b> : Large Radius : About ~1536 units.
+u3446	<span style="color:#9fc5e8;"><b>Search Radius</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Radius, in units, in which to search for a valid target monster. This will only work if you specified a monster classname for 'Speaker Type'. Disables direct triggering. Set to 0 to disable.
+u3447	<b>0 </b> : No : Default and only bug-free setting. Idle animation is looped until triggered to play action animation.
+u3448	<b>2 </b> : Run : Monster runs to this entity position, idle animation won't play, action animation plays automatically.
+u3449	<b>4 </b> : Instantaneous : Teleports to this entity then playing idle animation until triggered.
+u3450	If 'Move to position' is set to 'No- Turn To Face' the idle animation won't stop playing when this entity is triggered.
+u3451	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to play sequence. This will also toggle idle animation if specified. Every trigger use-type works uniformly. Can be kill-targeted which also stops action and idle animations.
+u3452	<b>1 </b> : Walk : Monster walks to this entity position, idle animation won't play, action animation plays automatically.
+u3453	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The sequence will not end unless the monster finishes it. The monster can take damage, but won't die.
+u3454	<span style="color:#9fc5e8;"><b>Idle Animation</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : If set, this animation will play for the target monster till the ⟦2⟧ is triggered. The animation should be an idle animation and the ⟦3⟧ requires a targetname for this to work.
+u3455	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to remove when sequence ends.
+u3456	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity to trigger when sequence ends. Trigger use-type is 'Toggle'.
+u3457	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : The ⟦2⟧ won't be removed after finishing, allowing to use it again.
+u3458	If 'Move to position' is set to 'Run' or 'Walk' the idle animation won't play, and the whole animation is not played smoothly.
+u3459	<b>5 </b> : No - Turn to Face : Idle animation playing infinitely, blocks action animation so entity cannot be triggered.

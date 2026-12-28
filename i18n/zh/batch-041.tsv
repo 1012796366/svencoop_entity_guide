@@ -1,0 +1,85 @@
+u3290	<span style="color:#9fc5e8;"><b>是玩家盟友</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 如果此 op4mortar 在启用 "Active" 标记的情况下自动开火，此选项定义它是否将玩家视为敌人。此外，它还决定玩家是否会被弹丸的爆炸所伤害。开火的玩家总是会受伤。
+u3291	<b>0 </b> : 否（默认）
+u3292	<span style="color:#9fc5e8;"><b>水平 ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 从给定偏航角向右的最大旋转角度。
+u3293	一种大型固定式迫击炮，具备机械能力来左右转动⟦2⟧并改变俯仰角以锁定目标。可以设置为自动瞄准和开火，或由玩家通过 <a href="/entity-guide/func_op4mortarcontroller">⟦1⟧</a> 控制。op4mortar 不是固体的；你可能需要用 clip 笔刷将它包围起来。它也是不可摧毁的，因此不是其敌人的目标。它不显示任何 ⟦3⟧ 信息。其俯仰和偏航的最大旋转速度均为每秒 40 度。
+u3294	<span style="color:#9fc5e8;"><b>速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 迫击炮发射的爆炸弹丸的速度，以每秒单位数计。与速度较低的迫击炮相比，速度较高的迫击炮需要以更高的仰角朝天空瞄准才能击中近距离目标。迫击炮不会尝试使用小于 45 度的俯仰角。在无空气阻力且发射点与弹丸触地点高度相同的条件下，45 度的发射角可提供最大射程。
+u3295	<span style="color:#9fc5e8;"><b>最大目标距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 弹丸可飞行到的最远距离。
+u3296	<span style="color:#9fc5e8;"><b>最小目标距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 弹丸可飞行到的最近距离。
+u3297	<b>32 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，此 op4mortar 可通过 <a href="/entity-guide/func_op4mortarcontroller">⟦2⟧</a> 控制。会使 "Active" 标记过时。触发 op4mortar 会使其开火，射击遵循其射击间的延迟。
+u3298	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，迫击炮将初始为激活状态，并自动瞄准和开火。如果未设置，op4mortar 需要一个 targetname 才能启动。
+u3299	<span style="color:#9fc5e8;"><b>射击间隔（秒）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 射击之间的延迟，以秒为单位。游戏接受的最小值为一秒，以避免刷屏。
+u3300	<span style="color:#9fc5e8;"><b>水平 ⟦2⟧</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 从给定偏航角向左的最大旋转角度。
+u3301	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 op4mortar 的名称，以便其他实体触发它射击。仅接受 'On' 触发使用类型。可将其设为 Kill 目标。
+u3302	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 op4mortar 的类别。想想看，僵尸和人类士兵默认都是玩家的敌人，但彼此也会互相厌恶并攻击。这种关系是由这两种实体类型各自的类别建立的。有关不同类别之间如何反应的完整表格，请参阅 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物类别关系表</a>。
+u3303	<b>16 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置，op4mortar 仅在其目标处于直接视线内时才会开火。否则，只要目标在射程内，它就会开火，无论是否有墙阻挡视线（“弹道”）。
+u3304	<b>0 </b> : 无（默认）
+u3305	<b>1 </b> : 使用此原点
+u3306	<span style="color:#9fc5e8;"><b>⟦2⟧ 键值过滤</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3307	<b>2 </b> : 敌人
+u3308	<span style="color:#9fc5e8;"><b>⟦2⟧ 触发目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3309	<b>4 </b> : 音效
+u3310	<b>3 </b> : 死亡的敌人
+u3311	<b>1 </b> : 距离 ⟦1⟧ 最近的路径点
+u3312	<b>0 </b> : 起始路径点
+u3313	<b>9 </b> : 按 Key:Value 指定的实体
+u3314	<b>7 </b> : 远处躲藏点
+u3315	<span style="color:#9fc5e8;"><b>Angelscript 条件名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3316	<span style="color:#9fc5e8;"><b>停止条件时触发</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3317	<span style="color:#9fc5e8;"><b>条件（定义名称）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3318	<span style="color:#9fc5e8;"><b>⟦2⟧ 触发间隔</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Keyvalue_Description_here
+u3319	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果选中，⟦2⟧ 在地图开始时处于禁用状态，这意味着需要触发它才能启用。
+u3320	<span style="color:#9fc5e8;"><b>路径点选择</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Keyvalue_Description_here
+u3321	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它。
+u3322	<span style="color:#9fc5e8;"><b>最小距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Keyvalue_Description_here
+u3323	<span style="color:#9fc5e8;"><b>Path_Waypoint 列表</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3324	<b>6 </b> : 近处躲藏点
+u3325	<b>5 </b> : 气味
+u3326	<span style="color:#9fc5e8;"><b>路径点前参数</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3327	<span style="color:#9fc5e8;"><b>起始路径点</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3328	<span style="color:#9fc5e8;"><b>路径点前目的地</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Keyvalue_Description_here
+u3329	<b>8 </b> : 有名称的实体
+u3330	<span style="color:#9fc5e8;"><b>延迟间隔</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3331	<b>2 </b> : 随机路径点
+u3332	<span style="color:#9fc5e8;"><b>最大距离</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Keyvalue_Description_here
+u3333	<span style="color:#9fc5e8;"><b>优先级</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Keyvalue_Description_here
+u3334	Path_condition 是尚未实现、有待未来完成的无功能实体。
+u3335	<b>1 </b> : 随机
+u3336	<span style="color:#9fc5e8;"><b>选择模式</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : Keyvalue_Description_here
+u3337	<span style="color:#9fc5e8;"><b>Path_condition 列表</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Keyvalue_Description_here
+u3338	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果选中，此实体在地图开始时处于禁用状态，这意味着需要触发它才能启用。
+u3339	Path_condition_controller 是尚未实现、有待未来完成的无功能实体。
+u3340	<b>2 </b> : 距离 ⟦1⟧ 最近
+u3341	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它。
+u3342	<b>0 </b> : 首个找到的（默认）
+u3343	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 实体将触发一次其“到达时触发”目标。
+u3344	用于为 <a href="/entity-guide/func_train">⟦1⟧</a> 定义路径的实体。也可用于让怪物朝指定方向移动（在怪物实体的“目标”中填入 ⟦2⟧ 名称）。要使其生效，请创建一组 ⟦8⟧ 实体，并在每个 ⟦3⟧ 的“下一个停靠目标”中指定从此 ⟦5⟧ 前往的下一个 ⟦4⟧ 的名称。如果最后一个 ⟦6⟧ 指向第一个 ⟦7⟧，则路径移动会循环。请注意，怪物在进入战斗后移动会中断。角度值不影响列车，但对 Osprey 之类的怪物有效。
+u3345	<span style="color:#9fc5e8;"><b>新列车旋转速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 到达此点后覆盖列车的旋转速度（度/秒）。
+u3346	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 它要求有多个名称相同的“下一个停靠目标”⟦3⟧。会从同名的 ⟦4⟧ 中随机挑选一个 ⟦2⟧，并将其作为下一个目的地目标前往。
+u3347	<span style="color:#9fc5e8;"><b>新列车速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 到达此点后覆盖列车速度。
+u3348	<span style="color:#9fc5e8;"><b>在此等待（秒）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 继续前往下一个 ⟦2⟧ 之前的延迟。实体将停在此处并等待指定的时间（秒），之后如果有下一个 ⟦3⟧（在“下一个停靠目标”中指定），便会前往。
+u3349	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体（怪物、列车、⟦4⟧）可以链接到它。可设为 Kill 目标；任何朝此 ⟦3⟧ 前进的物体都会停下。
+u3350	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 实体停在此点，在被触发（以继续正常行进）之前不会移动。
+u3351	<span style="color:#9fc5e8;"><b>下一个停靠目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 到达此 ⟦3⟧ 后，实体下一个要前往的 ⟦2⟧ 的名称。可设为 Kill 目标；任何朝此 ⟦4⟧ 前进的物体都会停下。
+u3352	<span style="color:#9fc5e8;"><b>到达时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当列车或 ⟦3⟧ 到达此 ⟦2⟧ 时要触发的实体。触发使用类型为“切换”。
+u3353	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 实体会被传送到此 ⟦2⟧，而不是移动到那里。适用于创建沿整条路径行驶并返回第一点重复的无限循环列车。注意，将其设为第一个 ⟦3⟧（当未提供循环时）没有意义，因为列车在地图开始时就已经被传送到第一个 ⟦4⟧ 了。
+u3354	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 初始为禁用状态。触发路径以启用它。此标记不能与 Branch Path 一起使用，即使选中了 Branch Reverse 也不行。
+u3355	停用路径时（通过将其移除、禁用它，或在缺少 Branch Path 的情况下切换分支），列车不会前往该点，因此它会在前一个 ⟦1⟧ 处结束路线（该点现在被视为死胡同）
+u3356	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 启动时交换分支路径和下一个目标。
+u3357	<span style="color:#9fc5e8;"><b>新最大速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 如果列车当前的速度快于此值，则将其速度设为该值一次。
+u3358	<span style="color:#9fc5e8;"><b>分支路径</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 要前往的备用 ⟦2⟧ 的名称。如果触发了 ⟦3⟧，它会将下一个停靠目标改为“Branch Path”中 ⟦4⟧ 的名称。如果未指定“Branch Path”，且触发了此 ⟦5⟧，列车会停在此点而不再前进；反之，如果未指定“下一个停靠目标”，但指定了“Branch Path”，列车会将此点视为死胡同，但在触发此 ⟦6⟧ 后，列车会将“Branch Path”中指定的 ⟦7⟧ 名称作为新目标。
+u3359	<span style="color:#9fc5e8;"><b>经过时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当轨道列车到达此 ⟦2⟧ 时要触发的实体。列车仅停在此点时不会触发。触发使用类型为“切换”。
+u3360	如果未定义分支路径，并且轨道被触发（未选择 Disabled 标记），列车将无法到达此点——它会停在最后一个启用的 ⟦1⟧。
+u3361	<span style="color:#9fc5e8;"><b>下一个停靠目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 到达此 ⟦3⟧ 后，实体下一个要前往的 ⟦2⟧ 的名称。可设为 Kill 目标；任何朝此 ⟦4⟧ 前进的物体都会向地图中心坐标移动。
+u3362	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 实体将触发一次其“经过时触发”目标。
+u3363	列车正从点 "A"（此 ⟦1⟧）驶向点 "B"（下一个 ⟦2⟧），而在列车前往点 "B" 的途中（"A" 与 "B" 之间）时，⟦3⟧ "B" 被禁用了。列车将无法到达点 "B"，并且此 ⟦4⟧（点 "A"）会被视为死胡同，因此该触发会生效。
+u3364	用于为 <a href="/entity-guide/func_tracktrain">⟦1⟧</a> 定义路径的实体。要使其生效，请创建一组 ⟦7⟧ 实体，并在每个 ⟦2⟧ 的“下一个停靠目标”中指定从此 ⟦4⟧ 前往的下一个 ⟦3⟧ 的名称。如果最后一个 ⟦5⟧ 指向第一个 ⟦6⟧，则路径移动会循环。
+u3365	<span style="color:#9fc5e8;"><b>死胡同时触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当 ⟦2⟧ 作为链中的最后一个 ⟦4⟧ 到达此 ⟦3⟧ 时要触发的实体。这可能出现在少数情况下：
+u3366	<span style="color:#9fc5e8;"><b>新列车速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 到达此点后覆盖列车速度。对可控制和不可控制的列车均有效。
+u3367	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 选中后，到达此点时禁用 ⟦2⟧ 控制。
+u3368	下一个停靠目标已被禁用，且列车到达此点。
+u3369	未指定下一个停靠目标。
+u3370	<span style="color:#9fc5e8;"><b>新列车速度（旧版）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 到达此点后覆盖列车速度。旧版，仅对不可控制的列车有效。
+u3371	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来启用或禁用它，或切换分支路径。具体取决于触发的使用类型：'On'——启用此路径，'Off'——禁用此路径，'Toggle'——切换此路径。如果指定了 "Branch Path"：每次此 ⟦3⟧ 被禁用时，都会使用分支路径中指定的那个。可设为 Kill 目标。
+u3372	<span style="color:#9fc5e8;"><b>返回前延迟</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 如果怪物因停止条件（例如听到枪声）而停止移动，⟦3⟧ 会在继续返回此 ⟦2⟧ 之前等待这么久。
+u3373	<span style="color:#9fc5e8;"><b>备用的下一个 Path_waypoint</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 要使用的备用路径点。
+u3374	多个怪物沿着设置了 'Maximum # Occupant' 和动画（例如 'Departure Animation'）的节点行进时，可能会导致怪物行走动画出现问题。

@@ -1,0 +1,85 @@
+u0171	<b>5</b> : Slow Fade Away : Not working. Fading out slowly until reaching invisibility. Works once when entity spawns or have changed it's "Render ⟦2⟧" at a runtime (e.g. through ⟦1⟧). Requires high "⟦3⟧ Amount"
+u0172	<b>16</b> : Hologram (Distort + fade) : 'Random distortion' + 'Pulse' applied, looped.
+u0173	<b>0</b> : Normal : Default rendering.
+u0174	<span style="color:#9fc5e8;"><b>⟦2⟧ Amount (1 - 255)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Render amount to use when other than "Render Mode" 'Normal' is used.
+u0175	<span style="color:#9fc5e8;"><b>⟦2⟧ Color (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : Used with "Render Mode" 'Color' and 'Glow' to set color. Also sets color of 'Glow Shell' "Render Mode".
+u0176	<b>2</b> : Texture : Texture-only rendering. Entity will not receive light. Instead, only the texture will be rendered as is. "⟦1⟧ Amount" sets the transparency. 0 means invisible. 255 means fully opaque. This is used for transparent things such as windows. Tip: If you have a window separating a dark and a bright room using only one entity, you can apply a brighter glass texture to the side of the window seen from within the dark room than to the side seen from the bright room. That way, the window's brightness will look realistic from both sides, instead of from just one. Generally, darker rooms require the render amount to be lower, making the glass more transparent, or it would look illogically bright.
+u0177	<b>4</b> : Solid : Brush entities only. All textures of the brush entity starting with '{' will have the last color of their palette (usually blue, black or purple) be rendered fully transparent. This is used for textures with see-through parts, such as grates and railings. Requires "⟦1⟧ Amount" to be set to a value greater than 0, commonly 255.
+u0178	<b>5</b> : Additive : Works just as the "Render Mode" 'Texture', except that the entity's appearance will be added to the background instead of forming a mean. This means, black pixels of textures will be fully transparent, while full-bright pixels are added with a factor of "⟦2⟧ Amount" divided by 255. This is often used for sprites indicating a glowing light, as well as for overlay ⟦1⟧ to give a computer texture the appearance of having many small, glowing lights, screens and whatever other elements. Render-amount of 255 makes it bright. 0 makes it invisible.
+u0179	<span style="color:#9fc5e8;"><b>Render Mode</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Render mode determines how this entity is rendered.
+u0180	<b>0</b> : Normal : Normal rendering. Entity will receive light, except if it is a sprite. "⟦1⟧ Amount" is obsolete when this is used.
+u0181	<b>3</b> : Glow : Sprites only. The sprite will appear in the same size regardless of your distance to it. In addition to that, the further away you are from it, the less visible it will be. (It's only barely visible at about 500 units far away) Good for light coronas. This renders the sprite in additive mode.
+u0182	<b>1</b> : Color : Brush entities only: Instead of rendering the texture, the whole entity will appear in one color, set by "⟦1⟧ Color". "⟦2⟧ Amount" sets the transparency. 0 means invisible. 255 means fully opaque.
+u0183	<b>19</b> : Glow Shell : Applies nice animated glowing shell on model. Color can be applied. "⟦1⟧ Amount" manipulates glow shell size.
+u0184	<b>1024</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Disables default item respawning.
+u0185	<b>-1</b> : Unmoveable : Make item completely unmovable by any external influence, unless changed at runtime by e.g. ⟦1⟧.
+u0186	<b>512 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Player can pick up this item even when it's not within his line of sight.
+u0187	<b>0</b> : Fall to the ground (default) : Entity fall to first brush beneath it. Note that not all entities with collision may block items to fall through them.
+u0188	<b>256 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Pick this item up only by using it ('⟦2⟧' key).
+u0189	<b>8</b> : Hover in the air, ignore brush collision : Items won't fall from it's starting position and won't be affected by brush collision.
+u0190	<b>128 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Pick this item up only by touching it.
+u0191	<b>5</b> : Hover in the air : Items won't fall from it's starting position.
+u0192	<span style="color:#9fc5e8;"><b>Gravity Setting</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Determines how items behave after spawn.
+u0193	<span style="color:#9fc5e8;"><b>Custom respawn time</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Customize pickup respawn delay in seconds.
+u0194	As all weapon-, ammo- and item- entities, this respawns after 15 seconds.
+u0195	<span style="color:#9fc5e8;"><b>Custom Model</b></span> <kbd class="tooltip" data-tooltip="studio">⟦1⟧</kbd> : You can set the custom model (⟦2⟧) for this item here. Can be any model or sprite (it will not animate). That will ⟦5⟧ replace default ⟦3⟧ and ⟦4⟧ of weapon.
+u0196	If '"Touch only" and "Use only" flags are selected, the ammo can only be collected by trigger. When those flags are not selected, the ammo also can be collected by trigger, but only if player is the !activator.
+u0197	Ammo already loaded into weapon doesn't count to maximum ammo in supply (e.g. 6 in Revolver and 36 in supply gives total amount of 42 ammo).
+u0198	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ⟦3⟧ and stop it from respawning.
+u0199	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0200	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0201	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0202	Provides 6 bullets for <a href="/entity-guide/weapon_357">⟦1⟧</a> (Revolver 357) and <a href="/entity-guide/weapon_eagle">⟦2⟧</a> (Desert eagle). Maximum in supply: 36
+u0203	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0204	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ⟦3⟧ and stop it from respawning.
+u0205	Provides 100 bullets for <a href="/entity-guide/weapon_minigun">⟦1⟧</a> (Minigun), <a href="/entity-guide/weapon_m16">⟦2⟧</a> (M16) and <a href="/entity-guide/weapon_m249">⟦3⟧</a> (Squad Automatic Weapon). Maximum in supply: 600
+u0206	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0207	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0208	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0209	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0210	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0211	Provides 100 bullets for <a href="/entity-guide/weapon_minigun">⟦1⟧</a> (Minigun), <a href="/entity-guide/weapon_m16">⟦2⟧</a> (M16) and <a href="/entity-guide/weapon_m249">⟦3⟧</a> (Squad Automatic Weapon). Maximum in supply: 30
+u0212	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ⟦3⟧ and stop it from respawning.
+u0213	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0214	Provides 5 bullets for <a href="/entity-guide/weapon_sniperrifle">⟦1⟧</a> (Sniper rifle). Maximum in supply: 15
+u0215	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0216	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0217	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ⟦3⟧ and stop it from respawning.
+u0218	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ammo_9mmAR.
+u0219	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ammo_9mmAR so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ammo_9mmAR and stop it from respawning.
+u0220	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ammo_9mmAR.
+u0221	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ammo_9mmAR.
+u0222	Provides 50 bullets for <a href="/entity-guide/weapon_9mmhandgun">⟦1⟧</a> (Glock), <a href="/entity-guide/weapon_9mmar">⟦2⟧</a> (⟦5⟧), <a href="/entity-guide/weapon_uzi">⟦3⟧</a> (Uzi) and <a href="/entity-guide/weapon_uziakimbo">⟦4⟧</a> (Uzi akimbo). Maximum in supply: 250
+u0223	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0224	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0225	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ⟦3⟧ and stop it from respawning.
+u0226	Provides 200 bullets for <a href="/entity-guide/weapon_9mmhandgun">⟦1⟧</a> (Glock), <a href="/entity-guide/weapon_9mmar">⟦2⟧</a> (⟦5⟧), <a href="/entity-guide/weapon_uzi">⟦3⟧</a> (Uzi) and <a href="/entity-guide/weapon_uziakimbo">⟦4⟧</a> (Uzi akimbo). Maximum in supply: 250
+u0227	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0228	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0229	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0230	Provides 17 bullets for <a href="/entity-guide/weapon_9mmhandgun">⟦1⟧</a> (Glock), <a href="/entity-guide/weapon_9mmar">⟦2⟧</a> (⟦5⟧), <a href="/entity-guide/weapon_uzi">⟦3⟧</a> (Uzi) and <a href="/entity-guide/weapon_uziakimbo">⟦4⟧</a> (Uzi akimbo). Maximum in supply: 250
+u0231	Use '⟦1⟧' name instead when dealing with .cfg files.
+u0232	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0233	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ⟦3⟧ and stop it from respawning.
+u0234	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ammo_ARgrenades.
+u0235	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ammo_ARgrenades so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ammo_ARgrenades and stop it from respawning.
+u0236	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ammo_ARgrenades.
+u0237	Provides 2 ⟦2⟧ grenades for <a href="/entity-guide/weapon_m16">⟦1⟧</a> (M16). Maximum in supply: 10
+u0238	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ammo_ARgrenades.
+u0239	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ⟦3⟧ and stop it from respawning.
+u0240	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0241	Provides 12 buckshots for <a href="/entity-guide/weapon_shotgun">⟦1⟧</a> (Shotgun). Maximum in supply: 125
+u0242	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0243	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0244	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0245	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0246	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ⟦3⟧ and stop it from respawning.
+u0247	Provides 5 bolts for <a href="/entity-guide/weapon_crossbow">⟦1⟧</a> (Crossbow). Maximum in supply: 50
+u0248	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0249	<span style="color:#9fc5e8;"><b>Kill Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0250	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0251	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ⟦3⟧ and stop it from respawning.
+u0252	Provides 20 rounds of radioactive ammunition for <a href="/entity-guide/weapon_gauss">⟦1⟧</a> (Gauss cannon), <a href="/entity-guide/weapon_egon">⟦2⟧</a> (Egon) and <a href="/entity-guide/weapon_displacer">⟦3⟧</a> (Displacer). Maximum in supply: 100
+u0253	<span style="color:#9fc5e8;"><b>Target</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0254	<span style="color:#9fc5e8;"><b>Delay Before Trigger</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Non-functional in ⟦2⟧.
+u0255	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ⟦3⟧ and stop it from respawning.

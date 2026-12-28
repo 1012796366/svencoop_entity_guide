@@ -1,0 +1,85 @@
+u0761	<strong>Pulse</strong>: Transparency fading in, fading out (looped). The range is small or wide and total range can be changed with render ⟦1⟧ amount.
+u0762	<strong>Solid</strong>: Brush entities only. All textures of the brush entity starting with '{' will have the last color of their palette (usually blue, black or purple) be rendered fully transparent. This is used for textures with see-through parts, such as grates and railings. Requires render-amount to be set to a value greater than 0, commonly 255. Light is rendered as it normally would; for normal textures on an entity with this render-mode as well.
+u0763	<strong>Additive</strong>: Works just as the render-mode 'Texture', except that the entity's appearance will be added to the background instead of forming a mean. This means, black pixels of textures will be fully transparent, while full-bright pixels are added with a factor of render-amount divided by 255. This is often used for sprites indicating a glowing light, as well as for overlay ⟦1⟧ to give a computer texture the appearance of having many small, glowing lights, screens and whatever other elements. Render-amount of 255 makes it bright. 0 makes it invisible. <br>
+u0764	Use "Glow" or "Additive" render mode instead.
+u0765	Does not work on solid entities
+u0766	Applies transparency to brush.
+u0767	<strong>Normal</strong>: Normal rendering. Entity will receive light, except if it is a sprite. Render-amount is redundant.
+u0768	<strong>Glow</strong>: Sprites only. The sprite will appear in the same size regardless of your distance to it. In addition to that, the further away you are from it, the less visible it will be. (It's only barely visible at about 500 units far away) Good for light coronas. This renders the sprite in additive mode. See the additive render-mode below for how to use render-amount.
+u0769	<strong>Glow Shell</strong>: Applies nice animated glowing shell on model. Color can be applied. ⟦1⟧ amount manipulates glow size.
+u0770	Render Modes and Amounts
+u0771	Using the ⟦1⟧ engine, visible entities will either be rendered as a whole or not at all. This applies to visible brush entities and any entity using a model file for visual appearance. Up to 256 can be rendered at the same time, which should be sufficient for most maps. Below is explained the different render-modes and how they work. These won't be listed on entities in this guide unless they supply special functionality on it.
+u0772	<strong>Become Solid</strong>: Fades in from invisible to visible. Works once when entity spawns or have changed it's Redner ⟦2⟧ in real time (e.g. through ⟦1⟧ entity). Requires low or zero ⟦3⟧ Amount.
+u0773	<b>Solid Entity Render Mode</b>
+u0774	Use other than normal render mode to remove sprite background.
+u0775	<b>Model Render Mode</b>
+u0776	<strong>Dead Player</strong>: Should not be used.
+u0777	<b>Sprite Render Mode</b>
+u0778	<strong>Color</strong>: Brush entities only: Instead of rendering the texture, the whole entity will appear in one color, set by render-color. Render-amount sets the transparency. 0 means invisible. 255 means fully opaque.
+u0779	Replace texture with chosen color in ⟦1⟧ Color.
+u0780	Game preview
+u0781	Add texture colors to the background. Darker colors become less visible- black color is removed. Glowing in the darkness.
+u0782	Render Modes Preview
+u0783	Removes black background from sprites. Color can be applied. Resizes as the player approaches.
+u0784	Removed blue color from textures tagged with '{' (render ⟦1⟧ is 255).
+u0785	Editor preview
+u0786	The following render-modes exist:
+u0787	<strong>Normal</strong>: Default render mode, no special effects.
+u0788	<strong>Fade Away</strong>: Fades out until reaching invisibility. Works once when entity spawns or have changed it's Redner ⟦2⟧ in real time (e.g. through ⟦1⟧ entity). Requires high ⟦3⟧ Amount.
+u0789	Use "Glow" render mode instead to set color.
+u0790	<strong>Strobe</strong>: Regular appearing and disappearing (looped).
+u0791	<strong>Clamp Minimum Scale</strong>: Prevent sprites from getting too small.
+u0792	<span style="color:#9fc5e8;"><b>Starting Frame</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set the number of the frame of the sprite to start animating at. This is rarely ever useful, e.g. when you have two identical beams next to each other and need them to look slightly different. Setting '0' here is safe.
+u0793	<span style="color:#9fc5e8;"><b>Brightness (1 - 255)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how ⟦2⟧ the beam shall be on a scale from '0' (invisible) to '255' (very bright).
+u0794	<span style="color:#9fc5e8;"><b>Beam Color (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">⟦1⟧</kbd> : Set the beam's color. Note that, because of bolts being rendered additively, darker colors mean greater transparency.
+u0795	<span style="color:#9fc5e8;"><b>Amount of noise (0-255)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how much the bolt shivers on a scale from 0 (not at all) to 255 (very much).
+u0796	<span style="color:#9fc5e8;"><b>Sprite Name</b></span> <kbd class="tooltip" data-tooltip="sprite">⟦1⟧</kbd> : Set the sprite to use to display the bolt. Path starts in modification's folder.
+u0797	Contrary to what you may have read elsewhere, it is not possible to alter how fine a beam will be, as in, of how many segments it will consist.
+u0798	<span style="color:#9fc5e8;"><b>Ending Entity</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity at which the beam ends. If this is not set, the ⟦2⟧ entity will cast a random bolt hitting a solid surface in the specified radius the start entity. This is not guaranteed to work unless there are solid faces in every direction from the start entity within the specified radius.
+u0799	Ring-beams always apply damage as if they were temporary beams. (In moment of creation)
+u0800	<span style="color:#9fc5e8;"><b>Start Entity</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : Entity at which the beam starts. If this and the "End Entity" are not set, the ⟦2⟧ entity will cast a random bolt hitting a solid surface in the specified radius around itself. This is not guaranteed to work unless there are solid faces in every direction from the ⟦3⟧ entity within the specified radius.
+u0801	<span style="color:#9fc5e8;"><b>Texture Scroll Rate (0-100)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : The texture of the beam is not supposed to be displayed statically. Setting a texture scroll rate gives a visual effect of an actual, moving electric current. The value you set here specifies how often the texture will scroll for the length of its own height per second.
+u0802	<span style="color:#9fc5e8;"><b>Frames per 10 seconds</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how often the bolt texture should be updated within ten seconds. Now correctly supported.
+u0803	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, sparks will be emitted at the end entity.
+u0804	<span style="color:#9fc5e8;"><b>Radius</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Maximum distance from the start entity or ⟦2⟧, depending on how you have set it up, to the destination of a random strike. Note that this kind of random strike has nothing to do with the flag 'Random strike', which only affects the timing.
+u0805	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, a bullet hole decal will be created whenever the beam hits a surface.
+u0806	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If the 'Toggle'-flag is set along with this, this causes the ⟦2⟧'s delay till striking again to be a random number between zero and the 'Strike again time'-value you specified.
+u0807	Setting a Render ⟦1⟧ makes no change whatsoever.
+u0808	Setting "Sprite name" to '⟦1⟧.spr' with moderate "Amount of Noise" makes it look like magical (but not too pretty) fairy.
+u0809	The ⟦1⟧ entity is used to create a bolt between two entities. The actual beam has the classname "beam".
+u0810	<b>256</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the beam will fade invisible towards the end point.
+u0811	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Causes the beam to be activated from map load onwards. Only makes sense in combination with the 'Toggle'-flag below.
+u0812	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to ⟦3⟧ beam. Depending on trigger use-type: 'On'- enable beam, 'Off'- disable beam, 'Toggle'- toggle beam. Can be kill-targeted.
+u0813	<span style="color:#9fc5e8;"><b>Strike again time (secs)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Time, in seconds, the ⟦2⟧ entity will be idle after a bolt has run out, before creating the next one, when the 'Toggle'-flag is set. Negative values allow you to have the next beam fire before the current one runs out. However, setting a negative value that causes the next beam to be created the instant a beam is created causes an infinite amount of beams to be created, eventually causing overflows.
+u0814	Ring-beams with infinite lifetime do not react to getting triggered off.
+u0815	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Set it to form a circled beam which uses start and end point as the ring's intersection points, with the ring's center being in the middle between them. This requires start and end entity to be brush entities. Use of two ⟦2⟧ with origin brushes is encouraged, as that is seen in the Half-Life single player! The ring always aligns itself to lie on the horizon of either of the two points looking at the other in respect to the z-axis.
+u0816	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : Causes the ⟦2⟧ entity to be toggleable instead of causing just one temporary beam when triggered.
+u0817	Beams with limited lifetime cannot have 'Shade start' nor 'Shade end'.
+u0818	The noise-value does not affect the area in which damage will be applied. The damage area only depends on startpoint, endpoint and beam-width.
+u0819	If the 'Ring'-flag is set, damage will be applied as if the beam still was linear. (Only on a line between start and end point)
+u0820	Ring-beams cannot have 'Shade start' nor 'Shade end' by design.
+u0821	<span style="color:#9fc5e8;"><b>Life (seconds 0 = infinite)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Time, in seconds, the ⟦2⟧ will be visible after being triggered. A value of '0' makes it last forever.
+u0822	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, sparks will be emitted at the start entity.
+u0823	<span style="color:#9fc5e8;"><b>Damage / second</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Average damage per second for beams with infinite lifetime. Damage in the moment of creation for temporary beams.
+u0824	In case multiple entities match the name specified under start- ⟦2⟧ end-entity, the ⟦1⟧ entity will pick one randomly each for every beam created.
+u0825	<span style="color:#9fc5e8;"><b>Width of beam (pixels<em>0.1 0-255)</em></b></span><em> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set the width of the ⟦2⟧ in inches </em> 0.25. Note that one unit in Valve Hammer Editor equals one inch and the beam texture you are using possibly has entirely transparent sides, so the beam may appear a bit thinner than expected.
+u0826	<b>128</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : If set, the beam will fade invisible towards the start point.
+u0827	Non-toggleable ⟦1⟧ act as toggleable ⟦2⟧ do, except that they can never be turned off again.
+u0828	When turning off a toggleable ⟦1⟧ entity, its bolts will remain active until they run out of the specified lifetime, unless they are infinite. When reactivated, the next new beam will be created immediately, regardless of when the last one was created.
+u0829	Non-moving ring-beams with infinite lifetime occasionally disappear for specific clients completely. Set a lifetime of e.g. one second and a 'Strike again time'-value of '0' to encounter this issue.
+u0830	Of the 'Shade start'- and 'Shade end'-flag, you may select one or neither. Using both makes only one function.
+u0831	Spawns you a delicious Coca-Cola when triggered. No, I am not shitting you there.
+u0832	<span style="color:#9fc5e8;"><b>Custom Model</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : Allows you to provide your own beverage model, though, technically you may provide anything here. You can access the various submodels through beverage type.
+u0833	<b>4 </b> : Surge
+u0834	This entity was used to create the usable vending machines in the Half-Life single player.
+u0835	<b>0 </b> : Coca-Cola
+u0836	<b>1 </b> : Sprite
+u0837	<b>6 </b> : Random
+u0838	<b>5 </b> : Moxie
+u0839	<span style="color:#9fc5e8;"><b>Health for Pickup</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how many health points will be recovered when using the beverage.
+u0840	<span style="color:#9fc5e8;"><b>Capacity</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : Set how many beverages can be spawned here. You cannot set this to be infinite, though you can set this to a large value.
+u0841	<b>3 </b> : Orange
+u0842	<b>2 </b> : Diet Coke
+u0843	<span style="color:#9fc5e8;"><b>Beverage Type</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : Choose from one of six delicious flavours, or get a random one! This sets which submodel to use and may only affect the appearance of the beverage.
+u0844	Triggering this while a beverage is still in the ⟦1⟧'s location causes nothing to happen. Spawn must be clear of beverages.
+u0845	<span style="color:#9fc5e8;"><b>Name</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : Set name of ⟦2⟧ so other entities can trigger it to spawn beverage (if no other is spawned at the moment). Every trigger use-type works uniformly. Can be kill-targeted, already spawned models are not removed.

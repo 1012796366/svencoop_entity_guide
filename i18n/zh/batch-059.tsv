@@ -1,0 +1,54 @@
+u4621	<b>400 </b> : 4.0 内部版
+u4622	<span style="color:#9fc5e8;"><b>显示游戏标题</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为 'Yes'，将显示 Half-Life 的标志标题（如 Half-Life 战役开头所见）。
+u4623	<b>514 </b> : 5.14 补丁
+u4624	<b>515 </b> : 5.15 补丁
+u4625	<b>1 </b> : 第一支队伍
+u4626	<b>521 </b> : 5.21 补丁
+u4627	<b>508 </b> : 5.08 补丁
+u4628	<b>480 </b> : 4.8 更新
+u4629	<span style="color:#9fc5e8;"><b>默认光照等级</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 似乎不起作用。
+u4630	<span style="color:#9fc5e8;"><b>章节标题消息</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 在屏幕上显示文本消息的简单方法——它是一种章节类型的字符串，会在地图开始时出现。
+u4631	<b>0 </b> : 否，保持当前
+u4632	<b>500 </b> : 5.0 里程碑
+u4633	<b>507 </b> : 5.07 补丁
+u4634	<span style="color:#9fc5e8;"><b>最大可见距离</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 渲染距离。数值越高，距离越远，但渲染越慢。减小此值会大幅提升性能，但会让玩家看到渲染平面的尽头，看起来非常糟糕。
+u4635	<b>406 </b> : 4.06 热修复
+u4636	<b>506 </b> : 5.06 补丁
+u4637	<b>511 </b> : 5.11 补丁
+u4638	<b>523 </b> : 5.23 补丁
+u4639	<span style="color:#9fc5e8;"><b>默认波浪高度</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : <a href="/entity-guide/func_water">⟦2⟧</a> 实体的波浪高度。它不会覆盖 ⟦3⟧ 的 "Wave Height" 设置。
+u4640	<b>504 </b> : 5.04 补丁
+u4641	<b>518 </b> : 5.18 补丁
+u4642	<b>460 </b> : 4.6 更新
+u4643	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 生成时朝向随机方向。
+u4644	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 不言自明。
+u4645	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 与选择了此标记的其他 ⟦2⟧ 实体同步移动。
+u4646	飘动的黑色毛发。使用“同步移动”标记，使其与其他同样选择了此标记的 ⟦1⟧ 同步飘动。
+u4647	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称。无法被触发。可被设为移除目标。
+u4648	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 供此 ⟦3⟧ 使用的 <a href="/entity-guide/light">⟦2⟧</a> 实体。
+u4649	一种会发光、并在敌人靠近时躲藏起来的植物。要为其指定光源，请放置一个 light 实体，自定义它，然后将其名称填入此 ⟦1⟧ 的“目标”键值中。你也可以更改此实体的“分类”——植物只会躲避敌人。
+u4650	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成出的 ⟦2⟧ 的类别。想一想，尽管僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并相互攻击。这种关系是通过两种实体类型各自的类别建立的。关于不同类别之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物类别关系表</a>。
+u4651	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称。无法被触发。可被设为移除目标。
+u4652	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 禁用实体的碰撞箱。
+u4653	大型孢子模型。
+u4654	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。
+u4655	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。
+u4656	中型孢子模型。
+u4657	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。
+u4658	小型孢子模型。
+u4659	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体可以触发它。
+u4660	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 禁用实体的碰撞箱。它仍然可以伤害你。
+u4661	一种具有攻击性的生命体，只要有敌人站在它下方，它就会发动攻击。它在受到攻击时也会作出反应。
+u4662	<span style="color:#9fc5e8;"><b>最低光照等级</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 仅限笔刷实体，支持值 '0'（默认）和 '1'（使此实体达到全亮度）。当你需要此实体的贴图忽略光照等级、始终可见（例如黑暗中的计算机屏幕或全息影像）时，这会很有用。对于点实体中的模型，可以通过将“渲染模式”设为“叠加”来获得类似效果。
+u4663	<strong>笔刷实体</strong>：设置此实体的笔刷模型模板。将其设为另一个笔刷实体（现称为模板）的名称，就会改用该实体的笔刷模型。模板可以通过“复制”单个笔刷实体（按名称标识的模板）并在多处使用来节省服务器资源（可用于桌子、柱子、桶、汽车等实体）。此外，编译地图时，无论有多少实体引用某个模板，该模板都只占用一个实体槽位。
+u4664	<strong>基于模型的点实体</strong>：复制指定实体的显示模型，以改用它的模型。在大多数情况下，使用“自定义模型”更为合适，但如果无法使用，请使用 ⟦1⟧。
+u4665	<span style="color:#9fc5e8;"><b>⟦2⟧ 自定义阴影（不透明时）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 仅限不透明笔刷实体。如果此实体的“⟦3⟧ 光照标记”使用了任何含 "Opaque" 一词的选项，就可以自定义该实体投下的阴影。数值格式：[0 - 1.0] [0 - 1.0] [0 - 1.0]，三个值表示颜色，或只用一个值表示透明度：<img alt="ZHLT1" src="/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt4.jpg">
+u4666	高级光照、⟦3⟧ 以及 Vluzacn 的键值。Sven Co-op 的 ⟦4⟧ 会在支持 ⟦5⟧ 键值的实体中包含这些键。⟦6⟧ 键值会在编译时解析，用于更改光照设置或添加特殊效果，以改善地图中的光照效果。关于 ⟦2⟧ 编译工具的更多信息可在 <a href="http://zhlt.info">⟦1⟧</a> 找到。
+u4667	<strong>基于模型的点实体</strong>：如果你对模型的光照不满意（例如太暗），可以在此指定一个实体的名称，以复制它的光照数值——它可以是另一个基于模型的实体，或者干脆是 ⟦1⟧。
+u4668	<b>2 </b> : 不透明（阻挡光线） : 对于 ⟦1⟧ 或 ⟦2⟧ 生成阴影可能很有用。<br> <img alt="ZHLT1" src="/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt2.jpg"><br> 也可以在透明 '{' 贴图上以 'Solid' 渲染模式（量：255）生成阴影。请注意，阴影锐度取决于编译参数 '-blur' 的值。上方地图的模糊值为 0.5（默认为 1.5）。<br> <img alt="ZHLT1" src="/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt3.jpg">
+u4669	<span style="color:#9fc5e8;"><b>⟦2⟧ 禁用裁剪</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 启用或禁用实体的碰撞。当实体没有内置的禁用碰撞能力（例如在 ⟦3⟧ 中选择 "Passable" 标记），而你非常希望禁用此实体的碰撞时，可以使用它。
+u4670	<span style="color:#9fc5e8;"><b>⟦2⟧ 从目标复制光照</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> :
+u4671	<span style="color:#9fc5e8;"><b>⟦2⟧ 嵌入光照贴图（半透明时）</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 仅限透明笔刷实体。将其设为 'Yes'，这个透明实体会从周围环境获取光照，看起来会自然得多。当实体（例如由 ⟦3⟧ 表示的玻璃）忽略周围的光照时，可以使用它。请注意，这开销很大，因此不应过于频繁地使用，但这些光照贴图的分辨率可以通过下方说明的键值来控制。<br> <img alt="ZHLT1" src="/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt5.jpg">
+u4672	<strong>笔刷实体</strong>：从指定实体复制光照信息。当我们希望此实体以与地图中其他实体相似的方式被照亮时，这会很有用。例如，地图上有几个 ⟦3⟧，它们的光照各不相同，但它们可以移动（而动态实体上的光照不会更新），看起来可能会很粗糙。借助此键值，我们可以避免这种情况，让所有 ⟦4⟧ 以相同的方式接收光照。另一个例子：走廊里有几扇窗户（例如 ⟦5⟧），它们的光照都还可以接受，但最后一扇窗户从另一个房间接收到了一部分光线，破坏了整体氛围。我们可以把这扇窗户的“从目标复制光照”设为任意另一扇窗户来修复。请注意，这也可以用于完全不同的实体，因此我们也可以把光照从 ⟦1⟧ 复制到 ⟦2⟧。
+u4673	<span style="color:#9fc5e8;"><b>⟦2⟧ 光照原点目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 仅限笔刷实体。将其设为 ⟦3⟧ 的名称，此实体将从指定的 ⟦4⟧ 位置而非自身位置接收光照。由于许多实体可以移动，而光照不会动态更新，因此你可以选择实体在游戏中的受光方式（例如电梯、可推动物体等）。现在，你不必为了获得理想的外观而在地图起始时把整个实体放进光照充足的房间里了。
+u4674	<span style="color:#9fc5e8;"><b>⟦2⟧ 模板模型目标</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : <br>

@@ -1,0 +1,85 @@
+u4137	<b>"⟦1⟧"</b> : 根据在场玩家数量，按一组倍率序列平衡玩家武器伤害。默认值 (1.0;1.8;1.4;1.2;1.1;1.0) 表示：1 名玩家时伤害倍率为 1 倍，2 名玩家时 1.8 倍，3 名玩家时 1.4 倍，4 名玩家时 1.2 倍，5 名玩家时 1.5 倍，6 名或更多玩家时 1 倍。
+u4138	<b>"⟦1⟧"</b> : 根据 ⟦2⟧ 设置禁用玩家武器伤害平衡。
+u4139	<b>"⟦1⟧"</b> : 允许玩家通过击杀怪物获得分数；此选项可切换为开启或关闭。如果不希望玩家因击杀怪物获得击杀数，请将其设为 0。
+u4140	<b>"⟦1⟧"</b> : 允许玩家使用手电筒。需要一件 ⟦2⟧ 防护服（默认提供）。
+u4141	<b>"⟦1⟧"</b> : 禁止被 Barnacle 抓住的玩家使用武器。
+u4142	<b>"⟦1⟧"</b> : 为武器设置自定义重生延迟。-2：使用游戏默认延迟。-1：从不重生。0：立即重生。&gt;0：在指定秒数后重生。地图中的单个实体可以覆盖此全局设置。
+u4143	<b>"⟦1⟧"</b> : 默认情况下，所有玩家在开始地图时都会携带一个医疗包，可用来治疗其他玩家和 ⟦3⟧。使用此命令会阻止玩家以医疗包开局。你可以在地图中某处放置一个 ⟦2⟧，让玩家在地图中拾取医疗包。
+u4144	<b>"⟦1⟧"</b> : 为物品设置自定义重生延迟。-2：使用游戏默认延迟。-1：从不重生。0：立即重生。&gt;0：在指定秒数后重生。地图中的单个实体可以覆盖此全局设置。
+u4145	<b>"⟦1⟧"</b> : 禁用高斯枪蓄力射击造成的垂直击退。这有时会被用于利用地图漏洞，或到达玩家本不该去的地方。这是 ⟦2⟧ 的直接复制，但由于某种原因，它在 Sven Co-op 3.0 中被反转了。
+u4146	<span style="color:#9fc5e8;"><b>要设置的 CVAR</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 允许过滤 ⟦2⟧ 类型。
+u4147	<span style="color:#9fc5e8;"><b>设置后触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 每当设置 CVar 时要触发的实体。触发使用类型为 'Toggle'。
+u4148	<b>"⟦1⟧"</b> : 玩家重生前必须等待的时间（秒）。默认为 5 秒，以鼓励使用重生功能。
+u4149	<b>"⟦1⟧"</b> : 为弹药设置自定义重生延迟。-2：使用游戏默认延迟。-1：从不重生。0：立即重生。&gt;0：在指定秒数后重生。地图中的单个实体可以覆盖此全局设置。
+u4150	<b>"⟦1⟧"</b> : 允许玩家查看所看到怪物的信息。禁用此项会导致难以分辨谁是盟友、谁是敌人。
+u4151	<b>"⟦1⟧"</b> : 允许 ⟦2⟧ 在没有玩家足够靠近时也扫描敌人并战斗。
+u4152	<span style="color:#9fc5e8;"><b>新值</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 指定新的 CVar 值。
+u4153	<b>"⟦1⟧"</b> : 设置击杀盟友 NPC 的行为。这会取代旧的 killnpc 设置。0：禁止击杀盟友 NPC。1：允许击杀盟友 NPC。2：允许盟友 NPC 被除玩家、盟友 NPC 和人类被动分类之外的事物击杀。
+u4154	<b>"⟦1⟧"</b> : 玩家在空中时的加速度。
+u4155	<b>"⟦1⟧"</b> : 允许玩家投掷香蕉炸弹。
+u4156	<b>"⟦1⟧"</b> : 如果地图尚未完成，地图会在这段时间（分钟）后更换。如果设为 0，时间限制为无限，但如果没有玩家在场，服务器的 ⟦2⟧ 会提前结束你的地图。
+u4157	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来设置 cvar。仅接受 'On' 和 'Toggle' 触发使用类型。可以被“移除目标”指定。
+u4158	<b>"⟦1⟧"</b> : 重力大小（最大值 ⟦2⟧）。
+u4159	<b>"⟦1⟧"</b> : 禁止玩家持有双持乌兹冲锋枪。这有助于在某些地图或玩家人数较多时平衡强度。
+u4160	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 复制拷贝指针的 X 角度。
+u4161	<span style="color:#9fc5e8;"><b>反转 Z 角度</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 对目标实体的朝向使用反转的翻滚角。
+u4162	<b>1024</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，在执行偏移差计算之前，不会将目标实体移动到拷贝指针的原点（除非你希望目标实体固定在拷贝指针的中心，否则请设置此项）。
+u4163	如果你从基于笔刷的实体拷贝或向它拷贝 ⟦1⟧，则该实体必须附带一个 origin 笔刷。该 origin 笔刷的中心将用作整个笔刷实体的原点。
+u4164	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 始终更新目标的位置和朝向。
+u4165	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 使用目标与拷贝指针之间的向量加上 "Offset" 键值，作为偏移向量。
+u4166	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 要附着到拷贝指针实体或移动到拷贝指针实体的实体的名称。
+u4167	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来设置原点（或在选中 "Constant" 标记时启动持续的 origin 拷贝器）。启用 "Constant" 标记时，行为取决于触发使用类型：'On'、'Toggle' 启动持续的 origin 设置，'Off' 停止持续的 origin 设置。禁用 "Constant" 标记时，只接受 'On' 和 'Toggle' 使用类型，它们会设置一次原点。可以被“移除目标”指定，此时持续被定位的实体会被释放。
+u4168	将一个实体的位置和朝向复制到另一个实体，并为角度和相对旋转提供了若干额外选项。被它移动的实体不会推开阻挡它们的任何物体，而是会穿过这些物体，反过来阻挡这些物体。（此实体确实会设置原点，但不会执行实体的移动）此实体的设计存在若干不一致之处。大多数情况下，最好使用几个 <a href="/entity-guide/trigger_copyvalue">⟦1⟧</a> 来组合出你需要的操作。
+u4169	使用 "Constant" 标记且实体没有 targetname 时，该实体不会自动开启自身。请使用 <a href="/entity-guide/trigger_auto">⟦1⟧</a>。
+u4170	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 复制拷贝指针的 Y 角度。
+u4171	<span style="color:#9fc5e8;"><b>角度偏移 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当 ⟦2⟧ 首次激活时，按此值偏移目标实体的角度。只会修改根据生成标记设置为要复制的角度。
+u4172	<b>128</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 复制拷贝指针的 X 轴。
+u4173	<span style="color:#9fc5e8;"><b>位置偏移 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当设置了“偏移差”时，按此向量偏移目标实体。
+u4174	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 复制拷贝指针的 Z 角度。
+u4175	<span style="color:#9fc5e8;"><b>反转 Y 角度</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 对目标实体的朝向使用反转的偏航角。
+u4176	<b>256</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 复制拷贝指针的 Y 轴。
+u4177	<b>512</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 复制拷贝指针的 Z 轴。
+u4178	<span style="color:#9fc5e8;"><b>反转 X 角度</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 对目标实体的朝向使用反转的俯仰角。
+u4179	<span style="color:#9fc5e8;"><b>拷贝指针</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 要从中拷贝 ⟦2⟧ 的实体。
+u4180	<b>4</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 只更新目标一次，随后将 ⟦2⟧ 从游戏中移除。
+u4181	<span style="color:#9fc5e8;"><b>初始不激活</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为 'Yes'，此触发器初始为禁用状态，这意味着需要触发它才能工作。
+u4182	<b>512</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 当玩家进入 ⟦2⟧ 时，不将其速度设为 0，而是保留其当前速度。
+u4183	<span style="color:#9fc5e8;"><b>被阻挡时传送</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为 'Yes'，即使目标被阻挡，玩家也会被传送到目标处。
+u4184	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来启用或禁用。根据触发使用类型：'On' 启用，'Toggle' 切换，'Off' 禁用。可以被“移除目标”指定。
+u4185	<b>1024</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 将 ⟦2⟧ 目的地的角度加到玩家的角度上。
+u4186	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 在 ⟦2⟧ 中不起作用。
+u4187	<span style="color:#9fc5e8;"><b>传送冷却延迟</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : ⟦2⟧ 再次可用（可传送另一个 ⟦3⟧）所需的时间（秒）。
+u4188	<b>128</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 玩家的目的地将是目的地的位置，加上玩家进入触发器瞬间其相对于 ⟦2⟧ 原点的偏移。如果你决定使用此选项，可能需要在你的 ⟦3⟧ 上添加一个 origin 笔刷。
+u4189	"Kill Target" 和 "Delay Before Trigger" 键值均对此实体不起作用。此外，"Target" 键值只能用于指定传送目的地。这意味着此触发器不能像触碰检测器那样工作（在被触碰时触发其目标）。
+u4190	<span style="color:#9fc5e8;"><b>忽略延迟</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为 'Yes'，将忽略“传送冷却延迟”。
+u4191	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 玩家将被传送到的 <a href="/entity-guide/info_teleport_destination">⟦2⟧</a> 的名称。理想情况下应为一个 <a href="/entity-guide/info_teleport_destination">⟦3⟧</a> 实体，但也可以使用其他实体。
+u4192	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果设置了多个目标，则每位玩家进入触发器时都会随机选择一个作为目的地。
+u4193	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，⟦2⟧ 会在进入它的物体离开时立即触发，而不是在物体进入的瞬间触发。
+u4194	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 不适用于 ⟦2⟧——它本来就会在进入时触发！
+u4195	<b>256</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 在进行传送时，不将目的地实体的角度复制到玩家身上，而是让玩家保持其原有角度。
+u4196	笔刷实体，会在玩家进入触发器时将其传送到你选择的目的地。每当有物体或人通过它传送时，它还会触发其目标。
+u4197	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 会（暂时）禁用此 ⟦5⟧ 的 <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称。如果指定了主控，⟦6⟧ 将被禁用并且不会工作。当 <a href="/entity-guide/multisource">⟦3⟧</a> 实体由所有可能的输入触发 ⟦8⟧ 时，⟦7⟧ 将再次工作。当 <a href="/entity-guide/multisource">⟦4⟧</a> 失去至少一个输入信号时，实体会再次被禁用。
+u4198	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 要朝 ⟦3⟧ 发送的 ⟦2⟧ 的名称。
+u4199	允许将 <a href="/entity-guide/func_tracktrain">⟦1⟧</a> 调用到特定的 <a href="/entity-guide/path_track">⟦2⟧</a>。不支持 ⟦3⟧ 和 ⟦4⟧ 实体，若仍将其与此配合使用，会导致游戏崩溃。
+u4200	<span style="color:#9fc5e8;"><b>路径名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 目标 ⟦3⟧ 可到达的 ⟦2⟧ 实体的名称。
+u4201	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它将 ⟦3⟧ 发送到指定路径。所有触发使用类型的效果相同。可以被“移除目标”指定。
+u4202	让列车沿路径向后移动仅在循环轨道上有效。
+u4203	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，⟦2⟧ 仅在列车当前没有移动时才允许调用它。
+u4204	<span style="color:#9fc5e8;"><b>没有可用路径时播放的音效</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 如果没有另一个可供此列车前往的 ⟦2⟧，则在此情况下播放此音效。
+u4205	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果找不到另一个可用于 ⟦2⟧ 的路径，则阻止列车向后移动。
+u4206	在 Sven Co-op 中已废弃。在 Half-Life 中，此实体用于控制地图过渡时哪些实体会移动到下一张地图。
+u4207	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它。
+u4208	<span style="color:#9fc5e8;"><b>“否”字符串（可选）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果指定，会将默认的 'No' 按钮文本覆盖为在此输入的内容。
+u4209	<span style="color:#9fc5e8;"><b>“否”目标</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 投票结果为 'No' 时要触发的实体。触发使用类型为 'On'。
+u4210	<span style="color:#9fc5e8;"><b>投票时间（秒）</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 等待投票结果被评估并触发相应目标的时间（秒）。即使根据当前服务器上的玩家数量，结果已经确定，这段时间也不会被跳过。
+u4211	与其他实体不同，⟦1⟧ 发送的是 'On' 输出而不是 'Toggle' 输出。
+u4212	<span style="color:#9fc5e8;"><b>“是”目标</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 投票结果为 'Yes' 时要触发的实体。触发使用类型为 'On'。
+u4213	⟦1⟧ 实体在被触发时，会向玩家弹出一个投票窗口，玩家可以在其中选择 'Yes' 或 'No'。投票的问题以及等待结果评估的时间都可以自定义。
+u4214	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来开始投票。所有触发使用类型的效果相同。可以被“移除目标”指定。
+u4215	<span style="color:#9fc5e8;"><b>无人投票目标</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 没有任何人投票时要触发的实体。触发使用类型为 'On'。
+u4216	<span style="color:#9fc5e8;"><b>所需的百分比</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 指定必须投 'Yes' 的玩家百分比，其相应目标才会被触发。不投票的玩家会被忽略，也就是说他们的投票既不会计为 'No' 也不会计为 'Yes'。
+u4217	<span style="color:#9fc5e8;"><b>“是”字符串（可选）</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 如果指定，会将默认的 'Yes' 按钮文本覆盖为在此输入的内容。
+u4218	<span style="color:#9fc5e8;"><b>投票消息</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 指定要投票表决的 ⟦2⟧。你必须手动换行（'\n'）！
+u4219	<font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span>
+u4220	<span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span>
+u4221	<span style="color:rgb(102,102,102)">&lt;⟦1⟧&gt;</span>

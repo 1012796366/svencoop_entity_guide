@@ -1,0 +1,805 @@
+{
+ "createdAt": "2026-12-28T16:40:49.375Z",
+ "counts": {
+  "total": 5194,
+  "llm": 4674,
+  "auto": 7,
+  "skipped": 513,
+  "batches": 59
+ },
+ "batches": [
+  {
+   "name": "batch-001",
+   "units": 85,
+   "chars": 12039,
+   "pages": [
+    "home.html",
+    "about.html",
+    "entity-guide.html",
+    "entity-guide/aiscripted_sequence.html",
+    "entity-guide/ambient_generic.html",
+    "entity-guide/ambient_music.html",
+    "entity-guide/ammo_357.html",
+    "entity-guide/ammo_556.html"
+   ]
+  },
+  {
+   "name": "batch-002",
+   "units": 85,
+   "chars": 12012,
+   "pages": [
+    "entity-guide/ambient_generic.html",
+    "entity-guide/ambient_music.html",
+    "entity-guide/ammo_357.html",
+    "entity-guide/ammo_556.html",
+    "entity-guide/ammo_556clip.html",
+    "entity-guide/ammo_762.html",
+    "entity-guide/ammo_9mmar.html",
+    "entity-guide/ammo_9mmbox.html"
+   ]
+  },
+  {
+   "name": "batch-003",
+   "units": 85,
+   "chars": 16374,
+   "pages": [
+    "entity-guide/ammo_357.html",
+    "entity-guide/ammo_556.html",
+    "entity-guide/ammo_556clip.html",
+    "entity-guide/ammo_762.html",
+    "entity-guide/ammo_9mmar.html",
+    "entity-guide/ammo_9mmbox.html",
+    "entity-guide/ammo_9mmclip.html",
+    "entity-guide/ammo_argrenades.html"
+   ]
+  },
+  {
+   "name": "batch-004",
+   "units": 80,
+   "chars": 18995,
+   "pages": [
+    "entity-guide/ammo_rpgclip.html",
+    "entity-guide/ammo_spore.html",
+    "entity-guide/ammo_sporeclip.html",
+    "entity-guide/ammo_uziclip.html",
+    "entity-guide/button_target.html",
+    "entity-guide/common_keyvalues.html",
+    "entity-guide/cycler_weapon.html",
+    "entity-guide/env_bubbles.html"
+   ]
+  },
+  {
+   "name": "batch-005",
+   "units": 85,
+   "chars": 10649,
+   "pages": [
+    "entity-guide/custom_precache.html",
+    "entity-guide/cycler.html",
+    "entity-guide/cycler_sprite.html",
+    "entity-guide/cycler_weapon.html",
+    "entity-guide/cycler_wreckage.html",
+    "entity-guide/env_beam.html",
+    "entity-guide/env_glow.html",
+    "entity-guide/env_laser.html"
+   ]
+  },
+  {
+   "name": "batch-006",
+   "units": 85,
+   "chars": 13987,
+   "pages": [
+    "entity-guide/cycler_weapon.html",
+    "entity-guide/monster_alien_babyvoltigore.html",
+    "entity-guide/monster_alien_controller.html",
+    "entity-guide/monster_alien_grunt.html",
+    "entity-guide/monster_alien_slave.html",
+    "entity-guide/monster_alien_tor.html",
+    "entity-guide/monster_alien_voltigore.html",
+    "entity-guide/monster_apache.html"
+   ]
+  },
+  {
+   "name": "batch-007",
+   "units": 85,
+   "chars": 4066,
+   "pages": [
+    "entity-guide/entity_keyvalues.html"
+   ]
+  },
+  {
+   "name": "batch-008",
+   "units": 85,
+   "chars": 4403,
+   "pages": [
+    "entity-guide/entity_keyvalues.html"
+   ]
+  },
+  {
+   "name": "batch-009",
+   "units": 85,
+   "chars": 6744,
+   "pages": [
+    "entity-guide/entity_keyvalues.html",
+    "entity-guide/entity_rendering.html"
+   ]
+  },
+  {
+   "name": "batch-010",
+   "units": 85,
+   "chars": 13519,
+   "pages": [
+    "entity-guide/entity_rendering.html",
+    "entity-guide/env_beam.html",
+    "entity-guide/env_laser.html",
+    "entity-guide/env_beverage.html"
+   ]
+  },
+  {
+   "name": "batch-011",
+   "units": 85,
+   "chars": 15013,
+   "pages": [
+    "entity-guide/env_blood.html",
+    "entity-guide/env_bubbles.html",
+    "entity-guide/env_explosion.html",
+    "entity-guide/env_fade.html",
+    "entity-guide/player_loadsaved.html",
+    "entity-guide/env_fog.html",
+    "entity-guide/env_funnel.html",
+    "entity-guide/env_global.html"
+   ]
+  },
+  {
+   "name": "batch-012",
+   "units": 85,
+   "chars": 11458,
+   "pages": [
+    "entity-guide/env_message.html",
+    "entity-guide/env_render.html",
+    "entity-guide/env_render_individual.html",
+    "entity-guide/env_sentence.html",
+    "entity-guide/env_shake.html",
+    "entity-guide/env_shooter.html",
+    "entity-guide/func_breakable.html",
+    "entity-guide/func_door.html"
+   ]
+  },
+  {
+   "name": "batch-013",
+   "units": 85,
+   "chars": 14915,
+   "pages": [
+    "entity-guide/env_sound.html",
+    "entity-guide/env_spark.html",
+    "entity-guide/env_sprite.html",
+    "entity-guide/env_spritetrain.html",
+    "entity-guide/func_door.html",
+    "entity-guide/func_door_rotating.html",
+    "entity-guide/func_plat.html",
+    "entity-guide/func_platrot.html"
+   ]
+  },
+  {
+   "name": "batch-014",
+   "units": 85,
+   "chars": 7718,
+   "pages": [
+    "entity-guide/env_weather.html",
+    "entity-guide/env_xenmaker.html",
+    "entity-guide/func_breakable.html",
+    "entity-guide/func_button.html",
+    "entity-guide/func_conveyor.html",
+    "entity-guide/func_door.html",
+    "entity-guide/func_door_rotating.html",
+    "entity-guide/func_guntarget.html"
+   ]
+  },
+  {
+   "name": "batch-015",
+   "units": 83,
+   "chars": 18812,
+   "pages": [
+    "entity-guide/func_breakable.html",
+    "entity-guide/func_pushable.html",
+    "entity-guide/func_button.html",
+    "entity-guide/func_door.html",
+    "entity-guide/func_door_rotating.html",
+    "entity-guide/func_rot_button.html",
+    "entity-guide/func_tankcontrols.html",
+    "entity-guide/func_traincontrols.html"
+   ]
+  },
+  {
+   "name": "batch-016",
+   "units": 78,
+   "chars": 18870,
+   "pages": [
+    "entity-guide/func_button.html",
+    "entity-guide/func_clip.html",
+    "entity-guide/func_conveyor.html",
+    "entity-guide/func_detail.html",
+    "entity-guide/light.html",
+    "entity-guide/light_environment.html",
+    "entity-guide/light_spot.html",
+    "entity-guide/monster_human_grunt_ally.html"
+   ]
+  },
+  {
+   "name": "batch-017",
+   "units": 76,
+   "chars": 18370,
+   "pages": [
+    "entity-guide/func_door.html",
+    "entity-guide/func_door_rotating.html",
+    "entity-guide/func_water.html",
+    "entity-guide/momentary_door.html"
+   ]
+  },
+  {
+   "name": "batch-018",
+   "units": 72,
+   "chars": 18734,
+   "pages": [
+    "entity-guide/func_door.html",
+    "entity-guide/func_door_rotating.html"
+   ]
+  },
+  {
+   "name": "batch-019",
+   "units": 85,
+   "chars": 15372,
+   "pages": [
+    "entity-guide/func_door_rotating.html",
+    "entity-guide/func_friction.html",
+    "entity-guide/func_group.html",
+    "entity-guide/zhlt_keyvalues.html",
+    "entity-guide/func_guntarget.html",
+    "entity-guide/func_healthcharger.html",
+    "entity-guide/func_recharge.html",
+    "entity-guide/func_illusionary.html"
+   ]
+  },
+  {
+   "name": "batch-020",
+   "units": 77,
+   "chars": 18984,
+   "pages": [
+    "entity-guide/func_mortar_field.html",
+    "entity-guide/func_op4mortarcontroller.html",
+    "entity-guide/func_pendulum.html",
+    "entity-guide/func_rotating.html",
+    "entity-guide/func_rot_button.html",
+    "entity-guide/momentary_rot_button.html",
+    "entity-guide/func_plat.html",
+    "entity-guide/func_platrot.html"
+   ]
+  },
+  {
+   "name": "batch-021",
+   "units": 83,
+   "chars": 18911,
+   "pages": [
+    "entity-guide/func_pushable.html",
+    "entity-guide/func_recharge.html",
+    "entity-guide/func_rot_button.html",
+    "entity-guide/momentary_rot_button.html",
+    "entity-guide/func_rotating.html",
+    "entity-guide/trigger_counter.html",
+    "entity-guide/trigger_gravity.html",
+    "entity-guide/trigger_multiple.html"
+   ]
+  },
+  {
+   "name": "batch-022",
+   "units": 85,
+   "chars": 15275,
+   "pages": [
+    "entity-guide/func_rotating.html",
+    "entity-guide/func_tank.html",
+    "entity-guide/func_tanklaser.html",
+    "entity-guide/func_tankmortar.html",
+    "entity-guide/func_tankrocket.html",
+    "entity-guide/func_tankcontrols.html"
+   ]
+  },
+  {
+   "name": "batch-023",
+   "units": 72,
+   "chars": 18895,
+   "pages": [
+    "entity-guide/func_tankrocket.html",
+    "entity-guide/func_trackautochange.html",
+    "entity-guide/func_trackchange.html",
+    "entity-guide/func_tracktrain.html",
+    "entity-guide/func_train.html"
+   ]
+  },
+  {
+   "name": "batch-024",
+   "units": 73,
+   "chars": 18850,
+   "pages": [
+    "entity-guide/func_train.html",
+    "entity-guide/func_traincontrols.html",
+    "entity-guide/func_wall.html",
+    "entity-guide/func_wall_toggle.html",
+    "entity-guide/func_water.html"
+   ]
+  },
+  {
+   "name": "batch-025",
+   "units": 85,
+   "chars": 18723,
+   "pages": [
+    "entity-guide/func_water.html",
+    "entity-guide/game_counter.html",
+    "entity-guide/game_counter_set.html",
+    "entity-guide/game_end.html",
+    "entity-guide/game_player_counter.html",
+    "entity-guide/game_player_equip.html",
+    "entity-guide/game_player_hurt.html",
+    "entity-guide/game_player_team.html"
+   ]
+  },
+  {
+   "name": "batch-026",
+   "units": 80,
+   "chars": 18898,
+   "pages": [
+    "entity-guide/game_player_team.html",
+    "entity-guide/game_score.html",
+    "entity-guide/game_slot_counter.html",
+    "entity-guide/game_team_master.html",
+    "entity-guide/game_team_set.html",
+    "entity-guide/item_inventory.html",
+    "entity-guide/monster_satchel.html",
+    "entity-guide/trigger_script.html"
+   ]
+  },
+  {
+   "name": "batch-027",
+   "units": 85,
+   "chars": 11105,
+   "pages": [
+    "entity-guide/info_bigmomma.html",
+    "entity-guide/info_compile_parameters.html",
+    "entity-guide/monster_satchel.html",
+    "entity-guide/weapon_357.html",
+    "entity-guide/weapon_9mmar.html",
+    "entity-guide/weapon_9mmhandgun.html",
+    "entity-guide/weapon_crossbow.html",
+    "entity-guide/weapon_crowbar.html"
+   ]
+  },
+  {
+   "name": "batch-028",
+   "units": 85,
+   "chars": 10467,
+   "pages": [
+    "entity-guide/info_compile_parameters.html",
+    "entity-guide/info_hullshape.html",
+    "entity-guide/info_intermission.html",
+    "entity-guide/info_monster_goal.html",
+    "entity-guide/path_waypoint.html",
+    "entity-guide/info_node.html",
+    "entity-guide/info_node_air.html",
+    "entity-guide/monster_human_grunt_ally_dead.html"
+   ]
+  },
+  {
+   "name": "batch-029",
+   "units": 85,
+   "chars": 5563,
+   "pages": [
+    "entity-guide/info_node.html",
+    "entity-guide/info_node_air.html",
+    "entity-guide/info_null.html",
+    "entity-guide/info_overview_point.html",
+    "entity-guide/info_player_coop.html"
+   ]
+  },
+  {
+   "name": "batch-030",
+   "units": 67,
+   "chars": 18586,
+   "pages": [
+    "entity-guide/info_player_deathmatch.html",
+    "entity-guide/info_player_dm2.html",
+    "entity-guide/info_player_start.html",
+    "entity-guide/info_smoothvalue.html",
+    "entity-guide/info_sunlight.html",
+    "entity-guide/light.html",
+    "entity-guide/light_environment.html",
+    "entity-guide/light_spot.html"
+   ]
+  },
+  {
+   "name": "batch-031",
+   "units": 85,
+   "chars": 18745,
+   "pages": [
+    "entity-guide/item_generic.html",
+    "entity-guide/item_inventory.html",
+    "entity-guide/item_healthcharger.html",
+    "entity-guide/item_recharge.html",
+    "entity-guide/item_healthkit.html",
+    "entity-guide/item_helmet.html",
+    "entity-guide/weaponbox.html"
+   ]
+  },
+  {
+   "name": "batch-032",
+   "units": 79,
+   "chars": 18671,
+   "pages": [
+    "entity-guide/item_inventory.html",
+    "entity-guide/item_longjump.html",
+    "entity-guide/item_recharge.html",
+    "entity-guide/item_security.html",
+    "entity-guide/item_suit.html",
+    "entity-guide/light.html",
+    "entity-guide/light_environment.html",
+    "entity-guide/light_spot.html"
+   ]
+  },
+  {
+   "name": "batch-033",
+   "units": 85,
+   "chars": 18776,
+   "pages": [
+    "entity-guide/light_surface.html",
+    "entity-guide/material_sounds.html",
+    "entity-guide/momentary_door.html"
+   ]
+  },
+  {
+   "name": "batch-034",
+   "units": 74,
+   "chars": 18853,
+   "pages": [
+    "entity-guide/momentary_door.html",
+    "entity-guide/momentary_rot_button.html",
+    "entity-guide/monster_alien_babyvoltigore.html",
+    "entity-guide/monster_alien_controller.html",
+    "entity-guide/monster_alien_grunt.html",
+    "entity-guide/monster_alien_slave.html",
+    "entity-guide/monster_alien_tor.html",
+    "entity-guide/monster_alien_voltigore.html"
+   ]
+  },
+  {
+   "name": "batch-035",
+   "units": 85,
+   "chars": 11495,
+   "pages": [
+    "entity-guide/monster_barney.html",
+    "entity-guide/monster_cleansuit_scientist.html",
+    "entity-guide/monster_human_grunt_ally.html",
+    "entity-guide/monster_human_medic_ally.html",
+    "entity-guide/monster_human_torch_ally.html",
+    "entity-guide/monster_otis.html",
+    "entity-guide/monster_scientist.html",
+    "entity-guide/monster_sitting_scientist.html"
+   ]
+  },
+  {
+   "name": "batch-036",
+   "units": 85,
+   "chars": 12086,
+   "pages": [
+    "entity-guide/monster_cleansuit_scientist.html",
+    "entity-guide/monster_scientist.html",
+    "entity-guide/monster_cockroach.html",
+    "entity-guide/monster_flyer_flock.html",
+    "entity-guide/monster_furniture.html",
+    "entity-guide/monster_gargantua.html",
+    "entity-guide/monster_generic.html",
+    "entity-guide/monster_gman.html"
+   ]
+  },
+  {
+   "name": "batch-037",
+   "units": 85,
+   "chars": 15926,
+   "pages": [
+    "entity-guide/monster_grunt_ally_repel.html",
+    "entity-guide/monster_grunt_repel.html",
+    "entity-guide/monster_human_grunt.html",
+    "entity-guide/squadmaker.html",
+    "entity-guide/monster_handgrenade.html",
+    "entity-guide/monster_headcrab.html",
+    "entity-guide/monster_hevsuit_dead.html",
+    "entity-guide/monster_hgrunt_dead.html"
+   ]
+  },
+  {
+   "name": "batch-038",
+   "units": 85,
+   "chars": 16994,
+   "pages": [
+    "entity-guide/monster_hwgrunt_repel.html",
+    "entity-guide/monster_ichthyosaur.html",
+    "entity-guide/monster_kingpin.html",
+    "entity-guide/monster_leech.html",
+    "entity-guide/monster_male_assassin.html",
+    "entity-guide/monster_medic_ally_repel.html",
+    "entity-guide/monster_miniturret.html",
+    "entity-guide/monster_sentry.html"
+   ]
+  },
+  {
+   "name": "batch-039",
+   "units": 85,
+   "chars": 14410,
+   "pages": [
+    "entity-guide/monster_robogrunt_repel.html",
+    "entity-guide/monster_satchel.html",
+    "entity-guide/weapon_357.html",
+    "entity-guide/weapon_9mmar.html",
+    "entity-guide/weapon_9mmhandgun.html",
+    "entity-guide/weapon_crossbow.html",
+    "entity-guide/weapon_crowbar.html",
+    "entity-guide/weapon_displacer.html"
+   ]
+  },
+  {
+   "name": "batch-040",
+   "units": 85,
+   "chars": 17493,
+   "pages": [
+    "entity-guide/monster_stukabat.html",
+    "entity-guide/monster_tentacle.html",
+    "entity-guide/monster_torch_ally_repel.html",
+    "entity-guide/monster_tripmine.html",
+    "entity-guide/monster_turret.html",
+    "entity-guide/monster_zombie.html",
+    "entity-guide/monster_zombie_barney.html",
+    "entity-guide/monster_zombie_soldier.html"
+   ]
+  },
+  {
+   "name": "batch-041",
+   "units": 85,
+   "chars": 14736,
+   "pages": [
+    "entity-guide/op4mortar.html",
+    "entity-guide/path_condition.html",
+    "entity-guide/path_condition_controller.html",
+    "entity-guide/path_corner.html",
+    "entity-guide/path_track.html",
+    "entity-guide/path_waypoint.html"
+   ]
+  },
+  {
+   "name": "batch-042",
+   "units": 85,
+   "chars": 14929,
+   "pages": [
+    "entity-guide/path_waypoint.html",
+    "entity-guide/player_loadsaved.html",
+    "entity-guide/player_respawn_zone.html",
+    "entity-guide/player_weaponstrip.html",
+    "entity-guide/scripted_sentence.html",
+    "entity-guide/scripted_sequence.html"
+   ]
+  },
+  {
+   "name": "batch-043",
+   "units": 85,
+   "chars": 15655,
+   "pages": [
+    "entity-guide/scripted_sequence.html",
+    "entity-guide/speaker.html",
+    "entity-guide/squadmaker.html",
+    "entity-guide/target_cdaudio.html",
+    "entity-guide/trigger_cdaudio.html"
+   ]
+  },
+  {
+   "name": "batch-044",
+   "units": 85,
+   "chars": 12039,
+   "pages": [
+    "entity-guide/target_cdaudio.html",
+    "entity-guide/trigger_cdaudio.html",
+    "entity-guide/trigger_auto.html",
+    "entity-guide/trigger_autosave.html",
+    "entity-guide/trigger_camera.html",
+    "entity-guide/trigger_cameratarget.html"
+   ]
+  },
+  {
+   "name": "batch-045",
+   "units": 85,
+   "chars": 16272,
+   "pages": [
+    "entity-guide/trigger_camera.html",
+    "entity-guide/trigger_cameratarget.html",
+    "entity-guide/trigger_cdaudio.html",
+    "entity-guide/trigger_change_class.html",
+    "entity-guide/trigger_changelevel.html",
+    "entity-guide/trigger_changemaxammo.html"
+   ]
+  },
+  {
+   "name": "batch-046",
+   "units": 85,
+   "chars": 13541,
+   "pages": [
+    "entity-guide/trigger_changemaxammo.html",
+    "entity-guide/trigger_changemodel.html",
+    "entity-guide/trigger_changesky.html",
+    "entity-guide/trigger_changetarget.html",
+    "entity-guide/trigger_changevalue.html",
+    "entity-guide/trigger_copyvalue.html",
+    "entity-guide/trigger_condition.html"
+   ]
+  },
+  {
+   "name": "batch-047",
+   "units": 85,
+   "chars": 17568,
+   "pages": [
+    "entity-guide/trigger_condition.html",
+    "entity-guide/trigger_copyvalue.html",
+    "entity-guide/trigger_counter.html",
+    "entity-guide/trigger_gravity.html",
+    "entity-guide/trigger_multiple.html",
+    "entity-guide/trigger_once.html",
+    "entity-guide/trigger_push.html",
+    "entity-guide/trigger_teleport.html"
+   ]
+  },
+  {
+   "name": "batch-048",
+   "units": 82,
+   "chars": 18853,
+   "pages": [
+    "entity-guide/trigger_createentity.html",
+    "entity-guide/trigger_cyclicobserver.html",
+    "entity-guide/trigger_effect.html",
+    "entity-guide/trigger_endsection.html",
+    "entity-guide/trigger_entity_iterator.html",
+    "entity-guide/trigger_filtering.html",
+    "entity-guide/trigger_gravity.html",
+    "entity-guide/trigger_multiple.html"
+   ]
+  },
+  {
+   "name": "batch-049",
+   "units": 85,
+   "chars": 18009,
+   "pages": [
+    "entity-guide/trigger_hurt.html",
+    "entity-guide/trigger_hurt_remote.html",
+    "entity-guide/trigger_load.html",
+    "entity-guide/trigger_lookat.html",
+    "entity-guide/trigger_monsterjump.html",
+    "entity-guide/trigger_multiple.html",
+    "entity-guide/trigger_once.html",
+    "entity-guide/trigger_numericdisplay.html"
+   ]
+  },
+  {
+   "name": "batch-050",
+   "units": 85,
+   "chars": 16104,
+   "pages": [
+    "entity-guide/trigger_random.html",
+    "entity-guide/trigger_random_time.html",
+    "entity-guide/trigger_random_unique.html",
+    "entity-guide/trigger_relay.html",
+    "entity-guide/trigger_renameplayer.html",
+    "entity-guide/trigger_respawn.html",
+    "entity-guide/trigger_save.html",
+    "entity-guide/trigger_script.html"
+   ]
+  },
+  {
+   "name": "batch-051",
+   "units": 85,
+   "chars": 15605,
+   "pages": [
+    "entity-guide/trigger_setcvar.html",
+    "entity-guide/trigger_setorigin.html",
+    "entity-guide/trigger_teleport.html",
+    "entity-guide/trigger_track_goal.html",
+    "entity-guide/trigger_transition.html",
+    "entity-guide/trigger_vote.html",
+    "entity-guide/triggering_reference.html"
+   ]
+  },
+  {
+   "name": "batch-052",
+   "units": 32,
+   "chars": 18535,
+   "pages": [
+    "entity-guide/triggering_reference.html"
+   ]
+  },
+  {
+   "name": "batch-053",
+   "units": 39,
+   "chars": 18553,
+   "pages": [
+    "entity-guide/triggering_reference.html"
+   ]
+  },
+  {
+   "name": "batch-054",
+   "units": 54,
+   "chars": 18951,
+   "pages": [
+    "entity-guide/triggering_reference.html"
+   ]
+  },
+  {
+   "name": "batch-055",
+   "units": 51,
+   "chars": 18967,
+   "pages": [
+    "entity-guide/triggering_reference.html"
+   ]
+  },
+  {
+   "name": "batch-056",
+   "units": 53,
+   "chars": 18806,
+   "pages": [
+    "entity-guide/triggering_reference.html",
+    "entity-guide/triggering_system.html",
+    "entity-guide/weapon_357.html",
+    "entity-guide/weapon_9mmar.html",
+    "entity-guide/weapon_9mmhandgun.html",
+    "entity-guide/weapon_crossbow.html",
+    "entity-guide/weapon_crowbar.html",
+    "entity-guide/weapon_displacer.html"
+   ]
+  },
+  {
+   "name": "batch-057",
+   "units": 85,
+   "chars": 18168,
+   "pages": [
+    "entity-guide/weapon_9mmar.html",
+    "entity-guide/weapon_9mmhandgun.html",
+    "entity-guide/weapon_crossbow.html",
+    "entity-guide/weapon_crowbar.html",
+    "entity-guide/weapon_displacer.html",
+    "entity-guide/weapon_eagle.html",
+    "entity-guide/weapon_egon.html",
+    "entity-guide/weapon_gauss.html"
+   ]
+  },
+  {
+   "name": "batch-058",
+   "units": 85,
+   "chars": 13560,
+   "pages": [
+    "entity-guide/weapon_shotgun.html",
+    "entity-guide/weapon_snark.html",
+    "entity-guide/weapon_sniperrifle.html",
+    "entity-guide/weapon_sporelauncher.html",
+    "entity-guide/weapon_tripmine.html",
+    "entity-guide/weapon_uzi.html",
+    "entity-guide/weapon_uziakimbo.html",
+    "entity-guide/weaponbox.html"
+   ]
+  },
+  {
+   "name": "batch-059",
+   "units": 54,
+   "chars": 9444,
+   "pages": [
+    "entity-guide/worldspawn.html",
+    "entity-guide/xen_hair.html",
+    "entity-guide/xen_plantlight.html",
+    "entity-guide/xen_spore_large.html",
+    "entity-guide/xen_spore_medium.html",
+    "entity-guide/xen_spore_small.html",
+    "entity-guide/xen_tree.html",
+    "entity-guide/zhlt_keyvalues.html"
+   ]
+  }
+ ]
+}

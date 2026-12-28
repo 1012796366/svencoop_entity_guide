@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>I/O Triggering Reference | Sven Coop Manor</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="generator" content="GravCMS" />
+    <meta name="description" content="Sven Co-op Entity Guide and mapping resources" />
+
+    <link rel="icon" type="image/png" href="/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/triggering_reference" />
+
+                            
+      
+    <link href="/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+
+    <script src="/user/themes/darkquark/js/checkboxCommon.js"></script>
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+            <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>                    </section>
+                    <section class="navbar-section desktop-menu">
+
+                        <nav class="dropmenu animated">
+                                                    <ul class="langswitcher">
+</ul>                                                                            
+<ul >
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="active">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+                                                </nav>
+
+                        
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+    
+    
+        <section id="start">
+                    <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>I/O Triggering Reference</h2></div>
+            <div class="columnwrap entitylastmodified">
+                Modified <p>06-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<h3>Introduction</h3>
+<hr>
+<p>Triggering is essential to put some life and interactivity in map. Many entities can trigger it's target, but triggering from different entities might have different results, mostly because of the Use-type of trigger (also refered to as "Trigger State"). In most cases 'Toggle' use-type is used, but keep in mind that is not always a case and it may confuse mapper when something isn't working as expected. This guide will show you how exactly each entity handles different use-types in trigger signal it receives (input) as well as which use-types are used in outgoing trigger signals (output).</p>
+<table cellspacing="0">
+<tbody>
+<tr>
+<td>
+<div dir="ltr">
+<div style="text-align:center">
+<div style="margin-right:auto;margin-left:auto">
+<div style="text-align:left">
+<table class="rndt">
+<tbody>
+<tr>
+<td style="width:188px;height:24px"><b><font color="#ffffff">Entity name</font></b></td>
+<td style="width:469px;height:24px"><b><font color="#ffffff">On Receive Inputs</font></b></td>
+<td style="width:354px;height:24px"><b><font color="#ffffff">Sending Outputs</font></b></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./aiscripted_sequence" style="text-decoration:none;background-color:transparent">aiscripted_sequence</a>
+<div style="text-align:center;margin-right:auto;margin-left:auto"></div>
+</td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Play animation</font><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy (but animation continues)</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnAnimationEnd (</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:141px"><a href="./ambient_generic" style="text-decoration:none;text-align:justify">ambient_generic</a></td>
+<td style="width:469px;height:141px"><font color="#00ff00">On</font><font> -&gt; Play sound- </font><font size="3" style="">works only when there was any other input last time.</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Play/stop sound</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Stop sound</font><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy (stop the sound if it's playing)</font></td>
+<td style="width:354px;height:141px"><font color="#666666">&lt;N/A&gt;</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./ambient_music" style="line-height:24px;text-align:justify;text-decoration:none">ambient_music</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Play </font>music<br>
+<font color="#ffff00">Toggle</font><font> -&gt; </font>Play/stop music<br>
+<font color="#cc0000">Off</font><font> -&gt; Stop </font>music<font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy </font>(stop the music if it's playing)
+</td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/A&gt;</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px">all <astyle>ammo_
+<div style="text-align:center;margin-right:auto;margin-left:auto"></div>
+</astyle></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle </font><font>-&gt; (!activator) Pick up (if possible)<br>
+</font><font color="#666666">Off -&gt; nothing</font><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy (remove ammo, it won't respawn)</font></td>
+<td style="width:354px;height:72px"><font color="#666666">Target -&gt; nothing</font><br>
+<font color="#666666">Kill Target -&gt; nothing</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./cycler" style="text-decoration:none;text-align:justify">cycler</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Cycle animation</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./cycler_wreckage" style="text-decoration:none;text-align:justify">cycler_wreckage</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">On</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Toggle</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing<br>
+</span><font color="#ffffff">Kill</font><font> -&gt; Destroy (remove emitter and fog)</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./env_beam" style="text-decoration:none;text-align:justify">env_beam</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Enable beam (may be delayed a bit)</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Enable/disable beam </font><span style="">(may be delayed a bit)</span><br>
+<font color="#cc0000">Off</font><font> -&gt; Disable beam </font><span style="">(may be delayed a bit)</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_beverage" style="text-decoration:none;text-align:justify">env_beverage</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Spawn model (if no model already spawned)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (spawned models are not removed)</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_blood" style="text-decoration:none;text-align:justify;background-color:transparent">env_blood</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Emit blood</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (spawned blood streams are not removed)</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_explosion" style="text-decoration:none;text-align:justify">env_explosion</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Emit explosion</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy </font><span style="">(explosion effect is not removed)</span></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_fade" style="text-decoration:none;text-align:justify">env_fade</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Start fade (override previous fading)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy </font><span style="">(remove entity but leave the fade effect)</span></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./env_fog" style="text-decoration:none;text-align:justify">env_fog</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Turn fog on</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Turn fog on/off</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Turn fog off</font><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy (remove fog as well)</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_funnel" style="text-decoration:none;text-align:justify">env_funnel</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Emit funnel</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (funnel is not removed)</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_global" style="text-decoration:none;text-align:justify">env_global</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Set global variable</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (only entity is removed)</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Global State to Set</font><font> -&gt; OnTrigger (</font><font color="#00ffff">SetGlobalViariable</font><font>)</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_glow" style="text-decoration:none;text-align:justify">env_glow</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">On</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Toggle</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./env_laser" style="text-decoration:none;text-align:justify">env_laser</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Enable beam</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Enable/disable beam</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Disable beam</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_render" style="text-decoration:none;text-align:justify">env_render</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Apply render mode to target</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (render mode is still applied)</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="./env_render_individual" style="background-color:transparent;line-height:24px;text-align:justify;text-decoration:none">env_render_individual</a></td>
+<td style="width:469px;height:24px"><font color="#00ff00">On</font><font> -&gt; </font>Apply render mode to target<br>
+<font color="#ffff00">Toggle</font><font> -&gt; </font>Apply render mode to target<br>
+<font color="#cc0000">Off</font><font> -&gt; </font>Revert render mode changes<font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; </font>Destroy (revert render mode changes if active)</td>
+<td style="width:354px;height:24px"><font color="#666666">Target -&gt; nothing (used for something else)</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_sentence" style="text-decoration:none;text-align:justify">env_sentence</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Play sentence (overlap if mutli-triggered)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (only emitter is removed, announce end itself)</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnSentenceStart (</font><span style="background-color:transparent"><font color="#00ffff">Same as Received</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_shake" style="text-decoration:none;text-align:justify">env_shake</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Shake (override current shake)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (only emitter is removed, shake is still active)</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_shooter" style="text-decoration:none;text-align:justify">env_shooter</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Spawn models (not while spawning)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (only emitter is removed, gibs still exist)</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./env_sound" style="text-decoration:none;text-align:justify">env_sound</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Search inside radius to apply sound effects (only when use only and radius are specified)<br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (only emitter is removed, effect still remain)</font></td>
+<td style="width:354px;height:72px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_spark" style="text-decoration:none;text-align:justify">env_spark</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Toggle/Turn on sparks<br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./env_sprite" style="text-decoration:none;text-align:justify">env_sprite</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Turn sprite on</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Turn sprite on/off</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Turn sprite off</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./env_spritetrain" style="text-decoration:none;text-align:justify">env_spritetrain</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Start train moving</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Start/stop train moving</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Stop train moving</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (train gets destroyed, but sprite remains)</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./env_xenmaker" style="text-decoration:none;text-align:justify">env_xenmaker</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Spawn monster (if space available)<br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (monster in queue won't spawn)</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">Target -&gt; nothing</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./game_counter" style="text-decoration:none;text-align:justify">game_counter</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font> -&gt; Increase counter by 1</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Decrease counter by 1<br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (entity and data)</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; OnHitMax/OnOverMax (</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; OnHitMax/</font><span style="">OnOverMax</span><font style="background-color:transparent"> (</font><span style="background-color:transparent"><font color="#00ffff">Destroy</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./game_counter_set" style="text-decoration:none;text-align:justify">game_c</a><a href="./game_counter_set" style="text-decoration:none;text-align:justify"><font>ounter_set</font></a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Set the counter to a new value<br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnValueSet (</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span><span style="color:rgb(102,102,102)"><br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnValueSet</span><font style="background-color:transparent"> (</font><span style="background-color:transparent"><font color="#00ffff">Destroy</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./game_end" style="text-decoration:none;text-align:justify">game_end</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; End the map<br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./game_player_counter" style="text-decoration:none;text-align:justify">game_player_counter</a></td>
+<td style="width:469px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Min Target</font><font> -&gt; OnHitMin (</font><span style="background-color:transparent"><font color="#00ffff">On</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Max Target</font><font> -&gt; OnHitMax</font><font style="background-color:transparent"> (</font><span style="background-color:transparent"><font color="#00ffff">On</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./game_player_equip" style="text-decoration:none;text-align:justify">game_player_equip</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Modify Inventory<br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (only entity, not given items)</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">Target -&gt; nothing<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; OnEquipModify</font><font style="background-color:transparent"> (</font><span style="background-color:transparent"><font color="#00ffff">Destroy</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./game_player_hurt" style="text-decoration:none;text-align:justify">game_player_hurt</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Apply damage</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnDamageDeal (</font><span style="background-color:transparent"><font color="#00ffff">Same as Received</font></span><span style="background-color:transparent">)</span><span style="color:rgb(102,102,102)"><br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnDamageDeal</span><font style="background-color:transparent"> (</font><span style="background-color:transparent"><font color="#00ffff">Destroy</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./game_score" style="text-decoration:none;text-align:justify">game_score</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Apply points</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">Target -&gt; nothing</font><br>
+<font color="#666666">Kill Target -&gt; nothing</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./game_slot_counter" style="text-decoration:none;text-align:justify">game_slot_counter</a></td>
+<td style="width:469px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; </font><font color="#666666">&lt;Not Tested&gt;</font><span style="color:rgb(102,102,102)"><br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="color:rgb(102,102,102)">&lt;</span><span style="color:rgb(102,102,102)">Not Tested&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./game_text" style="text-decoration:none;text-align:justify">game_text</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Show text (override previous text on the same channel)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy </font><span style="">(remove entity but leave the text effect)</span></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; OnDisplayText (</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span><span style="color:rgb(102,102,102)"><br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnDisplayText</span><font style="background-color:transparent"> (</font><span style="background-color:transparent"><font color="#00ffff">Destroy</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./gibshooter" style="text-decoration:none;text-align:justify">gibshooter</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Spawn gibs (not while spawning)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (only emitter is removed, gibs still exist)</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./info_bigmomma" style="text-decoration:none;text-align:justify;background-color:transparent">info_bigmomma</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">On</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Toggle</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy node</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Fire on Approach</font><span style="color:rgb(102,102,102)"> </span><font>-&gt; </font><font>OnReachNode (</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./info_null" style="text-decoration:none;text-align:justify;background-color:transparent">info_null</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">On</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Toggle</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy node</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./info_player_deathmatch" style="text-decoration:none;text-align:justify">info_player_deathmatch</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Enable spawnpoint</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Enable/Disable spawnpoint</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Disable spawnpoint</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (players can't spawn here anymore)</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">Target</font><font> -&gt; OnSpawned (</font><font color="#00ffff">Trigger <span style="background-color:transparent">State Value</span></font><span style="background-color:transparent">)<br>
+&lt;only if </span><span style="background-color:transparent"><font color="#6aa84f">Trigger on Spawn</font></span><span style="background-color:transparent"> selected&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./info_target" style="text-decoration:none;text-align:justify;background-color:transparent">info_target</a></td>
+<td style="width:469px;height:72px"><span style="color:rgb(102,102,102)">On</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Toggle</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy, may cause crash (entities targetting it won't lose this point as a target)</font></td>
+<td style="width:354px;height:72px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./info_teleport_destination" style="text-decoration:none;text-align:justify;background-color:transparent">info_teleport_destination</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">On</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Toggle</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy destination</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnSpawned (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)<br>
+&lt;only if </span><span style="background-color:transparent"><font color="#6aa84f">Trigger on Arrival</font></span><span style="background-color:transparent"> selected&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px">all <a style="text-decoration:none;text-align:justify;background-color:transparent">items_</a><br>
+<br>
+except following:</td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle </font><font>-&gt; (!activator) Pick up (if possible)<br>
+</font><font color="#666666">Off -&gt; nothing</font><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy (remove item, it won't respawn)</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; OnPickedUp (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span><br>
+<font color="#666666">Kill Target -&gt; nothing</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px">item_airtank</td>
+<td style="width:469px;height:72px"><span style="color:rgb(102,102,102)">On</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Toggle</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy item</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; OnTouched (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)<br>
+<span>    <span>    <span>    <span>    OnAirEnd </span></span></span></span></span><font>(</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; OnTouched (</font><font color="#00ffff">Destroy</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px">item_generic</td>
+<td style="width:469px;height:24px"><span style="color:rgb(102,102,102)">On</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Toggle</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Off, Kill</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span></td>
+<td style="width:354px;height:24px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px">item_inventory</td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; </font><span style="">(!activator) Pick up (if possible)</span><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Pick up/drop item</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Force Drop Item</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (remove from inventory if equipped)</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">All Target</font><font> -&gt; Different </font><font color="#a64d79">Target</font><font> Fields (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./light" style="text-decoration:none;text-align:justify">light</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; </font><span style="">Turn light on</span><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Toggle light</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Turn light off</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (lightstyle won't be turned off)</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">Target -&gt; nothing, makes light untoggleable</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./light_environment" style="text-decoration:none;text-align:justify">light_environment</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; </font><span style="">Turn light on (-noskyfix required)</span><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Toggle light </font><span style="">(-noskyfix required)</span><br>
+<font color="#cc0000">Off</font><font> -&gt; Turn light off </font><span style="">(-noskyfix required)</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (lightstyle won't be turned off)</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./light_spot" style="text-decoration:none;text-align:justify">light_spot</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; </font><span style="">Turn light on</span><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Toggle light</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Turn light off</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (lightstyle won't be turned off)</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><astyle>all monsters_<br>
+<br>
+<br>
+except following:</astyle></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; </font><span style="">Enable monster (only with</span><font color="#6aa84f"> Start Inactive </font><span style="">flag)</span><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Disable/Enable monster </font><span style="">(only with</span><font color="#6aa84f"> Start Inactive </font><span style="">flag)</span><br>
+<font color="#cc0000">Off</font><font> -&gt; Disable monster </font><span style="">(only with</span><font color="#6aa84f"> Start Inactive </font><span style="">flag)</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)<br>
+</span><font color="#9fc5e8">Trigger Condition Target</font><font> -&gt; <br>
+Depends on </font><font color="#a64d79">Trigger Condition</font><font> setting (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px">all _repelling monsters</td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Repelling</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px">monster_satchel</td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Detonate</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (it won't explode, laser stays- it's a bug)</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./monstermaker" style="text-decoration:none;text-align:justify">monstermaker</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Turn spawner on/single spawn (</font><font color="#6aa84f">Cyclic</font><font> mode only)</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Toggle spawner/</font><font>single spawn (</font><font color="#6aa84f">Cyclic</font><font> mode only)</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Turn spawner off/</font><font>single spawn (</font><font color="#6aa84f">Cyclic</font><font> mode only)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (it won't kill spawned entities)</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">Target</font><font> -&gt; OnSpawnMonster (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./multi_manager" style="text-decoration:none;text-align:justify">multi_manager</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Run</font><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy (also terminate all running actions)</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">Value</font><font> -&gt; OnTrigger (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Value</font><font> </font><font color="#9fc5e8">with '#0' ending</font><font>-&gt; </font><span style="">OnTrigger</span><font> (</font><font color="#00ffff">Off</font><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Value</font><font> </font><font color="#9fc5e8">with '#1' ending</font><font> -&gt; </font><span style="">OnTrigger </span><font>(</font><font color="#00ffff">On</font><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Value</font><font> </font><font color="#9fc5e8">with '#2' ending</font><font> -&gt; </font><span style="">OnTrigger</span><font> (</font><font color="#00ffff">Kill</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./multisource" style="text-decoration:none;text-align:justify">multisource</a></td>
+<td style="width:469px;height:72px"><span style="">All </span><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>but only "target" inputs -&gt; Trigger/Unlock</font><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy (don't use it on multisource)<br>
+</font><font color="#ff00ff">Reset </font><font>(func_button only) </font><span style="">-&gt; </span><span style="">Lock</span></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; OnEveryInputReceived (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)<br>
+</span><span style="color:rgb(159,197,232)">@Slave*</span><font> -&gt; OnEveryInputReceived (</font><font color="#00ffff">Unlock</font><span style="background-color:transparent">)<br>
+</span><span style="color:rgb(159,197,232)">@Slave*</span><font> -&gt; OnAnyInputMissing (</font><font color="#00ffff">Lock</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./op4mortar" style="text-decoration:none;text-align:justify">op4mortar</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>-&gt; Shot the mortar<br>
+</font><font color="#666666">Toggle, Off -&gt; nothing</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:72px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./path_corner" style="text-decoration:none;text-align:justify">path_corner</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">On</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Toggle</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Off </span><span style="color:rgb(102,102,102)">-&gt; </span><span style="color:rgb(102,102,102)">nothing</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (object stops if heading this path_corner)</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Fire On Arrive</font><font> -&gt; OnArrive (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">@Wait For Retrigger</font><font> -&gt; </font><span style="">OnArrive</span><font> (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./path_track" style="text-decoration:none;text-align:justify">path_track</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Enable path</font><font> (revert </font><font color="#a64d79">Branch Path</font><font> if already opened)</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Enable/Disable path </font><span style="">(</span><font>use/revert </font><font color="#a64d79">Branch Path</font><span style="background-color:transparent">)</span><font color="#a64d79"><br>
+</font><font color="#cc0000">Off</font><font> -&gt; Disable path (use </font><font color="#a64d79">Branch Path</font><font> if specified)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (train behave like it was moved to map center)</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">Fire On Pass</font><font> -&gt; OnPassThrough (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Fire On Dead End</font><font> -&gt; OnDeadEnd (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./player_weaponstrip" style="text-decoration:none;text-align:justify">player_weaponstrip</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; StripWeapons</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./scripted_sentence" style="text-decoration:none;text-align:justify">scripted_sentence</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; SpeakSentence</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnArrive (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./scripted_sequence" style="text-decoration:none;text-align:justify">scripted_sequence</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Start action animation (also toggle idle)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (also stop idle/action animation)</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnEndAnimation (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style=""> OnEndAnimation </span><font>(</font><font color="#00ffff">Kill</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./speaker" style="text-decoration:none;text-align:justify">speaker</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; </font><span style="">Enable announcer</span><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Disable/</font><span style="">Enable announcer</span><br>
+<font color="#cc0000">Off</font><font> -&gt; Disable</font><span style=""> announcer</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (sound already played won't be removed)</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./squadmaker" style="text-decoration:none;text-align:justify">squadmaker</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Turn spawner on/single spawn (</font><font color="#6aa84f">Cyclic</font><font> mode only)</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Toggle spawner/</font><font>single spawn (</font><font color="#6aa84f">Cyclic</font><font> mode only)</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Turn spawner off/</font><font>single spawn (</font><font color="#6aa84f">Cyclic</font><font> mode only)</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (it won't kill spawned entities)</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">Target</font><font> -&gt; OnSpawnMonster (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Trigger Condition Target</font><font> -&gt; <br>
+Depends on </font><font color="#a64d79">Trigger Condition</font><font> setting (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./target_cdaudio" style="text-decoration:none;text-align:justify">target_cdaudio</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Play track</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy </font><span style="">(music still playing)</span></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_auto" style="text-decoration:none;text-align:justify">trigger_auto</a></td>
+<td style="width:469px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnMapStart (</font><font color="#00ffff">Trigger <span style="background-color:transparent">State Value</span></font><span style="background-color:transparent">)</span><span style="background-color:transparent"><br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style=""> OnMapStart </span><font>(</font><font color="#00ffff">Kill</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./trigger_camera" style="text-decoration:none;text-align:justify">trigger_camera</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Turn camera on</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Turn camera on/off</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Turn camera off<br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (camera view still remains and never expires)</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnCameraFinished</span><font> (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">), <br>
+used also for targeting view.</span><span style="color:rgb(102,102,102)"><br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style=""> OnCameraFinished </span><font>(</font><font color="#00ffff">Kill</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./trigger_change_class" style="text-decoration:none;text-align:justify">trigger_change_class</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle </font><font>-&gt; Change classification<br>
+</font><font color="#666666">Off -&gt; nothing</font><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy</font></td>
+<td style="width:354px;height:72px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_changemaxammo" style="text-decoration:none;text-align:justify">trigger_changemaxammo</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Modify ammo limits</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_changemodel" style="text-decoration:none;text-align:justify">trigger_changemodel</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Change model</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_changetarget" style="text-decoration:none;text-align:justify">trigger_changetarget</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Change target</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span><span style="color:rgb(102,102,102)"><br>
+Kill Target -&gt; nothing</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_changevalue" style="text-decoration:none;text-align:justify">trigger_changevalue</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Change value</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Trigger after action</font><font> -&gt; OnTrigger (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./trigger_condition" style="text-decoration:none;text-align:justify">trigger_condition</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Compare once/turn constant comparator on</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; </font><span style="">Compare once/turn constant comparator on/off</span><br>
+<font color="#cc0000">Off</font><font> -&gt; </font><span style="">Turn constant comparator off</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">Target for 'true'-case</font><font> -&gt; OnTrue (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)/<br>
+<span>    <span>    <span>    <span>    <span>    <span>  </span></span></span></span></span></span></span><font>-&gt; OnEveryTickIsTrue</font><span style="color:rgb(159,197,232);line-height:normal">**</span><font style="background-color:transparent"> (</font><font color="#00ffff" style="background-color:transparent">Toggle</font><span style="background-color:transparent">)</span><font><br>
+</font><font color="#9fc5e8">Target for 'false'-case</font><font> -&gt; OnFalse (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)/<br>
+<span>    <span>    <span>    <span>    <span>    <span>  </span></span></span></span></span></span></span><font>-&gt; OnEveryTickIsFalse</font><span style="color:rgb(159,197,232);line-height:normal">**</span><font style="background-color:transparent"> (</font><font color="#00ffff" style="background-color:transparent">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./trigger_copyvalue" style="text-decoration:none;text-align:justify">trigger_copyvalue</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Copy once/turn constant copier on</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; </font><span style="">Copy once/</span><span style="">turn constant copier on/off</span><br>
+<font color="#cc0000">Off</font><font> -&gt; </font><span style="">Copy once/turn constant copier off</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">Trigger after action</font><font> -&gt; OnTrigger (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)/<br>
+<span>    <span>    <span>    <span>    <span>    <span>   </span></span></span></span></span></span></span><font>-&gt; OnEveryTick</font><span style="color:rgb(159,197,232);line-height:normal">**</span><font style="background-color:transparent"> (</font><font color="#00ffff" style="background-color:transparent">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_createentity" style="text-decoration:none;text-align:justify">trigger_createentity</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Spawn entity</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy </font><span style="">(it won't kill spawned entities)</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnSpawnEntity (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style=""> OnChildActivated </span><font>(</font><font color="#00ffff">Kill</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_cyclicobserver" style="text-decoration:none;text-align:justify">trigger_cyclicobserver</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Apply settings</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnEntityTriggered (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./trigger_entity_iterator" style="text-decoration:none;text-align:justify">trigger_entity_iterator</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font> <font>-&gt; Reset/Start iterating</font><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><span style="">Start/Stop </span><span style="">iterating<br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Stop </span><span style="">iterating</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(159,197,232);text-align:justify">Entity's Trigger Target </span><span style="">-&gt;</span><font style="background-color:transparent"> ForceTrigger- BySpecifiedCaller (</font><span style="color:rgb(0,255,255);background-color:transparent">Trigger </span><span style="color:rgb(0,255,255);background-color:transparent">State Value</span><span style="background-color:transparent">)</span><span style="color:rgb(159,197,232);text-align:justify"><br>
+</span><span style="color:rgb(159,197,232);text-align:justify">Trigger at end of each Run</span><font> -&gt; OnIterationFinished </font><font>(</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./trigger_hurt_remote" style="text-decoration:none;text-align:justify">trigger_hurt_remote</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font> <font>-&gt; Hurt once/turn </font><font color="#6aa84f">Constant</font><font> mode on</font><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><font>Hurt once/toggle </font><font color="#6aa84f">Constant</font><font> mode</font><span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; Turn </font><font color="#6aa84f">Constant</font><font> mode off</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./trigger_numericdisplay" style="text-decoration:none;text-align:justify">trigger_numericdisplay</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font> <font>-&gt; Trigger once (</font><font color="#6aa84f">Cyclic</font><font> mode only)/turn </font><font>on</font><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><font>Trigger once </font><font>(</font><font color="#6aa84f">Cyclic</font><font> mode only)</font><span style="background-color:transparent">/toggle</span><font><br>
+</font><font color="#cc0000">Off</font> <font>-&gt; Trigger once </font><font>(</font><font color="#6aa84f">Cyclic</font><font> mode only)</font><font style="background-color:transparent">/</font><font style="background-color:transparent">turn off</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy counter (last registered numbers stay displayed)</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_random" style="text-decoration:none;text-align:justify">trigger_random</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Pick target/</font><span style="">toggle timer (</span><font color="#6aa84f">Timed</font><span style=""> mode only)</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target </font><font color="#666666">(picked 1-16)</font><font> -&gt; OnTrigger (</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_relay" style="text-decoration:none;text-align:justify">trigger_relay</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Trigger target</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; OnTrigger </font><font>(</font><font color="#00ffff">Trigger <span style="background-color:transparent">State Value</span></font><span style="background-color:transparent">)</span><span style="background-color:transparent"><br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnTrigger </span><font>(</font><font color="#00ffff">Kill</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_renameplayer" style="text-decoration:none;text-align:justify">trigger_renameplayer</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; </font><span style="">(!activator) </span><span style="background-color:transparent">Rename </span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_respawn" style="text-decoration:none;text-align:justify">trigger_respawn</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Respawn players</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./trigger_setcvar" style="text-align:justify;text-decoration:none">trigger_setcvar</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle </font><font>-&gt; Execute command<br>
+</font><font color="#666666">Off -&gt; nothing</font><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; OnExecute </font><font>(</font><font color="#00ffff">Toggle</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./trigger_setorigin" style="text-decoration:none;text-align:justify">trigger_setorigin</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle </font><font>-&gt; Set origin/turn constant origin set on<br>
+</font><font color="#cc0000">Off </font><font>-&gt;</font><font color="#666666"> </font><span style="">Turn constant origin set off</span><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy </font><span style="">(constantly positioned entities are dropped)</span></td>
+<td style="width:354px;height:72px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_track_goal" style="text-align:justify;text-decoration:none">trigger_track_goal</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Call train to specified location</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (train still moves to demanded path)</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./trigger_vote" style="text-align:justify;text-decoration:none">trigger_vote</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Start Vote</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Yes Target</font><font> -&gt; OnEndVote </font><font>(</font><font color="#00ffff">On</font><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">No Target</font><font> -&gt; </font><span style="">OnEndVote </span><font>(</font><span style="color:rgb(0,255,255)">On</span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">No Vote Target</font><font> -&gt; </font><span style="">OnEndVote</span><font> </font><font>(</font><span style="color:rgb(0,255,255)">On</span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px">all <a style="text-decoration:none;text-align:justify">weapon_</a><br>
+</td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle </font><font>-&gt; (!activator) Pick up (if possible)<br>
+</font><font color="#666666">Off -&gt; nothing</font><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy (remove item, it won't respawn)</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnPickedUp </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span><span style="background-color:transparent"><br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnPickedUp </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./weaponbox" style="text-align:justify;text-decoration:none">weaponbox</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">On</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Toggle</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)"> </span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><br>
+<font color="#ffffff">Kill </font><font>-&gt; Destroy item</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px">all <a style="text-decoration:none;text-align:justify">xen_</a></td>
+<td style="width:469px;height:48px"><font color="#666666">On, Toggle, Off </font><span style="color:rgb(102,102,102)">-&gt; nothing</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./button_target" style="text-decoration:none;text-align:justify;background-color:transparent">button_target</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font> <font>-&gt; </font><span style="">Press on </span><span style="">(manually added targetname)</span><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><font>Toggle </font><span style="">(manually added targetname)</span><span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Press off </span><span style="">(manually added targetname)</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy </font><span style="">(manually added targetname)</span></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">Target</font><font> -&gt; OnDamagedPressed (</font><font color="#00ffff">On/Off Switch</font><span style="background-color:transparent">)<br>
+(On, then Off, then On, then Off e.t.c.<br>
+reserved when </span><span style="background-color:transparent"><font color="#6aa84f">Start On</font></span><span style="background-color:transparent"> selected)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./env_bubbles" style="text-decoration:none;text-align:justify">env_bubbles</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font> <font>-&gt; Turn on/reset</font><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><font>Toggle</font><span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Turn off</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_breakable" style="text-align:justify;text-decoration:none;background-color:transparent">func_breakable</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt;</font><span style=""> </span><span style="background-color:transparent">Break</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnBreak </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnBreak </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_button" style="text-align:justify;text-decoration:none">func_button</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt;</font><span style=""> Press on/toggle</span><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnPressed </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnPressed </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./func_clip" style="text-align:justify;text-decoration:none">func_clip</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font> <font>-&gt;</font><span style=""> </span><span style="background-color:transparent">Enable</span><br>
+<font color="#cc0000">Off</font> <font>-&gt;</font><span style=""> </span><span style="background-color:transparent">Disable</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:72px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_conveyor" style="text-decoration:none;text-align:justify">func_conveyor</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Revert conveyor</font><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:192px"><a href="./func_door" style="text-align:justify;text-decoration:none">func_door</a><br>
+<a href="./func_door_rotating" style="text-align:justify;text-decoration:none">func_door_rotating</a></td>
+<td style="width:469px;height:192px"><font color="#00ff00">On </font><span style="">-&gt; Open if Closed/Open</span><font color="#ff00ff">*</font><span style=""> </span><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><span style=""><br>
+</span><font color="#ffff00">Toggle </font><span style="">-&gt; Open if Closed/Toggle</span><span style=""> </span><span style="">if not moving (</span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag</span><span style="background-color:transparent">)</span><font color="#6aa84f" style="background-color:transparent"><br>
+</font><font color="#cc0000">Off</font><font> </font><span style="">-&gt; </span><span style="color:rgb(102,102,102)">nothing</span><span style="">/Close</span><font color="#ff00ff">*</font><span style=""> </span><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy<br>
+</font><span style="color:rgb(255,0,255)">*</span><font>depends on </font><font color="#a64d79">Obey Trigger Mode</font><font color="#6aa84f"> </font><font>keyvalue </font><span style="">(</span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> enabled</span><span style="background-color:transparent">)</span><span style="background-color:transparent">:</span><br>
+<font>  -</font><font color="#9fc5e8">No</font><font>: </font><font color="#00ff00">On</font><font> and </font><font color="#cc0000">Off </font><font>works like</font><font color="#ffff00"> Toggle</font><br>
+<span style="">  -</span><font color="#9fc5e8">Yes</font><font><span>: like above, but </span></font><span style="color:rgb(0,255,0)">On</span><font><span> only opens and </span></font><span style="color:rgb(204,0,0)">Off</span><span style=""> only closes<br>
+</span><font>  -</font><font color="#9fc5e8">Yes, even if currently moving</font><font>: </font><span style="">like above, force close/open</span></td>
+<td style="width:354px;height:192px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnFullyOpen/Closed </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnOpen </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)<br></span><font color="#e69138">**Fire On Open</font><font color="#9fc5e8"> </font><font>-&gt; </font><span style="">OnFullyOpen</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent;">)<br></span><font color="#e69138">**Fire On Close</font><font color="#f6b26b"> </font><span style="">-</span><font style="background-color:transparent">&gt; On</font><span style="">Closed</span><span style="background-color:transparent;"> </span><font style="background-color:transparent">(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent;">)</span><span style="background-color:transparent"><br></span><font color="#9fc5e8">Fire On Open Start </font><font>-&gt; </font><span style="">OnStartOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent">)<br></span><font color="#9fc5e8">Fire On Open End</font><font>-&gt; </font><span style="">OnEndOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close Start </font><font>-&gt; </font><span style="">OnStartClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close End</font><font>-&gt; </font><span style="">OnEndClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)</span><font color="#9fc5e8"><br>
+</font><font color="#9fc5e8">Fire On Break </font><font>-&gt; </font><span style="">OnBreak </span><font>(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent"><font>)</font><br><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">Where </span><font color="#00ffff">TS </font>is correspondin<font>g Trigger State keyvalue</font><br><font color="#ff9900" size="4">**</font>Obsolete</td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_friction" style="text-decoration:none;text-align:justify">func_friction</a></td>
+<td style="width:469px;height:48px"><font color="#666666">On, Toggle, Off </font><span style="color:rgb(102,102,102)">-&gt; nothing</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy </font><span style="">(manually added targetname)</span></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./func_guntarget" style="text-decoration:none;text-align:justify">func_guntarget</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font> <font>-&gt;</font><span style=""> </span><span style="">Start moving</span><br>
+<span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Fire on damage </font><font>-&gt; </font><span style="">OnAllDamageTake </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_healthcharger" style="text-align:justify;text-decoration:none">func_healthcharger</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Heal by one (manually added targetname)</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy </font><span style="">(manually added targetname)</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Trigger On Empty </font><font>-&gt; </font><span style="">OnEmpty </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Trigger On Recharged </font><font>-&gt; </font><span style="">OnRecharged </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_illusionary" style="text-decoration:none;text-align:justify">func_illusionary</a></td>
+<td style="width:469px;height:48px"><font color="#666666">On, Toggle, Off </font><span style="color:rgb(102,102,102)">-&gt; nothing</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./func_ladder" style="text-decoration:none;text-align:justify">func_ladder</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font> <font>-&gt; Enable climb</font><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><font>Toggle climb</font><span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Disable climb</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="./func_mirror" style="text-align:justify;line-height:24px;text-decoration:none">func_mirror</a></td>
+<td style="width:469px;height:24px"><font color="#00ff00">On</font> <font>-&gt; Enable mirror</font><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><font>Toggle mirror</font><span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Disable mirror</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font>
+</td>
+<td style="width:354px;height:24px"><font color="#666666">Target -&gt; nothing
+</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="./func_monitor" style="line-height:24px;text-align:justify;text-decoration:none">func_monitor</a></td>
+<td style="width:469px;height:24px"><font color="#00ff00">On</font> <font>-&gt; Enable monitor</font><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><font>Toggle monitor </font>(brush still renders when turned off)<span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Disable monitor (brush still renders)</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy (brush is removed completely)</font>
+</td>
+<td style="width:354px;height:24px"><font color="#666666">Target -&gt; nothing (used for something else)
+</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./func_monsterclip" style="text-decoration:none;text-align:justify">func_monsterclip</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font> <font>-&gt; Enable clip</font><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><font>Toggle clip</font><span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Disable clip</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_mortar_field" style="text-decoration:none;text-align:justify">func_mortar_field</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Call mortar strike</font><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_op4mortarcontroller" style="text-decoration:none;text-align:justify">func_op4mortarcontroller</a></td>
+<td style="width:469px;height:48px"><font color="#666666">On, Toggle, Off </font><span style="color:rgb(102,102,102)">-&gt; nothing</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy </font><span style="">(manually added targetname)</span></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_pendulum" style="text-decoration:none;text-align:justify">func_pendulum</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Toggle swing</font><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./func_plat" style="text-align:justify;text-decoration:none">func_plat</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font> <font>-&gt; Enable/Move forward </font><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><span style="">Enable/</span><font>Move </font><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Enable</span><font>/</font><font>Move backward </font><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;<br></span><font color="#9fc5e8">Fire On Open Start </font><font>-&gt; </font><span style="">OnStartOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Open End</font><font>-&gt; </font><span style="">OnEndOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close Start </font><font>-&gt; </font><span style="">OnStartClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close End</font><font>-&gt; </font><span style="">OnEndClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)</span><span style="color:rgb(102,102,102)"><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">Where </span><font color="#00ffff">TS </font>is correspondin<font>g Trigger State keyvalue</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./func_platrot" style="text-align:justify;text-decoration:none">func_platrot</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font> <font>-&gt; Enable/Move forward </font><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><span style="">Enable/</span><font>Move </font><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Enable</span><font>/</font><font>Move backward </font><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;<br></span><font color="#9fc5e8">Fire On Open Start </font><font>-&gt; </font><span style="">OnStartOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Open End</font><font>-&gt; </font><span style="">OnEndOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close Start </font><font>-&gt; </font><span style="">OnStartClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close End</font><font>-&gt; </font><span style="">OnEndClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)</span><span style="color:rgb(102,102,102)"><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">Where </span><font color="#00ffff">TS </font>is correspondin<font>g Trigger State keyvalue</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="./func_portal" style="line-height:24px;text-align:justify;text-decoration:none">func_portal</a></td>
+<td style="width:469px;height:24px"><font color="#00ff00">On</font> <font>-&gt; Enable portal</font><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; </font><font>Toggle portal</font><span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Disable portal</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font>
+</td>
+<td style="width:354px;height:24px"><font color="#666666">Target -&gt; nothing (used for something else)</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_pushable" style="text-decoration:none;text-align:justify">func_pushable</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Synchronized push</font><span style="color:rgb(159,197,232);line-height:normal">***</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnBreak </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnBreak </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_recharge" style="text-align:justify;text-decoration:none">func_recharge</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Charge by one (manually added targetname)</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy </font><span style="">(manually added targetname)</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Trigger On Empty </font><font>-&gt; </font><span style="">OnEmpty </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Trigger On Recharged </font><font>-&gt; </font><span style="">OnRecharged </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./func_rot_button" style="text-align:justify;text-decoration:none">func_rot_button</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt;</font><span style=""> Press on/toggle</span><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnPressed </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnPressed </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:168px"><a href="./func_rotating" style="text-decoration:none;text-align:justify">func_rotating</a></td>
+<td style="width:469px;height:168px"><font color="#00ff00">On</font><font> -&gt; Start moving</font><span style="color:rgb(255,0,255)">*</span><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Start/</font><span style="">Stop moving</span><br>
+<font color="#cc0000">Off</font><font> -&gt; </font><span style="">Stop moving</span><span style="color:rgb(255,0,255)">*</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy<br>
+</font><span style="color:rgb(255,0,255)">*</span><font>depends on </font><font color="#a64d79">Obey Trigger Mode</font><font color="#6aa84f"> </font><font>keyvalue</font><span style="background-color:transparent">:</span><br>
+<font>  -</font><font color="#9fc5e8">No</font><font>: </font><font color="#00ff00">On</font><font> and </font><font color="#cc0000">Off </font><font>works like</font><font color="#ffff00"> Toggle</font><br>
+<span style="">  -</span><font color="#9fc5e8">Yes</font><font>: like above, but </font><span style="color:rgb(0,255,0)">On</span><font> starts and </font><span style="color:rgb(204,0,0)">Off</span><span style=""> only stops the rotating</span></td>
+<td style="width:354px;height:168px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./func_tank" style="text-align:justify;text-decoration:none">func_tank</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font> </font> <font>-&gt;</font><span style=""> Take control (not every </span><span style="">'!caller' </span><span style="">works)<br>
+</span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnFireWhenControlled </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./func_tankcontrols" style="text-align:justify;text-decoration:none">func_tankcontrols</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font> </font> <font>-&gt;</font><span style=""> Take control </span><span style="">(manually added targetname)</span><span style=""><br>
+</span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy </font><span style="">(manually added targetname)</span></td>
+<td style="width:354px;height:72px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./func_tanklaser" style="text-align:justify;text-decoration:none">func_tanklaser</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font> </font> <font>-&gt;</font><span style=""> Take control (not every </span><span style="">'!caller' </span><span style="">works)<br>
+</span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnFireWhenControlled </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./func_tankmortar" style="text-align:justify;text-decoration:none">func_tankmortar</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font> </font> <font>-&gt;</font><span style=""> Take control (not every </span><span style="">'!caller' </span><span style="">works)<br>
+</span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnFireWhenControlled </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./func_tankrocket" style="text-align:justify;text-decoration:none">func_tankrocket</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font> </font> <font>-&gt;</font><span style=""> Take control (not every '!caller' works)<br>
+</span><span style="color:rgb(102,102,102)">Off</span><span style="color:rgb(102,102,102)"> -&gt; </span><span style="color:rgb(102,102,102)">nothing</span><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnFireWhenControlled </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:144px"><a href="./func_trackautochange" style="text-align:justify;text-decoration:none">func_trackautochange</a></td>
+<td style="width:469px;height:144px"><font color="#00ff00">On</font> <font>-&gt; </font><span style="">Stop train movement (one path after track travel)</span><font><br>
+</font><font color="#ffff00">Toggle </font><font>-&gt; Toggle train movement (one path after track travel)</font><span style=""><br>
+</span><font color="#cc0000">Off</font> <font>-&gt; </font><span style="">Start train movement (one path after track travel)</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy platform (train won't travel further)<br>
+Triggering platform won't move platform itself, also strange behavior may occur when triggering func_trackautochange.</font></td>
+<td style="width:354px;height:144px"><font color="#e69138">**Fire On Open</font><font color="#9fc5e8"> </font><font>-&gt; </font><span style="">OnFullyOpen</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent;">)<br></span><font color="#e69138">**Fire On Close</font><font color="#f6b26b"> </font><span style="">-</span><font style="background-color:transparent">&gt; On</font><span style="">Closed</span><span style="background-color:transparent;"> </span><font style="background-color:transparent">(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent;">)</span><span style="background-color:transparent"><br></span><font color="#9fc5e8">Fire On Open Start </font><font>-&gt; </font><span style="">OnStartOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Open End</font><font>-&gt; </font><span style="">OnEndOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close Start </font><font>-&gt; </font><span style="">OnStartClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close End</font><font>-&gt; </font><span style="">OnEndClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">Where </span><font color="#00ffff">TS </font>is correspondin<font>g Trigger State keyvalue</font><br><font color="#ff9900" size="4">**</font>Obsolete</td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="./func_trackchange" style="text-align:justify;text-decoration:none">func_trackchange</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Move platform up/down</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy<br>
+If tracktrain is on platform it will travel with it as well.</font></td>
+<td style="width:354px;height:72px"><font color="#e69138">**Fire On Open</font><font color="#9fc5e8"> </font><font>-&gt; </font><span style="">OnFullyOpen</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent;">)<br></span><font color="#e69138">**Fire On Close</font><font color="#f6b26b"> </font><span style="">-</span><font style="background-color:transparent">&gt; On</font><span style="">Closed</span><span style="background-color:transparent;"> </span><font style="background-color:transparent">(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent;">)</span><span style="background-color:transparent"><br></span><font color="#9fc5e8">Fire On Open Start </font><font>-&gt; </font><span style="">OnStartOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Open End</font><font>-&gt; </font><span style="">OnEndOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close Start </font><font>-&gt; </font><span style="">OnStartClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close End</font><font>-&gt; </font><span style="">OnEndClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">Where </span><font color="#00ffff">TS </font>is correspondin<font>g Trigger State keyvalue</font><br><font color="#ff9900" size="4">**</font>Obsolete</td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./func_tracktrain" style="text-decoration:none;text-align:justify">func_tracktrain</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Start moving</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Start/</font><span style="">Stop moving</span><br>
+<font color="#cc0000">Off</font><font> -&gt; </font><span style="">Stop moving</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:168px"><a href="./func_train" style="text-decoration:none;text-align:justify">func_train</a></td>
+<td style="width:469px;height:168px"><font color="#00ff00">On</font><font> -&gt; Start moving</font><span style="color:rgb(255,0,255)">*</span><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Start/</font><span style="">Stop moving</span><br>
+<font color="#cc0000">Off</font><font> -&gt; </font><span style="">Stop moving</span><span style="color:rgb(255,0,255)">*</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy<br>
+</font><span style="color:rgb(255,0,255)">*</span><font>depends on </font><font color="#a64d79">Obey Trigger Mode</font><font color="#6aa84f"> </font><font>keyvalue</font><span style="background-color:transparent">:</span><br>
+<font>  -</font><font color="#9fc5e8">No</font><font>: </font><font color="#00ff00">On</font><font> and </font><font color="#cc0000">Off </font><font>works like</font><font color="#ffff00"> Toggle</font><br>
+<span style="">  -</span><font color="#9fc5e8">Yes</font><font>: like above, but </font><span style="color:rgb(0,255,0)">On</span><font> starts and </font><span style="color:rgb(204,0,0)">Off</span><span style=""> only stops the train</span></td>
+<td style="width:354px;height:168px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="./func_traincontrols" style="text-align:justify;text-decoration:none">func_traincontrols</a></td>
+<td style="width:469px;height:24px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+<td style="width:354px;height:24px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./func_wall" style="text-decoration:none;text-align:justify">func_wall</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Turn Animated texture off (+'NUM' to +A state)</font><font color="#9fc5e8">****</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Start/</font><span style="">Stop moving </span><span style="">(toggle +'NUM'/+A state)</span><span style="color:rgb(159,197,232)">****</span><br>
+<font color="#cc0000">Off</font><font> -&gt; </font><span style="">Turn Animated texture on</span><span style=""> </span><span style="">(+A to +'NUM' state)</span><span style="color:rgb(159,197,232)">****</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./func_wall_toggle" style="text-decoration:none;text-align:justify">func_wall_toggle</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Turn on</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Toggle</font><br>
+<font color="#cc0000">Off</font><font> -&gt; Turn off</font><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:192px"><a href="./func_water" style="text-align:justify;text-decoration:none">func_water</a></td>
+<td style="width:469px;height:192px"><font color="#00ff00">On </font><span style="">-&gt; Open if Closed/Open</span><font color="#ff00ff">*</font><span style=""> </span><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><span style=""><br>
+</span><font color="#ffff00">Toggle </font><span style="">-&gt; Open if Closed/Toggle</span><span style=""> </span><span style="">if not moving (</span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag</span><span style="background-color:transparent">)</span><font color="#6aa84f" style="background-color:transparent"><br>
+</font><font color="#cc0000">Off</font><font> </font><span style="">-&gt; </span><span style="color:rgb(102,102,102)">nothing</span><span style="">/Close</span><font color="#ff00ff">*</font><span style=""> </span><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy<br>
+</font><span style="color:rgb(255,0,255)">*</span><font>depends on </font><font color="#a64d79">Obey Trigger Mode</font><font color="#6aa84f"> </font><font>keyvalue </font><span style="">(</span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> enabled</span><span style="background-color:transparent">)</span><span style="background-color:transparent">:</span><br>
+<font>  -</font><font color="#9fc5e8">No</font><font>: </font><font color="#00ff00">On</font><font> and </font><font color="#cc0000">Off </font><font>works like</font><font color="#ffff00"> Toggle</font><br>
+<span style="">  -</span><font color="#9fc5e8">Yes</font><font>: like above, but </font><span style="color:rgb(0,255,0)">On</span><font> only opens and </font><span style="color:rgb(204,0,0)">Off</span><span style=""> only closes<br>
+</span><font>  -</font><font color="#9fc5e8">Yes, even if currently moving</font><font>: </font><span style="">like above, force close/open</span></td>
+<td style="width:354px;height:192px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnFullyOpen/Closed </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnOpen </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)<br></span><font color="#e69138">**Fire On Open</font><font color="#9fc5e8"> </font><font>-&gt; </font><span style="">OnFullyOpen</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent;">)<br></span><font color="#e69138">**Fire On Close</font><font color="#f6b26b"> </font><span style="">-</span><font style="background-color:transparent">&gt; On</font><span style="">Closed</span><span style="background-color:transparent;"> </span><font style="background-color:transparent">(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent;">)</span><span style="background-color:transparent"><br></span><font color="#9fc5e8">Fire On Open Start </font><font>-&gt; </font><span style="">OnStartOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Open End</font><font>-&gt; </font><span style="">OnEndOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close Start </font><font>-&gt; </font><span style="">OnStartClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close End</font><font>-&gt; </font><span style="">OnEndClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)</span><font color="#9fc5e8"><br>
+</font><font color="#9fc5e8">Fire On Break </font><font>-&gt; </font><span style="">OnBreak </span><font>(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent">)<br><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">Where </span><font color="#00ffff">TS </font>is correspondin<font>g Trigger State keyvalue</font><br><font color="#ff9900" size="4">**</font>Obsolete</td>
+</tr>
+<tr>
+<td style="width:188px;height:120px"><a href="./game_zone_player" style="text-decoration:none;text-align:justify">game_zone_player</a></td>
+<td style="width:469px;height:120px"><font color="#00ff00">On</font><font> -&gt; Check players presence and trigger the targets</font><br>
+<font color="#ffff00">Toggle</font><font> -&gt; </font><span style="">Check players presence and trigger the targets</span><br>
+<font color="#cc0000">Off</font><font> -&gt; </font><span style="">Check players presence and trigger the targets</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy<br>
+</font><span style="">Entity passes those </span><span style="">input to targets, sets players to '!activator'</span></td>
+<td style="width:354px;height:120px"><font color="#9fc5e8">Target for IN players</font><font> -&gt; <br>
+</font><span style="">OnTriggerPlayersInside </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Same as Received</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Target for OUT players</font><font> -&gt; <br>
+</font><span style="">OnTriggerPlayersOutside </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Same as Received</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:192px"><a href="./momentary_door" style="text-align:justify;text-decoration:none">momentary_door</a></td>
+<td style="width:469px;height:192px"><font color="#00ff00">On </font><span style="">-&gt; Open if Closed/Open</span><font color="#ff00ff">*</font><span style=""> </span><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><span style=""><br>
+</span><font color="#ffff00">Toggle </font><span style="">-&gt; Open if Closed/Toggle</span><span style=""> </span><span style="">if not moving (</span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag</span><span style="background-color:transparent">)</span><font color="#6aa84f" style="background-color:transparent"><br>
+</font><font color="#cc0000">Off</font><font> </font><span style="">-&gt; </span><span style="color:rgb(102,102,102)">nothing</span><span style="">/Close</span><font color="#ff00ff">*</font><span style=""> </span><span style="">(</span><span style="">with </span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> </span><span style="background-color:transparent">flag </span><span style="background-color:transparent">selected)</span><font color="#ffffff"><br>
+Kill</font><font> -&gt; Destroy<br>
+</font><span style="color:rgb(255,0,255)">*</span><font>depends on </font><font color="#a64d79">Obey Trigger Mode</font><font color="#6aa84f"> </font><font>keyvalue </font><span style="">(</span><font color="#6aa84f" style="background-color:transparent">Toggle</font><span style="background-color:transparent"> enabled</span><span style="background-color:transparent">)</span><span style="background-color:transparent">:</span><br>
+<font>  -</font><font color="#9fc5e8">No</font><font>: </font><font color="#00ff00">On</font><font> and </font><font color="#cc0000">Off </font><font>works like</font><font color="#ffff00"> Toggle</font><br>
+<span style="">  -</span><font color="#9fc5e8">Yes</font><font>: like above, but </font><span style="color:rgb(0,255,0)">On</span><font> only opens and </font><span style="color:rgb(204,0,0)">Off</span><span style=""> only closes<br>
+</span><font>  -</font><font color="#9fc5e8">Yes, even if currently moving</font><font>: </font><span style="">like above, force close/open</span></td>
+<td style="width:354px;height:192px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnFullyOpen/Closed </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> -&gt; </font><span style="">OnOpen </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)<br>
+</span><font color="#e69138">**Fire On Open</font><font color="#9fc5e8"> </font><font>-&gt; </font><span style="">OnFullyOpen</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent">)<br>
+</span><font color="#e69138">**Fire On Close</font><font color="#f6b26b"> </font><span style="">-</span><font style="background-color:transparent">&gt; On</font><span style="">Closed</span><span style="background-color:transparent"> </span><font style="background-color:transparent">(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent">)<br></span><font color="#9fc5e8">Fire On Open Start </font><font>-&gt; </font><span style="">OnStartOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Open End</font><font>-&gt; </font><span style="">OnEndOpening</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close Start </font><font>-&gt; </font><span style="">OnStartClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">Fire On Close End</font><font>-&gt; </font><span style="">OnEndClosing</span><span style=""> </span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)</span><font color="#9fc5e8"><br>
+</font><font color="#9fc5e8">Fire On Break </font><font>-&gt; </font><span style="">OnBreak </span><font>(</font><span style="color:rgb(0,255,255)">Toggle</span><span style="background-color:transparent">)<br><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">Where </span><font color="#00ffff">TS </font>is correspon<font>ding Trigger State keyvalue</font><br><font color="#ff9900" size="4">**</font>Obsolete</td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./momentary_rot_button" style="text-align:justify;text-decoration:none">momentary_rot_button</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Press once</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; Used for something else, however triggers target repeatedly on turning</font><span style=""> </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./player_respawn_zone" style="text-decoration:none;text-align:justify">player_respawn_zone</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Respawn</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./trigger_cameratarget" style="text-align:justify;background-color:transparent;line-height:24px;text-decoration:none">trigger_cameratarget</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Turn </font><span style="">clickability on</span><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Toggle clickability</font><br>
+<font color="#cc0000">Off</font><font> -&gt; </font><font>Turn </font><span style="">clickability off</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">Click Target </font><span style="color:rgb(102,102,102)">(left/right/third) </span><span style="background-color:transparent">-&gt; <br>
+</span><font>Depends on </font><font color="#a64d79">Click Action</font><font> setting</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_cdaudio" style="text-align:justify;text-decoration:none">trigger_cdaudio</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Play track</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (music still playing)</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_changelevel" style="text-align:justify;text-decoration:none;background-color:transparent">trigger_changelevel</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Change level</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_gravity" style="text-decoration:none;text-align:justify">trigger_gravity</a></td>
+<td style="width:469px;height:48px"><font color="#666666">On, Toggle, Off </font><span style="color:rgb(102,102,102)">-&gt; nothing</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy (changed gravity won't be reset)</font></td>
+<td style="width:354px;height:48px"><font color="#666666">Target -&gt; nothing</font><br>
+<font color="#666666">Kill Target -&gt; nothing</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_hurt" style="text-align:justify;text-decoration:none">trigger_hurt</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">On</font><font>, </font><font color="#ffff00">Toggle</font><font>,</font> <font color="#cc0000">Off</font> <font>-&gt; Toggle trigger</font><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnDealDamage</span><span style=""> </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> </font><font color="#666666">(not listed) </font><font>-&gt; </font><span style="">OnDealDamage </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="./trigger_monsterjump" style="text-decoration:none;text-align:justify">trigger_monsterjump</a></td>
+<td style="width:469px;height:24px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+<td style="width:354px;height:24px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_multiple" style="text-align:justify;text-decoration:none">trigger_multiple</a></td>
+<td style="width:469px;height:48px"><font color="#666666">On, Toggle, Off </font><span style="color:rgb(102,102,102)">-&gt; nothing</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnTouch/OnEnter/OnExit</span><span style=""> </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> </font><font>-&gt; </font><span style="">OnTouch</span><span style=""> </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_once" style="text-align:justify;text-decoration:none">trigger_once</a></td>
+<td style="width:469px;height:48px"><font color="#666666">On, Toggle, Off </font><span style="color:rgb(102,102,102)">-&gt; nothing</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">Target</font><font> -&gt; </font><span style="">OnTouch/OnEnter/OnExit</span><span style=""> </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Toggle</font></span><span style="background-color:transparent">)<br>
+</span><font color="#9fc5e8">Kill Target</font><font> </font><font>-&gt; </font><span style="">OnTouch</span><span style=""> </span><font>(</font><span style="background-color:transparent"><font color="#00ffff">Kill</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="./trigger_push" style="text-decoration:none;text-align:justify">trigger_push</a></td>
+<td style="width:469px;height:48px"><font color="#666666">On, Toggle, Off </font><span style="color:rgb(102,102,102)">-&gt; nothing</span><font><br>
+</font><font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:48px"><font color="#666666">Target -&gt; nothing</font><br>
+<font color="#666666">Kill Target -&gt; nothing</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="./trigger_teleport" style="text-align:justify;text-decoration:none">trigger_teleport</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">On</font><font> -&gt; Turn </font><span style="">teleport on</span><br>
+<font color="#ffff00">Toggle</font><font> -&gt; Toggle teleport</font><br>
+<font color="#cc0000">Off</font><font> -&gt; </font><font>Turn </font><span style="">teleport</span><span style=""> off</span><br>
+<font color="#ffffff">Kill</font><font> -&gt; Destroy</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">Target -&gt; nothing (used for something else)<br>
+</span><span style="color:rgb(102,102,102)">Kill Target -&gt; nothing</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br>
+@ - prefix that marks entities that are reffering to this entity by this key/flag, but this entity is not reffering to them directly.<br>
+*Slave - the entities which have this multisource as a "master". The "slave" term is not common, and has been used for formal purposes.<br>
+** - on every time interval tick of entity, not the server frame.<br>
+*** - pushable have strange behavior when setting up entity which trigger it like button- trying to walk then use (while still walking) that button moves pushable.<br>
+**** - if func_wall have animated or toggleable textures, and gets triggered, animated texture changes into +A(Off) variant of this texture (if this variant exists).</p>
+        </div>
+    </div>
+
+                </section>
+            </section>
+                </section>
+
+    </div>
+
+            <section id="footer" class="section bg-gray">
+    <section class="container grid-lg">
+        <div class="theme-switch">
+   			<div class="switch"></div>
+  		</div>		
+        <p style="float: left">
+			<a href="http://www.svencoop.com/"><img src="https://www.svencoop.com/images/svenbutton.gif" alt="Sven Co-op" /></a>
+			<a href="http://scmapdb.com/"><img src="http://scmapdb.wdfiles.com/local--files/site:images/scmapdb.gif" alt="Sven Co-Op Map Database" /></a>
+			<a href="https://svencoopedia.fandom.com/"><img alt="Sven Co-Opedia" src="/user/pages/images/scpedia.png" /></a>
+		</p>
+    </section>
+</section>    
+        <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>            </div>
+            <nav class="overlay-menu">
+                
+<ul class="tree">
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="active">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+            </nav>
+        </div>
+    </div>
+    
+    <script src="/user/plugins/simplesearch/js/simplesearch.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+u2780	<b>1 </b> : 否 : 反转关系，例如 ⟦1⟧ 默认是友方，因此会变成敌人；⟦2⟧ 默认是敌人，因此会变成友方，等等。
+u2781	<b>64 </b> : retina
+u2782	<b>0 </b> : idle1
+u2783	<b>24 </b> : flashlight
+u2784	<b>21 </b> : barn_Wave
+u2785	<b>55 </b> : almostidle
+u2786	<span style="color:#9fc5e8;"><b>取消使用语句</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 当玩家对 ⟦3⟧ 使用以停止其跟随时要播放的音频或语句名称。选中 "Pre-Disaster" 标记时不起作用。使用 "⟦6⟧.txt" 或自定义语句文件（可在地图属性中添加）中的语句名称。也可使用 ⟦7⟧.txt 中语句名称对应的音效文件。要使用音效文件，请先写 '+' 符号，再写带路径的文件名（例如，要设置位于 "⟦4⟧" 的文件，请输入 '+⟦5⟧'）。请记住，你需要预缓存这个音效！为此，请放置 <a href="/entity-guide/custom_precache">⟦2⟧</a>，并在任意 "sound" 键值中写入 '⟦8⟧'。
+u2787	<b>40 </b> : cprbarney
+u2788	<b>51 </b> : haulbarney
+u2789	<b>53 </b> : fence
+u2790	<b>41 </b> : cprbarneyrevive
+u2791	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2792	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来激活或停用它。仅在使用 "Start Inactive" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。
+u2793	<b>66 </b> : assassinated
+u2794	<b>56 </b> : almost
+u2795	<b>68 </b> : pepsiswing
+u2796	黑山安保队伍成员。使用 9mm 手枪进行防御。<br>分类：玩家盟友；关系反转时为人类军方。
+u2797	<b>69 </b> : pepsipush
+u2798	<span style="color:#9fc5e8;"><b>使用语句</b></span> <kbd class="tooltip" data-tooltip="String">⟦1⟧</kbd> : 当玩家对 ⟦3⟧ 使用以使其跟随时要播放的音频或语句名称。选中 "Pre-Disaster" 标记时不起作用。使用 "⟦6⟧.txt" 或自定义语句文件（可在地图属性中添加）中的语句名称。也可使用 ⟦7⟧.txt 中语句名称对应的音效文件。要使用音效文件，请先写 '+' 符号，再写带路径的文件名（例如，要设置位于 "⟦4⟧" 的文件，请输入 '+⟦5⟧'）。请记住，你需要预缓存这个音效！为此，请放置 <a href="/entity-guide/custom_precache">⟦2⟧</a>，并在任意 "sound" 键值中写入 '⟦8⟧'。
+u2799	<b>57 </b> : laseridle
+u2800	<b>60 </b> : barneyfallidle
+u2801	<b>54 </b> : sit1
+u2802	<b>67 </b> : trackswitch
+u2803	<b>65 </b> : relaxstand
+u2804	<b>63 </b> : unlatch
+u2805	<b>61 </b> : barneyfall
+u2806	<b>52 </b> : intropush
+u2807	<b>70 </b> : buttonpush
+u2808	<span style="color:#9fc5e8;"><b>姿势</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 游戏内使用的姿势。
+u2809	<b>0 </b> : 仰卧
+u2810	<b>1 </b> : 侧卧
+u2811	<b>2 </b> : 俯卧
+u2812	非固体的 <a href="/entity-guide/monster_barney">⟦1⟧</a> 尸体。
+u2813	<b>1024</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 不分裂出幼年头蟹。
+u2814	大型四足怪物 Gonarch。生成<a href="/entity-guide/monster_babycrab">幼年头蟹</a>，分裂孢子，并在近身战斗中使用腿部攻击。<br>分类：外星怪物。
+u2815	<span style="color:#9fc5e8;"><b>首个节点</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 控制此 gonarch 脚本序列的第一个 <a href="/entity-guide/info_bigmomma">⟦2⟧</a> 实体的名称。
+u2816	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2817	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来激活或停用它。仅在使用 "Start Inactive" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。
+u2818	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来激活或停用它。仅在使用 "Start Inactive" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。
+u2819	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2820	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2821	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来激活或停用它。仅在使用 "Start Inactive" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。
+u2822	黑色鱼鹰会运送人类刺客。射击其旋翼即可摧毁它。还要小心它在被摧毁后产生的爆炸。<br>分类：机械。
+u2823	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2824	无法正常工作。这是 Flocking Floater 的未完成占位符。
+u2825	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来激活或停用它。仅在使用 "Start Inactive" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。
+u2826	<span style="color:#9fc5e8;"><b>武器</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 你可以选择怪物使用的武器。
+u2827	<b>2 </b> : 沙漠之鹰
+u2828	<b>1 </b> : 手枪
+u2829	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来激活或停用它。仅在使用 "Start Inactive" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。
+u2830	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2831	<b>0 </b> : 随机
+u2832	<b>3 </b> : 霰弹枪
+u2833	<b>7 </b> : 转管机枪
+u2834	<b>6 </b> : 狙击步枪
+u2835	非常危险的探员，可以使用多种武器。<br>分类：人类军方。
+u2836	<b>4 </b> : 双持乌兹冲锋枪
+u2837	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2838	Bullsquid。富有攻击性的掠食者，会向敌人喷吐酸液，并使用强力的尾部攻击。<br>分类：外星掠食者。
+u2839	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来激活或停用它。仅在使用 "Start Inactive" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。
+u2840	可爱但危险的蟾蜍，遇到危险时会释放毒雾。<br>分类：外星怪物。
+u2841	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它来激活或停用它。仅在使用 "Start Inactive" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。
+u2842	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2843	<b>-1 </b> : 随机
+u2844	<b>0 </b> : 眼镜
+u2845	<span style="color:#9fc5e8;"><b>身体</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 这将设置要使用哪个身体外观。身体对应模型文件中的不同 ⟦2⟧。可以想想不同的科学家。并非所有模型都有多个身体。'-1' 表示随机。
+u2846	<b>1 </b> : 爱因斯坦
+u2847	<b>2 </b> : 路德
+u2848	<b>3 </b> : 斯利克
+u2849	<b>51 </b> : whiteboard
+u2850	<b>53 </b> : lean
+u2851	<b>67 </b> : deskidle
+u2852	<b>57 </b> : buysoda
+u2853	<b>66 </b> : talkright
+u2854	<b>63 </b> : converse2
+u2855	<b>55 </b> : pondering2
+u2856	<b>50 </b> : tieshoe
+u2857	<b>13 </b> : idle1
+u2858	<b>49 </b> : dryhands
+u2859	<b>62 </b> : converse1
+u2860	<b>52 </b> : studycart
+u2861	<b>56 </b> : pondering3
+u2862	<b>65 </b> : talkleft
+u2863	<b>68 </b> : coffee
+u2864	<b>69 </b> : franticbutton

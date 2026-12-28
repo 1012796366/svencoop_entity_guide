@@ -1,0 +1,74 @@
+u2706	<span style="color:#9fc5e8;"><b>显示 ⟦2⟧ 信息</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 当“可破坏”设为“是”时，你还可以在查看此 ⟦3⟧ 时启用 ⟦4⟧ 信息（名称、生命值等）。
+u2707	<span style="color:#9fc5e8;"><b>解锁音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 当 ⟦2⟧ 打开时要使用的音效文件。当你不想使用默认音效列表中的音效时很有用。此设置会覆盖默认的“解锁音效”。请注意，也可以使用其他音效格式（⟦3⟧、⟦4⟧、⟦5⟧、⟦6⟧、⟦7⟧、M3U、⟦8⟧、⟦9⟧、⟦10⟧、⟦11⟧、⟦12⟧、S3M、⟦13⟧、⟦14⟧、⟦15⟧），即使编辑器的音效浏览器只允许选择 ⟦16⟧ 文件。
+u2708	<b>0 </b> : 否 : 玩家可以破坏此 ⟦1⟧。
+u2709	<span style="color:#9fc5e8;"><b>关闭前延迟，-1 保持开启</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : ⟦2⟧ 打开后自动关闭前的延迟。将其设为 -1 会使它永不再关闭。当选中“切换”标记时，此项失效。
+u2710	<b>0 </b> : 否 : 禁用“切换”标记时：“关闭”、“开启”和“切换”在 ⟦1⟧ 关闭时都会将其打开。启用“切换”标记时：“开启”、“关闭”和“切换”在 ⟦2⟧ 关闭时都会将其打开，而在打开时则将其关闭。
+u2711	与 <a href="/entity-guide/func_rot_button">⟦1⟧</a> 类似，只不过这是一种特殊的按钮类实体，只有在你使用它时才会转动。它适用于会逐渐改变状态的实体，就像 <a href="/entity-guide/momentary_door">⟦2⟧</a> 那样。此实体需要一个 origin 笔刷，它围绕该笔刷旋转。
+u2712	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Power Deadbolt 1"><source src="/user/pages/03.entity-guide/audio/button5.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u2713	<b>2</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 按钮需要被触发才能移动——无法直接使用。
+u2714	<span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : <a href="/entity-guide/multisource">⟦2⟧</a> 实体的名称，该实体会（暂时）禁用此 ⟦3⟧。如果指定了主控，⟦4⟧ 将无法工作。当 multisource 实体处于 ⟦6⟧ 状态、被所有可能的输入触发时，⟦5⟧ 将被启用并可以按下。当 multisource 失去至少一个输入信号时，这些实体将再次被禁用。
+u2715	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Keycard Sound"><source src="/user/pages/03.entity-guide/audio/button9.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u2716	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Big zap &amp;amp; Warmup"><source src="/user/pages/03.entity-guide/audio/button1.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u2717	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Access Granted"><source src="/user/pages/03.entity-guide/audio/button3.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u2718	<span style="color:#9fc5e8;"><b>自动返回速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 如果启用“自动返回”标记，此值为按钮转回其起始位置的速度。可以设为 0，这样按钮就不会自行关闭（不过，这等同于禁用“自动返回”标记）。
+u2719	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Plunger"><source src="/user/pages/03.entity-guide/audio/button7.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u2720	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来按下它。所有触发使用类型的效果都相同。可通过“移除目标”移除。
+u2721	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Quick Combolock"><source src="/user/pages/03.entity-guide/audio/button4.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u2722	<b>16</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 玩家停止使用它后，按钮会自动转回其起始位置。启用“自动返回速度”。
+u2723	<span style="color:#9fc5e8;"><b>速度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 按钮被按下时旋转的速度（默认绕 z 轴）。按钮逆时针旋转。
+u2724	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Small zap"><source src="/user/pages/03.entity-guide/audio/button8.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u2725	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果与其他 ⟦3⟧ 一同选中，这会使所有具有相同目标值的按钮同步移动——当某个按钮（与另一个按钮具有相同的目标）移动（正在 ⟦2⟧ 返回）时，另一个按钮也会随之移动。
+u2726	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 要绑定到此按钮的 <a href="/entity-guide/momentary_door">⟦2⟧</a> 的名称。它并非用于触发，不过，在转动时会重复触发其目标。触发使用类型为“切换”。
+u2727	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Power Deadbolt 2"><source src="/user/pages/03.entity-guide/audio/button6.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u2728	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Access Denied"><source src="/user/pages/03.entity-guide/audio/button2.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u2729	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 有些怪物可以将 <a href="/entity-guide/path_corner">⟦2⟧</a> 指定为目标。在地图开始时，它们会尝试以行走动画到达 ⟦3⟧。
+u2730	<span style="color:#9fc5e8;"><b>小队名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 此怪物所属小队的名称。共享相同小队名称的怪物属于同一小队，它们会尝试待在一起并跟随其小队领袖（带有“⟦2⟧”标记的怪物）。
+u2731	<b>32 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 如果你想让此怪物成为“小队名称”中所输入小队的领袖，请选择此标记。
+u2732	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2733	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2734	幼年版 <a href="/entity-guide/monster_alien_voltigore">⟦1⟧</a>。无法像它的母亲那样发射光束。<br>分类：Race X Shock。
+u2735	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2736	会发射一连串电光束或大型追踪敌人的能量球的漂浮外星生物。<br>分类：外星军方。
+u2737	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2738	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2739	<b>3 </b> : 黄蜂枪 + 斯纳克
+u2740	<b>8 </b> : 仅近战
+u2741	<span style="color:#9fc5e8;"><b>武器</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 你可以选择怪物使用哪种武器。设为 0 表示使用默认武器。
+u2742	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2743	<b>1 </b> : 仅黄蜂枪
+u2744	<b>10 </b> : 仅近战 + 斯纳克
+u2745	快速的外星士兵，会远距离使用黄蜂枪，并用肢体以极强的力量拳击敌人。会掉落斯纳克巢穴。<br>分类：外星军方。
+u2746	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2747	被奴役的 Vortigaunt，在战斗中为军方外星人效力。使用电光束伤害对手，并使其他倒下的 Vortigaunt 复活。<br>分类：外星怪物。
+u2748	<b>64 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 忽略玩家的存在。
+u2749	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2750	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2751	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2752	Xen Overlord。最强力的对手之一，会召唤 Alien Grunt，并拥有极其可怕的伤害输出；它使用声波对周围的所有人造成重创，还能使用法杖发射精度致命的抛射物，将敌人高高击飞到空中，使其摔落地面而死。<br>分类：外星军方。
+u2753	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2754	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2755	体型庞大、行动迟缓的怪物，会发射致命的能量光束。死亡后爆炸。<br>分类：Race X Shock。
+u2756	<b>64 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 初始为禁用状态，在被触发前忽略环境。
+u2757	使用链式机炮以及破坏性导弹的 Apache。被摧毁后会爆炸，因此请保持距离。<br>分类：人类军方。
+u2758	<b>8 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 被摧毁后不产生碎块。
+u2759	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2760	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2761	<span style="color:#9fc5e8;"><b>动画序列（编辑器）</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 通过指定编号来更改编辑器中的模型显示序列。
+u2762	<span style="color:#9fc5e8;"><b>武器</b></span> <kbd class="tooltip" data-tooltip="Choices">⟦1⟧</kbd> : 你可以选择怪物使用哪种武器（⟦2⟧ = 手榴弹，⟦3⟧ = M16 榴弹发射器 等）。
+u2763	<b>8 </b> : 狙击步枪
+u2764	<b>10 </b> : 狙击步枪 + ⟦1⟧
+u2765	<b>32 </b> : 无武器
+u2766	<b>256 </b> : 狙击手 - 不掉落
+u2767	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它开始绳降。所有触发使用类型的效果都相同。可通过“移除目标”移除。
+u2768	男性刺客，被触发时会以绳降方式出现。<br>分类：人类军方。
+u2769	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2770	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2771	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2772	幼年版 <a href="/entity-guide/monster_headcrab">⟦1⟧</a>。经常由 <a href="/entity-guide/monster_bigmomma">⟦2⟧</a> 生成。<br>分类：外星猎物。
+u2773	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2774	幼年版 <a href="/entity-guide/monster_gargantua">⟦1⟧</a>，体型小得多，并且无法免疫子弹伤害。<br>分类：外星怪物。
+u2775	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2776	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。
+u2777	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u2778	固定不动的怪物，从天花板垂下，用舌头将猎物卷入口中。<br>分类：外星掠食者。
+u2779	<b>0 </b> : 是（默认） : 保持游戏默认值。

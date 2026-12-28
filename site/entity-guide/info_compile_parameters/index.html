@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>info_compile_parameters · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="无需使用批处理文件即可设置各种地图编译参数，以实现高级编译设置。这让编译设置与地图密不可分，在多名地图制作者参与制作时非常有用。无需额外操作——将实体放在任意位置，调整所需的键值，编译过程中所有参数都会自动应用。每个键值用于为各编译器设置参数；在 spawnflags 中，可以禁用每个编译器的所有参数（CSG、BSP、">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/info_compile_parameters">
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>info_compile_parameters</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>无需使用批处理文件即可设置各种地图编译参数，以实现高级编译设置。这让编译设置与地图密不可分，在多名地图制作者参与制作时非常有用。无需额外操作——将实体放在任意位置，调整所需的键值，编译过程中所有参数都会自动应用。每个键值用于为各编译器设置参数；在 spawnflags 中，可以禁用每个编译器的所有参数（CSG、BSP、VIS、RAD），并为编译器之间共用的参数提供单独的选项。请参阅官方 ZHLT 参数文档：<a href="http://zhlt.info/command-reference.html">ZHLT 命令参考</a>。你也可以查看我的高级光照教程，其中介绍了编译过程的基础知识，并解释了最重要的参数：高级编译。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>详细消息？</b></span> <kbd class="tooltip" data-tooltip="choices">verbose</kbd> : 编译时输出详细消息。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不显示工具配置信息？</b></span> <kbd class="tooltip" data-tooltip="choices">noinfo</kbd> : 不显示工具配置信息。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不生成编译日志文件？</b></span> <kbd class="tooltip" data-tooltip="choices">nolog</kbd> : 不生成编译日志文件。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>开发者消息级别</b></span> <kbd class="tooltip" data-tooltip="choices">dev</kbd> : 编译时输出开发者消息。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 无</li>
+<li><b>1 </b> : 错误</li>
+<li><b>2 </b> : 警告</li>
+<li><b>3 </b> : 信息</li>
+<li><b>4 </b> : 繁琐信息</li>
+<li><b>5 </b> : 刷屏</li>
+<li><b>6 </b> : 超量刷屏</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>估算编译时间？</b></span> <kbd class="tooltip" data-tooltip="choices">estimate</kbd> : 在编译期间显示预计时间。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>0 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>显示统计图表？</b></span> <kbd class="tooltip" data-tooltip="choices">chart</kbd> : 显示 bsp 统计信息。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-6" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-6">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>CPU 线程数（0 表示 auto/max）</b></span> <kbd class="tooltip" data-tooltip="integer">threads</kbd> : 手动指定要运行的线程数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>CPU 进程优先级</b></span> <kbd class="tooltip" data-tooltip="choices">priority</kbd> : 以修改后的优先级级别运行程序。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-7" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-7">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>1 </b> : 低</li>
+<li><b>2 </b> : 普通</li>
+<li><b>3 </b> : 高</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>贴图数据内存（KiB）</b></span> <kbd class="tooltip" data-tooltip="integer">texdata</kbd> : 更改最大贴图内存限制（以 KB 为单位）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>光照数据内存 (KiB)</b></span> <kbd class="tooltip" data-tooltip="integer">lightdata</kbd> : 设置 lightdata 的自定义上限（MB）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>--- 执行 CSG 阶段？ ---</b></span> <kbd class="tooltip" data-tooltip="choices">csg</kbd> : 设置此项以编译 CSG。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-8" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-8">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+<li><b>2 </b> : 是，仅更新实体模式</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不使用 WAD 贴图？（将贴图嵌入 BSP。）</b></span> <kbd class="tooltip" data-tooltip="choices">csg_nowadtextures</kbd> : 将所有使用到的贴图包含进 bsp。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-9" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-9">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>禁用裁剪碰撞体生成？</b></span> <kbd class="tooltip" data-tooltip="choices">csg_noclip</kbd> : 不处理裁剪碰撞体（不要用于最终编译）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-10" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-10">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>移除多余的裁剪节点？（经济模式。）</b></span> <kbd class="tooltip" data-tooltip="choices">csg_clipeconomy</kbd> : 禁用多余的裁剪节点移除。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-11" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-11">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>裁剪碰撞体类型</b></span> <kbd class="tooltip" data-tooltip="choices">csg_cliptype</kbd> : 选择裁剪碰撞体的生成方式。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-12" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-12">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 最小</li>
+<li><b>1 </b> : 归一化</li>
+<li><b>2 </b> : 简单（最紧凑）</li>
+<li><b>3 </b> : 精确（推荐）</li>
+<li><b>4 </b> : 旧版</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自定义碰撞体文件</b></span> <kbd class="tooltip" data-tooltip="string">csg_hullfile</kbd> : 加载自定义 hullfile。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>禁用天空裁剪？</b></span> <kbd class="tooltip" data-tooltip="choices">csg_noskyclip</kbd> : 禁用对 SKY 笔刷的自动裁剪。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-13" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-13">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>笔刷面被丢弃前的最小表面积</b></span> <kbd class="tooltip" data-tooltip="string">csg_tiny</kbd> : 笔刷面被丢弃前的最小表面积。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>重叠笔刷警告阈值</b></span> <kbd class="tooltip" data-tooltip="string">csg_brushunion</kbd> : 重叠笔刷的警告阈值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>NULL 贴图替换文件</b></span> <kbd class="tooltip" data-tooltip="string">csg_nullfile</kbd> : 指定一个文件，其中包含要用 NULL 贴图重新贴图的实体列表。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>WAD 配置文件</b></span> <kbd class="tooltip" data-tooltip="string">csg_wadcfgfile</kbd> : 手动指定 wad.cfg 文件的路径。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>WAD 配置名称</b></span> <kbd class="tooltip" data-tooltip="string">csg_wadcfgname</kbd> : 在 wad.cfg 自定义 WAD 配置文件中使用自定义 wad 配置。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自动检测 WAD？</b></span> <kbd class="tooltip" data-tooltip="choices">csg_wadautodetect</kbd> : 启用自动 wad 检测。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-14" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-14">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不移除空贴图面？</b></span> <kbd class="tooltip" data-tooltip="choices">csg_nonulltex</kbd> : 禁用 NULL 贴图剔除。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-15" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-15">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>剥离触发贴图面？</b></span> <kbd class="tooltip" data-tooltip="choices">csg_nullifytrigger</kbd> : 将所有触发贴图设为 NULL。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-16" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-16">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不优化引擎光照实体？</b></span> <kbd class="tooltip" data-tooltip="choices">csg_nolightopt</kbd> : 移除重复的光照以节省内存。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-17" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-17">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不将 game_text 从 ANSI 转换为 UTF-8 格式？</b></span> <kbd class="tooltip" data-tooltip="choices">csg_notextconvert</kbd> :</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-18" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-18">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>缩放世界（USE AT OWN RISK！）</b></span> <kbd class="tooltip" data-tooltip="string">csg_scale</kbd> :</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>--- 执行 BSP 阶段？ ---</b></span> <kbd class="tooltip" data-tooltip="choices">bsp</kbd> : 设置此项以编译 CSG。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-19" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-19">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+<li><b>2 </b> : 是，仅泄漏检查模式</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>面细分尺寸 (64-528)</b></span> <kbd class="tooltip" data-tooltip="integer">bsp_subdivide</kbd> : 设置面细分尺寸。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最大门户节点尺寸 (64-1024)</b></span> <kbd class="tooltip" data-tooltip="integer">bsp_maxnodesize</kbd> : 设置最大门户节点尺寸。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不在 T 形接点处断开边缘？</b></span> <kbd class="tooltip" data-tooltip="choices">bsp_notjunc</kbd> : 不在 T 形接点处断开边缘（不用于最终运行）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-20" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-20">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是（不推荐）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不平滑 brinks？</b></span> <kbd class="tooltip" data-tooltip="choices">bsp_nobrink</kbd> : 禁用修复 brinks 错误的功能。你需要有充分的理由才应禁用它。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-21" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-21">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是（不推荐）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不处理裁剪碰撞体？</b></span> <kbd class="tooltip" data-tooltip="choices">bsp_noclip</kbd> : 不处理裁剪碰撞体（不用于最终运行）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-22" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-22">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是（不推荐）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不填充外部？（会掩盖泄漏。）</b></span> <kbd class="tooltip" data-tooltip="choices">bsp_nofill</kbd> : 不填充外部——会掩盖 LEAK（不用于最终运行）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-23" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-23">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是（不推荐）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不填充空白区域？</b></span> <kbd class="tooltip" data-tooltip="choices">bsp_noinsidefill</kbd> : 禁用自动填充空白区域。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-24" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-24">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不优化平面？</b></span> <kbd class="tooltip" data-tooltip="choices">bsp_noopt</kbd> : 输出时跳过平面优化。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-25" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-25">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是（不推荐）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不优化裁剪节点？</b></span> <kbd class="tooltip" data-tooltip="choices">bsp_noclipnodemerge</kbd> : 启用后禁用 clipnode 合并，这会增加 clipnodes 占用的内存。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-26" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-26">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是（不推荐）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不剥离 NULL 贴图？</b></span> <kbd class="tooltip" data-tooltip="choices">bsp_nonulltex</kbd> : 禁用 NULL 贴图剥离。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-27" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-27">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是（不推荐）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不生成碰撞体 2？（大型怪物和可推动物体掉出地图！）</b></span> <kbd class="tooltip" data-tooltip="choices">bsp_nohull2</kbd> : 这一项对我来说是个谜。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-28" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-28">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>在 PTS 文件中显示门户边界？</b></span> <kbd class="tooltip" data-tooltip="choices">bsp_viewportal</kbd> :</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-29" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-29">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>--- 执行 VIS 阶段？ ---</b></span> <kbd class="tooltip" data-tooltip="choices">vis</kbd> : 设置此项以编译 VIS。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-30" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-30">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+<li><b>2 </b> : 是，快速模式</li>
+<li><b>3 </b> : 是，完整模式</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>--- 执行 RAD 阶段？ ---</b></span> <kbd class="tooltip" data-tooltip="choices">rad</kbd> : 设置此项以编译 RAD。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-31" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-31">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+<li><b>2 </b> : 是，快速模式</li>
+<li><b>3 </b> : 是，额外模式</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>WAD 搜索目录</b></span> <kbd class="tooltip" data-tooltip="string">rad_waddir</kbd> : 用于搜索 WAD 的目录。留空则让它选用与地图文件相同的 WAD。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>使用可见性矩阵？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_vismatrix</kbd> : 是否使用 vismatrix。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-32" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-32">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 普通（65,536 个补丁上限）</li>
+<li><b>1 </b> : 稀疏</li>
+<li><b>2 </b> : 无（最慢但光照最准确）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>反弹次数</b></span> <kbd class="tooltip" data-tooltip="integer">rad_bounce</kbd> : 设置辐射度反弹次数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>环境世界光 (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">rad_ambient</kbd> : 设置环境世界光（0.0 到 1.0，r g b）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>光照裁剪阈值（-1 表示不裁剪）</b></span> <kbd class="tooltip" data-tooltip="string">rad_limiter</kbd> :</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>马戏团模式？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_circus</kbd> : 启用 'circus' 模式以定位未点亮的光照贴图。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-33" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-33">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>禁用阳光扩散角度？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_nospread</kbd> :</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-34" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-34">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>禁用不透明光照标记？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_nopaque</kbd> : 禁用所有使用 zhlt_lightflags 2 来阻挡光线的实体。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-35" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-35">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>混合的平滑阈值（单位为度）</b></span> <kbd class="tooltip" data-tooltip="string">rad_smooth</kbd> : 设置混合的平滑阈值（单位为度）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不同贴图之间的平滑阈值</b></span> <kbd class="tooltip" data-tooltip="string">rad_smooth2</kbd> :</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>普通贴图的补丁大小</b></span> <kbd class="tooltip" data-tooltip="string">rad_chop</kbd> : 设置普通贴图的辐射度补丁大小。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>贴图灯光面的补丁大小</b></span> <kbd class="tooltip" data-tooltip="string">rad_texchop</kbd> : 设置贴图灯光面的辐射度补丁大小。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>按贴图缩放比例缩放补丁？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_notexscale</kbd> : 不按贴图缩放比例缩放辐射度补丁。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-36" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-36">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>1 </b> : 否</li>
+<li><b>-1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>补丁细分？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_subdivide</kbd> : 设置面的细分尺寸。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-37" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-37">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>变黑前的光照阈值</b></span> <kbd class="tooltip" data-tooltip="string">rad_coring</kbd> : 设置变黑前的光照阈值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>直接光照阈值</b></span> <kbd class="tooltip" data-tooltip="string">rad_dlight</kbd> : 设置直接光照阈值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>直接光照缩放</b></span> <kbd class="tooltip" data-tooltip="string">rad_dscale</kbd> : 设置直接光照缩放。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>禁用插值？（改用最近点。）</b></span> <kbd class="tooltip" data-tooltip="choices">rad_nolerp</kbd> : 禁用辐射度面片混合的三点多重插值，改用最近点采样。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-38" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-38">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>全局淡出（数值越大，光照越短）</b></span> <kbd class="tooltip" data-tooltip="string">rad_fade</kbd> : 设置全局淡出（数值越大，光照范围越短）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>贴图灯光的全局间隙距离</b></span> <kbd class="tooltip" data-tooltip="string">rad_texlightgap</kbd> : 将贴图灯光的光源按指定的单位数值推移，从而消除“漏光”问题。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>全局光照缩放</b></span> <kbd class="tooltip" data-tooltip="string">rad_scale</kbd> : 设置全局光照缩放值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>按颜色通道的光照缩放 (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">rad_colourscale</kbd> : 为 r、g、b 分别设置不同的 lightscale 值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>全局伽马</b></span> <kbd class="tooltip" data-tooltip="string">rad_gamma</kbd> : 设置全局伽马值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>分颜色伽马 (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">rad_colourgamma</kbd> : 为 r、g、b 分别设置不同的伽马值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>环境阳光阴影贡献</b></span> <kbd class="tooltip" data-tooltip="string">rad_sky</kbd> : 设置室外阴影处环境阳光的贡献量。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>光照贴图文件</b></span> <kbd class="tooltip" data-tooltip="string">rad_lights</kbd> : 手动指定要使用的 lights.rad 文件。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>禁用天空光全局化？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_noskyfix</kbd> : 禁用 light_environment 的全局化。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-39" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-39">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Use/create增量传输列表文件？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_incremental</kbd> : 使用或创建增量传输列表文件。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-40" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-40">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>将光照补丁转储到文件以供调试？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_dump</kbd> : 将光照补丁转储到文件中，作为 RAD 调试信息。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-41" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-41">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>添加用于抖动的独立颜色噪点 (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">rad_colourjitter</kbd> : 添加用于抖动的单色噪点。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>添加用于抖动的单色噪点 (R G B)</b></span> <kbd class="tooltip" data-tooltip="string">rad_jitter</kbd> : 添加用于抖动的独立颜色噪点。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>启用带反弹光的自定义阴影？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_customshadowwithbounce</kbd> : 为反弹光启用自定义阴影。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-42" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-42">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>启用 RGB 传递？（用于自定义阴影。）</b></span> <kbd class="tooltip" data-tooltip="choices">rad_rgbtransfers</kbd> : 启用 RGB 传递（用于自定义阴影）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-43" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-43">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最终最低光照 (0-255)</b></span> <kbd class="tooltip" data-tooltip="integer">rad_minlight</kbd> : 用于确定此地图的最低光照等级，范围为 0 到 255。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>压缩传输？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_compresstransfers</kbd> :</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-44" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-44">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 32 位</li>
+<li><b>1 </b> : 16 位</li>
+<li><b>2 </b> : 8 位</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>压缩 RGB 传递？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_compressrgbtransfers</kbd> :</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-45" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-45">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 96 位</li>
+<li><b>1 </b> : 48 位</li>
+<li><b>2 </b> : 32 位</li>
+<li><b>3 </b> : 24 位</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>平滑天空光？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_softsky</kbd> : 使 light_environment 的扩散效果更好。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-46" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-46">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>半透明面的厚度</b></span> <kbd class="tooltip" data-tooltip="string">rad_depth</kbd> : 控制受 info_translucent 实体影响的墙体的厚度容差。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>移除不透明实体周围的黑色区域？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_blockopaque</kbd> : 禁用此项可防止不透明实体上的黑色区域向外渗出。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-47" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-47">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不加载贴图？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_notextures</kbd> :</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-48" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-48">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>反射伽马</b></span> <kbd class="tooltip" data-tooltip="string">rad_texreflectgamma</kbd> : 通常，被反弹光照射到的表面的伽马值取决于该光线。默认值为 1.76，可通过此命令自定义。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>反射缩放</b></span> <kbd class="tooltip" data-tooltip="string">rad_texreflectscale</kbd> : 通常，反弹光的亮度取决于光线反弹所在表面的贴图。默认值为 0.7，可通过此命令的参数完全自定义。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>放大光照贴图采样以模糊光照贴图</b></span> <kbd class="tooltip" data-tooltip="string">rad_blur</kbd> : 控制阴影的锐利程度。数值越高，阴影越模糊、越平滑。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不修正尖锐的贴图光源？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_noemitterrange</kbd> :</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-49" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-49">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不为较大的模糊值修复墙面漏光问题？</b></span> <kbd class="tooltip" data-tooltip="choices">rad_nobleedfix</kbd> :</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-50" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-50">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : [ 未设置 ]</li>
+<li><b>-1 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1 </b> : <span style="color:#9fc5e8;">Ignore shared settings</span> : 忽略各编译器之间共享的参数。</p>
+</li>
+<li class="imagepadding">
+<p><b>2 </b> : <span style="color:#9fc5e8;">Ignore CSG settings</span> : 忽略 CSG 参数。</p>
+</li>
+<li class="imagepadding">
+<p><b>4 </b> : <span style="color:#9fc5e8;">Ignore BSP settings</span> : 忽略 BSP 参数。</p>
+</li>
+<li class="imagepadding">
+<p><b>8 </b> : <span style="color:#9fc5e8;">Ignore VIS settings</span> : 忽略 VIS 参数。</p>
+</li>
+<li class="imagepadding">
+<p><b>16 </b> : <span style="color:#9fc5e8;">Ignore RAD settings</span> : 忽略 RAD 参数。</p>
+</li>
+</ul>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/info_compile_parameters" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a></li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+</body>
+</html>

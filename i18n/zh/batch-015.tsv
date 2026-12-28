@@ -1,0 +1,83 @@
+u1186	<b>39</b> : 解毒剂
+u1187	<b>37</b> : 医疗包（便携）
+u1188	<b>2</b> : 医疗箱
+u1189	<b>38</b> : ⟦1⟧ 防护服
+u1190	<b>1 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，该 ⟦2⟧ 只有在被触发时才会破坏，即使其生命值设为 '1'。
+u1191	<b>4 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，无论列车的伤害是多少，⟦2⟧ 都可能因压力而被摧毁，例如由 ⟦3⟧ 施加的压力。
+u1192	<span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当 ⟦2⟧ 破坏时要移除的实体。
+u1193	<span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">⟦1⟧</kbd> : 设置 ⟦2⟧ 的名称，以便其他实体触发它将其破坏。所有触发使用类型的效果相同。也可以被“移除目标”指定。
+u1194	<b>2 </b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，只要有玩家碰到它，该 ⟦2⟧ 就会立刻破坏。如果设置了触发前延迟，则 ⟦3⟧ 在接触后会等待该延迟结束才破坏。
+u1195	<span style="color:#9fc5e8;"><b>⟦2⟧ 信息名称</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当玩家看向此 ⟦3⟧ 时要显示的名称。需要选中“显示 ⟦4⟧ 信息”标记
+u1196	<span style="color:#9fc5e8;"><b>材质类型</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 选择最符合 ⟦2⟧ 所应有质感的材质。材质类型会影响 ⟦3⟧ 受到伤害时发出的音效，以及它被摧毁时产生的碎块。如果材质设为 'Unbreakable glass'，那么不管这有多好笑，⟦4⟧ 实际上真的无法破坏。
+u1197	<span style="color:#9fc5e8;"><b>碎块的方向与速度</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置碎块是相对于攻击来源、所受伤害和材质飞散（例如混凝土碎块飞散的速度较慢），还是随机飞散。这对通过触发摧毁的 ⟦2⟧ 没有效果。注意：把东西炸得满天飞，可比像什么都没发生一样只是掉在地上好玩多了。
+u1198	<b>512</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，该 ⟦2⟧ 只会受到爆炸物的伤害。
+u1199	<span style="color:#9fc5e8;"><b>爆炸强度 (0=无)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 如果大于零，⟦2⟧ 在破坏时会于其位置引发爆炸。强度越大，爆炸造成的伤害越高。请注意，已知爆炸伤害值超过 200 时，伤害甚至能穿透墙壁。
+u1200	<span style="color:#9fc5e8;"><b>强度</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 设置 ⟦2⟧ 具有多少生命值。
+u1201	<span style="color:#9fc5e8;"><b>破坏时生成</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果 ⟦2⟧ 被破坏，会掉落指定的物品。它会像标准物品一样重生。
+u1202	<span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置生成的 ⟦2⟧ 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。
+u1203	<span style="color:#9fc5e8;"><b>音效替换文件</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 允许为 ⟦3⟧ 的音效设置音效替换文件。路径以 '⟦4⟧' 开头，其中 'mapname' 为你的地图名称。你可以使用 '../' 返回父目录。有效的音效替换文件包含一行或多行，每行有两个音效路径，以空格分隔并用引号括起。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始，此时不能使用 '../' 返回父目录。这些音效无需使用 <a href="/entity-guide/custom_precache">⟦2⟧</a> 点实体进行预缓存。
+u1204	<b>8</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，玩家可以用 <a href="/entity-guide/weapon_pipewrench">⟦3⟧'</a> 的主要攻击“攻击”⟦2⟧ 来修复它，即恢复其生命值，恢复量为该武器的主要伤害值。
+u1205	<b>64</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，⟦2⟧ 将免疫玩家的攻击。
+u1206	<b>32</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，⟦2⟧ 会对看向它的玩家显示 ⟦4⟧ 信息。这不受 CVar '⟦3⟧' 的影响。
+u1207	笔刷实体，会承受所有常规伤害来源（如武器开火）的伤害，并最终可能因此破坏，在原地洒出一些 ⟦1⟧。
+u1208	<span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">⟦1⟧</kbd> : 当 ⟦2⟧ 破坏时要触发的实体。触发使用类型为 'Toggle'。
+u1209	<b>256</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，此 ⟦2⟧ 被撬棍击中时会立即破坏。
+u1210	<span style="color:#9fc5e8;"><b>物品栏：需要物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 使用此实体所需的物品（名称以空格分隔）。对应 ⟦2⟧ 的“物品名称”值。
+u1211	<span style="color:#9fc5e8;"><b>通过时：忽略物品的使用触发？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为 'Yes'，当此实体使用物品时，不会触发物品在 'Target: On use (by trigger)' 中设置的触发目标。
+u1212	<span style="color:#9fc5e8;"><b>通过时：忽略物品的丢弃触发？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为 'Yes'，当此实体通过上方的 "Drop items(s)" 事件丢弃物品时，不会触发物品在“目标：丢弃时”中设置的触发目标。
+u1213	<span style="color:#9fc5e8;"><b>通过时：归还组内物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当测试结果为通过时，要归还到其起始位置的物品，这些物品属于指定组。该组中的所有物品都会被归还。对应 ⟦2⟧ 的“物品组名称”值。多个组名以空格分隔。
+u1214	<span style="color:#9fc5e8;"><b>通过时：忽略物品的销毁触发？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为 'Yes'，当此实体通过上方的 "Destroy items(s)" 事件销毁物品时，不会触发物品在“目标：销毁时”中设置的触发目标。
+u1215	<span style="color:#9fc5e8;"><b>目标：物品栏规则未通过</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 每当测试结果不通过时要触发的实体。
+u1216	<span style="color:#9fc5e8;"><b>物品栏：需要组内物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 使用此实体所需的组（以空格分隔），携带的物品必须属于这些组。对应 ⟦2⟧ 的“物品组名称”值。
+u1217	<span style="color:#9fc5e8;"><b>通过时：销毁物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 测试结果通过时要移除的物品。对应 ⟦2⟧ 的“物品名称”值。多个物品名称以空格分隔。
+u1218	<span style="color:#9fc5e8;"><b>物品栏：组内不能拥有的物品数量 (0 = 全部)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 玩家物品栏中属于指定组的物品达到此最小数量时，测试将不通过，并禁止使用此实体。对应 ⟦2⟧ 的“物品组名称”值。值为 '0' 表示当前组中不得装备任何物品才能通过测试。
+u1219	<span style="color:#9fc5e8;"><b>通过时：销毁组内物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 测试结果通过时要移除的物品，这些物品属于指定组。该组中的所有物品都会被移除。对应 ⟦2⟧ 的“物品组名称”值。多个组名以空格分隔。
+u1220	<span style="color:#9fc5e8;"><b>物品栏：不能拥有物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 玩家物品栏中一旦拥有这些物品，测试将不通过，并禁止使用此实体。对应 ⟦2⟧ 的“物品名称”值。
+u1221	<span style="color:#9fc5e8;"><b>通过时：归还物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 测试结果通过时要归还到其起始位置的物品。对应 ⟦2⟧ 的“物品名称”值。多个物品名称以空格分隔。
+u1222	<span style="color:#9fc5e8;"><b>通过时：丢弃物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当测试结果通过且实体成功被使用时，要强制丢弃的物品。对应 ⟦2⟧ 的“物品名称”值。多个物品名称以空格分隔。
+u1223	<span style="color:#9fc5e8;"><b>物品栏：不能拥有组内物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 玩家物品栏中若拥有属于指定组的物品，测试将不通过，并禁止使用此实体。对应 ⟦2⟧ 的“物品组名称”值。
+u1224	<span style="color:#9fc5e8;"><b>通过时：忽略物品的归还触发？</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 如果设为 'Yes'，当此实体通过上方的 "Return items(s)" 事件归还物品时，不会触发物品在“目标：归还时”中设置的触发目标。
+u1225	<span style="color:#9fc5e8;"><b>通过时：丢弃组内物品</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当测试结果通过且实体成功被使用时，要强制丢弃的物品，这些物品属于指定组。该组中的所有物品都会被丢弃。对应 ⟦2⟧ 的“物品组名称”值。多个物品名称以空格分隔。
+u1226	<span style="color:#9fc5e8;"><b>物品栏：组内需拥有的物品数量 (0 = 全部)</b></span> <kbd class="tooltip" data-tooltip="integer">⟦1⟧</kbd> : 使用此实体所需的、属于指定组物品的最小数量。须与“物品栏：需要组内物品”键值配合使用。值为 '0' 表示需要当前组中的所有物品。
+u1227	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Buzz"><source src="/user/pages/03.entity-guide/audio/buzz.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1228	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Small zap"><source src="/user/pages/03.entity-guide/audio/small-zap.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1229	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Lightswitch"><source src="/user/pages/03.entity-guide/audio/lightswitch.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1230	<b>6</b> : 辐射门 : 播放“辐射隔离门，开启”语音提示。
+u1231	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Latch Locked"><source src="/user/pages/03.entity-guide/audio/latch-locked.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1232	<b>4</b> : 防火门 : 播放“防火隔离门，开启”语音提示。
+u1233	<b>7</b> : 常规隔离 : 播放“应急隔离门已启用”语音提示。
+u1234	<b>8</b> : 维护门 : 随后播放以下语音提示之一：“禁止进入，维护区域”和“维护区域禁止人员进入”。
+u1235	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Latch Unlocked"><source src="/user/pages/03.entity-guide/audio/latch-unlocked.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1236	<b>1</b> : 通用：允许访问 : 随后播放以下语音提示之一：“允许访问”、“允许进入”、“准许进入”、“准许通行”、“授权访问”、“允许进入”、“授权访问”、“设施访问权限已授予”和“允许访问”。
+u1237	<span style="color:#9fc5e8;"><b>解锁语句</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 门打开时播放的语句。只播放少数几次。
+u1238	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Buzz Off"><source src="/user/pages/03.entity-guide/audio/buzz-off.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1239	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Access Denied"><source src="/user/pages/03.entity-guide/audio/access-denied.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1240	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Quick Combolock"><source src="/user/pages/03.entity-guide/audio/quick-combolock.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1241	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Power Deadbolt 1"><source src="/user/pages/03.entity-guide/audio/power-deadbolt-1.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1242	<b>6</b> : 辐射门 : 播放“辐射隔离门已激活”语音提示。
+u1243	<b>2</b> : 安全锁定 : 随后播放以下语音提示之一：“安全锁已启用”、“安全区域，禁止进入”、“安全锁定，禁止进入”、“安全门，禁止进入”、“安全系统已生效”、“安全系统已武装，禁止进入”、“门已上锁”和“非法访问，请离开”。
+u1244	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Big zap &amp;amp; Warmup"><source src="/user/pages/03.entity-guide/audio/big-zap-warmup.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1245	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Plunger"><source src="/user/pages/03.entity-guide/audio/plunger.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1246	<b>8</b> : 维护区域 : 随后播放以下语音提示之一：“允许进入维护区域”和“维护区域门已打开”。
+u1247	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Keycard Sound"><source src="/user/pages/03.entity-guide/audio/keycard-sound.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1248	<b>7</b> : 常规隔离 : 播放“应急隔离门已解除”语音提示。
+u1249	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Power Deadbolt 2"><source src="/user/pages/03.entity-guide/audio/power-deadbolt-2.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1250	<b>4</b> : 防火门 : 播放“防火隔离门已关闭”语音提示。
+u1251	<b>1</b> : 通用：拒绝访问 : 随后从 18(!) 条语音提示中随机播放一条。详细列表请查看 "⟦1⟧.txt" 中的 ⟦2⟧-⟦3⟧ 语句。
+u1252	<b>5</b> : 化学门 : 播放“化学泄漏隔离门，开启”语音提示。
+u1253	<b>3</b> : 防爆门 : 随后播放以下语音提示之一：“应急防爆门，开启”、“应急防爆护盾，已停用”和“防爆隔离护盾，已开启”。
+u1254	<b>9</b> : 损坏的关闭门 : 随后播放以下语音提示之一：“抱歉，此门无法使用”、“抱歉，门已停用”和“检测到门体损坏，请联系维修人员”。
+u1255	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Access Granted"><source src="/user/pages/03.entity-guide/audio/access-granted.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1256	<b>5</b> : 化学门 : 播放“化学泄漏隔离门已激活”语音提示。
+u1257	<b>2</b> : 安全解除 : 随后播放以下语音提示之一：“安全锁已解除”、“安全检查通过，请继续”、“安全锁定已解除”、“安全覆盖已接受”、“安全访问已确认”、“安全系统已解除”和“门禁安全已解除”。
+u1258	<b>3</b> : 防爆门 : 随后播放以下语音提示之一：“应急防爆门已激活”、“应急防爆护盾已激活”和“防爆隔离护盾已关闭”。
+u1259	<span style="color:#9fc5e8;"><b>音效</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 设置按下按钮时要播放的音效。按钮锁定时也会播放。
+u1260	<span style="color:#9fc5e8;"><b>音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 自定义音效，用于覆盖按下按钮时从“音效”列表播放的默认音效。按钮锁定时也会播放。
+u1261	<span style="color:#9fc5e8;"><b>解锁语句覆盖</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 当 ⟦2⟧ 打开时使用的语句，来自 "⟦3⟧.txt" 或自定义语句文件（可在地图属性中添加）。当你想用自己的语句覆盖锁定语句时很有用。
+u1262	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Quick Combolock"><source src="/user/pages/03.entity-guide/audio/button5.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1263	<b>1</b> : <span style="color:#9fc5e8;">⟦1⟧</span> : 设置后，按下时此 ⟦2⟧ 不会移动，而是立即激活。
+u1264	<span style="color:#9fc5e8;"><b>锁定音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">⟦1⟧</kbd> : 尝试打开锁定的 ⟦2⟧ 时使用的音效文件。当不想使用默认音效列表中的音效时很有用。它会覆盖默认的“锁定音效”音效。请注意，即使编辑器的音效浏览器只允许选择 ⟦16⟧ 文件，也可以使用其他音效格式（⟦3⟧、⟦4⟧、⟦5⟧、⟦6⟧、⟦7⟧、M3U、⟦8⟧、⟦9⟧、⟦10⟧、⟦11⟧、⟦12⟧、S3M、⟦13⟧、⟦14⟧、⟦15⟧）。
+u1265	<span style="color:#9fc5e8;"><b>锁定语句</b></span> <kbd class="tooltip" data-tooltip="choices">⟦1⟧</kbd> : 玩家尝试使用 ⟦3⟧ 但它因具有 targetname 或使用 <a href="/entity-guide/multisource">⟦2⟧</a> 实体而被锁定时要播放的语句。语句从 ⟦4⟧ 文件中选取。
+u1266	<span style="color:#9fc5e8;"><b>锁定语句覆盖</b></span> <kbd class="tooltip" data-tooltip="string">⟦1⟧</kbd> : 尝试打开锁定的 ⟦2⟧ 时使用的语句，来自 "⟦3⟧.txt" 或自定义语句文件（可在地图属性中添加）。当你想用自己的语句覆盖锁定语句时很有用。
+u1267	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Access Granted"><source src="/user/pages/03.entity-guide/audio/button4.wav?loading=auto">你的浏览器不支持音频标签。</audio>
+u1268	<audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Buzz Off"><source src="/user/pages/03.entity-guide/audio/button1.wav?loading=auto">你的浏览器不支持音频标签。</audio>

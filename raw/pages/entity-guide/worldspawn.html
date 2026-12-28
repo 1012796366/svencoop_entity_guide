@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>worldspawn | Sven Coop Manor</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="generator" content="GravCMS" />
+    <meta name="description" content="Sven Co-op Entity Guide and mapping resources" />
+
+    <link rel="icon" type="image/png" href="/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/worldspawn" />
+
+                            
+      
+    <link href="/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+<link href="/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+<link href="/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+
+    <script src="/user/themes/darkquark/js/checkboxCommon.js"></script>
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+            <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>                    </section>
+                    <section class="navbar-section desktop-menu">
+
+                        <nav class="dropmenu animated">
+                                                    <ul class="langswitcher">
+</ul>                                                                            
+<ul >
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+                                                </nav>
+
+                        
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+    
+    
+        <section id="start">
+                    <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>worldspawn</h2></div>
+            <div class="columnwrap entitylastmodified">
+                Modified <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="/entity-guide/worldspawn/preview.png" alt="" /></p>
+</div>
+<div class="column entityentry">
+<p>Worldspawn is non-interactive entity, everything that builds a map except placed or spawned entities- brushes, sky, tool textures e.t.c. Map itself is an unique entity, which options you can access by going into 'Map'--&gt;'Map properties'. Environmental death are caused by World e.g. when player dies because of fall damage, the entity which killed player is "worldspawn". Whenever mapper is placing new brush into the map, it's becomes the part of the "worldspawn". You can change important settings of your map like sky texture to use, render distance, replacement files and even player models restrictions.</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>Keyvalues</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> Display Common Keyvalues</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy Function</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> :
+Name of the function to use from already parsed .as script files when entity is destroyed (killed) in any way. If the function belongs to namespace, you must use prefix with the namespace name (e.g. mynamespace::MyFunction) for the keyvalue.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Map description / title</b></span> <kbd class="tooltip" data-tooltip="string">message</kbd> :
+Title of the map. The usage is unknown- it won't show any kind of text.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Environment map (cl<em>skyname)</b></span> <kbd class="tooltip" data-tooltip="string">skyname</kbd> :
+Name of sky to use, e.g. 'cliff'. You can check all skies names by going into 'gfx'--&gt;'env' folder, or just choose you sky by going here: Sky List. Note that every sky is split into 6 different files, two last characters represent the direction. Remember to NOT include those characters (as well as '</em>' symbol in some of skies), if you do, the default sky will be used ('desert'). To determine where the sky will be seen, use 'sky' texture on surfaces where you want your sky.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>CD track to play</b></span> <kbd class="tooltip" data-tooltip="integer">sounds</kbd> :
+Doesn't work- it's an old method to play music from CD.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Default light level</b></span> <kbd class="tooltip" data-tooltip="integer">light</kbd> :
+Seems to not working.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Default wave height</b></span> <kbd class="tooltip" data-tooltip="string">WaveHeight</kbd> :
+Wave height of <a href="/entity-guide/func_water">func_water</a> entities. It is not overriding func_water "Wave Height" setting.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Max viewable distance</b></span> <kbd class="tooltip" data-tooltip="string">MaxRange</kbd> :
+Render distance, higher values for farther distance but slower render. Decrease this value greatly improves performance but causes player to see end of the render plane what looks terrible.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Chapter title message</b></span> <kbd class="tooltip" data-tooltip="string">chaptertitle</kbd> :
+Simple method to show a text message on screen- it's a chapter-type string that appears on map start.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Level fade in</b></span> <kbd class="tooltip" data-tooltip="choices">startdark</kbd> :
+If set to 'Yes', the fade in effect (from completely dark to fully transparent) will be applied as soon as map starts.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No</li>
+<li><b>1 </b> : Yes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Display game title</b></span> <kbd class="tooltip" data-tooltip="choices">gametitle</kbd> :
+If set to 'Yes', the Half Life logo title (as seen in the beginning of Half-Life campaign) will be displayed.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No</li>
+<li><b>1 </b> : Yes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>New level unit</b></span> <kbd class="tooltip" data-tooltip="choices">newunit</kbd> :
+Removes data and global triggers from previous levels. Not applicable for Sven Co-op.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No, keep current</li>
+<li><b>1 </b> : Yes, clear previous levels</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Map team List</b></span> <kbd class="tooltip" data-tooltip="string">mapteams</kbd> :
+Not supported.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Default team</b></span> <kbd class="tooltip" data-tooltip="choices">defaultteam</kbd> :
+Not supported.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : Fewest Players</li>
+<li><b>1 </b> : First Team</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Roaming monsters (node graph)</b></span> <kbd class="tooltip" data-tooltip="choices">freeroam</kbd> :
+If set to 'Yes', monsters will use nodes (info_node entities) to roam (walk from one point to another freely) at map start. Note that each monster can override this behaviour by "Monster Roaming (nodes)" keyvalue.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : No</li>
+<li><b>1 </b> : Yes</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Custom Sentences File</b></span> <kbd class="tooltip" data-tooltip="string">sentence_file</kbd> :
+You can specify your own "senteces.txt" file in a replacement of default sentences.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Custom Materials File</b></span> <kbd class="tooltip" data-tooltip="string">materials_file</kbd> :
+You can specify your own "materials.txt" file in a replacement of default material sounds. Example path string: "sound/mapname/filename.txt".</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Global Sound Replacement File</b></span> <kbd class="tooltip" data-tooltip="string">globalsoundlist</kbd> :
+Path to a sound replacement file to use.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Global Model Replacement File</b></span> <kbd class="tooltip" data-tooltip="string">globalmodellist</kbd> :
+Path to a model replacement file to use.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Force Player Models a;b;c etc</b></span> <kbd class="tooltip" data-tooltip="string">forcepmodels</kbd> :
+List of models that can be used for this map, separated by comma "," symbol. Model names are the same as subfolders in "models/player" folder. Note that models not listed here cannot be used in this map.</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Minimum game version</b></span> <kbd class="tooltip" data-tooltip="choices">scversion2</kbd> :
+Game version required for this map to run. Leave that as it is.</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-6" name="accordion-checkbox" hidden>
+<label class="accordion-header" for="accordion-6">
+<i class="icon icon-arrow-right mr-1"></i>
+Choices:
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>525 </b> : 5.25 Patch</li>
+<li><b>524 </b> : 5.24 Patch</li>
+<li><b>523 </b> : 5.23 Patch</li>
+<li><b>522 </b> : 5.22 Patch</li>
+<li><b>521 </b> : 5.21 Patch</li>
+<li><b>520 </b> : 5.20 Patch</li>
+<li><b>519 </b> : 5.19 Patch</li>
+<li><b>518 </b> : 5.18 Patch</li>
+<li><b>517 </b> : 5.17 Patch</li>
+<li><b>516 </b> : 5.16 Patch</li>
+<li><b>515 </b> : 5.15 Patch</li>
+<li><b>514 </b> : 5.14 Patch</li>
+<li><b>513 </b> : 5.13 Patch</li>
+<li><b>512 </b> : 5.12 Patch</li>
+<li><b>511 </b> : 5.11 Patch</li>
+<li><b>510 </b> : 5.10 Patch</li>
+<li><b>509 </b> : 5.09 Patch</li>
+<li><b>508 </b> : 5.08 Patch</li>
+<li><b>507 </b> : 5.07 Patch</li>
+<li><b>506 </b> : 5.06 Patch</li>
+<li><b>505 </b> : 5.05 Patch</li>
+<li><b>504 </b> : 5.04 Patch</li>
+<li><b>503 </b> : 5.03 Patch</li>
+<li><b>502 </b> : 5.02 Patch</li>
+<li><b>501 </b> : 5.01 Patch</li>
+<li><b>500 </b> : 5.0 Milestone</li>
+<li><b>480 </b> : 4.8 Update</li>
+<li><b>470 </b> : 4.7 Update</li>
+<li><b>460 </b> : 4.6 Update</li>
+<li><b>450 </b> : 4.5 Update</li>
+<li><b>407 </b> : 4.07 Hotfix</li>
+<li><b>406 </b> : 4.06 Hotfix</li>
+<li><b>405 </b> : 4.05 Hotfix</li>
+<li><b>401 </b> : 4.0b1 Milestone</li>
+<li><b>400 </b> : 4.0 Internal</li>
+<li><b>300 </b> : 3.0 (or earlier)</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+        </div>
+    </div>
+
+                </section>
+            </section>
+                </section>
+
+    </div>
+
+            <section id="footer" class="section bg-gray">
+    <section class="container grid-lg">
+        <div class="theme-switch">
+   			<div class="switch"></div>
+  		</div>		
+        <p style="float: left">
+			<a href="http://www.svencoop.com/"><img src="https://www.svencoop.com/images/svenbutton.gif" alt="Sven Co-op" /></a>
+			<a href="http://scmapdb.com/"><img src="http://scmapdb.wdfiles.com/local--files/site:images/scmapdb.gif" alt="Sven Co-Op Map Database" /></a>
+			<a href="https://svencoopedia.fandom.com/"><img alt="Sven Co-Opedia" src="/user/pages/images/scpedia.png" /></a>
+		</p>
+    </section>
+</section>    
+        <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="/" class="navbar-brand mr-10">
+    <img src="/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+</a>            </div>
+            <nav class="overlay-menu">
+                
+<ul class="tree">
+                <li>
+      <a href="/" class="">
+        Home
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide" class="active">
+        Entity Guide
+      </a>
+            <ul>
+                    <li>
+      <a href="/entity-guide/triggering_system" class="">
+        Triggering System
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/trigger_filtering" class="">
+        Trigger Filtering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_rendering" class="">
+        Entity Rendering
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_keyvalues" class="">
+        Entity Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/common_keyvalues" class="">
+        Common Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/custom_keyvalues" class="">
+        Custom Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_cvars" class="">
+        Entity CVARs
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/triggering_reference" class="">
+        I/O Triggering Reference
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/zhlt_keyvalues" class="">
+        ZHLT Keyvalues
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/material_sounds" class="">
+        Material Sounds
+      </a>
+          </li>
+          <li>
+      <a href="/entity-guide/entity_sounds" class="">
+        Entity Sounds
+      </a>
+          </li>
+  
+      </ul>
+          </li>
+          <li>
+      <a href="/about" class="">
+        About
+      </a>
+          </li>
+  
+</ul>
+
+            </nav>
+        </div>
+    </div>
+    
+    <script src="/user/plugins/simplesearch/js/simplesearch.js"></script>
+
+
+</body>
+</html>

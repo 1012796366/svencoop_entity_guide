@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>实体指南 · Sven Co-op Manor 中文</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="触发系统">
+    <link rel="icon" type="image/png" href="../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide">
+    <link href="../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../assets/site/zh.css" type="text/css" rel="stylesheet">
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../index.html" class="navbar-brand mr-10">
+                            <img src="../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+
+<ul>
+  <li><a href="../index.html" class="">首页</a></li>
+  <li><a href="../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../about/index.html" class="">关于</a></li>
+</ul>
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg">
+                                            
+                                            <div>
+<h2 style="text-align: center; margin-top:0">实体指南</h2>
+</div>
+<hr>
+<div class="rowsubpages">
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/triggering_system/index.html"><img alt="Triggering System" src="../assets/user/pages/03.entity-guide/triggersystem.png"></a> <a href="../entity-guide/triggering_system/index.html">触发系统</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/trigger_filtering/index.html"><img alt="Trigger Filtering" src="../assets/user/pages/03.entity-guide/filtering.png"></a> <a href="../entity-guide/trigger_filtering/index.html">触发过滤</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/entity_rendering/index.html"><img alt="Entity Rendering" src="../assets/user/pages/03.entity-guide/rendering.png"></a> <a href="../entity-guide/entity_rendering/index.html">实体渲染</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/entity_keyvalues/index.html"><img alt="Entity Keyvalues" src="../assets/user/pages/03.entity-guide/flags.png"></a> <a href="../entity-guide/entity_keyvalues/index.html">实体键值</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/common_keyvalues/index.html"><img alt="Common Keyvalues" src="../assets/user/pages/03.entity-guide/keyvalues.png"></a> <a href="../entity-guide/common_keyvalues/index.html">通用键值</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/custom_keyvalues/index.html"><img alt="Custom Keyvalues" src="../assets/user/pages/03.entity-guide/customkey.png"></a> <a href="../entity-guide/custom_keyvalues/index.html">自定义键值</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="https://wiki.svencoop.com/Class_Relationship_Table"><img alt="Monster Relations" src="../assets/user/pages/03.entity-guide/monsters.png"></a> <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物关系</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/entity_cvars/index.html"><img alt="Entity CVARs" src="../assets/user/pages/03.entity-guide/cvars.png"></a> <a href="../entity-guide/entity_cvars/index.html">实体 CVAR</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/triggering_reference/index.html"><img alt="I/O Reference" src="../assets/user/pages/03.entity-guide/inputoutput.png"></a> <a href="../entity-guide/triggering_reference/index.html">I/O 参考</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/zhlt_keyvalues/index.html"><img alt="ZHLT Keyvalues" src="../assets/user/pages/03.entity-guide/zhltbulb.png"></a> <a href="../entity-guide/zhlt_keyvalues/index.html">ZHLT 键值</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/material_sounds/index.html"><img alt="Material Sounds" src="../assets/user/pages/03.entity-guide/temp-guide.png"></a> <a href="../entity-guide/material_sounds/index.html">材质音效</a></p>
+</div>
+  <div class="column columnsubpages">
+<p><a href="../entity-guide/entity_sounds/index.html"><img alt="Entity Sounds" src="../assets/user/pages/03.entity-guide/temp-guide.png"></a> <a href="../entity-guide/entity_sounds/index.html">实体音效</a></p>
+</div>
+</div>
+<hr>
+<p></p><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+<p></p>
+<div class="row">
+  <pre class="column columnrefs"><h3 class="entitygroup">点实体</h3>
+<p><a href="../entity-guide/aiscripted_sequence/index.html">aiscripted_sequence</a>
+<a href="../entity-guide/ambient_generic/index.html">ambient_generic</a>
+<a href="../entity-guide/ambient_music/index.html">ambient_music</a>
+<a href="../entity-guide/ammo_357/index.html">ammo_357</a>
+<a href="../entity-guide/ammo_556/index.html">ammo_556</a>
+<a href="../entity-guide/ammo_556clip/index.html">ammo_556clip</a>
+<a href="../entity-guide/ammo_762/index.html">ammo_762</a>
+<a href="../entity-guide/ammo_9mmar/index.html">ammo_9mmAR</a>
+<a href="../entity-guide/ammo_9mmbox/index.html">ammo_9mmbox</a>
+<a href="../entity-guide/ammo_9mmclip/index.html">ammo_9mmclip</a>
+<a href="../entity-guide/ammo_argrenades/index.html">ammo_ARgrenades</a>
+<a href="../entity-guide/ammo_buckshot/index.html">ammo_buckshot</a>
+<a href="../entity-guide/ammo_crossbow/index.html">ammo_crossbow</a>
+<a href="../entity-guide/ammo_gaussclip/index.html">ammo_gaussclip</a>
+<a href="../entity-guide/ammo_rpgclip/index.html">ammo_rpgclip</a>
+<a href="../entity-guide/ammo_spore/index.html">ammo_spore</a>
+<a href="../entity-guide/ammo_sporeclip/index.html">ammo_sporeclip</a>
+<a href="../entity-guide/ammo_uziclip/index.html">ammo_uziclip</a>
+<a href="../entity-guide/custom_precache/index.html">custom_precache</a>
+<a href="../entity-guide/cycler/index.html">cycler</a>
+<a href="../entity-guide/cycler_sprite/index.html">cycler_sprite</a>
+<a href="../entity-guide/cycler_weapon/index.html">cycler_weapon</a>
+<a href="../entity-guide/cycler_wreckage/index.html">cycler_wreckage</a>
+<a href="../entity-guide/env_beam/index.html">env_beam</a>
+<a href="../entity-guide/env_beverage/index.html">env_beverage</a>
+<a href="../entity-guide/env_blood/index.html">env_blood</a>
+<a href="../entity-guide/env_explosion/index.html">env_explosion</a>
+<a href="../entity-guide/env_fade/index.html">env_fade</a>
+<a href="../entity-guide/env_fog/index.html">env_fog</a>
+<a href="../entity-guide/env_funnel/index.html">env_funnel</a>
+<a href="../entity-guide/env_global/index.html">env_global</a>
+<a href="../entity-guide/env_glow/index.html">env_glow</a>
+<a href="../entity-guide/env_laser/index.html">env_laser</a>
+<a href="../entity-guide/env_message/index.html">env_message</a>
+<a href="../entity-guide/env_render/index.html">env_render</a>
+<a href="../entity-guide/env_render_individual/index.html">env_render_individual</a>
+<a href="../entity-guide/env_sentence/index.html">env_sentence</a>
+<a href="../entity-guide/env_shake/index.html">env_shake</a>
+<a href="../entity-guide/env_shooter/index.html">env_shooter</a>
+<a href="../entity-guide/env_sound/index.html">env_sound</a>
+<a href="../entity-guide/env_spark/index.html">env_spark</a>
+<a href="../entity-guide/env_sprite/index.html">env_sprite</a>
+<a href="../entity-guide/env_spritetrain/index.html">env_spritetrain</a>
+<a href="../entity-guide/env_xenmaker/index.html">env_xenmaker</a>
+<a href="../entity-guide/game_counter/index.html">game_counter</a>
+<a href="../entity-guide/game_counter_set/index.html">game_counter_set</a>
+<a href="../entity-guide/game_end/index.html">game_end</a>
+<a href="../entity-guide/game_player_counter/index.html">game_player_counter</a>
+<a href="../entity-guide/game_player_equip/index.html">game_player_equip</a>
+<a href="../entity-guide/game_player_hurt/index.html">game_player_hurt</a>
+<a href="../entity-guide/game_player_team/index.html">game_player_team</a>
+<a href="../entity-guide/game_score/index.html">game_score</a>
+<a href="../entity-guide/game_slot_counter/index.html">game_slot_counter</a>
+<a href="../entity-guide/game_team_master/index.html">game_team_master</a>
+<a href="../entity-guide/game_team_set/index.html">game_team_set</a>
+<a href="../entity-guide/game_text/index.html">game_text</a>
+<a href="../entity-guide/gibshooter/index.html">gibshooter</a>
+<a href="../entity-guide/global_light_control/index.html">global_light_control</a>
+<a href="../entity-guide/infodecal/index.html">infodecal</a>
+<a href="../entity-guide/info_angularfade/index.html">info_angularfade</a>
+<a href="../entity-guide/info_bigmomma/index.html">info_bigmomma</a>
+<a href="../entity-guide/info_compile_parameters/index.html">info_compile_parameters</a>
+<a href="../entity-guide/info_intermission/index.html">info_intermission</a>
+<a href="../entity-guide/info_monster_goal/index.html">info_monster_goal</a>
+<a href="../entity-guide/info_node/index.html">info_node</a>
+<a href="../entity-guide/info_node_air/index.html">info_node_air</a>
+<a href="../entity-guide/info_null/index.html">info_null</a>
+<a href="../entity-guide/info_overview_point/index.html">info_overview_point</a>
+<a href="../entity-guide/info_player_coop/index.html">info_player_coop</a>
+<a href="../entity-guide/info_player_deathmatch/index.html">info_player_deathmatch</a>
+<a href="../entity-guide/info_player_dm2/index.html">info_player_dm2</a>
+<a href="../entity-guide/info_player_start/index.html">info_player_start</a>
+<a href="../entity-guide/info_smoothvalue/index.html">info_smoothvalue</a>
+<a href="../entity-guide/info_sunlight/index.html">info_sunlight</a>
+<a href="../entity-guide/info_target/index.html">info_target</a>
+<a href="../entity-guide/info_teleport_destination/index.html">info_teleport_destination</a>
+<a href="../entity-guide/info_texlights/index.html">info_texlights</a>
+<a href="../entity-guide/info_translucent/index.html">info_translucent</a>
+<a href="../entity-guide/item_airtank/index.html">item_airtank</a>
+<a href="../entity-guide/item_antidote/index.html">item_antidote</a>
+<a href="../entity-guide/item_armorvest/index.html">item_armorvest</a>
+<a href="../entity-guide/item_battery/index.html">item_battery</a>
+<a href="../entity-guide/item_generic/index.html">item_generic</a>
+<a href="../entity-guide/item_healthcharger/index.html">item_healthcharger</a>
+<a href="../entity-guide/item_healthkit/index.html">item_healthkit</a>
+<a href="../entity-guide/item_helmet/index.html">item_helmet</a>
+<a href="../entity-guide/item_inventory/index.html">item_inventory</a>
+<a href="../entity-guide/item_longjump/index.html">item_longjump</a>
+<a href="../entity-guide/item_recharge/index.html">item_recharge</a>
+<a href="../entity-guide/item_security/index.html">item_security</a>
+<a href="../entity-guide/item_suit/index.html">item_suit</a>
+<a href="../entity-guide/light/index.html">light</a>
+<a href="../entity-guide/light_bounce/index.html">light_bounce</a>
+<a href="../entity-guide/light_environment/index.html">light_environment</a>
+<a href="../entity-guide/light_shadow/index.html">light_shadow</a>
+<a href="../entity-guide/light_spot/index.html">light_spot</a>
+<a href="../entity-guide/light_surface/index.html">light_surface</a>
+<a href="../entity-guide/monster_alien_babyvoltigore/index.html">monster_alien_babyvoltigore</a>
+<a href="../entity-guide/monster_alien_controller/index.html">monster_alien_controller</a>
+<a href="../entity-guide/monster_alien_grunt/index.html">monster_alien_grunt</a>
+<a href="../entity-guide/monster_alien_slave/index.html">monster_alien_slave</a>
+<a href="../entity-guide/monster_alien_tor/index.html">monster_alien_tor</a>
+<a href="../entity-guide/monster_alien_voltigore/index.html">monster_alien_voltigore</a>
+<a href="../entity-guide/monster_apache/index.html">monster_apache</a>
+<a href="../entity-guide/monster_assassin_repel/index.html">monster_assassin_repel</a>
+<a href="../entity-guide/monster_babycrab/index.html">monster_babycrab</a>
+<a href="../entity-guide/monster_babygarg/index.html">monster_babygarg</a>
+<a href="../entity-guide/monster_barnacle/index.html">monster_barnacle</a>
+<a href="../entity-guide/monster_barney/index.html">monster_barney</a>
+<a href="../entity-guide/monster_barney_dead/index.html">monster_barney_dead</a>
+<a href="../entity-guide/monster_bigmomma/index.html">monster_bigmomma</a>
+<a href="../entity-guide/monster_blkop_osprey/index.html">monster_blkop_osprey</a>
+<a href="../entity-guide/monster_blkop_apache/index.html">monster_blkop_apache</a>
+<a href="../entity-guide/monster_bloater/index.html">monster_bloater</a>
+<a href="../entity-guide/monster_bodyguard/index.html">monster_bodyguard</a>
+<a href="../entity-guide/monster_bullchicken/index.html">monster_bullchicken</a>
+<a href="../entity-guide/monster_chumtoad/index.html">monster_chumtoad</a>
+<a href="../entity-guide/monster_cleansuit_scientist/index.html">monster_cleansuit_scientist</a>
+<a href="../entity-guide/monster_cockroach/index.html">monster_cockroach</a>
+<a href="../entity-guide/monster_flyer_flock/index.html">monster_flyer_flock</a>
+<a href="../entity-guide/monster_furniture/index.html">monster_furniture</a>
+<a href="../entity-guide/monster_gargantua/index.html">monster_gargantua</a>
+<a href="../entity-guide/monster_generic/index.html">monster_generic</a>
+<a href="../entity-guide/monster_gman/index.html">monster_gman</a>
+<a href="../entity-guide/monster_gonome/index.html">monster_gonome</a>
+<a href="../entity-guide/monster_grunt_ally_repel/index.html">monster_grunt_ally_repel</a>
+<a href="../entity-guide/monster_grunt_repel/index.html">monster_grunt_repel</a>
+<a href="../entity-guide/monster_handgrenade/index.html">monster_handgrenade</a>
+<a href="../entity-guide/monster_headcrab/index.html">monster_headcrab</a>
+<a href="../entity-guide/monster_hevsuit_dead/index.html">monster_hevsuit_dead</a>
+<a href="../entity-guide/monster_hgrunt_dead/index.html">monster_hgrunt_dead</a>
+<a href="../entity-guide/monster_houndeye/index.html">monster_houndeye</a>
+<a href="../entity-guide/monster_human_assassin/index.html">monster_human_assassin</a>
+<a href="../entity-guide/monster_human_grunt/index.html">monster_human_grunt</a>
+<a href="../entity-guide/monster_human_grunt_ally/index.html">monster_human_grunt_ally</a>
+<a href="../entity-guide/monster_human_grunt_ally_dead/index.html">monster_human_grunt_ally_dead</a>
+<a href="../entity-guide/monster_human_medic_ally/index.html">monster_human_medic_ally</a>
+<a href="../entity-guide/monster_human_torch_ally/index.html">monster_human_torch_ally</a>
+<a href="../entity-guide/monster_hwgrunt/index.html">monster_hwgrunt</a>
+<a href="../entity-guide/monster_hwgrunt_repel/index.html">monster_hwgrunt_repel</a>
+<a href="../entity-guide/monster_ichthyosaur/index.html">monster_ichthyosaur</a>
+<a href="../entity-guide/monster_kingpin/index.html">monster_kingpin</a>
+<a href="../entity-guide/monster_leech/index.html">monster_leech</a>
+<a href="../entity-guide/monster_male_assassin/index.html">monster_male_assassin</a>
+<a href="../entity-guide/monster_medic_ally_repel/index.html">monster_medic_ally_repel</a>
+<a href="../entity-guide/monster_miniturret/index.html">monster_miniturret</a>
+<a href="../entity-guide/monster_nihilanth/index.html">monster_nihilanth</a>
+<a href="../entity-guide/monster_osprey/index.html">monster_osprey</a>
+<a href="../entity-guide/monster_otis/index.html">monster_otis</a>
+<a href="../entity-guide/monster_otis_dead/index.html">monster_otis_dead</a>
+<a href="../entity-guide/monster_pitdrone/index.html">monster_pitdrone</a>
+<a href="../entity-guide/monster_rat/index.html">monster_rat</a>
+<a href="../entity-guide/monster_robogrunt/index.html">monster_robogrunt</a>
+<a href="../entity-guide/monster_robogrunt_repel/index.html">monster_robogrunt_repel</a>
+<a href="../entity-guide/monster_satchel/index.html">monster_satchel</a>
+<a href="../entity-guide/monster_scientist/index.html">monster_scientist</a>
+<a href="../entity-guide/monster_scientist_dead/index.html">monster_scientist_dead</a>
+<a href="../entity-guide/monster_sentry/index.html">monster_sentry</a>
+<a href="../entity-guide/monster_shockroach/index.html">monster_shockroach</a>
+<a href="../entity-guide/monster_shocktrooper/index.html">monster_shocktrooper</a>
+<a href="../entity-guide/monster_sitting_scientist/index.html">monster_sitting_scientist</a>
+<a href="../entity-guide/monster_snark/index.html">monster_snark</a>
+<a href="../entity-guide/monster_sqknest/index.html">monster_sqknest</a>
+<a href="../entity-guide/monster_stukabat/index.html">monster_stukabat</a>
+<a href="../entity-guide/monster_tentacle/index.html">monster_tentacle</a>
+<a href="../entity-guide/monster_torch_ally_repel/index.html">monster_torch_ally_repel</a>
+<a href="../entity-guide/monster_tripmine/index.html">monster_tripmine</a>
+<a href="../entity-guide/monster_turret/index.html">monster_turret</a>
+<a href="../entity-guide/monster_zombie/index.html">monster_zombie</a>
+<a href="../entity-guide/monster_zombie_barney/index.html">monster_zombie_barney</a>
+<a href="../entity-guide/monster_zombie_soldier/index.html">monster_zombie_soldier</a>
+<a href="../entity-guide/monstermaker/index.html">monstermaker</a>
+<a href="../entity-guide/multi_manager/index.html">multi_manager</a>
+<a href="../entity-guide/multisource/index.html">multisource</a>
+<a href="../entity-guide/op4mortar/index.html">op4mortar</a>
+<a href="../entity-guide/path_corner/index.html">path_corner</a>
+<a href="../entity-guide/path_condition_controller/index.html">path_condition_controller</a>
+<a href="../entity-guide/path_condition/index.html">path_condition</a>
+<a href="../entity-guide/path_waypoint/index.html">path_waypoint</a>
+<a href="../entity-guide/path_track/index.html">path_track</a>
+<a href="../entity-guide/player_loadsaved/index.html">player_loadsaved</a>
+<a href="../entity-guide/player_weaponstrip/index.html">player_weaponstrip</a>
+<a href="../entity-guide/scripted_sentence/index.html">scripted_sentence</a>
+<a href="../entity-guide/scripted_sequence/index.html">scripted_sequence</a>
+<a href="../entity-guide/speaker/index.html">speaker</a>
+<a href="../entity-guide/squadmaker/index.html">squadmaker</a>
+<a href="../entity-guide/target_cdaudio/index.html">target_cdaudio</a>
+<a href="../entity-guide/trigger_auto/index.html">trigger_auto</a>
+<a href="../entity-guide/trigger_camera/index.html">trigger_camera</a>
+<a href="../entity-guide/trigger_change_class/index.html">trigger_change_class</a>
+<a href="../entity-guide/trigger_changemaxammo/index.html">trigger_changemaxammo</a>
+<a href="../entity-guide/trigger_changemodel/index.html">trigger_changemodel</a>
+<a href="../entity-guide/trigger_changetarget/index.html">trigger_changetarget</a>
+<a href="../entity-guide/trigger_changesky/index.html">trigger_changesky</a>
+<a href="../entity-guide/trigger_changevalue/index.html">trigger_changevalue</a>
+<a href="../entity-guide/trigger_copyvalue/index.html">trigger_copyvalue</a>
+<a href="../entity-guide/trigger_condition/index.html">trigger_condition</a>
+<a href="../entity-guide/trigger_createentity/index.html">trigger_createentity</a>
+<a href="../entity-guide/trigger_cyclicobserver/index.html">trigger_cyclicobserver</a>
+<a href="../entity-guide/trigger_effect/index.html">trigger_effect</a>
+<a href="../entity-guide/trigger_entity_iterator/index.html">trigger_entity_iterator</a>
+<a href="../entity-guide/trigger_hurt_remote/index.html">trigger_hurt_remote</a>
+<a href="../entity-guide/trigger_load/index.html">trigger_load</a>
+<a href="../entity-guide/trigger_lookat/index.html">trigger_lookat</a>
+<a href="../entity-guide/trigger_numericdisplay/index.html">trigger_numericdisplay</a>
+<a href="../entity-guide/trigger_random/index.html">trigger_random</a>
+<a href="../entity-guide/trigger_random_time/index.html">trigger_random_time</a>
+<a href="../entity-guide/trigger_random_unique/index.html">trigger_random_unique</a>
+<a href="../entity-guide/trigger_relay/index.html">trigger_relay</a>
+<a href="../entity-guide/trigger_renameplayer/index.html">trigger_renameplayer</a>
+<a href="../entity-guide/trigger_respawn/index.html">trigger_respawn</a>
+<a href="../entity-guide/trigger_save/index.html">trigger_save</a>
+<a href="../entity-guide/trigger_script/index.html">trigger_script</a>
+<a href="../entity-guide/trigger_setcvar/index.html">trigger_setcvar</a>
+<a href="../entity-guide/trigger_setorigin/index.html">trigger_setorigin</a>
+<a href="../entity-guide/trigger_track_goal/index.html">trigger_track_goal</a>
+<a href="../entity-guide/trigger_vote/index.html">trigger_vote</a>
+<a href="../entity-guide/weapon_357/index.html">weapon_357</a>
+<a href="../entity-guide/weapon_9mmar/index.html">weapon_9mmAR</a>
+<a href="../entity-guide/weapon_9mmhandgun/index.html">weapon_9mmhandgun</a>
+<a href="../entity-guide/weapon_crossbow/index.html">weapon_crossbow</a>
+<a href="../entity-guide/weapon_crowbar/index.html">weapon_crowbar</a>
+<a href="../entity-guide/weapon_displacer/index.html">weapon_displacer</a>
+<a href="../entity-guide/weapon_eagle/index.html">weapon_eagle</a>
+<a href="../entity-guide/weapon_egon/index.html">weapon_egon</a>
+<a href="../entity-guide/weapon_gauss/index.html">weapon_gauss</a>
+<a href="../entity-guide/weapon_grapple/index.html">weapon_grapple</a>
+<a href="../entity-guide/weapon_handgrenade/index.html">weapon_handgrenade</a>
+<a href="../entity-guide/weapon_hornetgun/index.html">weapon_hornetgun</a>
+<a href="../entity-guide/weapon_m16/index.html">weapon_m16</a>
+<a href="../entity-guide/weapon_m249/index.html">weapon_m249</a>
+<a href="../entity-guide/weapon_medkit/index.html">weapon_medkit</a>
+<a href="../entity-guide/weapon_minigun/index.html">weapon_minigun</a>
+<a href="../entity-guide/weapon_pipewrench/index.html">weapon_pipewrench</a>
+<a href="../entity-guide/weapon_rpg/index.html">weapon_rpg</a>
+<a href="../entity-guide/weapon_satchel/index.html">weapon_satchel</a>
+<a href="../entity-guide/weapon_shockrifle/index.html">weapon_shockrifle</a>
+<a href="../entity-guide/weapon_shotgun/index.html">weapon_shotgun</a>
+<a href="../entity-guide/weapon_snark/index.html">weapon_snark</a>
+<a href="../entity-guide/weapon_sniperrifle/index.html">weapon_sniperrifle</a>
+<a href="../entity-guide/weapon_sporelauncher/index.html">weapon_sporelauncher</a>
+<a href="../entity-guide/weapon_tripmine/index.html">weapon_tripmine</a>
+<a href="../entity-guide/weapon_uzi/index.html">weapon_uzi</a>
+<a href="../entity-guide/weapon_uziakimbo/index.html">weapon_uziakimbo</a>
+<a href="../entity-guide/weaponbox/index.html">weaponbox</a>
+<a href="../entity-guide/world_items/index.html">world_items</a>
+<a href="../entity-guide/xen_hair/index.html">xen_hair</a>
+<a href="../entity-guide/xen_plantlight/index.html">xen_plantlight</a>
+<a href="../entity-guide/xen_spore_large/index.html">xen_spore_large</a>
+<a href="../entity-guide/xen_spore_medium/index.html">xen_spore_medium</a>
+<a href="../entity-guide/xen_spore_small/index.html">xen_spore_small</a>
+<a href="../entity-guide/xen_tree/index.html">xen_tree</a></p>
+</pre>
+  <pre class="column columnrefs"><h3 class="entitygroup">固体实体</h3>
+<p><a href="../entity-guide/worldspawn/index.html">worldspawn（地图设置）</a>
+<a href="../entity-guide/button_target/index.html">button_target</a>
+<a href="../entity-guide/env_bubbles/index.html">env_bubbles</a>
+<a href="../entity-guide/env_weather/index.html">env_weather</a>
+<a href="../entity-guide/func_breakable/index.html">func_breakable</a>
+<a href="../entity-guide/func_button/index.html">func_button</a>
+<a href="../entity-guide/func_clip/index.html">func_clip</a>
+<a href="../entity-guide/func_conveyor/index.html">func_conveyor</a>
+<a href="../entity-guide/func_detail/index.html">func_detail</a>
+<a href="../entity-guide/func_door/index.html">func_door</a>
+<a href="../entity-guide/func_door_rotating/index.html">func_door_rotating</a>
+<a href="../entity-guide/func_friction/index.html">func_friction</a>
+<a href="../entity-guide/func_group/index.html">func_group</a>
+<a href="../entity-guide/func_guntarget/index.html">func_guntarget</a>
+<a href="../entity-guide/func_healthcharger/index.html">func_healthcharger</a>
+<a href="../entity-guide/func_illusionary/index.html">func_illusionary</a>
+<a href="../entity-guide/func_ladder/index.html">func_ladder</a>
+<a href="../entity-guide/func_mirror/index.html">func_mirror</a>
+<a href="../entity-guide/func_monitor/index.html">func_monitor</a>
+<a href="../entity-guide/func_monsterclip/index.html">func_monsterclip</a>
+<a href="../entity-guide/func_mortar_field/index.html">func_mortar_field</a>
+<a href="../entity-guide/func_op4mortarcontroller/index.html">func_op4mortarcontroller</a>
+<a href="../entity-guide/func_pendulum/index.html">func_pendulum</a>
+<a href="../entity-guide/func_plat/index.html">func_plat</a>
+<a href="../entity-guide/func_platrot/index.html">func_platrot</a>
+<a href="../entity-guide/func_portal/index.html">func_portal</a>
+<a href="../entity-guide/func_pushable/index.html">func_pushable</a>
+<a href="../entity-guide/func_recharge/index.html">func_recharge</a>
+<a href="../entity-guide/func_rot_button/index.html">func_rot_button</a>
+<a href="../entity-guide/func_rotating/index.html">func_rotating</a>
+<a href="../entity-guide/func_tank/index.html">func_tank</a>
+<a href="../entity-guide/func_tankcontrols/index.html">func_tankcontrols</a>
+<a href="../entity-guide/func_tanklaser/index.html">func_tanklaser</a>
+<a href="../entity-guide/func_tankrocket/index.html">func_tankrocket</a>
+<a href="../entity-guide/func_tankmortar/index.html">func_tankmortar</a>
+<a href="../entity-guide/func_trackautochange/index.html">func_trackautochange</a>
+<a href="../entity-guide/func_trackchange/index.html">func_trackchange</a>
+<a href="../entity-guide/func_tracktrain/index.html">func_tracktrain</a>
+<a href="../entity-guide/func_traincontrols/index.html">func_traincontrols</a>
+<a href="../entity-guide/func_train/index.html">func_train</a>
+<a href="../entity-guide/func_wall/index.html">func_wall</a>
+<a href="../entity-guide/func_wall_toggle/index.html">func_wall_toggle</a>
+<a href="../entity-guide/func_water/index.html">func_water</a>
+<a href="../entity-guide/game_zone_player/index.html">game_zone_player</a>
+<a href="../entity-guide/info_hullshape/index.html">info_hullshape</a>
+<a href="../entity-guide/momentary_door/index.html">momentary_door</a>
+<a href="../entity-guide/momentary_rot_button/index.html">momentary_rot_button</a>
+<a href="../entity-guide/player_respawn_zone/index.html">player_respawn_zone</a>
+<a href="../entity-guide/trigger_autosave/index.html">trigger_autosave</a>
+<a href="../entity-guide/trigger_cameratarget/index.html">trigger_cameratarget</a>
+<a href="../entity-guide/trigger_cdaudio/index.html">trigger_cdaudio</a>
+<a href="../entity-guide/trigger_changelevel/index.html">trigger_changelevel</a>
+<a href="../entity-guide/trigger_counter/index.html">trigger_counter</a>
+<a href="../entity-guide/trigger_endsection/index.html">trigger_endsection</a>
+<a href="../entity-guide/trigger_gravity/index.html">trigger_gravity</a>
+<a href="../entity-guide/trigger_hurt/index.html">trigger_hurt</a>
+<a href="../entity-guide/trigger_monsterjump/index.html">trigger_monsterjump</a>
+<a href="../entity-guide/trigger_multiple/index.html">trigger_multiple</a>
+<a href="../entity-guide/trigger_once/index.html">trigger_once</a>
+<a href="../entity-guide/trigger_push/index.html">trigger_push</a>
+<a href="../entity-guide/trigger_teleport/index.html">trigger_teleport</a>
+<a href="../entity-guide/trigger_transition/index.html">trigger_transition</a></p>
+</pre>
+</div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../index.html" class="navbar-brand mr-10">
+                    <img src="../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+
+<ul class="tree">
+  <li><a href="../index.html" class="">首页</a></li>
+  <li><a href="../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+<li><a href="../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+<li><a href="../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+<li><a href="../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+<li><a href="../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+<li><a href="../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+<li><a href="../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+<li><a href="../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+<li><a href="../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+<li><a href="../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+<li><a href="../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+<li><a href="../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../about/index.html" class="">关于</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+    <script>window.__SC_SEARCH_ROOT__ = "../";</script>
+    <script src="../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../assets/site/search-index.js"></script>
+    <script src="../assets/site/search-local.js"></script>
+</body>
+</html>
