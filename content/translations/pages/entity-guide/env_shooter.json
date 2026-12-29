@@ -1,0 +1,70 @@
+{
+  "page": "entity-guide/env_shooter",
+  "units": [
+    {
+      "key": "484d6c8042",
+      "src": "The env_shooter entity allows to emit a model or sprite of your choice and shoot it into a certain direction (Pitch Yaw Roll), at a certain velocity. Sprites aren't specifically supported, though.",
+      "zh": "env_shooter 实体允许你发射所选模型或精灵，以一定速度将其射向特定方向（俯仰 偏航 翻滚）。不过精灵并未得到专门支持。"
+    },
+    {
+      "key": "5cdabf136a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_shooter so other entities can trigger it to start shooting sprites or models. Every trigger use-type works uniformly. Can't be triggered when model/sprite shooting is in progress. Can be kill-targeted but gibs stay.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_shooter 的名称，以便其他实体可以触发它开始发射精灵或模型。所有触发使用类型的作用都相同。当 model/sprite 发射进行中时无法触发。可被作为移除目标，但碎块会保留。"
+    },
+    {
+      "key": "0637fd952f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model or Sprite name</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">shootmodel</kbd> : Set a model or sprite to shoot, preferably model. Path starts at modification's directory e.g. 'models/gib_skull.mdl' for models or 'sprites/glow03.spr' for sprites. Sprites path must be specified by hand or copied from elsewhere e.g. env_sprite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型或精灵名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">shootmodel</kbd> : 设置要发射的模型或精灵，最好使用模型。路径从模组的目录开始，例如模型使用 'models/gib_skull.mdl'，精灵使用 'sprites/glow03.spr'。精灵路径必须手动指定或从其他地方复制，例如 env_sprite。"
+    },
+    {
+      "key": "8f6d70be21",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Material Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">shootsounds</kbd> : Sound-set to be used for when gibs collide with stuff.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>材质音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">shootsounds</kbd> : 碎块与其他物体碰撞时使用的音效集。"
+    },
+    {
+      "key": "782c0f4460",
+      "src": "<b>-1</b> : None",
+      "zh": "<b>-1</b> : 无"
+    },
+    {
+      "key": "ae88052f02",
+      "src": "<b>4</b> : Concrete",
+      "zh": "<b>4</b> : 混凝土"
+    },
+    {
+      "key": "6526953bb4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Gib Scale</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">scale</kbd> : Scaling-factor for the models and sprites shot.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>碎块缩放</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">scale</kbd> : 所发射模型和精灵的缩放系数。"
+    },
+    {
+      "key": "812822aa7a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Gib Skin</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">skin</kbd> : Model sub-skin to be used. Leave at 0 if there are none.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>碎块皮肤</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">skin</kbd> : 要使用的模型子皮肤。如果没有子皮肤，请保持为 0。"
+    },
+    {
+      "key": "5441191378",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Repeatable</span> : If set, the env_shooter can be used more than once.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Repeatable</span> : 如果设置，env_shooter 可以被多次使用。"
+    },
+    {
+      "key": "406f5ad6a4",
+      "src": "If your delay between shots is 0, the game will increase it notably; 0.01 works, though.",
+      "zh": "如果你的两次射击之间的延迟为 0，游戏会显著增大它；不过 0.01 是可行的。"
+    },
+    {
+      "key": "d62a018160",
+      "src": "Render-modes and -amount can be used to be applied to the gibs.",
+      "zh": "可以使用渲染模式和渲染量，将其应用到碎块上。"
+    },
+    {
+      "key": "5661937623",
+      "src": "When shooting sprites, they often appear at the origin of the world.",
+      "zh": "发射精灵时，它们经常出现在世界原点。"
+    },
+    {
+      "key": "8d3305362a",
+      "src": "Animated sprites won't animate. Model animations don't play, either.",
+      "zh": "动画精灵不会播放动画。模型动画也不会播放。"
+    }
+  ]
+}

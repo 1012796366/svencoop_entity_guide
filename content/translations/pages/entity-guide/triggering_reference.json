@@ -1,0 +1,985 @@
+{
+  "page": "entity-guide/triggering_reference",
+  "units": [
+    {
+      "key": "076700ae4f",
+      "src": "Triggering is essential to put some life and interactivity in map. Many entities can trigger it's target, but triggering from different entities might have different results, mostly because of the Use-type of trigger (also refered to as \"Trigger State\"). In most cases 'Toggle' use-type is used, but keep in mind that is not always a case and it may confuse mapper when something isn't working as expected. This guide will show you how exactly each entity handles different use-types in trigger signal it receives (input) as well as which use-types are used in outgoing trigger signals (output).",
+      "zh": "触发对于为地图增添生机和互动性至关重要。许多实体都能触发其目标，但来自不同实体的触发可能产生不同的结果，主要取决于触发的使用类型（也称为“触发状态”）。大多数情况下使用的是“切换”使用类型，但请记住并非总是如此，当某些功能没有按预期工作时，这可能会让地图制作者感到困惑。本指南将展示每个实体如何处理其接收到的触发信号（输入）中的不同使用类型，以及在发出的触发信号（输出）中使用哪些使用类型。"
+    },
+    {
+      "key": "522deed28a",
+      "src": "<b><font color=\"#ffffff\">Entity name</font></b>",
+      "zh": "<b><font color=\"#ffffff\">实体名称</font></b>"
+    },
+    {
+      "key": "a09363f16b",
+      "src": "<b><font color=\"#ffffff\">On Receive Inputs</font></b>",
+      "zh": "<b><font color=\"#ffffff\">接收输入时</font></b>"
+    },
+    {
+      "key": "0d9e1e94e0",
+      "src": "<b><font color=\"#ffffff\">Sending Outputs</font></b>",
+      "zh": "<b><font color=\"#ffffff\">发送输出</font></b>"
+    },
+    {
+      "key": "624c82db94",
+      "src": "<font color=\"#00ff00\">On</font><font>, </font><font color=\"#ffff00\">Toggle</font><font>,</font> <font color=\"#cc0000\">Off</font> <font>-&gt; Play animation</font><br> <font color=\"#ffffff\">Kill </font><font>-&gt; Destroy (but animation continues)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、 </font><font color=\"#ffff00\">切换</font><font>、</font> <font color=\"#cc0000\">关闭</font> <font>-&gt; 播放动画</font><br> <font color=\"#ffffff\">移除 </font><font>-&gt; 摧毁（但动画会继续）</font>"
+    },
+    {
+      "key": "5d7f978b00",
+      "src": "<font color=\"#9fc5e8\">Target</font><font> -&gt; OnAnimationEnd (</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font> -&gt; OnAnimationEnd （</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "2d8889fdc4",
+      "src": "<font color=\"#00ff00\">On</font><font> -&gt; Play sound- </font><font size=\"3\" style=\"\">works only when there was any other input last time.</font><br> <font color=\"#ffff00\">Toggle</font><font> -&gt; Play/stop sound</font><br> <font color=\"#cc0000\">Off</font><font> -&gt; Stop sound</font><br> <font color=\"#ffffff\">Kill </font><font>-&gt; Destroy (stop the sound if it's playing)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font> -&gt; 播放音效——</font><font size=\"3\" style=\"\">仅当上一次接收过其他输入时有效。</font><br> <font color=\"#ffff00\">切换</font><font> -&gt; 播放/停止音效（Play/stop）</font><br> <font color=\"#cc0000\">关闭</font><font> -&gt; 停止音效</font><br> <font color=\"#ffffff\">移除 </font><font>-&gt; 摧毁（如果音效正在播放则停止它）</font>"
+    },
+    {
+      "key": "655010a78a",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Play&nbsp;</font>music<br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt;&nbsp;</font>Play/stop music<br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Stop&nbsp;</font>music<font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font>(stop the music if it's playing)",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 播放&nbsp;</font>音乐<br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt;&nbsp;</font>Play/stop 音乐<br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 停止&nbsp;</font>音乐<font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font>（如果音乐正在播放，则停止音乐）"
+    },
+    {
+      "key": "455839e50c",
+      "src": "all&nbsp;<astyle>ammo_ <div style=\"text-align:center;margin-right:auto;margin-left:auto\"></div> </astyle>",
+      "zh": "所有&nbsp;<astyle>ammo_ <div style=\"text-align:center;margin-right:auto;margin-left:auto\"></div> </astyle>"
+    },
+    {
+      "key": "8d1892d7e5",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt; (!activator) Pick up (if possible)<br> </font><font color=\"#666666\">Off&nbsp;-&gt;&nbsp;nothing</font><br> <font color=\"#ffffff\">Kill </font><font>-&gt; Destroy (remove ammo, it won't respawn)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt; 由激活者 (!activator) 拾取（如果可能）<br> </font><font color=\"#666666\">关闭&nbsp;-&gt;&nbsp;无</font><br> <font color=\"#ffffff\">移除 </font><font>-&gt; 摧毁（移除弹药，它不会重生）</font>"
+    },
+    {
+      "key": "d73f40f9c5",
+      "src": "<font color=\"#666666\">Target -&gt; nothing</font><br> <font color=\"#666666\">Kill Target -&gt;&nbsp;nothing</font>",
+      "zh": "<font color=\"#666666\">目标 -&gt; 无操作</font><br> <font color=\"#666666\">移除目标 -&gt;&nbsp;无操作</font>"
+    },
+    {
+      "key": "06cea8552a",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Cycle animation</font><br> <font color=\"#ffffff\">Kill</font><font> -&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 循环播放动画</font><br> <font color=\"#ffffff\">移除</font><font> -&gt; 摧毁</font>"
+    },
+    {
+      "key": "793583daca",
+      "src": "<span style=\"color:rgb(102,102,102)\">On</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Toggle</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Off</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing<br> </span><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (remove emitter and fog)</font>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">开启</span><span style=\"color:rgb(102,102,102)\">、</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">切换</span><span style=\"color:rgb(102,102,102)\">、</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">关闭</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无<br> </span><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（移除发射器和迷雾）</font>"
+    },
+    {
+      "key": "c94371c45d",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Enable beam (may be delayed a bit)</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Enable/disable beam&nbsp;</font><span style=\"\">(may be delayed a bit)</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Disable beam&nbsp;</font><span style=\"\">(may be delayed a bit)</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开启光束（可能会稍有延迟）</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; Enable/disable 光束&nbsp;</font><span style=\"\">（可能会稍有延迟）</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 禁用光束&nbsp;</font><span style=\"\">（可能会稍有延迟）</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "516edddaba",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Spawn model (if no model already spawned)</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (spawned models are not removed)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 生成模型（如果尚未生成模型）</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（已生成的模型不会被移除）</font>"
+    },
+    {
+      "key": "a790782c54",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Emit blood</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (spawned blood streams are not removed)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 发射血液</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（已生成的血液流不会被移除）</font>"
+    },
+    {
+      "key": "46c8fc1a4a",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Emit explosion</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font><span style=\"\">(explosion effect is not removed)</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 产生爆炸</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style=\"\">（爆炸效果不会被移除）</span>"
+    },
+    {
+      "key": "aabc6f98be",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Start fade (override previous fading)</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font><span style=\"\">(remove entity but leave the fade effect)</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 开始淡出（覆盖先前的淡出）</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style=\"\">（移除实体但保留淡出效果）</span>"
+    },
+    {
+      "key": "ada1e3c7b8",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Turn fog on</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Turn fog on/off</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Turn fog off</font><br> <font color=\"#ffffff\">Kill&nbsp;</font><font>-&gt; Destroy (remove fog as well)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开启雾气</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 切换雾气 on/off</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 关闭雾气</font><br> <font color=\"#ffffff\">移除&nbsp;</font><font>-&gt; 摧毁（同时移除雾气）</font>"
+    },
+    {
+      "key": "5fb429a149",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Emit funnel</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (funnel is not removed)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 发射漏斗</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（漏斗不会被移除）</font>"
+    },
+    {
+      "key": "30a2d594d2",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Set global variable</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (only entity is removed)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 设置全局变量</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（仅移除实体本身）</font>"
+    },
+    {
+      "key": "b214fc9475",
+      "src": "<font color=\"#9fc5e8\">Global State to Set</font><font>&nbsp;-&gt; OnTrigger (</font><font color=\"#00ffff\">SetGlobalViariable</font><font>)</font>",
+      "zh": "<font color=\"#9fc5e8\">要设置的全局状态</font><font>&nbsp;-&gt; OnTrigger（</font><font color=\"#00ffff\">SetGlobalViariable</font><font>）</font>"
+    },
+    {
+      "key": "9f849350e7",
+      "src": "<span style=\"color:rgb(102,102,102)\">On</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Toggle</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Off</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><br> <font color=\"#ffffff\">Kill&nbsp;</font><font>-&gt; Destroy</font>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">开启</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">切换</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">关闭</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><br> <font color=\"#ffffff\">移除&nbsp;</font><font>-&gt; 摧毁</font>"
+    },
+    {
+      "key": "c8e4bcab5c",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Enable beam</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Enable/disable beam</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Disable beam</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开启光束</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; Enable/disable 光束</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 禁用光束</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "e19ddda15e",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Apply render mode to target</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (render mode is still applied)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 将渲染模式应用到目标</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（渲染模式仍会保留）</font>"
+    },
+    {
+      "key": "8a5099424c",
+      "src": "<span style=\"color:rgb(102,102,102)\">Target -&gt; nothing (used for something else)</span>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">目标 -&gt; 无（用于其他用途）</span>"
+    },
+    {
+      "key": "1f1941ccbc",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt;&nbsp;</font>Apply render mode to target<br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt;&nbsp;</font>Apply render mode to target<br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt;&nbsp;</font>Revert render mode changes<font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt;&nbsp;</font>Destroy (revert render mode changes if active)",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt;&nbsp;</font>对目标应用渲染模式<br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt;&nbsp;</font>对目标应用渲染模式<br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt;&nbsp;</font>还原渲染模式更改<font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt;&nbsp;</font>摧毁（如果渲染模式更改已生效，则还原）"
+    },
+    {
+      "key": "e70865aea3",
+      "src": "<font color=\"#666666\">Target -&gt; nothing (used for something else)</font>",
+      "zh": "<font color=\"#666666\">目标 -&gt; 无操作（用于其他用途）</font>"
+    },
+    {
+      "key": "7dbe55ed8b",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Play sentence (overlap if mutli-triggered)</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (only emitter is removed, announce end itself)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 播放语句（多次触发时重叠播放）</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（仅移除发射器，播报会自行结束）</font>"
+    },
+    {
+      "key": "91237db151",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnSentenceStart (</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Same as Received</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnSentenceStart（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">与收到的一致</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "24cffb233d",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Shake (override current shake)</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (only emitter is removed, shake is still active)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 震动（覆盖当前震动）</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（仅移除发射器，震动仍会持续）</font>"
+    },
+    {
+      "key": "56a30d582f",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Spawn models (not while spawning)</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (only emitter is removed, gibs still exist)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 生成模型（生成期间除外）</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（仅移除发射器，碎块仍然存在）</font>"
+    },
+    {
+      "key": "d1c4c4d33d",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Search inside radius to apply sound effects (only when use only and radius are specified)<br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (only emitter is removed, effect still remain)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 在半径内搜索以施加音效（仅在指定了仅限使用者且指定了半径时）<br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（仅移除发射器，效果仍然保留）</font>"
+    },
+    {
+      "key": "3389dad8a7",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Toggle/Turn on sparks<br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 切换电火花（Toggle/Turn）<br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "5d8acd68a8",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Turn sprite on</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Turn sprite on/off</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Turn sprite off</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开启精灵</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 将精灵切换为 on/off</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 关闭精灵</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "1c7138c886",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Start train moving</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Start/stop train moving</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Stop train moving</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (train gets destroyed, but sprite remains)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 让列车开始移动</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 列车移动/停止（Start/stop）</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 停止列车移动</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（列车会被摧毁，但精灵仍会保留）</font>"
+    },
+    {
+      "key": "ae627ba14e",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Spawn monster (if space available)<br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (monster in queue won't spawn)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 生成怪物（如果有可用空间）<br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（队列中的怪物不会生成）</font>"
+    },
+    {
+      "key": "7424554c72",
+      "src": "<span style=\"color:rgb(102,102,102)\">Target -&gt; nothing</span>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">目标 -&gt; 无</span>"
+    },
+    {
+      "key": "4b1e89cf18",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Increase counter by 1</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Decrease counter by 1<br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (entity and data)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 计数器加 1</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 计数器减 1<br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（实体与数据一并移除）</font>"
+    },
+    {
+      "key": "c8c943465a",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnHitMax/OnOverMax (</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt; OnHitMax/</font><span style=\"\">OnOverMax</span><font style=\"background-color:transparent\">&nbsp;(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Destroy</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnHitMax/OnOverMax（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt; OnHitMax/</font><span style=\"\">OnOverMax</span><font style=\"background-color:transparent\">&nbsp;（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">摧毁</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "bb750dcd00",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Set the counter to a new value<br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 将计数器设为新值<br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "b8357ec614",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnValueSet (</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)</span><span style=\"color:rgb(102,102,102)\"><br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnValueSet</span><font style=\"background-color:transparent\">&nbsp;(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Destroy</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnValueSet（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">）</span><span style=\"color:rgb(102,102,102)\"><br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnValueSet</span><font style=\"background-color:transparent\">&nbsp;（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">摧毁</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "f2c07eb2c6",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; End the map<br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 结束地图<br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "7d0e6581f1",
+      "src": "<font color=\"#9fc5e8\">Min Target</font><font>&nbsp;-&gt; OnHitMin (</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">On</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Max Target</font><font>&nbsp;-&gt; OnHitMax</font><font style=\"background-color:transparent\">&nbsp;(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">On</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">最小目标</font><font>&nbsp;-&gt; OnHitMin （</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">开启</font></span><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">最大目标</font><font>&nbsp;-&gt; OnHitMax</font><font style=\"background-color:transparent\">&nbsp;（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">开启</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "406082880f",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Modify Inventory<br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (only entity, not given items)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 修改物品栏<br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（仅移除实体，不会收回已给予的物品）</font>"
+    },
+    {
+      "key": "a1afa0d29e",
+      "src": "<span style=\"color:rgb(102,102,102)\">Target -&gt; nothing<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt; OnEquipModify</font><font style=\"background-color:transparent\">&nbsp;(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Destroy</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">目标 -&gt; 无操作<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt; OnEquipModify</font><font style=\"background-color:transparent\">&nbsp;（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">摧毁</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "0ffbccdc16",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Apply damage</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 施加伤害</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "480cd6c650",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnDamageDeal (</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Same as Received</font></span><span style=\"background-color:transparent\">)</span><span style=\"color:rgb(102,102,102)\"><br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnDamageDeal</span><font style=\"background-color:transparent\">&nbsp;(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Destroy</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnDamageDeal（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">与收到的相同</font></span><span style=\"background-color:transparent\">)</span><span style=\"color:rgb(102,102,102)\"><br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnDamageDeal</span><font style=\"background-color:transparent\">&nbsp;（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">摧毁</font></span><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "ff5930d41f",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Apply points</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 应用积分</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "feac3ead29",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; </font><font color=\"#666666\">&lt;Not Tested&gt;</font><span style=\"color:rgb(102,102,102)\"><br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"color:rgb(102,102,102)\">&lt;</span><span style=\"color:rgb(102,102,102)\">Not Tested&gt;</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; </font><font color=\"#666666\">&lt;未测试&gt;</font><span style=\"color:rgb(102,102,102)\"><br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"color:rgb(102,102,102)\">&lt;</span><span style=\"color:rgb(102,102,102)\">未测试&gt;</span>"
+    },
+    {
+      "key": "82794747fd",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Show text (override previous text on the same channel)</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font><span style=\"\">(remove entity but leave the text effect)</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 显示文本（覆盖同一通道上的先前文本）</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style=\"\">（移除实体但保留文本效果）</span>"
+    },
+    {
+      "key": "52aea69047",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnDisplayText (</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)</span><span style=\"color:rgb(102,102,102)\"><br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnDisplayText</span><font style=\"background-color:transparent\">&nbsp;(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Destroy</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnDisplayText （</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">）</span><span style=\"color:rgb(102,102,102)\"><br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnDisplayText</span><font style=\"background-color:transparent\">&nbsp;（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">摧毁</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "4dd76c9a1a",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Spawn gibs (not while spawning)</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (only emitter is removed, gibs still exist)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 生成碎块（生成期间除外）</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（仅移除发射器，碎块仍然存在）</font>"
+    },
+    {
+      "key": "d9e5a61d48",
+      "src": "<span style=\"color:rgb(102,102,102)\">On</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Toggle</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Off</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><br> <font color=\"#ffffff\">Kill&nbsp;</font><font>-&gt; Destroy node</font>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">开启</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">切换</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">关闭</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><br> <font color=\"#ffffff\">移除&nbsp;</font><font>-&gt; 摧毁节点</font>"
+    },
+    {
+      "key": "9dd91cf972",
+      "src": "<font color=\"#9fc5e8\">Fire on Approach</font><span style=\"color:rgb(102,102,102)\"> </span><font>-&gt;&nbsp;</font><font>OnReachNode (</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">接近时触发</font><span style=\"color:rgb(102,102,102)\"> </span><font>-&gt;&nbsp;</font><font>OnReachNode（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "739964999b",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Enable spawnpoint</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Enable/Disable spawnpoint</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Disable spawnpoint</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (players can't spawn here anymore)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 启用出生点</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; Enable/Disable 出生点</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 禁用出生点</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（玩家无法再在此生成）</font>"
+    },
+    {
+      "key": "9fa0468935",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnSpawned (</font><font color=\"#00ffff\">Trigger&nbsp;<span style=\"background-color:transparent\">State Value</span></font><span style=\"background-color:transparent\">)<br> &lt;only if </span><span style=\"background-color:transparent\"><font color=\"#6aa84f\">Trigger on Spawn</font></span><span style=\"background-color:transparent\"> selected&gt;</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnSpawned（</font><font color=\"#00ffff\">触发&nbsp;<span style=\"background-color:transparent\">状态值</span></font><span style=\"background-color:transparent\">）<br> &lt;仅在选中 </span><span style=\"background-color:transparent\"><font color=\"#6aa84f\">生成时触发</font></span><span style=\"background-color:transparent\"> 时适用&gt;</span>"
+    },
+    {
+      "key": "a774a71d9f",
+      "src": "<span style=\"color:rgb(102,102,102)\">On</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Toggle</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Off</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><br> <font color=\"#ffffff\">Kill&nbsp;</font><font>-&gt; Destroy, may cause crash (entities targetting it won't lose this point as a target)</font>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">开启</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">切换</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">关闭</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><br> <font color=\"#ffffff\">移除&nbsp;</font><font>-&gt; 摧毁，可能导致崩溃（以它为目标的实体不会失去这个目标点）</font>"
+    },
+    {
+      "key": "a716eae1d1",
+      "src": "<span style=\"color:rgb(102,102,102)\">On</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Toggle</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Off</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><br> <font color=\"#ffffff\">Kill&nbsp;</font><font>-&gt; Destroy destination</font>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">开启</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">切换</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">关闭</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><br> <font color=\"#ffffff\">移除&nbsp;</font><font>-&gt; 摧毁目的地</font>"
+    },
+    {
+      "key": "9b4d1c7a5a",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnSpawned (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)<br> &lt;only if&nbsp;</span><span style=\"background-color:transparent\"><font color=\"#6aa84f\">Trigger on Arrival</font></span><span style=\"background-color:transparent\">&nbsp;selected&gt;</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnSpawned（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）<br> &lt;仅在选中&nbsp;</span><span style=\"background-color:transparent\"><font color=\"#6aa84f\">到达时触发</font></span><span style=\"background-color:transparent\">&nbsp;时适用&gt;</span>"
+    },
+    {
+      "key": "51012125c7",
+      "src": "all&nbsp;<a style=\"text-decoration:none;text-align:justify;background-color:transparent\">items_</a><br> <br> except following:",
+      "zh": "所有&nbsp;<a style=\"text-decoration:none;text-align:justify;background-color:transparent\">items_</a><br> <br> 但以下除外："
+    },
+    {
+      "key": "70d6da8cd2",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt; (!activator) Pick up (if possible)<br> </font><font color=\"#666666\">Off&nbsp;-&gt;&nbsp;nothing</font><br> <font color=\"#ffffff\">Kill&nbsp;</font><font>-&gt; Destroy (remove item, it won't respawn)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt; !activator（激活者）拾取（如果可能）<br> </font><font color=\"#666666\">关闭&nbsp;-&gt;&nbsp;无操作</font><br> <font color=\"#ffffff\">移除&nbsp;</font><font>-&gt; 摧毁（移除物品，它不会重生）</font>"
+    },
+    {
+      "key": "44e4863394",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnPickedUp (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span><br> <font color=\"#666666\">Kill Target -&gt;&nbsp;nothing</font>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnPickedUp（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">)</span><br> <font color=\"#666666\">移除目标 -&gt;&nbsp;无操作</font>"
+    },
+    {
+      "key": "16eea3b2dd",
+      "src": "<span style=\"color:rgb(102,102,102)\">On</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Toggle</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Off</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><br> <font color=\"#ffffff\">Kill&nbsp;</font><font>-&gt; Destroy item</font>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">开启</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">切换</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">关闭</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><br> <font color=\"#ffffff\">移除&nbsp;</font><font>-&gt; 摧毁物品</font>"
+    },
+    {
+      "key": "97b1426449",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnTouched (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp; &nbsp; OnAirEnd&nbsp;</span></span></span></span></span><font>(</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt; OnTouched (</font><font color=\"#00ffff\">Destroy</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnTouched（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp; &nbsp; OnAirEnd&nbsp;</span></span></span></span></span><font>（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt; OnTouched（</font><font color=\"#00ffff\">摧毁</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "17be88580c",
+      "src": "<span style=\"color:rgb(102,102,102)\">On</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Toggle</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Off, Kill</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">开启</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">切换</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">关闭、移除</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span>"
+    },
+    {
+      "key": "9aac64eb2b",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">(!activator) Pick up (if possible)</span><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Pick up/drop item</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Force Drop Item</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (remove from inventory if equipped)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">!activator（激活者）拾取（如果可能）</span><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 拾取/放下 up/drop 物品</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 强制丢弃物品</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（如果已装备，则从物品栏中移除）</font>"
+    },
+    {
+      "key": "03d53d2183",
+      "src": "<font color=\"#9fc5e8\">All Target</font><font>&nbsp;-&gt; Different </font><font color=\"#a64d79\">Target</font><font> Fields (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">所有目标</font><font>&nbsp;-&gt; 不同的 </font><font color=\"#a64d79\">目标</font><font> 字段（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "012f401ded",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Turn light on</span><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Toggle light</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Turn light off</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (lightstyle won't be turned off)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">开灯</span><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 切换灯光</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 关灯</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（光照样式不会被关闭）</font>"
+    },
+    {
+      "key": "02f5957762",
+      "src": "<span style=\"color:rgb(102,102,102)\">Target -&gt; nothing, makes light untoggleable</span>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">目标 -&gt; 无操作（用于其他用途）</span>"
+    },
+    {
+      "key": "1342b184f2",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Turn light on (-noskyfix required)</span><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Toggle light&nbsp;</font><span style=\"\">(-noskyfix required)</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Turn light off&nbsp;</font><span style=\"\">(-noskyfix required)</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (lightstyle won't be turned off)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">开灯（需要 -noskyfix）</span><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 切换灯光&nbsp;</font><span style=\"\">（需要 -noskyfix）</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 关灯&nbsp;</font><span style=\"\">（需要 -noskyfix）</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（光照样式不会被关闭）</font>"
+    },
+    {
+      "key": "57175829af",
+      "src": "<astyle>all monsters_<br> <br> <br> except following:</astyle>",
+      "zh": "<astyle>所有 monsters_<br> <br> <br> 但以下除外：</astyle>"
+    },
+    {
+      "key": "8beacf26c5",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Enable monster (only with</span><font color=\"#6aa84f\"> Start Inactive </font><span style=\"\">flag)</span><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Disable/Enable monster&nbsp;</font><span style=\"\">(only with</span><font color=\"#6aa84f\">&nbsp;Start Inactive&nbsp;</font><span style=\"\">flag)</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Disable monster&nbsp;</font><span style=\"\">(only with</span><font color=\"#6aa84f\">&nbsp;Start Inactive&nbsp;</font><span style=\"\">flag)</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">启用怪物（仅在使用</span><font color=\"#6aa84f\"> 初始未激活 </font><span style=\"\">标记时）</span><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; Disable/Enable 怪物&nbsp;</font><span style=\"\">（仅在使用</span><font color=\"#6aa84f\">&nbsp;初始未激活&nbsp;</font><span style=\"\">标记时）</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 禁用怪物&nbsp;</font><span style=\"\">（仅在使用</span><font color=\"#6aa84f\">&nbsp;初始未激活&nbsp;</font><span style=\"\">标记时）</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "6fdac226da",
+      "src": "<span style=\"color:rgb(102,102,102)\">Target -&gt; nothing (used for something else)<br> </span><font color=\"#9fc5e8\">Trigger Condition Target</font><font>&nbsp;-&gt; <br> Depends on&nbsp;</font><font color=\"#a64d79\">Trigger Condition</font><font>&nbsp;setting (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">目标 -&gt; 无（用于其他用途）<br> </span><font color=\"#9fc5e8\">触发条件目标</font><font>&nbsp;-&gt; <br> 取决于&nbsp;</font><font color=\"#a64d79\">触发条件</font><font>&nbsp;的设置（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "7b771faa57",
+      "src": "all _repelling monsters",
+      "zh": "所有 _repelling 怪物"
+    },
+    {
+      "key": "b7fa2e67b5",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Repelling</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 绳降</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "1ec2aaa8ed",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Detonate</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (it won't explode, laser stays- it's a bug)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 引爆</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（它不会爆炸，激光会保留——这是一个 bug）</font>"
+    },
+    {
+      "key": "58fcee5d08",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Turn spawner on/single spawn (</font><font color=\"#6aa84f\">Cyclic</font><font>&nbsp;mode only)</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Toggle spawner/</font><font>single spawn (</font><font color=\"#6aa84f\">Cyclic</font><font>&nbsp;mode only)</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Turn spawner off/</font><font>single spawn (</font><font color=\"#6aa84f\">Cyclic</font><font>&nbsp;mode only)</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (it won't kill spawned entities)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开启生成器/on/single 生成（</font><font color=\"#6aa84f\">循环</font><font>&nbsp;模式）</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 切换生成器/</font><font>单次生成（</font><font color=\"#6aa84f\">循环</font><font>&nbsp;模式）</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 关闭生成器/</font><font>单次生成（</font><font color=\"#6aa84f\">循环</font><font>&nbsp;模式）</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（不会杀死已生成的实体）</font>"
+    },
+    {
+      "key": "8aecd99bbc",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnSpawnMonster (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnSpawnMonster （</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "bdd227c18e",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Run</font><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy (also terminate all running actions)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 运行</font><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁（同时终止所有正在运行的动作）</font>"
+    },
+    {
+      "key": "547e7f2ae3",
+      "src": "<font color=\"#9fc5e8\">Value</font><font>&nbsp;-&gt; OnTrigger (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Value</font><font>&nbsp;</font><font color=\"#9fc5e8\">with '#0' ending</font><font>-&gt;&nbsp;</font><span style=\"\">OnTrigger</span><font>&nbsp;(</font><font color=\"#00ffff\">Off</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Value</font><font>&nbsp;</font><font color=\"#9fc5e8\">with '#1' ending</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnTrigger&nbsp;</span><font>(</font><font color=\"#00ffff\">On</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Value</font><font>&nbsp;</font><font color=\"#9fc5e8\">with '#2' ending</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnTrigger</span><font>&nbsp;(</font><font color=\"#00ffff\">Kill</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">值</font><font>&nbsp;-&gt; OnTrigger （</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">值</font><font>&nbsp;</font><font color=\"#9fc5e8\">以 '#0' 结尾</font><font>-&gt;&nbsp;</font><span style=\"\">OnTrigger</span><font>&nbsp;（</font><font color=\"#00ffff\">关闭</font><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">值</font><font>&nbsp;</font><font color=\"#9fc5e8\">以 '#1' 结尾</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnTrigger&nbsp;</span><font>（</font><font color=\"#00ffff\">开启</font><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">值</font><font>&nbsp;</font><font color=\"#9fc5e8\">以 '#2' 结尾</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnTrigger</span><font>&nbsp;（</font><font color=\"#00ffff\">移除</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "5782bad87a",
+      "src": "<span style=\"\">All&nbsp;</span><font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>but only \"target\" inputs -&gt; Trigger/Unlock</font><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy (don't use it on multisource)<br> </font><font color=\"#ff00ff\">Reset </font><font>(func_button only)&nbsp;</font><span style=\"\">-&gt;&nbsp;</span><span style=\"\">Lock</span>",
+      "zh": "<span style=\"\">所有&nbsp;</span><font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>但仅 \"target\" 输入 -&gt; Trigger/Unlock</font><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁（不要在 multisource 上使用）<br> </font><font color=\"#ff00ff\">重置 </font><font>（仅 func_button）&nbsp;</font><span style=\"\">-&gt;&nbsp;</span><span style=\"\">锁定</span>"
+    },
+    {
+      "key": "66d6b3af25",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnEveryInputReceived (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)<br> </span><span style=\"color:rgb(159,197,232)\">@Slave*</span><font>&nbsp;-&gt; OnEveryInputReceived (</font><font color=\"#00ffff\">Unlock</font><span style=\"background-color:transparent\">)<br> </span><span style=\"color:rgb(159,197,232)\">@Slave*</span><font>&nbsp;-&gt; OnAnyInputMissing (</font><font color=\"#00ffff\">Lock</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnEveryInputReceived （</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）<br> </span><span style=\"color:rgb(159,197,232)\">@Slave*</span><font>&nbsp;-&gt; OnEveryInputReceived （</font><font color=\"#00ffff\">解锁</font><span style=\"background-color:transparent\">）<br> </span><span style=\"color:rgb(159,197,232)\">@Slave*</span><font>&nbsp;-&gt; OnAnyInputMissing （</font><font color=\"#00ffff\">锁定</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "ef36820fbf",
+      "src": "<font color=\"#00ff00\">On</font><font>-&gt; Shot the mortar<br> </font><font color=\"#666666\">Toggle,&nbsp;Off&nbsp;-&gt;&nbsp;nothing</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>-&gt; 发射迫击炮<br> </font><font color=\"#666666\">切换、&nbsp;关闭&nbsp;-&gt;&nbsp;无</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "af5bcf2838",
+      "src": "<span style=\"color:rgb(102,102,102)\">On</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Toggle</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">Off&nbsp;</span><span style=\"color:rgb(102,102,102)\">-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (object stops if heading this path_corner)</font>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">开启</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">切换</span><span style=\"color:rgb(102,102,102)\">,</span><span style=\"color:rgb(102,102,102)\">&nbsp;</span><span style=\"color:rgb(102,102,102)\">关闭&nbsp;</span><span style=\"color:rgb(102,102,102)\">-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（如果对象正朝此 path_corner 前进，则会停止）</font>"
+    },
+    {
+      "key": "1935a79b77",
+      "src": "<font color=\"#9fc5e8\">Fire On Arrive</font><font>&nbsp;-&gt; OnArrive (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">@Wait For Retrigger</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnArrive</span><font>&nbsp;(</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">抵达时触发</font><font>&nbsp;-&gt; OnArrive（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">@等待再次触发</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnArrive</span><font>&nbsp;（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "481bc861a9",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Enable path</font><font>&nbsp;(revert&nbsp;</font><font color=\"#a64d79\">Branch Path</font><font>&nbsp;if already opened)</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Enable/Disable path&nbsp;</font><span style=\"\">(</span><font>use/revert&nbsp;</font><font color=\"#a64d79\">Branch Path</font><span style=\"background-color:transparent\">)</span><font color=\"#a64d79\"><br> </font><font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Disable path (use </font><font color=\"#a64d79\">Branch Path</font><font> if specified)</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (train behave like it was moved to map center)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 启用路径</font><font>&nbsp;（还原&nbsp;</font><font color=\"#a64d79\">分支路径</font><font>&nbsp;如果已经打开）</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 启用/禁用路径（Enable/Disable）&nbsp;</font><span style=\"\">(</span><font>use/revert&nbsp;</font><font color=\"#a64d79\">分支路径</font><span style=\"background-color:transparent\">)</span><font color=\"#a64d79\"><br> </font><font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 禁用路径（使用 </font><font color=\"#a64d79\">分支路径</font><font>，如果已指定）</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（列车会表现得像被移到了地图中心）</font>"
+    },
+    {
+      "key": "792661eb7a",
+      "src": "<font color=\"#9fc5e8\">Fire On Pass</font><font>&nbsp;-&gt; OnPassThrough (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Fire On Dead End</font><font>&nbsp;-&gt; OnDeadEnd (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">经过时触发</font><font>&nbsp;-&gt; OnPassThrough （</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">死胡同时触发</font><font>&nbsp;-&gt; OnDeadEnd （</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "9b30a35854",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; StripWeapons</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; StripWeapons</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "b3a8a21ec1",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; SpeakSentence</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; SpeakSentence</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "bc3201cd83",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnArrive (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnArrive（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "078f9c1309",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Start action animation (also toggle idle)</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (also stop idle/action animation)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 开始播放动作动画（同时切换空闲动画）</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（同时停止 idle/action 动画）</font>"
+    },
+    {
+      "key": "aa1e7e691d",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnEndAnimation (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">&nbsp;OnEndAnimation&nbsp;</span><font>(</font><font color=\"#00ffff\">Kill</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnEndAnimation（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">&nbsp;OnEndAnimation&nbsp;</span><font>（</font><font color=\"#00ffff\">移除</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "915f34e98c",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Enable announcer</span><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Disable/</font><span style=\"\">Enable announcer</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Disable</font><span style=\"\">&nbsp;announcer</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (sound already played won't be removed)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">启用播报器</span><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 禁用/</font><span style=\"\">启用播报器</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 禁用</font><span style=\"\">&nbsp;播报器</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（已播放的音效不会被移除）</font>"
+    },
+    {
+      "key": "df8330dfe2",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnSpawnMonster (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Trigger Condition Target</font><font>&nbsp;-&gt;&nbsp;<br> Depends on&nbsp;</font><font color=\"#a64d79\">Trigger Condition</font><font>&nbsp;setting (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnSpawnMonster （</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">触发条件目标</font><font>&nbsp;-&gt;&nbsp;<br> 取决于&nbsp;</font><font color=\"#a64d79\">触发条件</font><font>&nbsp;的设置（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "06de6b8671",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Play track</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font><span style=\"\">(music still playing)</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 播放音轨</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style=\"\">（音乐仍在播放）</span>"
+    },
+    {
+      "key": "80db21734a",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnMapStart (</font><font color=\"#00ffff\">Trigger&nbsp;<span style=\"background-color:transparent\">State Value</span></font><span style=\"background-color:transparent\">)</span><span style=\"background-color:transparent\"><br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">&nbsp;OnMapStart&nbsp;</span><font>(</font><font color=\"#00ffff\">Kill</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnMapStart （</font><font color=\"#00ffff\">触发&nbsp;<span style=\"background-color:transparent\">状态值</span></font><span style=\"background-color:transparent\">）</span><span style=\"background-color:transparent\"><br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">&nbsp;OnMapStart&nbsp;</span><font>（</font><font color=\"#00ffff\">移除</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "af6f543834",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Turn camera on</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Turn camera on/off</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Turn camera off<br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (camera view still remains and never expires)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开启镜头</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 切换镜头 on/off</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 关闭镜头<br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（镜头视角仍会保留且永不过期）</font>"
+    },
+    {
+      "key": "ba78fbe587",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnCameraFinished</span><font>&nbsp;(</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">), <br> used also for targeting view.</span><span style=\"color:rgb(102,102,102)\"><br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">&nbsp;OnCameraFinished&nbsp;</span><font>(</font><font color=\"#00ffff\">Kill</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnCameraFinished</span><font>&nbsp;（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">），<br> 也用于设定视角目标。</span><span style=\"color:rgb(102,102,102)\"><br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">&nbsp;OnCameraFinished&nbsp;</span><font>（</font><font color=\"#00ffff\">移除</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "2abedce169",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt; Change classification<br> </font><font color=\"#666666\">Off&nbsp;-&gt;&nbsp;nothing</font><br> <font color=\"#ffffff\">Kill&nbsp;</font><font>-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt; 更改分类<br> </font><font color=\"#666666\">关闭&nbsp;-&gt;&nbsp;无操作</font><br> <font color=\"#ffffff\">移除&nbsp;</font><font>-&gt; 摧毁</font>"
+    },
+    {
+      "key": "ce0a5a5d75",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Modify ammo limits</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 修改弹药上限</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "40ae61605c",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Change model</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 更改模型</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "34aec357b0",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Change target</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 更改目标</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "57796d2315",
+      "src": "<span style=\"color:rgb(102,102,102)\">Target -&gt; nothing (used for something else)</span><span style=\"color:rgb(102,102,102)\"><br> Kill Target -&gt;&nbsp;nothing</span>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">目标 -&gt; 无（用于其他用途）</span><span style=\"color:rgb(102,102,102)\"><br> 移除目标 -&gt;&nbsp;无</span>"
+    },
+    {
+      "key": "955a335543",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Change value</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 更改值</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "20f4ee3c66",
+      "src": "<font color=\"#9fc5e8\">Trigger after action</font><font>&nbsp;-&gt; OnTrigger (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">动作后触发</font><font>&nbsp;-&gt; OnTrigger（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "b7224d1f12",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Compare once/turn constant comparator on</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Compare once/turn constant comparator on/off</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Turn constant comparator off</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 将 once/turn 常量比较器设为开启</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">将 once/turn 常量比较器 on/off</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">关闭常量比较器</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "2f9b31fe34",
+      "src": "<font color=\"#9fc5e8\">Target for 'true'-case</font><font>&nbsp;-&gt; OnTrue (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)/<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp;</span></span></span></span></span></span></span><font>-&gt; OnEveryTickIsTrue</font><span style=\"color:rgb(159,197,232);line-height:normal\">**</span><font style=\"background-color:transparent\">&nbsp;(</font><font color=\"#00ffff\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">)</span><font><br> </font><font color=\"#9fc5e8\">Target for 'false'-case</font><font>&nbsp;-&gt; OnFalse (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)/<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp;</span></span></span></span></span></span></span><font>-&gt; OnEveryTickIsFalse</font><span style=\"color:rgb(159,197,232);line-height:normal\">**</span><font style=\"background-color:transparent\">&nbsp;(</font><font color=\"#00ffff\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">条件为“真”时的目标</font><font>&nbsp;-&gt; OnTrue（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">)/<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp;</span></span></span></span></span></span></span><font>-&gt; OnEveryTickIsTrue</font><span style=\"color:rgb(159,197,232);line-height:normal\">**</span><font style=\"background-color:transparent\">&nbsp;（</font><font color=\"#00ffff\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">)</span><font><br> </font><font color=\"#9fc5e8\">条件为“假”时的目标</font><font>&nbsp;-&gt; OnFalse (</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">)/<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp;</span></span></span></span></span></span></span><font>-&gt; OnEveryTickIsFalse</font><span style=\"color:rgb(159,197,232);line-height:normal\">**</span><font style=\"background-color:transparent\">&nbsp;（</font><font color=\"#00ffff\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "684c5e8059",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Copy once/turn constant copier on</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Copy once/</span><span style=\"\">turn constant copier on/off</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Copy once/turn constant copier off</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 复制 once/turn 常量复制器开启</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">复制一次/</span><span style=\"\">on/off 常量复制器</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">复制 once/turn 常量复制器关闭</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "f92d3d52a3",
+      "src": "<font color=\"#9fc5e8\">Trigger after action</font><font>&nbsp;-&gt; OnTrigger (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)/<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp; &nbsp;</span></span></span></span></span></span></span><font>-&gt; OnEveryTick</font><span style=\"color:rgb(159,197,232);line-height:normal\">**</span><font style=\"background-color:transparent\">&nbsp;(</font><font color=\"#00ffff\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">动作后触发</font><font>&nbsp;-&gt; OnTrigger （</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）/<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp; &nbsp;</span></span></span></span></span></span></span><font>-&gt; OnEveryTick</font><span style=\"color:rgb(159,197,232);line-height:normal\">**</span><font style=\"background-color:transparent\">&nbsp;（</font><font color=\"#00ffff\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "c9c0cffc14",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Spawn entity</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font><span style=\"\">(it won't kill spawned entities)</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 生成实体</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style=\"\">（它不会杀死已生成的实体）</span>"
+    },
+    {
+      "key": "a016ec44eb",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnSpawnEntity (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">&nbsp;OnChildActivated&nbsp;</span><font>(</font><font color=\"#00ffff\">Kill</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnSpawnEntity（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">&nbsp;OnChildActivated&nbsp;</span><font>（</font><font color=\"#00ffff\">移除</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "509e331279",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Apply settings</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 应用设置</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "945560611c",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnEntityTriggered (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnEntityTriggered（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "68f74ce132",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Reset/Start iterating</font><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">Start/Stop&nbsp;</span><span style=\"\">iterating<br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Stop&nbsp;</span><span style=\"\">iterating</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; Reset/Start 迭代</font><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">Start/Stop&nbsp;</span><span style=\"\">迭代<br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">停止&nbsp;</span><span style=\"\">迭代</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "c9e06c712f",
+      "src": "<span style=\"color:rgb(159,197,232);text-align:justify\">Entity's Trigger Target&nbsp;</span><span style=\"\">-&gt;</span><font style=\"background-color:transparent\">&nbsp;ForceTrigger- BySpecifiedCaller (</font><span style=\"color:rgb(0,255,255);background-color:transparent\">Trigger&nbsp;</span><span style=\"color:rgb(0,255,255);background-color:transparent\">State Value</span><span style=\"background-color:transparent\">)</span><span style=\"color:rgb(159,197,232);text-align:justify\"><br> </span><span style=\"color:rgb(159,197,232);text-align:justify\">Trigger at end of each Run</span><font>&nbsp;-&gt; OnIterationFinished&nbsp;</font><font>(</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<span style=\"color:rgb(159,197,232);text-align:justify\">实体的触发目标&nbsp;</span><span style=\"\">-&gt;</span><font style=\"background-color:transparent\">&nbsp;ForceTrigger- BySpecifiedCaller（</font><span style=\"color:rgb(0,255,255);background-color:transparent\">触发&nbsp;</span><span style=\"color:rgb(0,255,255);background-color:transparent\">状态值</span><span style=\"background-color:transparent\">）</span><span style=\"color:rgb(159,197,232);text-align:justify\"><br> </span><span style=\"color:rgb(159,197,232);text-align:justify\">每次运行结束时触发</span><font>&nbsp;-&gt; OnIterationFinished&nbsp;</font><font>（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "4985d7ce11",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Hurt once/turn&nbsp;</font><font color=\"#6aa84f\">Constant</font><font> mode on</font><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><font>Hurt once/toggle&nbsp;</font><font color=\"#6aa84f\">Constant</font><font>&nbsp;mode</font><span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Turn&nbsp;</font><font color=\"#6aa84f\">Constant</font><font>&nbsp;mode off</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; 伤害（once/turn）&nbsp;</font><font color=\"#6aa84f\">持续</font><font>模式开启</font><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>伤害（once/toggle）&nbsp;</font><font color=\"#6aa84f\">持续</font><font>&nbsp;模式切换</font><span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 使&nbsp;</font><font color=\"#6aa84f\">持续</font><font>&nbsp;模式关闭</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "4b6ac8f965",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Trigger once (</font><font color=\"#6aa84f\">Cyclic</font><font> mode only)/turn&nbsp;</font><font>on</font><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><font>Trigger once&nbsp;</font><font>(</font><font color=\"#6aa84f\">Cyclic</font><font>&nbsp;mode only)</font><span style=\"background-color:transparent\">/toggle</span><font><br> </font><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Trigger once&nbsp;</font><font>(</font><font color=\"#6aa84f\">Cyclic</font><font>&nbsp;mode only)</font><font style=\"background-color:transparent\">/</font><font style=\"background-color:transparent\">turn off</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy counter (last registered numbers stay displayed)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; 触发一次（</font><font color=\"#6aa84f\">循环</font><font> 模式专用）/</font><font>开启</font><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>触发一次&nbsp;</font><font>（</font><font color=\"#6aa84f\">循环</font><font>&nbsp;模式专用）</font><span style=\"background-color:transparent\">/切换</span><font><br> </font><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 触发一次&nbsp;</font><font>（</font><font color=\"#6aa84f\">循环</font><font>&nbsp;模式专用）</font><font style=\"background-color:transparent\">/</font><font style=\"background-color:transparent\">关闭</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁计数器（最后记录的数字会保持显示）</font>"
+    },
+    {
+      "key": "8311dafb7c",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Pick target/</font><span style=\"\">toggle timer (</span><font color=\"#6aa84f\">Timed</font><span style=\"\"> mode only)</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 挑选目标/</font><span style=\"\">切换计时器（</span><font color=\"#6aa84f\">定时</font><span style=\"\"> 模式专用）</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "85f05ca33b",
+      "src": "<font color=\"#9fc5e8\">Target&nbsp;</font><font color=\"#666666\">(picked 1-16)</font><font>&nbsp;-&gt; OnTrigger (</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标&nbsp;</font><font color=\"#666666\">（随机选取 1-16）</font><font>&nbsp;-&gt; OnTrigger （</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "d807f1da94",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Trigger target</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 触发目标</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "4de758fc08",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnTrigger&nbsp;</font><font>(</font><font color=\"#00ffff\">Trigger&nbsp;<span style=\"background-color:transparent\">State Value</span></font><span style=\"background-color:transparent\">)</span><span style=\"background-color:transparent\"><br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnTrigger&nbsp;</span><font>(</font><font color=\"#00ffff\">Kill</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnTrigger&nbsp;</font><font>（</font><font color=\"#00ffff\">触发&nbsp;<span style=\"background-color:transparent\">状态值</span></font><span style=\"background-color:transparent\">）</span><span style=\"background-color:transparent\"><br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnTrigger&nbsp;</span><font>（</font><font color=\"#00ffff\">移除</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "d9d7bc7b53",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">(!activator) </span><span style=\"background-color:transparent\">Rename&nbsp;</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">由激活者 (!activator) </span><span style=\"background-color:transparent\">重命名&nbsp;</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "ce1a3832b1",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Respawn players</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 重生玩家</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "904ad88401",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt; Execute command<br> </font><font color=\"#666666\">Off&nbsp;-&gt;&nbsp;nothing</font><br> <font color=\"#ffffff\">Kill&nbsp;</font><font>-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt; 执行命令<br> </font><font color=\"#666666\">关闭&nbsp;-&gt;&nbsp;无</font><br> <font color=\"#ffffff\">移除&nbsp;</font><font>-&gt; 摧毁</font>"
+    },
+    {
+      "key": "b3be606e59",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnExecute&nbsp;</font><font>(</font><font color=\"#00ffff\">Toggle</font><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnExecute&nbsp;</font><font>（</font><font color=\"#00ffff\">切换</font><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "3627ef6e19",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt; Set origin/turn constant origin set on<br> </font><font color=\"#cc0000\">Off&nbsp;</font><font>-&gt;</font><font color=\"#666666\">&nbsp;</font><span style=\"\">Turn constant origin set off</span><br> <font color=\"#ffffff\">Kill&nbsp;</font><font>-&gt; Destroy&nbsp;</font><span style=\"\">(constantly positioned entities are dropped)</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt; 开启固定原点设置（origin/turn）<br> </font><font color=\"#cc0000\">关闭&nbsp;</font><font>-&gt;</font><font color=\"#666666\">&nbsp;</font><span style=\"\">关闭固定原点设置</span><br> <font color=\"#ffffff\">移除&nbsp;</font><font>-&gt; 摧毁&nbsp;</font><span style=\"\">（固定位置的实体会掉下来）</span>"
+    },
+    {
+      "key": "5bf198a321",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Call train to specified location</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (train still moves to demanded path)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 呼叫列车前往指定位置</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（列车仍会移动到所需路径）</font>"
+    },
+    {
+      "key": "7508a3976f",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Start Vote</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 开始投票</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "28af1494ad",
+      "src": "<font color=\"#9fc5e8\">Yes Target</font><font>&nbsp;-&gt; OnEndVote&nbsp;</font><font>(</font><font color=\"#00ffff\">On</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">No Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnEndVote&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">On</span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">No Vote Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnEndVote</span><font>&nbsp;</font><font>(</font><span style=\"color:rgb(0,255,255)\">On</span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">同意目标</font><font>&nbsp;-&gt; OnEndVote&nbsp;</font><font>(</font><font color=\"#00ffff\">开启</font><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">反对目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnEndVote&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">开启</span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">未投票目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnEndVote</span><font>&nbsp;</font><font>(</font><span style=\"color:rgb(0,255,255)\">开启</span><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "d8e173a3b3",
+      "src": "all&nbsp;<a style=\"text-decoration:none;text-align:justify\">weapon_</a><br>",
+      "zh": "所有&nbsp;<a style=\"text-decoration:none;text-align:justify\">weapon_</a><br>"
+    },
+    {
+      "key": "7edd5f4bf9",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnPickedUp&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)</span><span style=\"background-color:transparent\"><br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnPickedUp&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Kill</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnPickedUp&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">）</span><span style=\"background-color:transparent\"><br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnPickedUp&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">移除</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "8f7828df5b",
+      "src": "all&nbsp;<a style=\"text-decoration:none;text-align:justify\">xen_</a>",
+      "zh": "所有&nbsp;<a style=\"text-decoration:none;text-align:justify\">xen_</a>"
+    },
+    {
+      "key": "8a55238c8e",
+      "src": "<font color=\"#666666\">On,&nbsp;Toggle,&nbsp;Off&nbsp;</font><span style=\"color:rgb(102,102,102)\">-&gt;&nbsp;nothing</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#666666\">开启,&nbsp;切换,&nbsp;关闭&nbsp;</font><span style=\"color:rgb(102,102,102)\">-&gt;&nbsp;无操作</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "7772892945",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Press on&nbsp;</span><span style=\"\">(manually added targetname)</span><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><font>Toggle&nbsp;</font><span style=\"\">(manually added targetname)</span><span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Press off&nbsp;</span><span style=\"\">(manually added targetname)</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font><span style=\"\">(manually added targetname)</span>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">按下&nbsp;</span><span style=\"\">（手动添加的 targetname）</span><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换&nbsp;</font><span style=\"\">（手动添加的 targetname）</span><span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">松开&nbsp;</span><span style=\"\">（手动添加的 targetname）</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style=\"\">（手动添加的 targetname）</span>"
+    },
+    {
+      "key": "1bd230b646",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; OnDamagedPressed (</font><font color=\"#00ffff\">On/Off Switch</font><span style=\"background-color:transparent\">)<br> (On, then Off, then On, then Off e.t.c.<br> reserved when </span><span style=\"background-color:transparent\"><font color=\"#6aa84f\">Start On</font></span><span style=\"background-color:transparent\"> selected)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; OnDamagedPressed（</font><font color=\"#00ffff\">On/Off 开关</font><span style=\"background-color:transparent\">)<br>（开启、然后关闭、再开启、再关闭，依此类推；<br>此模式在选择 </span><span style=\"background-color:transparent\"><font color=\"#6aa84f\">Start On</font></span><span style=\"background-color:transparent\"> 时保留）</span>"
+    },
+    {
+      "key": "48ad862072",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Turn on/reset</font><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><font>Toggle</font><span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Turn off</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; 开启或重置（on/reset）</font><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换</font><span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">关闭</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "58734577ea",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;</span><span style=\"background-color:transparent\">Break</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;</span><span style=\"background-color:transparent\">破坏</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "6db55ea5f9",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnBreak&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnBreak&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Kill</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnBreak&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnBreak&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">移除</font></span><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "2cec46412e",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;Press on/toggle</span><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;按下 on/toggle</span><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "0af7637573",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnPressed&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnPressed&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Kill</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnPressed&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnPressed&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">移除</font></span><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "1a71c4959c",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;</span><span style=\"background-color:transparent\">Enable</span><br> <font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;</span><span style=\"background-color:transparent\">Disable</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;</span><span style=\"background-color:transparent\">启用</span><br> <font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;</span><span style=\"background-color:transparent\">停用</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "77cf0b86f6",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Revert conveyor</font><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 反转传送带</font><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "086d49719c",
+      "src": "<font color=\"#00ff00\">On&nbsp;</font><span style=\"\">-&gt; Open if Closed/Open</span><font color=\"#ff00ff\">*</font><span style=\"\">&nbsp;</span><span style=\"\">(</span><span style=\"\">with&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag&nbsp;</span><span style=\"background-color:transparent\">selected)</span><span style=\"\"><br> </span><font color=\"#ffff00\">Toggle&nbsp;</font><span style=\"\">-&gt; Open if Closed/Toggle</span><span style=\"\">&nbsp;</span><span style=\"\">if not moving (</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag</span><span style=\"background-color:transparent\">)</span><font color=\"#6aa84f\" style=\"background-color:transparent\"><br> </font><font color=\"#cc0000\">Off</font><font>&nbsp;</font><span style=\"\">-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><span style=\"\">/Close</span><font color=\"#ff00ff\">*</font><span style=\"\">&nbsp;</span><span style=\"\">(</span><span style=\"\">with&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag&nbsp;</span><span style=\"background-color:transparent\">selected)</span><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy<br> </font><span style=\"color:rgb(255,0,255)\">*</span><font>depends on </font><font color=\"#a64d79\">Obey Trigger Mode</font><font color=\"#6aa84f\">&nbsp;</font><font>keyvalue&nbsp;</font><span style=\"\">(</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;enabled</span><span style=\"background-color:transparent\">)</span><span style=\"background-color:transparent\">:</span><br> <font>&nbsp; -</font><font color=\"#9fc5e8\">No</font><font>: </font><font color=\"#00ff00\">On</font><font> and </font><font color=\"#cc0000\">Off </font><font>works like</font><font color=\"#ffff00\"> Toggle</font><br> <span style=\"\">&nbsp; -</span><font color=\"#9fc5e8\">Yes</font><font><span>: like above, but&nbsp;</span></font><span style=\"color:rgb(0,255,0)\">On</span><font><span>&nbsp;only opens and&nbsp;</span></font><span style=\"color:rgb(204,0,0)\">Off</span><span style=\"\">&nbsp;only closes<br> </span><font>&nbsp; -</font><font color=\"#9fc5e8\">Yes, even if currently moving</font><font>:&nbsp;</font><span style=\"\">like above, force close/open</span>",
+      "zh": "<font color=\"#00ff00\">开启&nbsp;</font><span style=\"\">-&gt; 若为 Closed/Open 则打开</span><font color=\"#ff00ff\">*</font><span style=\"\">&nbsp;</span><span style=\"\">（</span><span style=\"\">选中了&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记&nbsp;</span><span style=\"background-color:transparent\">）</span><span style=\"\"><br> </span><font color=\"#ffff00\">切换&nbsp;</font><span style=\"\">-&gt; 若为 Closed/Toggle 则打开</span><span style=\"\">&nbsp;</span><span style=\"\">如果未在移动（</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记</span><span style=\"background-color:transparent\">）</span><font color=\"#6aa84f\" style=\"background-color:transparent\"><br> </font><font color=\"#cc0000\">关闭</font><font>&nbsp;</font><span style=\"\">-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><span style=\"\">/关闭</span><font color=\"#ff00ff\">*</font><span style=\"\">&nbsp;</span><span style=\"\">（</span><span style=\"\">选中了&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记&nbsp;</span><span style=\"background-color:transparent\">）</span><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style=\"color:rgb(255,0,255)\">*</span><font>取决于&nbsp;</font><font color=\"#a64d79\">遵循触发模式</font><font color=\"#6aa84f\">&nbsp;</font><font>键值&nbsp;</font><span style=\"\">（</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;已启用</span><span style=\"background-color:transparent\">）</span><span style=\"background-color:transparent\">：</span><br> <font>&nbsp; -</font><font color=\"#9fc5e8\">否</font><font>： </font><font color=\"#00ff00\">开启</font><font> 和 </font><font color=\"#cc0000\">关闭 </font><font>的作用与</font><font color=\"#ffff00\"> 切换</font><br> <span style=\"\">&nbsp; -</span><font color=\"#9fc5e8\">是</font><font><span>：同上，但&nbsp;</span></font><span style=\"color:rgb(0,255,0)\">开启</span><font><span>&nbsp;仅打开，且&nbsp;</span></font><span style=\"color:rgb(204,0,0)\">关闭</span><span style=\"\">&nbsp;仅关闭<br> </span><font>&nbsp; -</font><font color=\"#9fc5e8\">是，即使当前正在移动</font><font>：&nbsp;</font><span style=\"\">同上，强制 close/open</span>"
+    },
+    {
+      "key": "1d7b79696b",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnFullyOpen/Closed&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnOpen&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Kill</font></span><span style=\"background-color:transparent\">)<br></span><font color=\"#e69138\">**Fire On Open</font><font color=\"#9fc5e8\">&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnFullyOpen</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#e69138\">**Fire On Close</font><font color=\"#f6b26b\">&nbsp;</font><span style=\"\">-</span><font style=\"background-color:transparent\">&gt; On</font><span style=\"\">Closed</span><span style=\"background-color:transparent;\">&nbsp;</span><font style=\"background-color:transparent\">(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent;\">)</span><span style=\"background-color:transparent\"><br></span><font color=\"#9fc5e8\">Fire On Open Start&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent\">)<br></span><font color=\"#9fc5e8\">Fire On Open End</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Close Start&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Close End</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)</span><font color=\"#9fc5e8\"><br> </font><font color=\"#9fc5e8\">Fire On Break&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnBreak&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent\"><font>)</font><br><br></span><font color=\"#00ffff\" size=\"4\">*</font><span style=\"background-color:transparent;\">Where&nbsp;</span><font color=\"#00ffff\">TS&nbsp;</font>is correspondin<font>g&nbsp;Trigger State keyvalue</font><br><font color=\"#ff9900\" size=\"4\">**</font>Obsolete",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnFullyOpen/Closed&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnOpen&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">移除</font></span><span style=\"background-color:transparent\">)<br></span><font color=\"#e69138\">**打开时触发</font><font color=\"#9fc5e8\">&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnFullyOpen</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#e69138\">**关闭时触发</font><font color=\"#f6b26b\">&nbsp;</font><span style=\"\">-</span><font style=\"background-color:transparent\">&gt; On</font><span style=\"\">Closed</span><span style=\"background-color:transparent;\">&nbsp;</span><font style=\"background-color:transparent\">(</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent;\">)</span><span style=\"background-color:transparent\"><br></span><font color=\"#9fc5e8\">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent\">)<br></span><font color=\"#9fc5e8\">打开完成时触发</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">关闭完成时触发</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)</span><font color=\"#9fc5e8\"><br> </font><font color=\"#9fc5e8\">破坏时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnBreak&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent\"><font>)</font><br><br></span><font color=\"#00ffff\" size=\"4\">*</font><span style=\"background-color:transparent;\">其中&nbsp;</span><font color=\"#00ffff\">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font><br><font color=\"#ff9900\" size=\"4\">**</font>已废弃"
+    },
+    {
+      "key": "265c85833f",
+      "src": "<font color=\"#666666\">On,&nbsp;Toggle,&nbsp;Off&nbsp;</font><span style=\"color:rgb(102,102,102)\">-&gt;&nbsp;nothing</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font><span style=\"\">(manually added targetname)</span>",
+      "zh": "<font color=\"#666666\">开启,&nbsp;切换,&nbsp;关闭&nbsp;</font><span style=\"color:rgb(102,102,102)\">-&gt;&nbsp;无操作</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style=\"\">（手动添加的 targetname）</span>"
+    },
+    {
+      "key": "90b4a6ef55",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;</span><span style=\"\">Start moving</span><br> <span style=\"color:rgb(102,102,102)\">Off</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;</span><span style=\"\">开始移动</span><br> <span style=\"color:rgb(102,102,102)\">关闭</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "f65909c573",
+      "src": "<font color=\"#9fc5e8\">Fire on damage&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnAllDamageTake&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">受到伤害时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnAllDamageTake&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "f41b3a69f4",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Heal by one (manually added targetname)</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font><span style=\"\">(manually added targetname)</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 治疗 1 点（手动添加的 targetname）</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style=\"\">（手动添加的 targetname）</span>"
+    },
+    {
+      "key": "1067bf48c2",
+      "src": "<font color=\"#9fc5e8\">Trigger On Empty&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnEmpty&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Trigger On Recharged&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnRecharged&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">耗尽时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnEmpty&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">充能完成时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnRecharged&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "a341941ab0",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Enable climb</font><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><font>Toggle climb</font><span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Disable climb</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; 启用攀爬</font><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换攀爬</font><span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">禁用攀爬</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "f060a289a2",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Enable mirror</font><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><font>Toggle mirror</font><span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Disable mirror</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; 启用镜像</font><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换镜像</font><span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">禁用镜像</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "3e7d0c3c7b",
+      "src": "<font color=\"#666666\">Target -&gt; nothing </font>",
+      "zh": "<font color=\"#666666\">目标 -&gt; 无操作 </font>"
+    },
+    {
+      "key": "197fddbbfc",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Enable monitor</font><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><font>Toggle monitor&nbsp;</font>(brush still renders when turned off)<span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Disable monitor (brush still renders)</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (brush is removed completely)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; 启用监视器</font><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换监视器&nbsp;</font>（关闭时笔刷仍会渲染）<span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">停用监视器（笔刷仍会渲染）</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（笔刷会被完全移除）</font>"
+    },
+    {
+      "key": "f3c7b71b25",
+      "src": "<font color=\"#666666\">Target -&gt; nothing (used for something else) </font>",
+      "zh": "<font color=\"#666666\">目标 -&gt; 无（用于其他用途） </font>"
+    },
+    {
+      "key": "8b20433ae2",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Enable clip</font><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><font>Toggle clip</font><span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Disable clip</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; 启用裁剪</font><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换裁剪</font><span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">禁用裁剪</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "801ba49723",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Call mortar strike</font><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 呼叫迫击炮打击</font><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "af70cbc659",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Toggle swing</font><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 切换摆动</font><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "3a06fc104b",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Enable/Move forward&nbsp;</font><span style=\"\">(</span><span style=\"\">with&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag&nbsp;</span><span style=\"background-color:transparent\">selected)</span><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">Enable/</span><font>Move </font><span style=\"\">(</span><span style=\"\">with&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag&nbsp;</span><span style=\"background-color:transparent\">selected)</span><span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Enable</span><font>/</font><font>Move backward&nbsp;</font><span style=\"\">(</span><span style=\"\">with&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag&nbsp;</span><span style=\"background-color:transparent\">selected)</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; 向前移动（Enable/Move）&nbsp;</font><span style=\"\">(</span><span style=\"\">并选中&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记&nbsp;</span><span style=\"background-color:transparent\">时）</span><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">启用/</span><font>移动 </font><span style=\"\">(</span><span style=\"\">并选中&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记&nbsp;</span><span style=\"background-color:transparent\">时）</span><span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">启用</span><font>/</font><font>向后移动&nbsp;</font><span style=\"\">(</span><span style=\"\">并选中&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记&nbsp;</span><span style=\"background-color:transparent\">时）</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "2fa75044f7",
+      "src": "<font color=\"#666666\">&lt;N/</font><span style=\"color:rgb(102,102,102)\">A&gt;<br></span><font color=\"#9fc5e8\">Fire On Open Start&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Open End</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Close Start&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Close End</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)</span><span style=\"color:rgb(102,102,102)\"><br></span><font color=\"#00ffff\" size=\"4\">*</font><span style=\"background-color:transparent;\">Where&nbsp;</span><font color=\"#00ffff\">TS&nbsp;</font>is correspondin<font>g&nbsp;Trigger State keyvalue</font>",
+      "zh": "<font color=\"#666666\">&lt;N/</font><span style=\"color:rgb(102,102,102)\">A&gt;<br></span><font color=\"#9fc5e8\">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">打开结束时触发</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">关闭结束时触发</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)</span><span style=\"color:rgb(102,102,102)\"><br></span><font color=\"#00ffff\" size=\"4\">*</font><span style=\"background-color:transparent;\">其中&nbsp;</span><font color=\"#00ffff\">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font>"
+    },
+    {
+      "key": "04c3aa5c17",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Enable/Move forward&nbsp;</font><span style=\"\">(</span><span style=\"\">with&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag&nbsp;</span><span style=\"background-color:transparent\">selected)</span><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">Enable/</span><font>Move&nbsp;</font><span style=\"\">(</span><span style=\"\">with&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag&nbsp;</span><span style=\"background-color:transparent\">selected)</span><span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Enable</span><font>/</font><font>Move backward&nbsp;</font><span style=\"\">(</span><span style=\"\">with&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag&nbsp;</span><span style=\"background-color:transparent\">selected)</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; Enable/Move 向前&nbsp;</font><span style=\"\">（</span><span style=\"\">选中了&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记&nbsp;</span><span style=\"background-color:transparent\">）</span><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">启用/</span><font>移动&nbsp;</font><span style=\"\">（</span><span style=\"\">选中了&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记&nbsp;</span><span style=\"background-color:transparent\">）</span><span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">启用</span><font>/</font><font>向后移动&nbsp;</font><span style=\"\">（</span><span style=\"\">选中了&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记&nbsp;</span><span style=\"background-color:transparent\">）</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "e955c19912",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt; Enable portal</font><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt;&nbsp;</font><font>Toggle portal</font><span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Disable portal</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt; 启用传送门</font><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换传送门</font><span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">禁用传送门</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "7421ad5b69",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Synchronized push</font><span style=\"color:rgb(159,197,232);line-height:normal\">***</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 同步推动</font><span style=\"color:rgb(159,197,232);line-height:normal\">***</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "6806a09735",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Charge by one (manually added targetname)</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font><span style=\"\">(manually added targetname)</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 充能 1 点（手动添加的 targetname）</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style=\"\">（手动添加的 targetname）</span>"
+    },
+    {
+      "key": "38d5ee39a9",
+      "src": "<font color=\"#9fc5e8\">Trigger On Empty&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnEmpty&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Trigger On Recharged&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnRecharged&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">耗尽时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnEmpty&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">充能完成时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnRecharged&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"\">)</span>"
+    },
+    {
+      "key": "9c1c8fa841",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Start moving</font><span style=\"color:rgb(255,0,255)\">*</span><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Start/</font><span style=\"\">Stop moving</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Stop moving</span><span style=\"color:rgb(255,0,255)\">*</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy<br> </font><span style=\"color:rgb(255,0,255)\">*</span><font>depends on&nbsp;</font><font color=\"#a64d79\">Obey Trigger Mode</font><font color=\"#6aa84f\">&nbsp;</font><font>keyvalue</font><span style=\"background-color:transparent\">:</span><br> <font>&nbsp; -</font><font color=\"#9fc5e8\">No</font><font>:&nbsp;</font><font color=\"#00ff00\">On</font><font>&nbsp;and&nbsp;</font><font color=\"#cc0000\">Off&nbsp;</font><font>works like</font><font color=\"#ffff00\">&nbsp;Toggle</font><br> <span style=\"\">&nbsp; -</span><font color=\"#9fc5e8\">Yes</font><font>: like above, but&nbsp;</font><span style=\"color:rgb(0,255,0)\">On</span><font>&nbsp;starts and&nbsp;</font><span style=\"color:rgb(204,0,0)\">Off</span><span style=\"\">&nbsp;only stops the rotating</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开始移动</font><span style=\"color:rgb(255,0,255)\">*</span><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 开始/</font><span style=\"\">停止移动</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">停止移动</span><span style=\"color:rgb(255,0,255)\">*</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style=\"color:rgb(255,0,255)\">*</span><font>取决于&nbsp;</font><font color=\"#a64d79\">遵循触发模式</font><font color=\"#6aa84f\">&nbsp;</font><font>键值</font><span style=\"background-color:transparent\">：</span><br> <font>&nbsp; -</font><font color=\"#9fc5e8\">否</font><font>：&nbsp;</font><font color=\"#00ff00\">开启</font><font>&nbsp;和&nbsp;</font><font color=\"#cc0000\">关闭&nbsp;</font><font>的作用与</font><font color=\"#ffff00\">&nbsp;切换</font><br> <span style=\"\">&nbsp; -</span><font color=\"#9fc5e8\">是</font><font>：同上，但&nbsp;</font><span style=\"color:rgb(0,255,0)\">开启</span><font>&nbsp;会开始，而&nbsp;</font><span style=\"color:rgb(204,0,0)\">关闭</span><span style=\"\">&nbsp;仅停止旋转</span>"
+    },
+    {
+      "key": "902d4af415",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;Take control (not every&nbsp;</span><span style=\"\">'!caller'&nbsp;</span><span style=\"\">works)<br> </span><span style=\"color:rgb(102,102,102)\">Off</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;取得控制权（并非每个&nbsp;</span><span style=\"\">'!caller'&nbsp;</span><span style=\"\">都能生效）<br> </span><span style=\"color:rgb(102,102,102)\">关闭</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "9d1c39d5d2",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnFireWhenControlled&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnFireWhenControlled&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "1160580a8c",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;Take control&nbsp;</span><span style=\"\">(manually added targetname)</span><span style=\"\"><br> </span><span style=\"color:rgb(102,102,102)\">Off</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy&nbsp;</font><span style=\"\">(manually added targetname)</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;取得控制权&nbsp;</span><span style=\"\">（手动添加的 targetname）</span><span style=\"\"><br> </span><span style=\"color:rgb(102,102,102)\">关闭</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style=\"\">（手动添加的 targetname）</span>"
+    },
+    {
+      "key": "337da3ab8c",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;Take control (not every '!caller' works)<br> </span><span style=\"color:rgb(102,102,102)\">Off</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style=\"\">&nbsp;取得控制权（并非所有 '!caller' 都有效）<br> </span><span style=\"color:rgb(102,102,102)\">关闭</span><span style=\"color:rgb(102,102,102)\">&nbsp;-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "945e653c68",
+      "src": "<font color=\"#00ff00\">On</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Stop train movement (one path after track travel)</span><font><br> </font><font color=\"#ffff00\">Toggle&nbsp;</font><font>-&gt; Toggle train movement (one path after track travel)</font><span style=\"\"><br> </span><font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">Start train movement (one path after track travel)</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy platform (train won't travel further)<br> Triggering platform won't move platform itself, also strange behavior may occur when triggering func_trackautochange.</font>",
+      "zh": "<font color=\"#00ff00\">开启</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">停止列车移动（沿轨道运行一段路径后）</span><font><br> </font><font color=\"#ffff00\">切换&nbsp;</font><font>-&gt; 切换列车移动（沿轨道运行一段路径后）</font><span style=\"\"><br> </span><font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style=\"\">开始列车移动（沿轨道运行一段路径后）</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁平台（列车不会继续前进）<br> 触发平台本身不会使平台移动，而且在触发 func_trackautochange 时可能会出现异常行为。</font>"
+    },
+    {
+      "key": "23eb700d5b",
+      "src": "<font color=\"#e69138\">**Fire On Open</font><font color=\"#9fc5e8\">&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnFullyOpen</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#e69138\">**Fire On Close</font><font color=\"#f6b26b\">&nbsp;</font><span style=\"\">-</span><font style=\"background-color:transparent\">&gt; On</font><span style=\"\">Closed</span><span style=\"background-color:transparent;\">&nbsp;</span><font style=\"background-color:transparent\">(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent;\">)</span><span style=\"background-color:transparent\"><br></span><font color=\"#9fc5e8\">Fire On Open Start&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Open End</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Close Start&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Close End</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br><br></span><font color=\"#00ffff\" size=\"4\">*</font><span style=\"background-color:transparent;\">Where&nbsp;</span><font color=\"#00ffff\">TS&nbsp;</font>is correspondin<font>g&nbsp;Trigger State keyvalue</font><br><font color=\"#ff9900\" size=\"4\">**</font>Obsolete",
+      "zh": "<font color=\"#e69138\">**打开时触发</font><font color=\"#9fc5e8\">&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnFullyOpen</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#e69138\">**关闭时触发</font><font color=\"#f6b26b\">&nbsp;</font><span style=\"\">-</span><font style=\"background-color:transparent\">&gt; 关闭</font><span style=\"\">完成时</span><span style=\"background-color:transparent;\">&nbsp;</span><font style=\"background-color:transparent\">(</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent;\">)</span><span style=\"background-color:transparent\"><br></span><font color=\"#9fc5e8\">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">打开结束时触发</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">关闭结束时触发</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br><br></span><font color=\"#00ffff\" size=\"4\">*</font><span style=\"background-color:transparent;\">其中&nbsp;</span><font color=\"#00ffff\">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font><br><font color=\"#ff9900\" size=\"4\">**</font>已废弃"
+    },
+    {
+      "key": "9a44416ea2",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Move platform up/down</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy<br> If tracktrain is on platform it will travel with it as well.</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 移动平台 up/down</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁<br> 如果 tracktrain 在平台上，它也会随平台一起移动。</font>"
+    },
+    {
+      "key": "f8ae9b8fd6",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Start moving</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Start/</font><span style=\"\">Stop moving</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Stop moving</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开始移动</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 开始/</font><span style=\"\">停止移动</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">停止移动</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "78b0c8f0c4",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Start moving</font><span style=\"color:rgb(255,0,255)\">*</span><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Start/</font><span style=\"\">Stop moving</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Stop moving</span><span style=\"color:rgb(255,0,255)\">*</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy<br> </font><span style=\"color:rgb(255,0,255)\">*</span><font>depends on&nbsp;</font><font color=\"#a64d79\">Obey Trigger Mode</font><font color=\"#6aa84f\">&nbsp;</font><font>keyvalue</font><span style=\"background-color:transparent\">:</span><br> <font>&nbsp; -</font><font color=\"#9fc5e8\">No</font><font>:&nbsp;</font><font color=\"#00ff00\">On</font><font>&nbsp;and&nbsp;</font><font color=\"#cc0000\">Off&nbsp;</font><font>works like</font><font color=\"#ffff00\">&nbsp;Toggle</font><br> <span style=\"\">&nbsp; -</span><font color=\"#9fc5e8\">Yes</font><font>: like above, but&nbsp;</font><span style=\"color:rgb(0,255,0)\">On</span><font>&nbsp;starts and&nbsp;</font><span style=\"color:rgb(204,0,0)\">Off</span><span style=\"\">&nbsp;only stops the train</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开始移动</font><span style=\"color:rgb(255,0,255)\">*</span><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 开始/</font><span style=\"\">停止移动</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">停止移动</span><span style=\"color:rgb(255,0,255)\">*</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style=\"color:rgb(255,0,255)\">*</span><font>取决于&nbsp;</font><font color=\"#a64d79\">遵循触发模式</font><font color=\"#6aa84f\">&nbsp;</font><font>键值</font><span style=\"background-color:transparent\">：</span><br> <font>&nbsp; -</font><font color=\"#9fc5e8\">否</font><font>：&nbsp;</font><font color=\"#00ff00\">开启</font><font>&nbsp;和&nbsp;</font><font color=\"#cc0000\">关闭&nbsp;</font><font>的作用等同于</font><font color=\"#ffff00\">&nbsp;切换</font><br> <span style=\"\">&nbsp; -</span><font color=\"#9fc5e8\">是</font><font>：同上，但&nbsp;</font><span style=\"color:rgb(0,255,0)\">开启</span><font>&nbsp;会启动，而&nbsp;</font><span style=\"color:rgb(204,0,0)\">关闭</span><span style=\"\">&nbsp;只会停止列车</span>"
+    },
+    {
+      "key": "c4e5352dc9",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Turn Animated texture off (+'NUM' to +A state)</font><font color=\"#9fc5e8\">****</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Start/</font><span style=\"\">Stop moving&nbsp;</span><span style=\"\">(toggle +'NUM'/+A state)</span><span style=\"color:rgb(159,197,232)\">****</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Turn Animated texture on</span><span style=\"\">&nbsp;</span><span style=\"\">(+A to +'NUM' state)</span><span style=\"color:rgb(159,197,232)\">****</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 关闭动画贴图（+'NUM' 到 +A 状态）</font><font color=\"#9fc5e8\">****</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 开始/</font><span style=\"\">停止移动&nbsp;</span><span style=\"\">（在 +'NUM'/+A 状态之间切换）</span><span style=\"color:rgb(159,197,232)\">****</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">开启动画贴图</span><span style=\"\">&nbsp;</span><span style=\"\">（从 +A 到 +'NUM' 状态）</span><span style=\"color:rgb(159,197,232)\">****</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "63870878f4",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Turn on</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Toggle</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt; Turn off</font><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开启</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 切换</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt; 关闭</font><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "d75d10d9ec",
+      "src": "<font color=\"#00ff00\">On&nbsp;</font><span style=\"\">-&gt; Open if Closed/Open</span><font color=\"#ff00ff\">*</font><span style=\"\">&nbsp;</span><span style=\"\">(</span><span style=\"\">with&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag&nbsp;</span><span style=\"background-color:transparent\">selected)</span><span style=\"\"><br> </span><font color=\"#ffff00\">Toggle&nbsp;</font><span style=\"\">-&gt; Open if Closed/Toggle</span><span style=\"\">&nbsp;</span><span style=\"\">if not moving (</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag</span><span style=\"background-color:transparent\">)</span><font color=\"#6aa84f\" style=\"background-color:transparent\"><br> </font><font color=\"#cc0000\">Off</font><font>&nbsp;</font><span style=\"\">-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">nothing</span><span style=\"\">/Close</span><font color=\"#ff00ff\">*</font><span style=\"\">&nbsp;</span><span style=\"\">(</span><span style=\"\">with&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">flag&nbsp;</span><span style=\"background-color:transparent\">selected)</span><font color=\"#ffffff\"><br> Kill</font><font>&nbsp;-&gt; Destroy<br> </font><span style=\"color:rgb(255,0,255)\">*</span><font>depends on&nbsp;</font><font color=\"#a64d79\">Obey Trigger Mode</font><font color=\"#6aa84f\">&nbsp;</font><font>keyvalue&nbsp;</font><span style=\"\">(</span><font color=\"#6aa84f\" style=\"background-color:transparent\">Toggle</font><span style=\"background-color:transparent\">&nbsp;enabled</span><span style=\"background-color:transparent\">)</span><span style=\"background-color:transparent\">:</span><br> <font>&nbsp; -</font><font color=\"#9fc5e8\">No</font><font>:&nbsp;</font><font color=\"#00ff00\">On</font><font>&nbsp;and&nbsp;</font><font color=\"#cc0000\">Off&nbsp;</font><font>works like</font><font color=\"#ffff00\">&nbsp;Toggle</font><br> <span style=\"\">&nbsp; -</span><font color=\"#9fc5e8\">Yes</font><font>: like above, but&nbsp;</font><span style=\"color:rgb(0,255,0)\">On</span><font>&nbsp;only opens and&nbsp;</font><span style=\"color:rgb(204,0,0)\">Off</span><span style=\"\">&nbsp;only closes<br> </span><font>&nbsp; -</font><font color=\"#9fc5e8\">Yes, even if currently moving</font><font>:&nbsp;</font><span style=\"\">like above, force close/open</span>",
+      "zh": "<font color=\"#00ff00\">开启&nbsp;</font><span style=\"\">-&gt; 若为 Closed/Open 则打开</span><font color=\"#ff00ff\">*</font><span style=\"\">&nbsp;</span><span style=\"\">（</span><span style=\"\">选中了&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记&nbsp;</span><span style=\"background-color:transparent\">）</span><span style=\"\"><br> </span><font color=\"#ffff00\">切换&nbsp;</font><span style=\"\">-&gt; 若为 Closed/Toggle 则打开</span><span style=\"\">&nbsp;</span><span style=\"\">如果未在移动（</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记</span><span style=\"background-color:transparent\">）</span><font color=\"#6aa84f\" style=\"background-color:transparent\"><br> </font><font color=\"#cc0000\">关闭</font><font>&nbsp;</font><span style=\"\">-&gt;&nbsp;</span><span style=\"color:rgb(102,102,102)\">无操作</span><span style=\"\">/关闭</span><font color=\"#ff00ff\">*</font><span style=\"\">&nbsp;</span><span style=\"\">（</span><span style=\"\">选中了&nbsp;</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;</span><span style=\"background-color:transparent\">标记&nbsp;</span><span style=\"background-color:transparent\">）</span><font color=\"#ffffff\"><br> 移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style=\"color:rgb(255,0,255)\">*</span><font>取决于&nbsp;</font><font color=\"#a64d79\">遵循触发模式</font><font color=\"#6aa84f\">&nbsp;</font><font>键值&nbsp;</font><span style=\"\">（</span><font color=\"#6aa84f\" style=\"background-color:transparent\">切换</font><span style=\"background-color:transparent\">&nbsp;已启用</span><span style=\"background-color:transparent\">）</span><span style=\"background-color:transparent\">：</span><br> <font>&nbsp; -</font><font color=\"#9fc5e8\">否</font><font>：&nbsp;</font><font color=\"#00ff00\">开启</font><font>&nbsp;和&nbsp;</font><font color=\"#cc0000\">关闭&nbsp;</font><font>的作用与</font><font color=\"#ffff00\">&nbsp;切换</font><br> <span style=\"\">&nbsp; -</span><font color=\"#9fc5e8\">是</font><font>：同上，但&nbsp;</font><span style=\"color:rgb(0,255,0)\">开启</span><font>&nbsp;仅打开，且&nbsp;</font><span style=\"color:rgb(204,0,0)\">关闭</span><span style=\"\">&nbsp;仅关闭<br> </span><font>&nbsp; -</font><font color=\"#9fc5e8\">是，即使当前正在移动</font><font>：&nbsp;</font><span style=\"\">同上，强制 close/open</span>"
+    },
+    {
+      "key": "f06a79f33e",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnFullyOpen/Closed&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnOpen&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Kill</font></span><span style=\"background-color:transparent\">)<br></span><font color=\"#e69138\">**Fire On Open</font><font color=\"#9fc5e8\">&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnFullyOpen</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#e69138\">**Fire On Close</font><font color=\"#f6b26b\">&nbsp;</font><span style=\"\">-</span><font style=\"background-color:transparent\">&gt; On</font><span style=\"\">Closed</span><span style=\"background-color:transparent;\">&nbsp;</span><font style=\"background-color:transparent\">(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent;\">)</span><span style=\"background-color:transparent\"><br></span><font color=\"#9fc5e8\">Fire On Open Start&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Open End</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Close Start&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Close End</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)</span><font color=\"#9fc5e8\"><br> </font><font color=\"#9fc5e8\">Fire On Break&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnBreak&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent\">)<br><br></span><font color=\"#00ffff\" size=\"4\">*</font><span style=\"background-color:transparent;\">Where&nbsp;</span><font color=\"#00ffff\">TS&nbsp;</font>is correspondin<font>g&nbsp;Trigger State keyvalue</font><br><font color=\"#ff9900\" size=\"4\">**</font>Obsolete",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnFullyOpen/Closed&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnOpen&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">移除</font></span><span style=\"background-color:transparent\">）<br></span><font color=\"#e69138\">**打开时触发</font><font color=\"#9fc5e8\">&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnFullyOpen</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent;\">）<br></span><font color=\"#e69138\">**关闭时触发</font><font color=\"#f6b26b\">&nbsp;</font><span style=\"\">-</span><font style=\"background-color:transparent\">&gt; On</font><span style=\"\">Closed</span><span style=\"background-color:transparent;\">&nbsp;</span><font style=\"background-color:transparent\">（</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent;\">）</span><span style=\"background-color:transparent\"><br></span><font color=\"#9fc5e8\">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartOpening</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">）<br></span><font color=\"#9fc5e8\">打开结束时触发</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndOpening</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">）<br></span><font color=\"#9fc5e8\">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartClosing</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">）<br></span><font color=\"#9fc5e8\">关闭结束时触发</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndClosing</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">）</span><font color=\"#9fc5e8\"><br> </font><font color=\"#9fc5e8\">破坏时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnBreak&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent\">）<br><br></span><font color=\"#00ffff\" size=\"4\">*</font><span style=\"background-color:transparent;\">其中&nbsp;</span><font color=\"#00ffff\">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font><br><font color=\"#ff9900\" size=\"4\">**</font>已废弃"
+    },
+    {
+      "key": "016b68646b",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Check players presence and trigger the targets</font><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Check players presence and trigger the targets</span><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">Check players presence and trigger the targets</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy<br> </font><span style=\"\">Entity passes those&nbsp;</span><span style=\"\">input to targets, sets players to '!activator'</span>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 检查玩家是否存在并触发目标</font><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">检查玩家是否存在并触发目标</span><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">检查玩家是否存在并触发目标</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style=\"\">实体将这些&nbsp;</span><span style=\"\">输入传递给目标，并将玩家设为 '!activator'</span>"
+    },
+    {
+      "key": "9383ee2f39",
+      "src": "<font color=\"#9fc5e8\">Target for IN players</font><font>&nbsp;-&gt; <br> </font><span style=\"\">OnTriggerPlayersInside&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Same as Received</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Target for OUT players</font><font>&nbsp;-&gt;&nbsp;<br> </font><span style=\"\">OnTriggerPlayersOutside&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Same as Received</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">面向 IN 玩家的目标</font><font>&nbsp;-&gt; <br> </font><span style=\"\">OnTriggerPlayersInside&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">与收到的一致</font></span><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">面向 OUT 玩家的目标</font><font>&nbsp;-&gt;&nbsp;<br> </font><span style=\"\">OnTriggerPlayersOutside&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">与收到的一致</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "f17f59f4a8",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnFullyOpen/Closed&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnOpen&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Kill</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#e69138\">**Fire On Open</font><font color=\"#9fc5e8\">&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnFullyOpen</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent\">)<br> </span><font color=\"#e69138\">**Fire On Close</font><font color=\"#f6b26b\">&nbsp;</font><span style=\"\">-</span><font style=\"background-color:transparent\">&gt; On</font><span style=\"\">Closed</span><span style=\"background-color:transparent\">&nbsp;</span><font style=\"background-color:transparent\">(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent\">)<br></span><font color=\"#9fc5e8\">Fire On Open Start&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Open End</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndOpening</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Close Start&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)<br></span><font color=\"#9fc5e8\">Fire On Close End</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndClosing</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">)</span><font color=\"#9fc5e8\"><br> </font><font color=\"#9fc5e8\">Fire On Break&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnBreak&nbsp;</span><font>(</font><span style=\"color:rgb(0,255,255)\">Toggle</span><span style=\"background-color:transparent\">)<br><br></span><font color=\"#00ffff\" size=\"4\">*</font><span style=\"background-color:transparent;\">Where&nbsp;</span><font color=\"#00ffff\">TS&nbsp;</font>is correspon<font>ding&nbsp;Trigger State keyvalue</font><br><font color=\"#ff9900\" size=\"4\">**</font>Obsolete",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnFullyOpen/Closed&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnOpen&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">移除</font></span><span style=\"background-color:transparent\">）<br> </span><font color=\"#e69138\">**打开时触发</font><font color=\"#9fc5e8\">&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnFullyOpen</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent\">）<br> </span><font color=\"#e69138\">**关闭时触发</font><font color=\"#f6b26b\">&nbsp;</font><span style=\"\">-</span><font style=\"background-color:transparent\">&gt; On</font><span style=\"\">Closed</span><span style=\"background-color:transparent\">&nbsp;</span><font style=\"background-color:transparent\">（</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent\">）<br></span><font color=\"#9fc5e8\">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartOpening</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">）<br></span><font color=\"#9fc5e8\">打开结束时触发</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndOpening</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">）<br></span><font color=\"#9fc5e8\">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnStartClosing</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">）<br></span><font color=\"#9fc5e8\">关闭结束时触发</font><font>-&gt;&nbsp;</font><span style=\"\">OnEndClosing</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">TS*</span><span style=\"background-color:transparent;\">）</span><font color=\"#9fc5e8\"><br> </font><font color=\"#9fc5e8\">破坏时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnBreak&nbsp;</span><font>（</font><span style=\"color:rgb(0,255,255)\">切换</span><span style=\"background-color:transparent\">）<br><br></span><font color=\"#00ffff\" size=\"4\">*</font><span style=\"background-color:transparent;\">其中&nbsp;</span><font color=\"#00ffff\">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font><br><font color=\"#ff9900\" size=\"4\">**</font>已废弃"
+    },
+    {
+      "key": "c0bed78c6f",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Press once</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 按下一次</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "0be8346c0d",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt; Used for something else, however triggers target repeatedly on turning</font><span style=\"\">&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt; 用于其他用途，但会在转动时反复触发目标</font><span style=\"\">&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "563aa6ff73",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Respawn</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 重生</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "caf0a67bed",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Turn </font><span style=\"\">clickability on</span><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Toggle clickability</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt;&nbsp;</font><font>Turn&nbsp;</font><span style=\"\">clickability off</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开启</font><span style=\"\">可点击性</span><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 切换可点击性</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt;&nbsp;</font><font>关闭&nbsp;</font><span style=\"\">可点击性</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "0e0ccfa3a5",
+      "src": "<font color=\"#9fc5e8\">Click Target&nbsp;</font><span style=\"color:rgb(102,102,102)\">(left/right/third)&nbsp;</span><span style=\"background-color:transparent\">-&gt;&nbsp;<br> </span><font>Depends on&nbsp;</font><font color=\"#a64d79\">Click Action</font><font>&nbsp;setting</font>",
+      "zh": "<font color=\"#9fc5e8\">单击目标&nbsp;</font><span style=\"color:rgb(102,102,102)\">（left/right/third）&nbsp;</span><span style=\"background-color:transparent\">-&gt;&nbsp;<br> </span><font>取决于&nbsp;</font><font color=\"#a64d79\">单击动作</font><font>&nbsp;设置</font>"
+    },
+    {
+      "key": "a958a1565d",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Play track</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (music still playing)</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>,&nbsp;</font><font color=\"#ffff00\">切换</font><font>,</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 播放音轨</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（音乐仍在播放）</font>"
+    },
+    {
+      "key": "59e6c742d4",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Change level</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 更换关卡</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "15818e64b7",
+      "src": "<font color=\"#666666\">On,&nbsp;Toggle,&nbsp;Off&nbsp;</font><span style=\"color:rgb(102,102,102)\">-&gt;&nbsp;nothing</span><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy (changed gravity won't be reset)</font>",
+      "zh": "<font color=\"#666666\">开启、&nbsp;切换、&nbsp;关闭&nbsp;</font><span style=\"color:rgb(102,102,102)\">-&gt;&nbsp;无操作</span><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁（已更改的重力不会被重置）</font>"
+    },
+    {
+      "key": "5f4b3dd1c6",
+      "src": "<font color=\"#00ff00\">On</font><font>,&nbsp;</font><font color=\"#ffff00\">Toggle</font><font>,</font>&nbsp;<font color=\"#cc0000\">Off</font>&nbsp;<font>-&gt; Toggle trigger</font><font><br> </font><font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>、&nbsp;</font><font color=\"#ffff00\">切换</font><font>、</font>&nbsp;<font color=\"#cc0000\">关闭</font>&nbsp;<font>-&gt; 切换触发</font><font><br> </font><font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "efcc2eb3b7",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnDealDamage</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;</font><font color=\"#666666\">(not listed) </font><font>-&gt;&nbsp;</font><span style=\"\">OnDealDamage&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Kill</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnDealDamage</span><span style=\"\">&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">）<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;</font><font color=\"#666666\">（未列出） </font><font>-&gt;&nbsp;</font><span style=\"\">OnDealDamage&nbsp;</span><font>（</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">移除</font></span><span style=\"background-color:transparent\">）</span>"
+    },
+    {
+      "key": "f69639a0ae",
+      "src": "<font color=\"#9fc5e8\">Target</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnTouch/OnEnter/OnExit</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Toggle</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">Kill Target</font><font>&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnTouch</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">Kill</font></span><span style=\"background-color:transparent\">)</span>",
+      "zh": "<font color=\"#9fc5e8\">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style=\"\">OnTouch/OnEnter/OnExit</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">切换</font></span><span style=\"background-color:transparent\">)<br> </span><font color=\"#9fc5e8\">移除目标</font><font>&nbsp;</font><font>-&gt;&nbsp;</font><span style=\"\">OnTouch</span><span style=\"\">&nbsp;</span><font>(</font><span style=\"background-color:transparent\"><font color=\"#00ffff\">移除</font></span><span style=\"background-color:transparent\">)</span>"
+    },
+    {
+      "key": "5dd28ad5fe",
+      "src": "<font color=\"#00ff00\">On</font><font>&nbsp;-&gt; Turn&nbsp;</font><span style=\"\">teleport on</span><br> <font color=\"#ffff00\">Toggle</font><font>&nbsp;-&gt; Toggle teleport</font><br> <font color=\"#cc0000\">Off</font><font>&nbsp;-&gt;&nbsp;</font><font>Turn&nbsp;</font><span style=\"\">teleport</span><span style=\"\">&nbsp;off</span><br> <font color=\"#ffffff\">Kill</font><font>&nbsp;-&gt; Destroy</font>",
+      "zh": "<font color=\"#00ff00\">开启</font><font>&nbsp;-&gt; 开启</font><span style=\"\">传送</span><br> <font color=\"#ffff00\">切换</font><font>&nbsp;-&gt; 切换传送</font><br> <font color=\"#cc0000\">关闭</font><font>&nbsp;-&gt;&nbsp;</font><font>关闭</font><span style=\"\">传送</span><span style=\"\">&nbsp;</span><br> <font color=\"#ffffff\">移除</font><font>&nbsp;-&gt; 摧毁</font>"
+    },
+    {
+      "key": "3d46b59c59",
+      "src": "<span style=\"color:rgb(102,102,102)\">Target -&gt; nothing (used for something else)<br> </span><span style=\"color:rgb(102,102,102)\">Kill Target -&gt;&nbsp;nothing</span>",
+      "zh": "<span style=\"color:rgb(102,102,102)\">目标 -&gt; 无操作（另作他用）<br> </span><span style=\"color:rgb(102,102,102)\">移除目标 -&gt;&nbsp;无操作</span>"
+    },
+    {
+      "key": "162b611952",
+      "src": "<br> @ - prefix that marks entities that are reffering to this entity by this key/flag, but this entity is not reffering to them directly.<br> *Slave - the entities which have this multisource as a \"master\". The \"slave\" term is not common, and has been used for formal purposes.<br> ** - on every time interval tick of entity, not the server frame.<br> *** - pushable have strange behavior when setting up entity which trigger it like button- trying to walk then use (while still walking) that button moves pushable.<br> **** - if func_wall have animated or toggleable textures, and gets triggered, animated texture changes into +A(Off) variant of this texture (if this variant exists).",
+      "zh": "<br> @ ——前缀，用于标记通过此 key/flag 引用本实体的实体，但本实体并不直接引用它们。<br> *从属（slave）——把该 multisource 当作“主控（master）”的那些实体。“slave”一词并不常用，此处仅用于正式表述。<br> ** ——按实体的时间间隔计时触发，而不是按服务器帧。<br> *** ——设置触发可推动物的实体（如按钮）时会出现异常行为：试着先行走，再在仍处于行走状态时使用该按钮，按钮会把可推动物推走。<br> **** ——如果 func_wall 具有动画或可切换贴图，当它被触发时，动画贴图会变为该贴图的 +A(Off) 变体（如果存在该变体）。"
+    }
+  ]
+}

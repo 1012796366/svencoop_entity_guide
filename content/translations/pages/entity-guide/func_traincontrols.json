@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/func_traincontrols",
+  "units": [
+    {
+      "key": "f70f19154b",
+      "src": "This entity represents an invisible, non-solid button which gives a player control over a <a href=\"/entity-guide/func_tracktrain\">func_tracktrain</a> when used. This entity automatically moves and rotates with its associated func_tracktrain. When uses it, the player can choose between speed levels.",
+      "zh": "此实体表示一个不可见、非固体的按钮，玩家使用它时即可控制 <a href=\"/entity-guide/func_tracktrain\">func_tracktrain</a>。此实体会自动随其关联的 func_tracktrain 移动和旋转。使用时，玩家可以在不同速度级别之间选择。"
+    },
+    {
+      "key": "144b4f3b38",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Train Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of assigned func_tracktrain.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>列车名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 所分配的 func_tracktrain 的名称。"
+    }
+  ]
+}

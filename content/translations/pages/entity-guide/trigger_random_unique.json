@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/trigger_random_unique",
+  "units": [
+    {
+      "key": "0a38f253d9",
+      "src": "Obsolete, use <a href=\"/entity-guide/trigger_random\">trigger_random</a> with \"Unique\" flag. Trigger which will pick one of its targets, which has not been triggered by it before, randomly and fire it when triggered.",
+      "zh": "已过时，请使用带有“唯一”标记的 <a href=\"/entity-guide/trigger_random\">trigger_random</a>。该触发器在被触发时，会随机挑选一个此前尚未被它触发过的目标并触发。"
+    },
+    {
+      "key": "99ac74920d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_random_unique so other entities can trigger it to pick random target.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_random_unique 的名称，以便其他实体触发它来挑选随机目标。"
+    },
+    {
+      "key": "ca76ced6e3",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Re-usable</span> : If set, the trigger_random_unique can be used again after having fired its targets, handling all of them as if not triggered before again.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Re-usable</span> : 如果设置，trigger_random_unique 在触发完其目标后可以再次使用，此时会再次将所有目标视为之前未被触发过。"
+    }
+  ]
+}

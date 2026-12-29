@@ -1,0 +1,50 @@
+{
+  "page": "entity-guide/monster_hgrunt_dead",
+  "units": [
+    {
+      "key": "2df1d9682b",
+      "src": "Non-solid corpse of <a href=\"/entity-guide/monster_human_grunt\">Grunt</a>.",
+      "zh": "非固体的 <a href=\"/entity-guide/monster_human_grunt\">Grunt</a> 尸体。"
+    },
+    {
+      "key": "c494d50b1b",
+      "src": "<b>46 </b> : On stomach",
+      "zh": "<b>46 </b> : 俯卧"
+    },
+    {
+      "key": "7c5d580c47",
+      "src": "<b>47 </b> : On side",
+      "zh": "<b>47 </b> : 侧卧"
+    },
+    {
+      "key": "f7fa1b85c7",
+      "src": "<b>48 </b> : Seated",
+      "zh": "<b>48 </b> : 坐姿"
+    },
+    {
+      "key": "e1a42ec638",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Body</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">body</kbd> : This will set which body to use. Body's are different submodels/appearances in model files. Not all models do have multiple body's. '-1' means random.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>身体</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">body</kbd> : 用于设置要使用哪个身体。在模型文件中，不同的身体对应不同的 submodels/appearances。并非所有模型都有多个身体。“-1”表示随机。"
+    },
+    {
+      "key": "893689aee5",
+      "src": "<b>0 </b> : Grunt with Gun",
+      "zh": "<b>0 </b> : 士兵（持枪）"
+    },
+    {
+      "key": "f3f3e4d4e4",
+      "src": "<b>1 </b> : Commander with Gun",
+      "zh": "<b>1 </b> : 指挥官（持枪）"
+    },
+    {
+      "key": "7f1eaa1f87",
+      "src": "<b>2 </b> : Grunt no Gun",
+      "zh": "<b>2 </b> : 士兵（无枪）"
+    },
+    {
+      "key": "1bc686c7da",
+      "src": "<b>3 </b> : Commander no Gun",
+      "zh": "<b>3 </b> : 指挥官（无枪）"
+    }
+  ]
+}

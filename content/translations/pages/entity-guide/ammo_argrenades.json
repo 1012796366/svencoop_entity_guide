@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/ammo_argrenades",
+  "units": [
+    {
+      "key": "897c1e4462",
+      "src": "Provides 2 AR grenades for <a href=\"/entity-guide/weapon_m16\">weapon_m16</a> (M16). Maximum in supply: 10",
+      "zh": "为 <a href=\"/entity-guide/weapon_m16\">weapon_m16</a>（M16）提供 2 枚 AR 榴弹。补给上限：10"
+    },
+    {
+      "key": "3ee9cce6c3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of ammo_ARgrenades so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ammo_ARgrenades and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 ammo_ARgrenades 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，触发时物品由玩家 '!activator' 拾取。使用 killtarget 移除此实体将移除 ammo_ARgrenades 并使其停止重生。"
+    },
+    {
+      "key": "b6d61050dd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in ammo_ARgrenades.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 ammo_ARgrenades 中不起作用。"
+    },
+    {
+      "key": "02635eeef4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay Before Trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Non-functional in ammo_ARgrenades.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 在 ammo_ARgrenades 中不起作用。"
+    },
+    {
+      "key": "7bee8664f3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in ammo_ARgrenades.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 ammo_ARgrenades 中不起作用。"
+    }
+  ]
+}

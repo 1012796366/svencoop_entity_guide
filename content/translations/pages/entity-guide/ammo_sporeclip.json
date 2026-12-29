@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/ammo_sporeclip",
+  "units": [
+    {
+      "key": "16349a4b36",
+      "src": "Provides 1 spore grenade for <a href=\"/entity-guide/weapon_sporelauncher\">weapon_sporelauncher</a> (Spore launcher). Maximum in supply: 30",
+      "zh": "为 <a href=\"/entity-guide/weapon_sporelauncher\">weapon_sporelauncher</a>（孢子发射器）提供 1 枚孢子手雷。补给上限：30"
+    },
+    {
+      "key": "8535216062",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of ammo_sporeclip so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ammo_sporeclip and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 ammo_sporeclip 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，这会使物品被玩家 '!activator' 拾取。将此实体设为移除目标会移除 ammo_sporeclip 并阻止其重生。"
+    },
+    {
+      "key": "50f00b5c84",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in ammo_sporeclip.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 ammo_sporeclip 中不起作用。"
+    },
+    {
+      "key": "c096cbb81a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay Before Trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Non-functional in ammo_sporeclip.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 在 ammo_sporeclip 中不起作用。"
+    },
+    {
+      "key": "287bbf47f2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in ammo_sporeclip.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 ammo_sporeclip 中不起作用。"
+    }
+  ]
+}

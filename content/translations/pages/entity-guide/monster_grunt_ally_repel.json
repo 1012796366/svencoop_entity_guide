@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/monster_grunt_ally_repel",
+  "units": [
+    {
+      "key": "94062a5754",
+      "src": "Ally grunt that will appear rappelling down when triggered.<br>Class: Human Ally.",
+      "zh": "盟友士兵，被触发时会从绳索降下。<br>分类：人类盟友。"
+    },
+    {
+      "key": "d9f2e43c85",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_grunt_ally_repel so other entities can trigger it to start rappelling. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_grunt_ally_repel 的名称，使其他实体可以触发它开始绳降。所有触发使用类型的效果都相同。可通过“移除目标”移除。"
+    },
+    {
+      "key": "d78c1e2256",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_grunt_ally_repel. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_grunt_ally_repel 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    }
+  ]
+}

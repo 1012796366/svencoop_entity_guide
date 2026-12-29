@@ -1,0 +1,70 @@
+{
+  "page": "entity-guide/env_spritetrain",
+  "units": [
+    {
+      "key": "70079d2a9f",
+      "src": "The env_spritetrain entity resembles an <a href=\"/entity-guide/env_sprite\">env_sprite</a> which can move along <a href=\"/entity-guide/path_corner\">path_corner</a> entities as a <a href=\"/entity-guide/func_train\">func_train</a> can. Ever wanted to make a flame travel along a fuse to a bomb? This entity is for you.",
+      "zh": "env_spritetrain 实体类似于 <a href=\"/entity-guide/env_sprite\">env_sprite</a>，后者可以沿 <a href=\"/entity-guide/path_corner\">path_corner</a> 实体移动，就像 <a href=\"/entity-guide/func_train\">func_train</a> 那样。曾想过让火焰沿着导火索一路烧向炸弹吗？这个实体正适合你。"
+    },
+    {
+      "key": "2710263cbd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_spritetrain so other entities can trigger it to start or stop sprite movement. Depending on trigger use-type: 'On'- start movement, 'Off'- stop movement, 'Toggle'- toggle movement. Can be kill-targeted but sprite is not removed, only the 'train' part.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_spritetrain 的名称，使其他实体可以触发它以开始或停止精灵的移动。根据触发使用类型：'On'——开始移动，'Off'——停止移动，'Toggle'——切换移动状态。可被指定为移除目标，但精灵不会被移除，只有 'train' 部分会被移除。"
+    },
+    {
+      "key": "bc80b3b0d8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">movesnd</kbd> : Sound that is played while the env_spritetrain is moving.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">movesnd</kbd> : env_spritetrain 移动时播放的音效。"
+    },
+    {
+      "key": "b82a51f6c2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Stop Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">stopsnd</kbd> : Sound which is played once as the env_spritetrain stops moving.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">stopsnd</kbd> : env_spritetrain 停止移动时播放一次的音效。"
+    },
+    {
+      "key": "4a02965651",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise</kbd> : Sound file to use when the env_spritetrain is moving. Useful when you don't want to use sound from default sound list. This overrides default \"Move Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise</kbd> : env_spritetrain 移动时要使用的音效文件。当你不想使用默认音效列表中的音效时很有用。此项会覆盖默认的 \"Move Sound\" 音效。注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。"
+    },
+    {
+      "key": "eb1b3817d2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Stop Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise1</kbd> : Sound file to use when the env_spritetrain is stop moving. Useful when you don't want to use sound from default sound list. This overrides default \"Stop Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise1</kbd> : env_spritetrain 停止移动时要使用的音效文件。当你不想使用默认音效列表中的音效时很有用。此项会覆盖默认的 \"Stop Sound\" 音效。注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。"
+    },
+    {
+      "key": "0aa6995da9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : Allows you to setup a sound replacement file for the env_spritetrain sounds. The path begins in 'svencoop/sound/mapname', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a <a href=\"/entity-guide/custom_precache\">custom_precache</a> point entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Sound Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : 允许你为 env_spritetrain 的音效设置音效替换文件。路径从 'svencoop/sound/mapname' 开始，其中 'mapname' 是你的地图名称。你可以使用 '../' 进入上级目录。有效的音效替换文件包含一行或多行，每行有两个以空格分隔并用引号包裹的音效路径。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始，此时不能使用 '../' 进入上级目录。这些音效不需要使用 <a href=\"/entity-guide/custom_precache\">custom_precache</a> 点实体进行预缓存。"
+    },
+    {
+      "key": "fa9bbecefe",
+      "src": "<span style=\"color:#9fc5e8;\"><b>First stop target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">target</kbd> : The name of the first <a href=\"/entity-guide/path_corner\">path_corner</a> (where the train starts). The env_spritetrain is teleported to this position on map start, no matter where it's placed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>首个停靠目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">target</kbd> : 第一个 <a href=\"/entity-guide/path_corner\">path_corner</a> 的名称（即列车开始的位置）。地图开始时，env_spritetrain 会被传送到此位置，无论它被放置在哪里。"
+    },
+    {
+      "key": "e5d4136c96",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Obey Trigger Mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iObeyTriggerMode</kbd> : Controls how env_spritetrain behave when triggered with different use-types.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>遵循触发模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iObeyTriggerMode</kbd> : 控制 env_spritetrain 在不同使用类型触发时的行为。"
+    },
+    {
+      "key": "14e235733d",
+      "src": "<b>0 </b> : No : 'Off', 'On' and 'Toggle'- toggle env_spritetrain movement.",
+      "zh": "<b>0</b> : 否 : 'Off'、'On' 和 'Toggle'——切换 env_spritetrain 的移动。"
+    },
+    {
+      "key": "c5ee51d91d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">model</kbd> : Set a sprite here. Path starts in modification's folder.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">model</kbd> : 在此处设置精灵。路径从模组的文件夹开始。"
+    },
+    {
+      "key": "b6eaab58ad",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite Scale</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">scale</kbd> : Scaling factor for the sprite. Defaults to 0.25 if not set.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵缩放</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">scale</kbd> : 精灵的缩放系数。未设置时默认为 0.25。"
+    },
+    {
+      "key": "dd3101249b",
+      "src": "Spritetrains are not efficient on the network-code. You should use them as little as possible and only temporarily.",
+      "zh": "Spritetrain 对网络代码的效率较低。应尽可能少用，并且只临时使用。"
+    }
+  ]
+}

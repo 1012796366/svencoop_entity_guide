@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/cycler_weapon",
+  "units": [
+    {
+      "key": "5f6d4103cc",
+      "src": "The cycler_weapon entity appears to be an unfinished/debug entity originally by Valve. It appears to be made specifically for displaying weapon models, but provides no special features.",
+      "zh": "cycler_weapon 实体似乎是 Valve 最初制作的 unfinished/debug 实体。它似乎专为显示武器模型而设计，但不提供任何特殊功能。"
+    },
+    {
+      "key": "9b09c4bf7a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of cycler_weapon so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 cycler_weapon 的名称，以便其他实体可以触发它。"
+    },
+    {
+      "key": "96ab3ea913",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned cycler_weapon. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 cycler_weapon 的类别。想一想，虽然僵尸和人类士兵默认都是玩家的敌人，但它们彼此也互相厌恶并相互攻击。这种关系是由两种实体类型各自的类别产生的。关于不同类别之间如何反应的完整表格，请参阅<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物类别关系表</a>。"
+    }
+  ]
+}

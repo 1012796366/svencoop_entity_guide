@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/func_recharge",
+  "units": [
+    {
+      "key": "40dd19687f",
+      "src": "The func_recharge is a visible, solid entity which can be used just as a <a href=\"/entity-guide/func_button\">func_button</a> can and will refill 15 armor points per second while using it. Multiple players can use it at the same time, but the AP restored per second is distributed equally among them. Armorchargers refill themselves 15 seconds after being emptied. You can add targetname manually to this entity. CVars:",
+      "zh": "func_recharge 是一个可见的固体实体，可以像 <a href=\"/entity-guide/func_button\">func_button</a> 一样使用，并在使用时每秒补充 15 点护甲。多名玩家可以同时使用它，但每秒恢复的 AP 会在他们之间平均分配。护甲充电器在耗尽 15 秒后会自行补充。你可以手动为此实体添加 targetname。CVar："
+    },
+    {
+      "key": "ae2130efd5",
+      "src": "sk_suitcharger # (Default: 100, 100, 100): Sets how many armor points suit chargers store.",
+      "zh": "sk_suitcharger #（默认：100, 100, 100）：设置防护服充电器存储的护甲点数。"
+    },
+    {
+      "key": "3df31e22aa",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : Allows you to setup a sound replacement file func_recharge sounds. The path begins in 'svencoop/sound/mapname', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a <a href=\"/entity-guide/custom_precache\">custom_precache</a> point entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效替换文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : 允许为 func_recharge 的音效设置音效替换文件。路径以 'svencoop/sound/mapname' 开头，其中 'mapname' 为你的地图名称。你可以使用 '../' 返回父目录。有效的音效替换文件包含一行或多行，每行有两个音效路径，以空格分隔并用引号括起。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始，此时不能使用 '../' 返回父目录。这些音效无需使用 <a href=\"/entity-guide/custom_precache\">custom_precache</a> 点实体进行预缓存。"
+    },
+    {
+      "key": "c1647092fc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Recharge Time</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">CustomRechargeTime</kbd> : Time, in seconds, for func_recharge to replenish it's charges. '0' for default.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义充能时间</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">CustomRechargeTime</kbd> : func_recharge 补充其充能所需的时间（秒）。'0' 表示默认值。"
+    },
+    {
+      "key": "4172342346",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger on Recharged</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">TriggerOnRecharged</kbd> : Entity to trigger when func_recharge recharge itself after depleting and waiting \"Custom Recharge Time\". Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>充能完成时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">TriggerOnRecharged</kbd> : 当 func_recharge 耗尽并等待“自定义充能时间”后自行充能完成时要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "8ee8cf6e4b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Denied Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">CustomDeniedSound</kbd> : Custom sound file override to play when func_recharge holds no more charges, but player is still attempting to drain more.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义拒绝音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">CustomDeniedSound</kbd> : 当 func_recharge 已没有可用充能、但玩家仍试图继续消耗时要播放的自定义音效文件覆盖。"
+    },
+    {
+      "key": "c161a7cd0b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Start Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">CustomStartSound</kbd> : Custom sound file override to play when player starts using the func_recharge.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义启动音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">CustomStartSound</kbd> : 当玩家开始使用 func_recharge 时要播放的自定义音效文件覆盖。"
+    },
+    {
+      "key": "1745a1789e",
+      "src": "Func_recharge supports to have a name (even if it is not listed in object properties). You can set it by adding \"targetname\" key with SmartEdit mode disabled. Now entity can be killed and triggered to charge a battery of activator by one point.",
+      "zh": "Func_recharge 支持拥有名称（即使它未列在物体属性中）。你可以在禁用 SmartEdit 模式的情况下添加 \"targetname\" 键来设置它。现在可以杀死或触发该实体，来为激活者的电池充 1 点电。"
+    }
+  ]
+}

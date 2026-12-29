@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/item_longjump",
+  "units": [
+    {
+      "key": "61bea5e2a8",
+      "src": "The Long Jump Module allows the player to jump over large distances and gaps and travel at a much faster pace, as well as climb upon slightly higher objects as without it. To use it, walk forwards, begin to crouch (keep running forward) and jump before going fully crouched.",
+      "zh": "长跳模块让玩家能够跃过很远的距离和间隙，并以快得多的速度移动，还能爬到比没有它时稍高的物体上。使用方法：向前走，开始下蹲（保持向前奔跑），在完全蹲下之前起跳。"
+    },
+    {
+      "key": "eb30696132",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in item_longjump.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 item_longjump 中不起作用。"
+    },
+    {
+      "key": "9aef89e986",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of item_longjump so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove item_longjump and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 item_longjump 的名称，使其他实体可以触发它。只接受“开启”和“切换”触发使用类型，这会使物品被玩家 '!activator' 拾取。对此实体使用“移除目标”会移除 item_longjump 并阻止其重生。"
+    }
+  ]
+}

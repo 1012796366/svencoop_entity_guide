@@ -1,0 +1,70 @@
+{
+  "page": "entity-guide/monstermaker",
+  "units": [
+    {
+      "key": "7d60c3b4e0",
+      "src": "Used to spawn monsters (works with other stuff too e.g. items!). Very limited. Use <a href=\"/entity-guide/squadmaker\">squadmaker</a> instead for better results and more control. You must specify monster type, otherwise it will crash the game with \"Spawned a NULL entity!\" error message.",
+      "zh": "用于生成怪物（也可用于其他东西，例如物品！）。功能非常有限。最好改用 <a href=\"/entity-guide/squadmaker\">squadmaker</a>，以获得更好的效果和更多控制。你必须指定怪物类型，否则游戏会崩溃并显示 \"Spawned a NULL entity!\" 错误消息。"
+    },
+    {
+      "key": "69c0394867",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monstermaker so other entities can trigger it to spawn monsters. With 'Cyclic' flag disabled the behaviour is based on trigger use-type: 'On'- turn spawner on, 'Off'- turn spawner off, 'Toggle'- toggle spawner. With 'Cyclic' flag enabled every trigger use-type works uniformly to spawn a single monster. Can be kill-targeted but monsters already spawned are not removed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monstermaker 的名称，以便其他实体可以触发它来生成怪物。禁用 'Cyclic' 标记时，行为取决于触发使用类型：'On'——开启生成器，'Off'——关闭生成器，'Toggle'——切换生成器。启用 'Cyclic' 标记时，每种触发使用类型都会以相同方式生效，即生成单个怪物。可被作为移除目标，但已经生成的怪物不会被移除。"
+    },
+    {
+      "key": "96a3cf6688",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Monster Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">monstertype</kbd> : Set the classname of the monster, weapon, item, ammunition or whatever else may be spawned by monstermaker without working incorrectly here. You must specify monster type, otherwise it will crash the game with \"Spawned a NULL entity!\" error message.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>怪物类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">monstertype</kbd> : 在此设置可由 monstermaker 生成且不会出错运行的怪物、武器、物品、弹药或其他任何东西的类名。你必须指定怪物类型，否则游戏会崩溃并显示 \"Spawned a NULL entity!\" 错误消息。"
+    },
+    {
+      "key": "69413bb7ea",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Childrens' Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : If set, everything that is spawned by this monstermaker will receive this as it's targetname.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>子项名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : 如果设置，此 monstermaker 生成的所有东西都会获得此名称作为其 targetname。"
+    },
+    {
+      "key": "1775d15e39",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Monster count </b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">monstercount</kbd> : Total amount of monsters which can be spawned by this monstermaker. If this value runs, the monstermaker won't spawn anything anymore. Setting this to '-1' means an endless supply.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>怪物数量</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">monstercount</kbd> : 此 monstermaker 总共可以生成的怪物数量。如果此值用完，monstermaker 将不再生成任何东西。将其设为 '-1' 表示无限供应。"
+    },
+    {
+      "key": "f8fb21ffc5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Make Player Allys</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">respawn_as_playerally</kbd> : Set whether the spawned monster is an ally or a foe of the players.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>使成为玩家盟友</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">respawn_as_playerally</kbd> : 设置生成的怪物是玩家的盟友还是敌人。"
+    },
+    {
+      "key": "2f7ef7060f",
+      "src": "<b>0 </b> : Default (0)",
+      "zh": "<b>0 </b> : 默认 (0)"
+    },
+    {
+      "key": "2a56dec6dc",
+      "src": "<b>1 </b> : Opposite (1)",
+      "zh": "<b>1 </b> : 相反 (1)"
+    },
+    {
+      "key": "f86220d064",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Frequency</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Delay, in seconds, between spawns.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>频率</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 两次生成之间的延迟，以秒计。"
+    },
+    {
+      "key": "5c0e9ea83d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max live children</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_imaxlivechildren</kbd> : Maximum amount of spawns by this monstermaker which may exist at a time. Note that for monsters, they will be counted as a live child till their corpse has faded out.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大存活子项数</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_imaxlivechildren</kbd> : 此 monstermaker 同时最多可存在的生成物数量。请注意，对于怪物，在它们的尸体淡出之前都会被视为存活子项。"
+    },
+    {
+      "key": "849caf7be9",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start ON</span> : The monstermaker will start on and start spawning as soon as the map loads.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start ON</span> : monstermaker 会在开始时启动，并在地图加载后立即开始生成。"
+    },
+    {
+      "key": "e832e524a8",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Cyclic</span> : Changes the monstermaker toggle-behaviour to a single-fire-behaviour. With this flag set, the entity will spawn one time every time it is fired.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Cyclic</span> : 将 monstermaker 的切换行为改为单次触发行为。设置此标记后，实体每次被触发时都会生成一次。"
+    },
+    {
+      "key": "e98b511891",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">MonsterClip</span> : Monsters spawned by a monstermaker with this flag set will be blocked by the <a href=\"/entity-guide/func_monsterclip\">func_monsterclip</a> brush entity.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">MonsterClip</span> : 设置此标记后，由 monstermaker 生成的怪物会被 <a href=\"/entity-guide/func_monsterclip\">func_monsterclip</a> 笔刷实体阻挡。"
+    }
+  ]
+}

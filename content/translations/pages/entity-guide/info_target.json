@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/info_target",
+  "units": [
+    {
+      "key": "257d6cc4be",
+      "src": "Similar to <a href=\"/entity-guide/info_null\">info_null</a> but serves as a target for <a href=\"/entity-guide/trigger_camera\">trigger_camera</a>, <a href=\"/entity-guide/env_laser\">env_laser</a> or <a href=\"/entity-guide/func_portal\">func_portal</a>.",
+      "zh": "与 <a href=\"/entity-guide/info_null\">info_null</a> 类似，但用作 <a href=\"/entity-guide/trigger_camera\">trigger_camera</a>、<a href=\"/entity-guide/env_laser\">env_laser</a> 或 <a href=\"/entity-guide/func_portal\">func_portal</a> 的目标。"
+    },
+    {
+      "key": "073225fa35",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set the name so other entity can point to this entity as a target.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置名称，以便其他实体可以指向此实体作为目标。"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "page": "entity-guide/func_tracktrain",
+  "units": [
+    {
+      "key": "19bcac4def",
+      "src": "This is a <a href=\"/entity-guide/func_train\">func_train</a> with a greater set of features (like auto-rotation). Func_tracktrains are supposed to be controlled by players. Triggering them manually to get them moving works once. Any further triggering is ignored. Origin brush is required for this entity. To make it controllable you must use <a href=\"/entity-guide/func_traincontrols\">func_traincontrols</a> as well.",
+      "zh": "这是一种功能更多的 <a href=\"/entity-guide/func_train\">func_train</a>（例如自动旋转）。Func_tracktrain 应当由玩家控制。手动触发它使其移动只能生效一次，之后任何进一步的触发都会被忽略。此实体需要 origin 笔刷。要使其可控制，你还必须使用 <a href=\"/entity-guide/func_traincontrols\">func_traincontrols</a>。"
+    },
+    {
+      "key": "257a7c6103",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_tracktrain so other entities can trigger it to start or stop it. Depending on trigger use-type: 'On'- start moving, 'Toggle'- start/stop moving, 'Off'- stop moving. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_tracktrain 的名称，以便其他实体可以触发它来启动或停止它。根据触发使用类型的不同：'On'——开始移动，'Toggle'——切换 start/stop 移动，'Off'——停止移动。可被作为移除目标。"
+    },
+    {
+      "key": "d310a3a2e0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned func_tracktrain. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 func_tracktrain 的类别。可以想想，尽管僵尸和人类步兵默认都是玩家的敌人，却也会彼此厌恶并互相攻击。这种关系是通过两种实体类型各自的类别建立的。不同类别如何相互反应的完整表格，请参见<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物类别关系表</a>。"
+    },
+    {
+      "key": "6c7180cc60",
+      "src": "<span style=\"color:#9fc5e8;\"><b>First stop target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : The name of the first <a href=\"/entity-guide/func_tracktrain/..path_track\">path_track</a> (where the train starts). Train is teleported to this position on map start, no matter where it's placed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>首个停靠目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 第一个 <a href=\"/entity-guide/func_tracktrain/..path_track\">path_track</a>（列车起始处）的名称。无论列车放置在何处，地图开始时它都会被传送到此位置。"
+    },
+    {
+      "key": "a8ac3a1ef6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">sounds</kbd> : Sound group (move, break, start) to use on that train.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">sounds</kbd> : 用于该列车的音效组（移动、破坏、启动）。"
+    },
+    {
+      "key": "a1ce73816c",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 1\"><source src=\"/user/pages/03.entity-guide/audio/ttrain1.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 1\"><source src=\"/user/pages/03.entity-guide/audio/ttrain1.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "4c19f505ef",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 2\"><source src=\"/user/pages/03.entity-guide/audio/ttrain2.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 2\"><source src=\"/user/pages/03.entity-guide/audio/ttrain2.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "dd61b52082",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 3\"><source src=\"/user/pages/03.entity-guide/audio/ttrain3.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 3\"><source src=\"/user/pages/03.entity-guide/audio/ttrain3.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "ff285cf1b4",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 4\"><source src=\"/user/pages/03.entity-guide/audio/ttrain4.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 4\"><source src=\"/user/pages/03.entity-guide/audio/ttrain4.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "203dd7c846",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 6\"><source src=\"/user/pages/03.entity-guide/audio/ttrain6.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 6\"><source src=\"/user/pages/03.entity-guide/audio/ttrain6.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "270030b336",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 7\"><source src=\"/user/pages/03.entity-guide/audio/ttrain7.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Rail 7\"><source src=\"/user/pages/03.entity-guide/audio/ttrain7.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "63db9c0a79",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise</kbd> : Custom sound file that is playing when track train is moving. Overrides default \"Sound\" sounds.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise</kbd> : 轨道列车移动时播放的自定义音效文件。覆盖默认的“音效”音效。"
+    },
+    {
+      "key": "0388fefc08",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Brake Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise1</kbd> : Custom sound file to play when track train stops. Overrides default \"Sound\" sounds.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>制动音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise1</kbd> : 轨道列车停止时播放的自定义音效文件。覆盖默认的“音效”音效。"
+    },
+    {
+      "key": "cc90327cc3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Start Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise2</kbd> : Custom sound file to play when track start it's movement. Overrides default \"Sound\" sounds.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>启动音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise2</kbd> : 轨道开始移动时播放的自定义音效文件。覆盖默认的“音效”音效。"
+    },
+    {
+      "key": "762ab975ea",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Distance between the wheels</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wheels</kbd> : Distance between the virtual track train wheels. Set to higher value for smoother track train turning, but the best value is a func_tracktrain length.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>车轮之间的距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wheels</kbd> : 虚拟轨道列车车轮之间的距离。设置更高的值可使轨道列车转弯更平滑，但最佳值是 func_tracktrain 长度。"
+    },
+    {
+      "key": "62c38113c1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Height above track</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">height</kbd> : This is the height above the path_track that the train will ride, based on the location of the train's origin brush.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>轨道上方高度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">height</kbd> : 列车将按其原点笔刷的位置，在 path_track 上方此高度处行驶。"
+    },
+    {
+      "key": "dd605da194",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Initial speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">startspeed</kbd> : It's a starting speed of func_tracktrain. Set it to '0' so the track train is not moving at map start. Path_track and player controls may override this.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>初始速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">startspeed</kbd> : 这是 func_tracktrain 的起始速度。将其设为 '0'，轨道列车在地图开始时就不会移动。Path_track 和玩家控制可能会覆盖此值。"
+    },
+    {
+      "key": "807b51ba6a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed (units per second)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Maximum speed of the track train. If player controllable, this is a maximum speed level of the train.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>速度（单位每秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : 轨道列车的最大速度。如果可由玩家控制，这是列车的最大速度等级。"
+    },
+    {
+      "key": "dd00ccc613",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage on crush</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : Damage to deal to entities that attempts to block it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>碾压伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : 对试图阻挡它的实体造成的伤害。"
+    },
+    {
+      "key": "b3a157fae5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Volume (10 = loudest)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">volume</kbd> : Volume of sounds produced by this train selected in \"Sound\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音量 (10 = 最响)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">volume</kbd> : 此列车在“音效”中所选音效的音量。"
+    },
+    {
+      "key": "8682b9f500",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Bank angle on turns</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">bank</kbd> : When func_trackrain is turning left of right, this is an bank angle (in degrees), e.g. when turning, the train will also rotate itself around track axis (by this value) in a moment of turning. To explain this, image a roller coaster cart that banks itself whenever it's at turning point.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>转弯时的倾斜角度</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">bank</kbd> : 当 func_trackrain 左转或右转时，这是倾斜角度（以度为单位），例如转弯时列车也会在转弯瞬间绕轨道轴旋转（旋转此值）。打个比方，想象一辆过山车车厢在到达转弯点时自行倾斜。"
+    },
+    {
+      "key": "747b6a107c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : Allows you to setup a sound replacement file for the func_tracktrain sounds. The path begins in 'svencoop/sound/mapname', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a custom_precache point entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效替换文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : 允许你为 func_tracktrain 音效设置音效替换文件。路径从 'svencoop/sound/mapname' 开始，其中 'mapname' 是你的地图名称。你可以使用 '../' 进入上级目录。有效的音效替换文件包含一行或多行，每行有两个音效路径，以空格分隔并用引号括起。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始。在这种情况下，你不能使用 '../' 进入上级目录。这些音效不需要使用 custom_precache 点实体进行预缓存。"
+    },
+    {
+      "key": "5adc1ba9a9",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">No Pitch (X-rot)</span> : Prevents train from auto-rotating around X axis. If path_tracks are on the same level, this flag is obsolete.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">No Pitch (X-rot)</span> : 防止列车绕 X 轴自动旋转。如果 path_tracks 在同一高度，则此标记已过时。"
+    },
+    {
+      "key": "978323acdd",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">No User Control</span> : Func_tracktrain cannot be controlled by player.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">No User Control</span> : Func_tracktrain 无法由玩家控制。"
+    },
+    {
+      "key": "f755ac9550",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Forward Only</span> : Train can't travel backward.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Forward Only</span> : 列车不能向后行驶。"
+    },
+    {
+      "key": "aaae0a995c",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Passable</span> : Disable collision of train.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Passable</span> : 禁用列车的碰撞。"
+    },
+    {
+      "key": "9c02176cee",
+      "src": "<b>16 </b> : <span style=\"color:#9fc5e8;\">No YAW (Y-rot)</span> : Prevents train from auto-rotating around Y axis. If path_tracks are on the same level, this flag is obsolete.",
+      "zh": "<b>16 </b> : <span style=\"color:#9fc5e8;\">No YAW (Y-rot)</span> : 防止列车绕 Y 轴自动旋转。如果 path_tracks 在同一高度，则此标记已过时。"
+    },
+    {
+      "key": "6b8da2f769",
+      "src": "Func_tracktrain must face west (90 degrees) at editor position. At map start the track train automatically rotates to face next path_track.",
+      "zh": "Func_tracktrain 在编辑器中的位置必须面向西方（90 度）。地图开始时，轨道列车会自动旋转以面向下一个 path_track。"
+    },
+    {
+      "key": "14f89328a2",
+      "src": "Func_tracktrain supports clip brushes tied onto it.",
+      "zh": "Func_tracktrain 支持绑定在它上面的 clip 笔刷。"
+    }
+  ]
+}

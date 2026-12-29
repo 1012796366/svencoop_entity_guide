@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/func_friction",
+  "units": [
+    {
+      "key": "ef01d5af7d",
+      "src": "The func_friction entity will modify the ground friction for all players moving inside of it. The func_friction itself is non-solid and invisible. This entity can for example be used to simulate slippy surfaces as well as hard to navigate mud. You can add targetname manually to this entity.",
+      "zh": "func_friction 实体会修改在其内部移动的所有玩家的地面摩擦。func_friction 本身是非固体且不可见的。例如，此实体可用于模拟湿滑表面以及难以穿行的泥浆。你可以为此实体手动添加 targetname。"
+    },
+    {
+      "key": "dbda1d55d1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Percentage of standard (0 - 100)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">modifier</kbd> : 100 is default floor friction, less values for less slippery floor.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>标准百分比 (0 - 100)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">modifier</kbd> : 100 为默认的地面摩擦力，数值越小，地面越不滑。"
+    },
+    {
+      "key": "dc96c8faf0",
+      "src": "Func_friction supports to have a name (even if it is not listed in object properties). You can set it by adding \"targetname\" key with SmartEdit mode disabled. It can be kill-targeted.",
+      "zh": "Func_friction 支持拥有名称（即使它未列在物体属性中）。你可以在禁用 SmartEdit 模式的情况下添加“targetname”键来设置它。可被“移除目标”移除。"
+    }
+  ]
+}

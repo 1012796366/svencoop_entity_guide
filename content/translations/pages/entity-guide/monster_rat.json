@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/monster_rat",
+  "units": [
+    {
+      "key": "74a458647b",
+      "src": "Just a stinky rat.<br>Class: Insect.",
+      "zh": "只是一只臭烘烘的老鼠。<br>分类：昆虫。"
+    },
+    {
+      "key": "1597866d33",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_rat so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_rat 的名称，使其他实体可以触发它来激活或停用它。仅在选中 \"Start Inactive\" 标记时有效。根据触发使用类型：'On'——启用怪物，'Off'——停用怪物，'Toggle'——切换怪物状态。可被指定为移除目标。"
+    },
+    {
+      "key": "9f63e49b73",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_rat. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_rat 的分类。想一想，僵尸和人类士兵默认都是玩家的敌人，却也会互相厌恶并攻击对方。这种关系是由两种实体类型各自的分类产生的。关于不同分类之间如何相互反应的完整表格，请参阅 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    }
+  ]
+}

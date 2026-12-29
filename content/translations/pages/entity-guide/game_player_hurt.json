@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/game_player_hurt",
+  "units": [
+    {
+      "key": "630dc8f037",
+      "src": "Point entity which will apply damage to its activator. For a more feature-rich version see <a href=\"/entity-guide/trigger_hurt_remote\">trigger_hurt_remote</a>.",
+      "zh": "点实体，会对它的激活者施加伤害。功能更丰富的版本请参阅 <a href=\"/entity-guide/trigger_hurt_remote\">trigger_hurt_remote</a>。"
+    },
+    {
+      "key": "7030e684b5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of game_player_hurt so other entities can trigger it to apply damage to activator. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 game_player_hurt 的名称，以便其他实体触发它对激活者施加伤害。所有触发使用类型的效果相同。可以被“移除目标”指定。"
+    },
+    {
+      "key": "e789114cf4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when damage is dealt. Trigger use-type is the same as received.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 造成伤害时要触发的实体。触发使用类型与接收到的类型相同。"
+    },
+    {
+      "key": "bc3aedbf07",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when damage is dealt.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 造成伤害时要移除的实体。"
+    },
+    {
+      "key": "aa32eba2d3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage To Apply</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">dmg</kbd> : Set how much damage to apply. Can kill the activator. Can be negative, but won't heal above 100, except when 'starthealth' is greater than that.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>施加的伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">dmg</kbd> : 设置要施加的伤害量。可以杀死激活者。可以为负数，但不会将生命值治疗到超过 100，除非 'starthealth' 大于该值。"
+    },
+    {
+      "key": "bb91462bdd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) locks this game_player_hurt. If master is specified the game_player_hurt will be disabled and it will not deal damage to player. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the game_player_hurt will be unlocked. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes locked again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 会（暂时）锁定此 game_player_hurt 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，game_player_hurt 将被禁用，并且不会对玩家造成伤害。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体由所有可能的输入触发 triggered/being 时，game_player_hurt 将被解锁。当 <a href=\"/entity-guide/multisource\">multisource</a> 失去至少一个输入信号时，实体会再次被锁定。"
+    },
+    {
+      "key": "4de5c06708",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Remove On fire</span> : The game_player_hurt is removed from the game after being used once.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Remove On fire</span> : game_player_hurt 使用一次后会从游戏中移除。"
+    },
+    {
+      "key": "f60d313a13",
+      "src": "Unlike other entities, game_player_hurt sends the same output type as received, instead of 'Toggle'.",
+      "zh": "与其他实体不同，game_player_hurt 发送与接收到类型相同的输出，而不是 'Toggle'。"
+    }
+  ]
+}

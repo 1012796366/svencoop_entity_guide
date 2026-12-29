@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/env_global",
+  "units": [
+    {
+      "key": "6f9acd6c25",
+      "src": "The env_global entity provides the decisive functionality for allowing entity-interaction between maps. More accurately, it allows you to create/set a global variable by a name of your choice. Global variables are set to a use-type of 'On' or 'Off', which can then be used by some entities as their state. E.g. the <a href=\"/entity-guide/multisource\">multisource</a> entity can be set to read its state from a global variable at map load, unless you are having triggers targeting it. This could, for example, be used to make a key for some door collected in one map allow a specific door to be opened in another map.",
+      "zh": "env_global 实体提供了让实体之间能够跨地图交互的决定性功能。更准确地说，它允许你以自己选择的名称 create/set 一个全局变量。全局变量被设为使用类型“开启”或“关闭”，随后可被某些实体用作它们的状态。例如，<a href=\"/entity-guide/multisource\">multisource</a> 实体可以在地图加载时被设置为从全局变量读取状态，除非你有触发指向它。例如，这可以用来让在某张地图中收集的某扇门的钥匙能够打开另一张地图中的特定门。"
+    },
+    {
+      "key": "09434c216a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_global so other entities can trigger it to set global state. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_global 的名称，以便其他实体可以触发它来设置全局状态。所有触发使用类型的作用方式都相同。可被作为移除目标。"
+    },
+    {
+      "key": "39c5c390e9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Global State to Set</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">globalstate</kbd> : Name of the global state to set. If it does not exist, it will be created.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要设置的全局状态</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">globalstate</kbd> : 要设置的全局状态名称。如果它不存在，将会被创建。"
+    },
+    {
+      "key": "da40c47df8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger Mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">triggermode</kbd> : How to set the global state. Shall it be set to 'On', 'Off', or shall its current state be toggled? If you specify 'Dead', that will delete the global state if it exists.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">triggermode</kbd> : 如何设置全局状态。是将其设为“开启”、“关闭”，还是切换其当前状态？如果指定“失效”，则会在该全局状态存在时将其删除。"
+    },
+    {
+      "key": "5b8bf247fe",
+      "src": "<b>2 </b> : Dead",
+      "zh": "<b>2 </b> : 失效"
+    },
+    {
+      "key": "8ccf368c25",
+      "src": "<b>3 </b> : Toggle",
+      "zh": "<b>3 </b> : 切换"
+    },
+    {
+      "key": "110d7eda6b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Initial State</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">initialstate</kbd> : If the 'Set initial state'-flag is set, the given global state will be set to the state specified here. 'Dead' removes the global state in case it exists and should act before any entities can read its global state and won't read anything at all, resulting in default behaviour. For some reason, 'Toggle' is not an option here, possibly because of the undefined case of a non-existing/'uninitialized' global state being told to toggle.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>初始状态</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">initialstate</kbd> : 如果设置了“设置初始状态”标记，给定的全局状态将被设为此处指定的状态。“失效”会在全局状态存在时将其移除，并且应在任何实体能读取其全局状态之前生效，这样实体就不会读取到任何内容，从而表现为默认行为。出于某种原因，“切换”在这里不是可选项，可能是因为当要求一个不存在/“未初始化”的全局状态进行切换时，其情况是未定义的。"
+    },
+    {
+      "key": "800e67b0bd",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Set Initial State</span> : If set, the given global state will be set to the given initial state on map load.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Set Initial State</span> : 若设置，给定的全局状态将在地图加载时被设为指定的初始状态。"
+    }
+  ]
+}

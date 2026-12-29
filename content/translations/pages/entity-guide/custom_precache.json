@@ -1,0 +1,145 @@
+{
+  "page": "entity-guide/custom_precache",
+  "units": [
+    {
+      "key": "730ab2ccef",
+      "src": "Allows you to set 9 custom models, 9 custom sounds and 9 custom skies to be precached. Note that model and sound replacements done through model and/or sound replacement file are already precached automatically. In case 9 of either sort do not suffice for your case, create another custom_precache entity. Model path starts in Sven Co-op's directory. You should put your models into the 'models'-folder. Sound path starts in the 'sound'-folder. Creating subfolders by your map's name is advised. As for skies, it allows to additional envmaps in cause you use trigger_changevalue or trigger_copyvalue towards trigger_changesky (as default target sky in trigger_changesky is precached automatically)",
+      "zh": "允许你设置 9 个要预缓存的自定义模型、9 个自定义音效和 9 个自定义天空。请注意，通过模型and/or音效替换文件完成的模型和音效替换已经会自动预缓存。如果任一类型的 9 个名额不够用，请创建另一个 custom_precache 实体。模型路径从 Sven Co-op 的目录开始。你应将模型放入 'models' 文件夹。音效路径从 'sound' 文件夹开始。建议以你的地图名称创建子文件夹。至于天空，它允许你添加额外的环境贴图，用于当你将 trigger_changevalue 或 trigger_copyvalue 作用于 trigger_changesky 时（因为 trigger_changesky 中的默认目标天空会自动预缓存）"
+    },
+    {
+      "key": "3c04cb1788",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model 1</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_1</kbd> : Model #1 to precache. Example path: models/myMap/myModel.mdl.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型 1</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_1</kbd> : 要预缓存的模型 #1。示例路径：models/myMap/myModel.mdl."
+    },
+    {
+      "key": "f14f6acc2c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model 2</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_2</kbd> : Model #2 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型 2</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_2</kbd> : 要预缓存的模型 #2。"
+    },
+    {
+      "key": "913a6a0258",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model 3</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_3</kbd> : Model #3 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型 3</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_3</kbd> : 要预缓存的模型 #3。"
+    },
+    {
+      "key": "f2a925833a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model 4</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_4</kbd> : Model #4 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型 4</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_4</kbd> : 要预缓存的模型 #4。"
+    },
+    {
+      "key": "37e2481271",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model 5</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_5</kbd> : Model #5 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型 5</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_5</kbd> : 要预缓存的模型 #5。"
+    },
+    {
+      "key": "13b02f711b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model 6</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_6</kbd> : Model #6 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型 6</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_6</kbd> : 要预缓存的模型 #6。"
+    },
+    {
+      "key": "8c734730c2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model 7</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_7</kbd> : Model #7 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型 7</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_7</kbd> : 要预缓存的模型 #7。"
+    },
+    {
+      "key": "40b1ef21ad",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model 8</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_8</kbd> : Model #8 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型 8</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_8</kbd> : 要预缓存的模型 #8。"
+    },
+    {
+      "key": "9b789ec3b8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model 9</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_9</kbd> : Model #9 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型 9</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model_9</kbd> : 要预缓存的模型 #9。"
+    },
+    {
+      "key": "a2495274ed",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound 1</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_1</kbd> : Sound #1 to precache. Example path (starts at /sounds folder): myMap/mySound.ogg.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效 1</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_1</kbd> : 要预缓存的音效 #1。示例路径（从 /sounds 文件夹开始）：myMap/mySound.ogg."
+    },
+    {
+      "key": "ec02fd27e0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound 2</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_2</kbd> : Sound #2 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效 2</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_2</kbd> : 要预缓存的音效 #2。"
+    },
+    {
+      "key": "3543090ded",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound 3</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_3</kbd> : Sound #3 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效 3</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_3</kbd> : 要预缓存的音效 #3。"
+    },
+    {
+      "key": "3925780f84",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound 4</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_4</kbd> : Sound #4 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效 4</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_4</kbd> : 要预缓存的音效 #4。"
+    },
+    {
+      "key": "5e8564e315",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound 5</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_5</kbd> : Sound #5 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效 5</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_5</kbd> : 要预缓存的音效 #5。"
+    },
+    {
+      "key": "e94c12a7e1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound 6</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_6</kbd> : Sound #6 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效 6</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_6</kbd> : 要预缓存的音效 #6。"
+    },
+    {
+      "key": "48d75be7c9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound 7</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_7</kbd> : Sound #7 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效 7</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_7</kbd> : 要预缓存的音效 #7。"
+    },
+    {
+      "key": "1fd4a2fbd9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound 8</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_8</kbd> : Sound #8 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效 8</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_8</kbd> : 要预缓存的音效 #8。"
+    },
+    {
+      "key": "e4f73a072a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound 9</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_9</kbd> : Sound #9 to precache.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效 9</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">sound_9</kbd> : 要预缓存的音效 #9。"
+    },
+    {
+      "key": "947c56487a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sky map 1</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_1</kbd> : Sky #1. Not needed when using trigger_changesky.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>天空地图 1</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_1</kbd> : 天空 #1。使用 trigger_changesky 时不需要。"
+    },
+    {
+      "key": "19fc8c6ccc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sky map 2</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_2</kbd> : Sky #2.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>天空盒 2</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_2</kbd> : 天空 #2。"
+    },
+    {
+      "key": "c72f97eb53",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sky map 3</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_3</kbd> : Sky #3",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>天空地图 3</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_3</kbd> : 天空 #3"
+    },
+    {
+      "key": "b5ad2e04e0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sky map 4</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_4</kbd> : Sky #4",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>天空地图 4</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_4</kbd> : 天空 #4"
+    },
+    {
+      "key": "63c728083c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sky map 5</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_5</kbd> : Sky #5",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>天空地图 5</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_5</kbd> : 天空 #5"
+    },
+    {
+      "key": "b5acf19540",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sky map 6</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_6</kbd> : Sky #6",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>天空地图 6</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_6</kbd> : 天空 #6"
+    },
+    {
+      "key": "b5720a2205",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sky map 7</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_7</kbd> : Sky #7",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>天空地图 7</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_7</kbd> : 天空 #7"
+    },
+    {
+      "key": "2624901013",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sky map 8</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_8</kbd> : Sky #8",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>天空盒 8</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_8</kbd> : 天空 #8"
+    },
+    {
+      "key": "6144b4cbe4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sky map 9</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_9</kbd> : Sky #9",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>天空地图 9</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sky_9</kbd> : 天空 #9"
+    }
+  ]
+}

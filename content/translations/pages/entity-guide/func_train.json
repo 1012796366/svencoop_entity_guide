@@ -1,0 +1,105 @@
+{
+  "page": "entity-guide/func_train",
+  "units": [
+    {
+      "key": "6b50d3147e",
+      "src": "The func_train can move along a path made from <a href=\"/entity-guide/path_corner\">path_corner</a> entities. It is a more feature-rich movable object as <a href=\"/entity-guide/func_door\">func_door</a> is. It can serves as <a href=\"/entity-guide/env_laser\">env_laser</a>/<a href=\"/entity-guide/env_beam\">env_beam</a> target, <a href=\"/entity-guide/trigger_camera\">trigger_camera</a> target and just as a elevator or... train!",
+      "zh": "func_train 可以沿着由 <a href=\"/entity-guide/path_corner\">path_corner</a> 实体构成的路径移动。它是一个比 <a href=\"/entity-guide/func_door\">func_door</a> 功能更丰富的可移动物体。它可以作为 <a href=\"/entity-guide/env_laser\">env_laser</a>/<a href=\"/entity-guide/env_beam\">env_beam</a> 的目标、<a href=\"/entity-guide/trigger_camera\">trigger_camera</a> 的目标，也可以干脆当作电梯或……列车！"
+    },
+    {
+      "key": "35cd7f826c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_train so other entities can trigger it to start or stop it. Behaviour, when triggered, depends on \"Obey Trigger Mode\" value. See \"Obey Trigger Mode\" for more details on how func_train behaves depending on selected mode. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_train 的名称，使其他实体可以触发它以启动或停止它。触发时的行为取决于 \"Obey Trigger Mode\" 的值。关于 func_train 在不同所选模式下的行为详情，请参阅 \"Obey Trigger Mode\"。可被指定为移除目标。"
+    },
+    {
+      "key": "d2435032c9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">movesnd</kbd> : Sound that is played while the func_train is moving.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">movesnd</kbd> : func_train 移动时播放的音效。"
+    },
+    {
+      "key": "ef40d3fa2e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Stop Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">stopsnd</kbd> : Sound which is played once as the func_train stops moving.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">stopsnd</kbd> : func_train 停止移动时播放一次的音效。"
+    },
+    {
+      "key": "0b04cabe27",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise</kbd> : Sound file to use when the func_train is moving. Useful when you don't want to use sound from default sound list. This overrides default \"Move Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise</kbd> : func_train 移动时使用的音效文件。当你不想使用默认音效列表中的音效时很有用。这会覆盖默认的“移动音效”音效。请注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。"
+    },
+    {
+      "key": "54db6b5932",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Stop Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise1</kbd> : Sound file to use when the func_train is stop moving. Useful when you don't want to use sound from default sound list. This overrides default \"Stop Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise1</kbd> : func_train 停止移动时要使用的音效文件。当你不想使用默认音效列表中的音效时很有用。此项会覆盖默认的 \"Stop Sound\" 音效。注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。"
+    },
+    {
+      "key": "9a7c682aae",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : Allows you to setup a sound replacement file for the func_train sounds. The path begins in 'svencoop/sound/mapname', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a <a href=\"/entity-guide/custom_precache\">custom_precache</a> point entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效替换文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : 允许你为 func_train 的音效设置音效替换文件。路径从 'svencoop/sound/mapname' 开始，其中 'mapname' 是你的地图名称。你可以使用 '../' 进入上级目录。有效的音效替换文件包含一行或多行，每行有两个以空格分隔并用引号包裹的音效路径。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始，此时不能使用 '../' 进入上级目录。这些音效不需要使用 <a href=\"/entity-guide/custom_precache\">custom_precache</a> 点实体进行预缓存。"
+    },
+    {
+      "key": "9c7ff917a4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>First stop target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">target</kbd> : The name of the first <a href=\"/entity-guide/path_corner\">path_corner</a> (where the train starts). The func_train is teleported to this position on map start, no matter where it's placed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>首个停靠目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">target</kbd> : 第一个 <a href=\"/entity-guide/path_corner\">path_corner</a> 的名称（即列车开始的位置）。地图开始时，func_train 会被传送到此位置，无论它被放置在哪里。"
+    },
+    {
+      "key": "dd6a8745ba",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Obey Trigger Mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iObeyTriggerMode</kbd> : Controls how func_train behave when triggered with different use-types.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>遵循触发模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iObeyTriggerMode</kbd> : 控制 func_train 在不同使用类型触发时的行为。"
+    },
+    {
+      "key": "19a6bc91c7",
+      "src": "<b>0 </b> : No : 'Off', 'On' and 'Toggle'- toggle func_train movement.",
+      "zh": "<b>0 </b> : 否 : 'Off'、'On' 和 'Toggle'——切换 func_train 移动。"
+    },
+    {
+      "key": "6e78c39a66",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned func_train. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 func_train 的分类。想一想，僵尸和人类士兵默认都是玩家的敌人，却也会互相厌恶并攻击对方。这种关系是由两种实体类型各自的分类产生的。关于不同分类之间如何相互反应的完整表格，请参阅 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "02ee35f5e1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire On Start</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstart</kbd> : Entity to trigger when func_train starts moving. Trigger use-type can be specified below.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>启动时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstart</kbd> : func_train 开始移动时触发的实体。可以在下方指定触发使用类型。"
+    },
+    {
+      "key": "c3c221311e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire On Stop</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstop</kbd> : Entity to trigger when func_train stops moving. Trigger use-type can be specified below.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstop</kbd> : func_train 停止移动时要触发的实体。触发使用类型可在下方指定。"
+    },
+    {
+      "key": "a6e73d6e99",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Angular Velocity (X Y Z)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">avelocity</kbd> : Axial rotation each second. Fist value rotates brush around Y axis, second around Z axis, and the last one rotates brush around X axis. E. g. '0 180 0' makes train rotates 180 degrees around Z (height) axis, counter clockwise each second.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>角速度 (X Y Z)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">avelocity</kbd> : 每秒的轴向旋转。第一个数值使笔刷绕 Y 轴旋转，第二个数值绕 Z 轴旋转，最后一个数值使笔刷绕 X 轴旋转。例如，'0 180 0' 会使列车每秒绕 Z（高度）轴逆时针旋转 180 度。"
+    },
+    {
+      "key": "69bb9e11c3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage on crush</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : Axial rotation each second. Fist value rotates brush around Y axis, second around Z axis, and the last one rotates brush around X axis. E. g. '0 180 0' makes train rotates 180 degrees around Z (height) axis, counter clockwise each second.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>碾压伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : 每秒的轴向旋转。第一个数值使笔刷绕 Y 轴旋转，第二个数值绕 Z 轴旋转，最后一个数值使笔刷绕 X 轴旋转。例如，'0 180 0' 会使列车每秒绕 Z（高度）轴逆时针旋转 180 度。"
+    },
+    {
+      "key": "9e28f97a39",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Contents</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">skin</kbd> : It's used to change the 'contents' of this brush (e.g. water makes it behave as water when entities going though it). You don't really need to use this.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>内容</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">skin</kbd> : 它用于更改此笔刷的 'contents'（例如，水会使实体穿过它时表现出水的行为）。你其实并不需要用到此项。"
+    },
+    {
+      "key": "0fbd9b253a",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Not solid</span> : Train have it's collision off.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Not solid</span> : 列车的碰撞已关闭。"
+    },
+    {
+      "key": "bb8ffde891",
+      "src": "Requirements for origin brush are questionable. Some entities like trigger_camera or trigger_setorigin may need it to work properly. Also train can't use \"Angular Velocity\" when no origin brush provided.",
+      "zh": "对 origin 笔刷的要求尚不明确。某些实体（如 trigger_camera 或 trigger_setorigin）可能需要它才能正常工作。此外，未提供 origin 笔刷时，列车无法使用 \"Angular Velocity\"。"
+    },
+    {
+      "key": "a52bbeaf37",
+      "src": "You can make train invisible, by setting render mode, when the train is a laser target.",
+      "zh": "当列车是激光目标时，可以通过设置渲染模式使其不可见。"
+    },
+    {
+      "key": "23074d1da5",
+      "src": "If you name your train it will start stopped, waiting to be started by trigger (even if nothing is targeting this entity).",
+      "zh": "如果你为列车命名，它会在开始时保持停止，等待被触发启动（即使没有实体以它为触发目标）。"
+    }
+  ]
+}

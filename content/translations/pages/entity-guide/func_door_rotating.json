@@ -1,0 +1,315 @@
+{
+  "page": "entity-guide/func_door_rotating",
+  "units": [
+    {
+      "key": "128dbaac32",
+      "src": "A func_door_rotating will rotate around a point determined by the center of an origin brush tied to it for a set amount of degrees and return after a specified amount of time. The logic behind its mechanics are identical to those of a <a href=\"/entity-guide/func_door\">func_door</a>.",
+      "zh": "func_door_rotating 会围绕一个由其绑定的 origin 笔刷中心所确定的点旋转设定的角度，并在指定时间后返回。其机制逻辑与 <a href=\"/entity-guide/func_door\">func_door</a> 相同。"
+    },
+    {
+      "key": "99afd60ca4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_door_rotating so other entities can trigger it to open or close it. Behaviour, when triggered, depends on \"Obey Trigger Mode\" value. See \"Obey Trigger Mode\" for more details on how door behaves depending on selected mode. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_door_rotating 的名称，以便其他实体触发它打开或关闭。被触发时的行为取决于“遵循触发模式”的值。有关门在不同模式下行为的更多细节，请参见“遵循触发模式”。可被设为移除目标。"
+    },
+    {
+      "key": "12a9a1134c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned func_door_rotating. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成出的 func_door_rotating 的类别。想一想，尽管僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并相互攻击。这种关系是通过两种实体类型各自的类别建立的。关于不同类别之间如何相互反应的完整表格，请参见 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物类别关系表</a>。"
+    },
+    {
+      "key": "297740d318",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sound</kbd> : Sound to play when a player tries to use the func_door_rotating but it's locked because it has a targetname or uses a <a href=\"/entity-guide/multisource\">multisource</a> entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sound</kbd> : 当玩家尝试使用 func_door_rotating，但它因拥有 targetname 或使用 <a href=\"/entity-guide/multisource\">multisource</a> 实体而被锁定时播放的音效。"
+    },
+    {
+      "key": "41e6274478",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Unlocked Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">unlocked_sound</kbd> : Sound to play if func_door_rotating is pressed/touched while not locked.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>解锁音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">unlocked_sound</kbd> : 当 func_door_rotating 在未锁定的情况下被 pressed/touched 时播放的音效。"
+    },
+    {
+      "key": "ccb9104fb9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sentence</kbd> : Sentence to play when a player tries to use func_door_rotating but it's locked because it has a targetname or uses a <a href=\"/entity-guide/multisource\">multisource</a> entity. Sentences are picked from sound/default_sentences.txt file.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sentence</kbd> : 当玩家尝试使用 func_door_rotating，但它因拥有 targetname 或使用 <a href=\"/entity-guide/multisource\">multisource</a> 实体而被锁定时播放的语句。语句从 sound/default_sentences.txt 文件中选取。"
+    },
+    {
+      "key": "1da3421220",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">locked_sound_override</kbd> : Sound file to use when attempting to open locked func_door_rotating. Useful when you don't want to use sound from default sound list. This overrides default \"Locked Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">locked_sound_override</kbd> : 尝试打开已锁定的 func_door_rotating 时使用的音效文件。当你不希望使用默认音效列表中的音效时很有用。这会覆盖默认的“锁定音效”。请注意，可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM），即使编辑器的音效浏览器只允许选择 WAV 文件。"
+    },
+    {
+      "key": "0390676402",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Unlocked Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">unlocked_sound_override</kbd> : Sound file to use when func_door_rotating opens. Useful when you don't want to use sound from default sound list. This overrides default \"Unlocked Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>解锁音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">unlocked_sound_override</kbd> : 当 func_door_rotating 打开时使用的音效文件。当你不希望使用默认音效列表中的音效时很有用。这会覆盖默认的“解锁音效”。请注意，可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM），即使编辑器的音效浏览器只允许选择 WAV 文件。"
+    },
+    {
+      "key": "6255c65cc1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sentence Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">locked_sentence_override</kbd> : Sentence from \"default_sentences.txt\" or custom sentences file (which can be added in map properties) to use when attempting to open locked func_door_rotating. Useful when you want to override locked sentence with your own sentence.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定语句覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">locked_sentence_override</kbd> : 尝试打开已锁定的 func_door_rotating 时使用的语句，来自 \"default_sentences.txt\" 或自定义语句文件（可在“地图属性”中添加）。当你希望用自己的语句覆盖锁定语句时很有用。"
+    },
+    {
+      "key": "e85aa27543",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Unlocked Sentence Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">unlocked_sentence_override</kbd> : Sentence from \"default_sentences.txt\" or custom sentences file (which can be added in map properties) to use when func_door_rotating opens. Useful when you want to override locked sentence with your own sentence.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>解锁语句覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">unlocked_sentence_override</kbd> : 当 func_door_rotating 打开时使用的语句，来自 \"default_sentences.txt\" 或自定义语句文件（可在“地图属性”中添加）。当你希望用自己的语句覆盖锁定语句时很有用。"
+    },
+    {
+      "key": "6d72d50620",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire On Start</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstart</kbd> : Entity to trigger when func_door_rotating starts moving. Trigger use-type can be specified below.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>启动时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstart</kbd> : 当 func_door_rotating 开始移动时要触发的实体。触发使用类型可在下方指定。"
+    },
+    {
+      "key": "cb39e1f097",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire On Stop</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstop</kbd> : Entity to trigger when func_door_rotating stops moving. Trigger use-type can be specified below.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstop</kbd> : 当 func_door_rotating 停止移动时要触发的实体。触发使用类型可在下方指定。"
+    },
+    {
+      "key": "218fd0a6d2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire On Open Start</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonopening</kbd> : Entity to trigger when func_door_rotating starts opening. Trigger use-type can be specified below.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>开始打开时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonopening</kbd> : 当 func_door_rotating 开始打开时要触发的实体。触发使用类型可在下方指定。"
+    },
+    {
+      "key": "219ff7383b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) locks this func_door_rotating. If master is specified the func_door_rotating will be disabled and will play locked sounds and sentences. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the func_door_rotating will be unlocked. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes locked again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 暂时锁定此 func_door_rotating 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，func_door_rotating 将被禁用，并播放锁定音效和语句。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体被所有可能的输入触发（triggered/being）时，func_door_rotating 将被解锁。当 <a href=\"/entity-guide/multisource\">multisource</a> 失去至少一个输入信号时，这些实体会再次被锁定。"
+    },
+    {
+      "key": "7a9ef250cf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">movesnd</kbd> : Sound that is played while the func_door_rotating is moving.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">movesnd</kbd> : 当 func_door_rotating 移动时播放的音效。"
+    },
+    {
+      "key": "9d4e62f874",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Stop Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">stopsnd</kbd> : Sound which is played once as the func_door_rotating stops moving.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">stopsnd</kbd> : 当 func_door_rotating 停止移动时播放一次的音效。"
+    },
+    {
+      "key": "0512eb70b3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise1</kbd> : Sound file to use when the func_door_rotating is moving. Useful when you don't want to use sound from default sound list. This overrides default \"Move Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise1</kbd> : 当 func_door_rotating 正在移动时使用的音效文件。当你不希望使用默认音效列表中的音效时很有用。这会覆盖默认的“移动音效”。请注意，可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM），即使编辑器的音效浏览器只允许选择 WAV 文件。"
+    },
+    {
+      "key": "1e8e0479cf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Stop Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise2</kbd> : Sound file to use when the func_door_rotating is stop moving. Useful when you don't want to use sound from default sound list. This overrides default \"Stop Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise2</kbd> : 当 func_door_rotating 停止移动时使用的音效文件。当你不希望使用默认音效列表中的音效时很有用。这会覆盖默认的“停止音效”。请注意，可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM），即使编辑器的音效浏览器只允许选择 WAV 文件。"
+    },
+    {
+      "key": "926e97579d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>delay before close, -1 stay open </b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait</kbd> : Delay till the func_door_rotating will automatically close after having opened. Setting this to -1 makes it never close again. When the \"Toggle\" flag is selected, this is obsolete.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>关闭前延迟，-1 保持开启 </b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait</kbd> : func_door_rotating 打开后到自动关闭前的延迟。将其设为 -1 会让它永不再关闭。当选择了“切换”标记时，此项不再有意义。"
+    },
+    {
+      "key": "e28dba9f85",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Lip</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">lip</kbd> : Length in units to subtract from the precomputed movement-distance of the func_door_rotating. Negative values increase the movement-distance.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>门缝</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">lip</kbd> : 从 func_door_rotating 预先计算出的移动距离中减去的长度（单位）。负值会增大移动距离。"
+    },
+    {
+      "key": "f361561d67",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage inflicted when blocked</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : Damage to apply to entity that attempts to blocks the func_door_rotating.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>被阻挡时造成的伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : 对试图阻挡 func_door_rotating 的实体造成的伤害。"
+    },
+    {
+      "key": "f2fa625dc2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Message if triggered</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Non-functional in func_door_rotating.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发时的消息</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 在 func_door_rotating 中不起作用。"
+    },
+    {
+      "key": "5f6ca8465f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : Allows you to setup a sound replacement file for the func_door_rotating sounds. The path begins in 'svencoop/sound/mapname', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a <a href=\"/entity-guide/custom_precache\">custom_precache</a> point entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效替换文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : 允许你为 func_door_rotating 的音效设置音效替换文件。路径从 'svencoop/sound/mapname' 开始，其中 'mapname' 是你的地图名称。你可以使用 '../' 转到上级目录。有效的音效替换文件包含一行或多行，每行有两个音效路径，以空格分隔并用引号括起。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始，这种情况下不能使用 '../' 转到上级目录。这些音效不需要使用 <a href=\"/entity-guide/custom_precache\">custom_precache</a> 点实体进行预缓存。"
+    },
+    {
+      "key": "a646e173ec",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Who can open this</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iOpenFlags</kbd> : Specify who can open this func_door_rotating by touching/using it (if it has no targetname, or targetname is set to be ignored with \"Ignore Targetname\")). If set to something other than default, this will cause the old spawnflags which are usually used to keep track of this to be ignored and causes the func_door_rotating to only orient using this setting instead.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>谁可以打开</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iOpenFlags</kbd> : 指定谁可以通过 touching/using 它来打开此 func_door_rotating（如果它没有 targetname，或者已通过“忽略 targetname”将 targetname 设为忽略）。如果设为默认值以外的值，原本通常用于追踪此项的旧 spawnflags 将被忽略，并促使 func_door_rotating 仅根据此设置来确定朝向。"
+    },
+    {
+      "key": "392a1cfcc2",
+      "src": "<b>1</b> : Pushables (1) : func_pushable and player can open this func_door_rotating",
+      "zh": "<b>1</b> : 可推动物体 (1) : func_pushable 和玩家可以打开此 func_door_rotating"
+    },
+    {
+      "key": "7b22415995",
+      "src": "<b>5</b> : 1 + 4 : Basically everything can open this func_door_rotating.",
+      "zh": "<b>5</b> : 1 + 4 : 基本上任何东西都能打开此 func_door_rotating。"
+    },
+    {
+      "key": "ae9445645b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Ignore Targetname</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_fIgnoreTargetname</kbd> : Set whether the func_door_rotating should ignore its targetname or not. This is useful when you need to reference the func_door_rotating in another entity but still want it to open on touch.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>忽略 targetname</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_fIgnoreTargetname</kbd> : 设置 func_door_rotating 是否应忽略其 targetname。当你需要在另一个实体中引用 func_door_rotating，但仍希望它能通过接触打开时，这很有用。"
+    },
+    {
+      "key": "ea5118c54a",
+      "src": "<b>0</b> : No : If \"Name\" is set then this func_door_rotating can be opened by triggering it.",
+      "zh": "<b>0</b> : 否 : 如果设置了“名称”，则此 func_door_rotating 可以通过触发来打开。"
+    },
+    {
+      "key": "1df2769193",
+      "src": "<b>1</b> : Yes : func_door_rotating can be still opened by touching it and \"Name\" will be used for something else than opening/closing it.",
+      "zh": "<b>1</b> : 是 : 仍然可以通过接触打开 func_door_rotating，此时“名称”将不再用于 opening/closing 它，而改作其他用途。"
+    },
+    {
+      "key": "7547971dce",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Obey Trigger Mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iObeyTriggerMode</kbd> : Controls how func_door_rotating behave when triggered with different use-types.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>遵循触发模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iObeyTriggerMode</kbd> : 控制 func_door_rotating 在被不同使用类型触发时的行为。"
+    },
+    {
+      "key": "10e16f29bf",
+      "src": "<b>0 </b> : No : \"Toggle\" flag disabled- 'Off', 'On' and 'Toggle' all opens func_door_rotating if it's closed. \"Toggle\" flag enabled- 'On', 'Off' and 'Toggle' all opens func_door_rotating when it's closed and close it when it's open.",
+      "zh": "<b>0 </b> : 否 : 未启用“切换”标记时——若 func_door_rotating 处于关闭状态，'Off'、'On' 和 'Toggle' 都会将其打开。启用“切换”标记时——'On'、'Off' 和 'Toggle' 都会在 func_door_rotating 关闭时将其打开、打开时将其关闭。"
+    },
+    {
+      "key": "60c11ca1f4",
+      "src": "<b>1 </b> : Yes : \"Toggle\" flag disabled- only 'On' and 'Toggle' opens func_door_rotating if it's closed, 'Off' do nothing. \"Toggle\" flag enabled: 'On' only opens when it's closed, 'Off' only closes when it's open and 'Toggle' opens when it's closed and close it when it's open.",
+      "zh": "<b>1 </b> : 是 : 未启用“切换”标记时——若 func_door_rotating 处于关闭状态，只有 'On' 和 'Toggle' 能将其打开，'Off' 不起作用。启用“切换”标记时：'On' 只在关闭时打开，'Off' 只在打开时关闭，'Toggle' 则在关闭时打开、打开时关闭。"
+    },
+    {
+      "key": "e586830fbf",
+      "src": "<b>2 </b> : Yes, even when currently moving : \"Toggle\" flag disabled- only 'On' and 'Toggle' opens func_door_rotating if it's closed, 'Off' do nothing. \"Toggle\" flag enabled: 'On' opens even when currently closing, 'Off' closes even when currently opening and 'Toggle' opens when it's closed and close it when it's open.",
+      "zh": "<b>2 </b> : 是，即使当前正在移动 : 未启用“切换”标记时——若 func_door_rotating 处于关闭状态，只有 'On' 和 'Toggle' 能将其打开，'Off' 不起作用。启用“切换”标记时：'On' 即使正在关闭也会打开，'Off' 即使正在打开也会关闭，'Toggle' 则在关闭时打开、打开时关闭。"
+    },
+    {
+      "key": "54f68bd88a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Breakable</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">breakable</kbd> : If set to 'Yes', the func_door_rotating gets functionality of <a href=\"/entity-guide/func_breakable\">func_breakable</a> entity. All breakable keyvalues are functional when this key is set to 'Yes'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>可破坏</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">breakable</kbd> : 如果设为 'Yes'，func_door_rotating 便获得 <a href=\"/entity-guide/func_breakable\">func_breakable</a> 实体的功能。当此键设为 'Yes' 时，所有与可破坏功能有关的键值都会生效。"
+    },
+    {
+      "key": "ede39de4ff",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire on break</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">fireonbreak</kbd> : If \"Breakable\" is set to 'Yes' then this is entity to trigger when func_door_rotating breaks. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>破坏时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">fireonbreak</kbd> : 如果“可破坏”设为 'Yes'，则这是 func_door_rotating 被破坏时要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "0be89c6eda",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Material type</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">material</kbd> : If \"Breakable\" is set to 'Yes' then this is material which matches what your func_door_rotating is supposed to be the most. The material type affects the func_door_rotating's sounds emitted when it takes damage, as well as which gibs are created when it is destroyed. If the material is set to 'Unbreakable glass', the func_door_rotating is, regardless of how funny that is, in fact, unbreakable..",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>材质类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">material</kbd> : 如果“可破坏”设为 'Yes'，则此项是与你的 func_door_rotating 最相符的材质。材质类型会影响 func_door_rotating 受到伤害时发出的音效，以及它被摧毁时生成哪种碎块。如果把材质设为 'Unbreakable glass'，那么无论这有多滑稽，func_door_rotating 实际上就是无法破坏的。"
+    },
+    {
+      "key": "a0bfa9754c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Instant Break</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">instantbreak</kbd> : If \"Breakable\" is set to 'Yes' then this let you enable instant break of func_door_rotating if hit with a \"Instant break weapon\" specified below. Note that this still can be damaged by other sources normally.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>立即破坏</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">instantbreak</kbd> : 如果“可破坏”设为 'Yes'，则当 func_door_rotating 被下方指定的“立即破坏武器”击中时，此项可让其立即破坏。请注意，它仍然可以正常地被其他来源伤害。"
+    },
+    {
+      "key": "b1cf498158",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Gibs' direction and velocity</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">explosion</kbd> : If \"Breakable\" is set to 'Yes' you can choose whether the gibs fly relative to where the attack came from, damage received and material (e.g. concrete gibs fly with less velocity) or randomly. This has no effect on the func_door_rotating destroyed via a trigger. Note: Blowing up stuff is much more fun when shit goes flying instead of just falling to the ground as if nothing happened.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>碎块的方向与速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">explosion</kbd> : 如果“可破坏”设为 'Yes'，你可以选择碎块是相对于攻击来源、受到的伤害和材质（例如混凝土碎块飞出的速度更慢）飞散，还是随机飞散。这对通过触发销毁的 func_door_rotating 没有效果。注意：东西炸开时四处乱飞，可比只是像什么都没发生一样掉落在地有趣多了。"
+    },
+    {
+      "key": "73b316e4c1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Explode Magnitude (0=none)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">explodemagnitude</kbd> : Requires \"Breakable\" set to 'Yes'. If greater than zero, the func_door_rotating will cause an explosion at its position when it breaks. The greater the magnitude, the more damage the explosion will cause. Note that explosion damage values above 200 are know to cause explosion damage to even go through walls.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>爆炸强度 (0=无)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">explodemagnitude</kbd> : 要求“可破坏”设为 'Yes'。如果大于零，func_door_rotating 在破坏时会在其位置引发爆炸。数值越大，爆炸造成的伤害越高。请注意，已知超过 200 的爆炸伤害值甚至会让爆炸伤害穿透墙壁。"
+    },
+    {
+      "key": "42c74166d8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>HUD Info name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">displayname</kbd> : Requires \"Breakable\" set to 'Yes'. If \"Show HUD Info\" is set to 'Yes', this is a name to display on-screen when player is looking at this func_door_rotating.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>HUD 信息名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">displayname</kbd> : 要求“可破坏”设为 'Yes'。如果“显示 HUD 信息”设为 'Yes'，则当玩家看向此 func_door_rotating 时，这里就是要在屏幕上显示的名称。"
+    },
+    {
+      "key": "703cbbf5f0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Only Trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">onlytrigger</kbd> : Requires \"Breakable\" set to 'Yes'. Make the func_door_rotating breakable only via triggering it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>仅触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">onlytrigger</kbd> : 要求“可破坏”设为 'Yes'。使 func_door_rotating 只能通过触发来破坏。"
+    },
+    {
+      "key": "725185a916",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Break On Trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">breakontrigger</kbd> : Requires \"Breakable\" set to 'Yes'. You can allow the func_door_rotating to breakable via trigger. It is not a duplicate of keyvalue above.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发时破坏</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">breakontrigger</kbd> : 要求“可破坏”设为 'Yes'。你可以允许 func_door_rotating 通过触发来破坏。它并不是上方键值的重复项。"
+    },
+    {
+      "key": "648da11b6d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Repairable</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">repairable</kbd> : With \"Breakable\" set to 'Yes' this allows to specify if the func_door_rotating can be repaired by using weapon_pipewrench on it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>可修复</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">repairable</kbd> : 当“可破坏”设为 'Yes' 时，此项可指定能否通过用 weapon_pipewrench 作用 func_door_rotating 来修复它。"
+    },
+    {
+      "key": "0d8985c74d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Show HUD Info</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">showhudinfo</kbd> : With \"Breakable\" set to 'Yes' you can also enable HUD info when looking at this func_door_rotating (name, health e.t.c.).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>显示 HUD 信息</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">showhudinfo</kbd> : 将“可破坏”设为 'Yes' 后，你还可以在看向此 func_door_rotating 时启用 HUD 信息（名称、生命值等）。"
+    },
+    {
+      "key": "56c7178c99",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Immune To Clients</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">immunetoclients</kbd> : Requires \"Breakable\" set to 'Yes'. While breakable func_door_rotating can be damaged by anyone or everything, you can disable if player should belong to this privileged group.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>对客户端免疫</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">immunetoclients</kbd> : 要求“可破坏”设为 'Yes'。虽然可破坏的 func_door_rotating 可以被任何人或任何事物伤害，但你可以让属于这个特权群体的玩家无法伤害它。"
+    },
+    {
+      "key": "a9cfa7f561",
+      "src": "<b>0 </b> : No : Players can break this func_door_rotating.",
+      "zh": "<b>0 </b> : 否 : 玩家可以破坏此 func_door_rotating。"
+    },
+    {
+      "key": "cf04c64026",
+      "src": "<b>1 </b> : Yes : Players can't break this func_door_rotating.",
+      "zh": "<b>1 </b> : 是 : 玩家无法破坏此 func_door_rotating。"
+    },
+    {
+      "key": "539bd55900",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Explosives Only</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">explosivesonly</kbd> : Requires \"Breakable\" set to 'Yes'. With this setting you can set the func_door_rotating react only to explosion damage.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>仅爆炸物</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">explosivesonly</kbd> : 要求“可破坏”设为 'Yes'。通过此设置，你可以让 func_door_rotating 只对爆炸伤害作出反应。"
+    },
+    {
+      "key": "084abea6ae",
+      "src": "<b>0 </b> : No : Everything can damage this func_door_rotating.",
+      "zh": "<b>0 </b> : 否 : 任何事物都能伤害此 func_door_rotating。"
+    },
+    {
+      "key": "8939ab2ff8",
+      "src": "<b>1 </b> : Yes : Only explosions can damage this func_door_rotating.",
+      "zh": "<b>1 </b> : 是 : 只有爆炸才能伤害此 func_door_rotating。"
+    },
+    {
+      "key": "deb7d01139",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Distance (deg)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">distance</kbd> : How many degrees the door rotates around it's axis. Can be negative.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>距离（度）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">distance</kbd> : 门绕其轴旋转的度数。可以为负数。"
+    },
+    {
+      "key": "4b12bc8257",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Starts Open</span> : If set, the func_door_rotating will treat its predetermined open- and close-position as swapped, meaning it will start in its open position, but treat it as its closed position. This is useful when you want your func_door_rotating to start open and still receive proper lighting, or the node-graph to generate properly before closing the func_door_rotating manually (if \"Toggle\" flag is selected).",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Starts Open</span> : 如果设置，func_door_rotating 会将其预设的打开位置和关闭位置对调，也就是说它会在打开位置启动，却把这个位置当作关闭位置。当你希望 func_door_rotating 一开始就处于打开状态，同时仍能获得正常的光照，或者希望在手动关闭 func_door_rotating 之前让节点图正常生成时（如果选择了“切换”标记），这很有用。"
+    },
+    {
+      "key": "39fd69a1fa",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Reverse Dir</span> : Reverses the direction of rotation. Only makes sense when \"One-way\" is selected. The same effect is given by making \"Distance\" value negative.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Reverse Dir</span> : 反转旋转方向。仅当选择了“单向”时才有意义。将“距离”值设为负数也能获得相同的效果。"
+    },
+    {
+      "key": "f79b3690b8",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Don't link</span> : If set, this func_door_rotating won't synchronize its movement with identically named func_door_rotating. This is useful when triggering many func_door_rotating with different speeds or different movement-lengths by the same name. If not set, the func_door_rotating entities with the same name will adjust their individual speeds to open/close simultaneously, orienting at how the first related func_door_rotating the game engine finds would behave timing-wise.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Don't link</span> : 如果设置，此 func_door_rotating 不会与同名的 func_door_rotating 同步移动。当你想用同一个名称触发多个速度不同或移动长度不同的 func_door_rotating 时，这很有用。如果未设置，同名的 func_door_rotating 实体将分别调整各自的速度，以便同时 open/close，并以游戏引擎找到的第一个相关 func_door_rotating 在时间上的表现为准。"
+    },
+    {
+      "key": "3e8854805d",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">Passable</span> : If set, the func_door_rotating is entirely non-solid. It also cannot be triggered on-touch anymore then. Much more optimal way to do this is to set \"ZHLT Disable Clipping\" to 'Always non-solid' unless you don't want to have bullets blocked by func_door_rotating.",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">Passable</span> : 如果设置，func_door_rotating 会完全变为非固体，并且之后也不再能通过接触触发。更高效的做法是将“ZHLT 禁用裁剪”设为 'Always non-solid'，除非你不希望 func_door_rotating 挡住子弹。"
+    },
+    {
+      "key": "a8e71c17d3",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">One-way</span> : Makes door rotates only in one direction (counter-clockwise when distance is positive).",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">One-way</span> : 使门只能朝一个方向旋转（距离为正时逆时针旋转）。"
+    },
+    {
+      "key": "1eb454525f",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Toggle</span> : If set, this func_door_rotating ignores its \"delay before close\" keyvalue; nonetheless, it must not be 0 then for some reason.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Toggle</span> : 如果设置，此 func_door_rotating 会忽略其“关闭前延迟”键值；但出于某种原因，此时该值仍不能为 0。"
+    },
+    {
+      "key": "b00f6c9dc3",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">X Axis</span> : If selected, the door will rotate around X axis. Can be combined with \"Y Axis\". If either this flag and \"Y Axis\" are not selected, the doors rotates around z axis (like normal doors).",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">X Axis</span> : 如果选择，门将绕 X 轴旋转。可与“Y 轴”组合使用。如果此标记和“Y 轴”都未选择，则门绕 z 轴旋转（与普通门一样）。"
+    },
+    {
+      "key": "94e8daf2fd",
+      "src": "<b>128</b> : <span style=\"color:#9fc5e8;\">Y Axis</span> : If selected, the door will rotate around Y axis. Can be combined with \"X Axis\". If either this flag and \"Y Axis\" are not selected, the doors rotates around z axis (like normal doors).",
+      "zh": "<b>128</b> : <span style=\"color:#9fc5e8;\">Y Axis</span> : 如果选择，门将绕 Y 轴旋转。可与“X 轴”组合使用。如果此标记和“Y 轴”都未选择，则门绕 z 轴旋转（与普通门一样）。"
+    },
+    {
+      "key": "2ccd6bd48f",
+      "src": "<b>256</b> : <span style=\"color:#9fc5e8;\">USE Only</span> : If set, this func_door_rotating can be triggered by using it but not by touching it anymore. This does not outrule activation by triggering, though.",
+      "zh": "<b>256</b> : <span style=\"color:#9fc5e8;\">USE Only</span> : 如果设置，此 func_door_rotating 可以通过使用来触发，但不再能通过接触触发。不过，这并不排除通过触发方式激活。"
+    },
+    {
+      "key": "0bb10a58ed",
+      "src": "<b>512</b> : <span style=\"color:#9fc5e8;\">Monsters Can't</span> : If set, monsters cannot cause this func_door_rotating to move. They can, otherwise, even if it is a use-only- or trigger-only-door, so don't forget to set this when you need it!",
+      "zh": "<b>512</b> : <span style=\"color:#9fc5e8;\">Monsters Can't</span> : 如果设置，怪物无法使此 func_door_rotating 移动。否则它们即使面对仅使用或仅触发的门也能使其移动，所以在需要时别忘了设置此项！"
+    },
+    {
+      "key": "5ae7c632c2",
+      "src": "<b>1024</b> : <span style=\"color:#9fc5e8;\">No Link-Checking</span> : If set, the func_door_rotating won't check for another func_door_rotating to link with, causing this one to not be considered for link-orientation by the game engine; it can still be caused to be linked by other func_door_rotating.",
+      "zh": "<b>1024</b> : <span style=\"color:#9fc5e8;\">No Link-Checking</span> : 如果设置，func_door_rotating 不会检查是否有另一个 func_door_rotating 可与它连接，从而使这个实体不会被游戏引擎考虑用于连接朝向；但它仍然可以被其他 func_door_rotating 连接。"
+    }
+  ]
+}

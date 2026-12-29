@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/func_wall",
+  "units": [
+    {
+      "key": "df8dda7423",
+      "src": "The most basic brush entity. Used for grouping complex brushes to avoid them from affecting VIS compilation unnecessarily bad. If it has toggleable textures, they will toggle when the entity is triggered.",
+      "zh": "最基础的笔刷实体。用于将复杂的笔刷分组，避免它们不必要地严重影响 VIS 编译。如果它带有可切换的贴图，这些贴图会在实体被触发时切换。"
+    },
+    {
+      "key": "79c10d1d04",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_wall so other entities can trigger it to toggle animated textures used on func_wall's brush. If func_wall have animated or toggleable textures, and gets triggered, animated texture changes depending on trigger use-type: 'On'- turn animated texture off (+'NUM' to +A state), 'Toggle'- toggle animated texture, 'Off'- turn animated texture on (+A to +'NUM' state). Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_wall 的名称，使其他实体可以触发它，以切换 func_wall 的笔刷上使用的动画贴图。如果 func_wall 带有动画或可切换的贴图，并在被触发时，动画贴图会根据触发使用类型发生变化：'On'——关闭动画贴图（+'NUM' 至 +A 状态），'Toggle'——切换动画贴图，'Off'——开启动画贴图（+A 至 +'NUM' 状态）。可被指定为移除目标。"
+    }
+  ]
+}

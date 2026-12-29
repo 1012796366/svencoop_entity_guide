@@ -1,0 +1,90 @@
+{
+  "page": "entity-guide/env_laser",
+  "units": [
+    {
+      "key": "1cb9fca7e7",
+      "src": "A less advanced version of <a href=\"/entity-guide/env_beam\">env_beam</a>. Creates a toggleable laser between itself and its target.",
+      "zh": "<a href=\"/entity-guide/env_beam\">env_beam</a> 的简化版本。在自身与其目标之间创建可切换的激光。"
+    },
+    {
+      "key": "04487cf465",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_laser so other entities can trigger it to enable/disable laser. Depending on trigger use-type: 'On'- enable laser, 'Off'- disable laser, 'Toggle'- toggle laser. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_laser 的名称，以便其他实体可以触发它来 enable/disable 激光。取决于触发使用类型：“开启”——启用激光，“关闭”——禁用激光，“切换”——切换激光。可被作为移除目标。"
+    },
+    {
+      "key": "4ab55e95de",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target of Laser</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">LaserTarget</kbd> : Entity at which the beam ends.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>激光目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">LaserTarget</kbd> : 光束结束处的实体。"
+    },
+    {
+      "key": "ecdbb34731",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Width of beam (pixels<em>0.1 0-255)</em></b></span><em> <kbd class=\"tooltip\" data-tooltip=\"integer\">width</kbd> : Set the width of the bolt-/beam-texture in inches </em> 0.25. Note that one unit in Valve Hammer Editor equals one inch and the beam texture you are using possibly has entirely transparent sides, so the beam may appear a bit thinner than expected.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>光束宽度（像素<em>0.1 0-255）</em></b></span><em> <kbd class=\"tooltip\" data-tooltip=\"integer\">width</kbd> : 设置 bolt-/beam-texture 的宽度（单位为英寸） </em> 0.25。请注意，Valve Hammer Editor 中的一个单位等于一英寸，而你使用的光束贴图两侧可能完全透明，因此光束看起来可能比预期略细。"
+    },
+    {
+      "key": "c97432ad0d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">texture</kbd> : Set the sprite to use to display the bolt. Path starts in mod-folder.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">texture</kbd> : 设置用于显示光束的精灵。路径从模组文件夹内开始。"
+    },
+    {
+      "key": "aab02401d6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>End Sprite</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">EndSprite</kbd> : This sprite is placed where the laser beam ends.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>末端精灵</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">EndSprite</kbd> : 此精灵会放置在激光束结束的位置。"
+    },
+    {
+      "key": "c2dfc58c16",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Texture Scroll Rate (0-100)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">TextureScroll</kbd> : The texture of the laser is not supposed to be displayed statically. Setting a texture scroll rate gives a visual effect of an actual, moving electric current. The value you set here specifies how often the texture will scroll for the length of its own height per second.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>贴图滚动速率 (0-100)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">TextureScroll</kbd> : 激光的贴图不应以静止方式显示。设置贴图滚动速率可以产生实际流动的电流的视觉效果。你在此处设置的值指定贴图每秒按其自身高度滚动的次数。"
+    },
+    {
+      "key": "c6d7ff161a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage / second</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">damage</kbd> : Average damage per second for the laser.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>每秒伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">damage</kbd> : 激光平均每秒造成的伤害。"
+    },
+    {
+      "key": "d8d903120c",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : Causes the laser to be activated from map load onwards.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : 使激光从地图加载起即被激活。"
+    },
+    {
+      "key": "ff328ae44b",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">StartSparks</span> : If set, sparks will be emitted at the env_laser.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">StartSparks</span> : 若设置，火花将从 env_laser 发射。"
+    },
+    {
+      "key": "5589494ecd",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">EndSparks</span> : If set, sparks will be emitted at the target of the laser.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">EndSparks</span> : 若设置，火花将发射到激光的目标处。"
+    },
+    {
+      "key": "9e31e51873",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Decal End</span> : If set, a bullethole decal will be created whenever the beam hits a surface.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Decal End</span> : 若设置，每当光束击中表面时都会创建一个弹孔贴花。"
+    },
+    {
+      "key": "bda1c08f88",
+      "src": "The only thing this entity has that the env_beam doesn't is \"End Sprite\". Unless you need this, it's probably best to use env_beam instead.",
+      "zh": "这个实体唯一比 env_beam 多出的东西就是“末端精灵”。除非你需要它，否则最好改用 env_beam。"
+    },
+    {
+      "key": "2681c35197",
+      "src": "In case multiple entities match the name specified under \"Target of Laser\", the env_laser entity will pick one randomly.",
+      "zh": "如果有多个实体与“激光目标”中指定的名称匹配，env_laser 实体将随机选择一个。"
+    },
+    {
+      "key": "9f9577ea63",
+      "src": "Contrary to what you may have read elsewhere, it is not possible to alter how fine a laser will be, as in, of how many segments it will consist.",
+      "zh": "与你可能在其他地方读到的相反，无法改变激光的精细程度，也就是说，无法改变它由多少段组成。"
+    },
+    {
+      "key": "22494be9a6",
+      "src": "The noise-value does not affect the area in which damage will be applied. The damage area only depends on starting point, ending point and the laser's width.",
+      "zh": "噪点值不会影响施加伤害的区域。伤害区域仅取决于起点、终点和激光的宽度。"
+    },
+    {
+      "key": "9ba2f8f7cb",
+      "src": "Setting a \"Render FX\" makes no change whatsoever.",
+      "zh": "设置“渲染FX”不会产生任何变化。"
+    }
+  ]
+}

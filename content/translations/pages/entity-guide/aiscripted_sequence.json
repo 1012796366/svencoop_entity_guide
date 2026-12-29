@@ -1,0 +1,85 @@
+{
+  "page": "entity-guide/aiscripted_sequence",
+  "units": [
+    {
+      "key": "f656a0a5fa",
+      "src": "Same as <a href=\"/entity-guide/scripted_sequence\">scripted_sequence</a>, except that this always overrides the AI and never allows any interruptions.",
+      "zh": "与 <a href=\"/entity-guide/scripted_sequence\">scripted_sequence</a> 相同，只是它始终覆盖 AI，并且从不允许任何中断。"
+    },
+    {
+      "key": "6a82c28d64",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of aiscripted_sequence so other entities can trigger it to play animation. Every trigger use-type works uniformly. Kill-targeting this entity will remove it from map but won't stop animation.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 aiscripted_sequence 的名称，以便其他实体可以触发它来播放动画。所有触发使用类型的作用都相同。将其作为移除目标会将它从地图中移除，但不会停止动画。"
+    },
+    {
+      "key": "d7a62da862",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when animation ends. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 动画结束时触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "fb6c0f064e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in aiscripted_sequence.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 aiscripted_sequence 中不起作用。"
+    },
+    {
+      "key": "7da1b7cb4b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Action Animation</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszPlay</kbd> : Name of the animation to play when the monster arrives at the aiscripted_sequence's location. Animation names and animations vary between monsters. A model viewer like Jed's Half-Life Model Viewer allows you to look at the animations of a Half-Life model file. The action animation is optional.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>动作动画</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszPlay</kbd> : 怪物到达 aiscripted_sequence 位置时要播放的动画名称。动画名称和动画因怪物而异。像 Jed's Half-Life Model Viewer 这样的模型查看器可以让你查看 Half-Life 模型文件中的动画。动作动画是可选的。"
+    },
+    {
+      "key": "d06fd49a84",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move to Position</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">m_fMoveTo</kbd> : Here, you can set in which manner the monster will move to the aiscripted_sequence, or to not have it move there at all.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动到位置</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">m_fMoveTo</kbd> : 在这里，你可以设置怪物以何种方式移动到 aiscripted_sequence，或者完全不移动。"
+    },
+    {
+      "key": "d661757e42",
+      "src": "<b>0 </b> : No : Don't move.",
+      "zh": "<b>0 </b> : 否 : 不移动。"
+    },
+    {
+      "key": "9e96c8f0d6",
+      "src": "<b>1 </b> : Walk : Walk to position. Requires move animation in monster model.",
+      "zh": "<b>1 </b> : 行走 : 行走至该位置。需要怪物模型中有移动动画。"
+    },
+    {
+      "key": "871ab91b2e",
+      "src": "<b>2 </b> : Run : Run to position. Requires run animation in monster model.",
+      "zh": "<b>2 </b> : 奔跑 : 奔跑至该位置。需要怪物模型中有奔跑动画。"
+    },
+    {
+      "key": "2df708f373",
+      "src": "<b>4 </b> : Instantaneous : The monster will be teleported to the aiscripted_sequence's position instantly.",
+      "zh": "<b>4 </b> : 即时 : 怪物将被立即传送到 aiscripted_sequence 的位置。"
+    },
+    {
+      "key": "2c26b291bd",
+      "src": "<b>5 </b> : No - Turn to Face : Monster will end the sequence with looking in the same direction as the aiscripted_sequence",
+      "zh": "<b>5 </b> : 否 - 转向面对 : 怪物将在序列结束时看向与 aiscripted_sequence 相同的方向"
+    },
+    {
+      "key": "43ce363a42",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move to Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">moveto_radius</kbd> : When the monster hits the supplied radius around the script, it'll stop moving and start its sequence. Useful when the area around the aiscripted_sequence is hard to navigate or you want your monster to stop in a distance from the aiscripted_sequence no matter from which direction the monster comes.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动到半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">moveto_radius</kbd> : 当怪物到达脚本周围的指定半径内时，它将停止移动并开始其序列。当 aiscripted_sequence 周围的区域难以通行，或者你希望怪物无论从哪个方向过来都停在距 aiscripted_sequence 一定距离处时，此选项很有用。"
+    },
+    {
+      "key": "1c1b6d817b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>AI Schedule when done</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">m_iFinishSchedule</kbd> : Allows you to have the monster's AI schedule change when the sequence is done.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>AI 完成时的日程</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">m_iFinishSchedule</kbd> : 允许你在序列完成后更改怪物的 AI 日程。"
+    },
+    {
+      "key": "ebacb5be38",
+      "src": "<b>0 </b> : Default AI : Nothing changes.",
+      "zh": "<b>0 </b> : 默认 AI : 无变化。"
+    },
+    {
+      "key": "3621b098bb",
+      "src": "<b>1 </b> : Ambush : Monster will be in an attentive state and encounter enemies more actively.",
+      "zh": "<b>1 </b> : 伏击 : 怪物将处于警觉状态，更积极地遭遇敌人。"
+    },
+    {
+      "key": "585be45487",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Repeatable</span> : The aiscripted_sequence won't be removed after finishing, allowing to use it again.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Repeatable</span> : aiscripted_sequence 完成后不会被移除，因此可以再次使用。"
+    }
+  ]
+}

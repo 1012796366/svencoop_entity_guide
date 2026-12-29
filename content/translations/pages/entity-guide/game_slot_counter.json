@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/game_slot_counter",
+  "units": [
+    {
+      "key": "1a9fb14fd0",
+      "src": "This entity suppose to count the total number of player slots on the server on map load and triggers its target on the first server frame if the amount of slots equals a value you specify. However I couldn't get it to work. Contact me if you managed to make it working. It won't trigger if the amount of slots is greater or smaller than the specified value. This entity will remove itself from the game right afterwards.",
+      "zh": "此实体本应在地图加载时统计服务器上的玩家槽位总数，并在槽位数量等于你指定的值时，在服务器的第一帧触发其目标。然而我无法让它生效。如果你成功让它工作，请联系我。当槽位数量大于或小于指定值时，它不会触发。此后该实体会立即从游戏中移除自身。"
+    },
+    {
+      "key": "fdc8d84579",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Tested, doesn't work.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 经测试无效。"
+    },
+    {
+      "key": "0c05e0c5a3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay Before Trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Tested, doesn't work.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 经测试无效。"
+    },
+    {
+      "key": "d1ec60b8dd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Tested, doesn't work.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 经测试无效。"
+    },
+    {
+      "key": "14936719d4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Value</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frags</kbd> : Player slots required for this entity to trigger its target.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>值</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frags</kbd> : 触发此实体的目标所需的玩家槽位数。"
+    },
+    {
+      "key": "750ec15b40",
+      "src": "Once a map is running, the maximum player count (stored in CVar \"maxplayers\") cannot be changed.",
+      "zh": "地图一旦运行，最大玩家数量（存储在 CVar \"maxplayers\" 中）便无法更改。"
+    }
+  ]
+}

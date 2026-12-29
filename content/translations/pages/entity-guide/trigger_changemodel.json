@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/trigger_changemodel",
+  "units": [
+    {
+      "key": "923b02a851",
+      "src": "Allows you to change the model and/or skin of anything at runtime. Its intended use is to change skins/models of monsters, players or props. Models are precached automatically.",
+      "zh": "允许你在运行时更改任何东西的模型 and/or 皮肤。其预期用途是更改怪物、玩家或场景物件的 skins/models。模型会被自动预缓存。"
+    },
+    {
+      "key": "8fb4151d7e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_changemodel so other entities can trigger it to change model of entity specified in \"Target\". Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_changemodel 的名称，使其他实体可以触发它来更改“目标”中指定的实体的模型。所有触发使用类型的效果都相同。可通过“移除目标”移除。"
+    },
+    {
+      "key": "d83b9a0e2f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to change model.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要更改模型的实体。"
+    },
+    {
+      "key": "568140fc8c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New Model Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model</kbd> : Path to the new model. It is precached automatically. Path starts in \"svencoop\" directory.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新模型名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model</kbd> : 新模型的路径。它会被自动预缓存。路径从“svencoop”目录开始。"
+    },
+    {
+      "key": "23d99e4f26",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Skin</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">skin</kbd> : Skin to use on target model.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>皮肤</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">skin</kbd> : 用于目标模型的皮肤。"
+    },
+    {
+      "key": "f488d24bdb",
+      "src": "Trigger_changemodel supports \"bodygroup\" key (even if it is not listed in object properties). The key allows for changing of the model's bodygroup. You can set it by adding \"bodygroup\" key with SmartEdit mode disabled.",
+      "zh": "Trigger_changemodel 支持“bodygroup”键（即使它未列在物体属性中）。该键可用于更改模型的 bodygroup。你可以在禁用 SmartEdit 模式的情况下添加“bodygroup”键来设置它。"
+    }
+  ]
+}

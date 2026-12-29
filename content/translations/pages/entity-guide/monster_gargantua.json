@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/monster_gargantua",
+  "units": [
+    {
+      "key": "62e4edbe9d",
+      "src": "Invulnerable to bullets large creature that uses flame attacks and flame stomps. He may eat enemies when they stays too close to him.<br>Class: Alien Monster.",
+      "zh": "对子弹免疫的巨大生物，会使用火焰攻击和火焰践踏。当敌人靠得太近时，它可能会将其吃掉。<br>分类：外星怪物。"
+    },
+    {
+      "key": "a2cb555c8d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_gargantua so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_gargantua 的名称，以便其他实体触发它来激活或停用它。仅在使用 \"Start Inactive\" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。"
+    },
+    {
+      "key": "352a17ee3b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_gargantua. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_gargantua 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    }
+  ]
+}

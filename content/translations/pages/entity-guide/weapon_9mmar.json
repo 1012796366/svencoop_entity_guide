@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/weapon_9mmar",
+  "units": [
+    {
+      "key": "bf472fc58b",
+      "src": "An MP5 which can store 30 bullets in its clip. You can carry 250 bullets as backpack ammo. Uses <a href=\"/entity-guide/ammo_9mmar\">ammo_9mmAR</a>/<a href=\"/entity-guide/ammo_9mmbox\">ammo_9mmbox</a>/<a href=\"/entity-guide/ammo_9mmclip\">ammo_9mmclip</a>/<a href=\"/entity-guide/ammo_uziclip\">ammo_uziclip</a>. This weapon can zoom. CVars:",
+      "zh": "一种 MP5，弹匣可装 30 发弹药。你可以携带 250 发弹药作为背包储备。使用 <a href=\"/entity-guide/ammo_9mmar\">ammo_9mmAR</a>/<a href=\"/entity-guide/ammo_9mmbox\">ammo_9mmbox</a>/<a href=\"/entity-guide/ammo_9mmclip\">ammo_9mmclip</a>/<a href=\"/entity-guide/ammo_uziclip\">ammo_uziclip</a>。此武器可以缩放。CVar："
+    },
+    {
+      "key": "b030ce5585",
+      "src": "weaponmode_mp5 1/0 (Default: 0): If set to 1, you cannot zoom with this weapon.",
+      "zh": "weaponmode_mp5 1/0（默认：0）：如果设为 1，则无法使用此武器进行缩放。"
+    },
+    {
+      "key": "558db41be3",
+      "src": "sk_plr_9mmAR_bullet# (Default: 8, 8, 15): MP5 direct hit damage.",
+      "zh": "sk_plr_9mmAR_bullet#（默认：8, 8, 15）：MP5 的直接命中伤害。"
+    },
+    {
+      "key": "d57f7cc693",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_9mmAR so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_9mmAR and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_9mmAR 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_9mmAR 并阻止其重生。"
+    }
+  ]
+}

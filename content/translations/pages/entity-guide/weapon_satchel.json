@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/weapon_satchel",
+  "units": [
+    {
+      "key": "019e911ec1",
+      "src": "A remote-triggered explosive. You can carry 5 of them at a time. While you have at least one placed somewhere in the map, you cannot pick up new ones. This is in order to prevent spamming which might eventually crash the server when all of them are triggered at once. Secondary fire throws a satchel. Primary fire detonates all of your placed satchels. You can pick up thrown satchels again by using them. Thrown satchels can be kicked around by players by walking over them, which, however, is unwanted in most cases. Bounces off of targets without detonating, dealing no damage. CVars:",
+      "zh": "远程触发的爆炸物。你一次可以携带 5 个。只要地图上至少放置了一个，你就不能拾取新的。这是为了防止滥用，因为全部同时触发最终可能会使服务器崩溃。次要攻击投掷一个炸药包。主要攻击引爆你放置的所有炸药包。你可以通过使用已投掷的炸药包将其重新拾起。已投掷的炸药包可以被玩家走过时踢动，不过大多数情况下这并不想要。会从目标上弹开而不会引爆，不造成伤害。CVar："
+    },
+    {
+      "key": "6e083f9365",
+      "src": "sk_plr_satchel# (Default: 160, 160, 225): Satchel explosion damage. Explosion damage values greater than 200 are known to occasionally cause damage to apply even through walls.",
+      "zh": "sk_plr_satchel#（默认：160, 160, 225）：炸药包爆炸伤害。已知爆炸伤害值大于 200 时偶尔会令伤害穿透墙壁生效。"
+    },
+    {
+      "key": "3fc4ed7b71",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_satchel so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_satchel and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_satchel 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_satchel 并阻止其重生。"
+    }
+  ]
+}

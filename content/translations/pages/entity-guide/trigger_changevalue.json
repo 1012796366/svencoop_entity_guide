@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/trigger_changevalue",
+  "units": [
+    {
+      "key": "5d6da86876",
+      "src": "Trigger_changevalue can perform arithmetic and logic operations on base-keyvalues of entities, as well as replace their private keyvalues. See <a href=\"/entity-guide/trigger_copyvalue\">trigger_copyvalue</a> for a variant of this with more options. Supports <a href=\"/entity-guide/custom_keyvalues\">custom keyvalues</a>.",
+      "zh": "Trigger_changevalue 可以对实体的基础键值执行算术和逻辑运算，也可以替换它们的私有键值。有关具有更多选项的此功能变体，请参见 <a href=\"/entity-guide/trigger_copyvalue\">trigger_copyvalue</a>。支持<a href=\"/entity-guide/custom_keyvalues\">自定义键值</a>。"
+    },
+    {
+      "key": "9cc835a8de",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_changevalue so other entities can trigger it to apply value change. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_changevalue 的名称，使其他实体可以触发它来应用数值更改。所有触发使用类型的效果都相同。可通过“移除目标”移除。"
+    },
+    {
+      "key": "2b638e9e87",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Destination entity</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of the entity which keyvalue is to change. This can refer to more than one.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要更改其键值的实体的名称。可以指向多个实体。"
+    },
+    {
+      "key": "1d8aa67120",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Destination key</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszValueName</kbd> : Name of the key which's value is to be changed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标键</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszValueName</kbd> : 要更改其值的键的名称。"
+    },
+    {
+      "key": "a4489671bd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Source value</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszNewValue</kbd> : Value to be applied to the destination keyvalue.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>源值</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszNewValue</kbd> : 要应用到目标键值的值。"
+    },
+    {
+      "key": "7f4712c560",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigonometric funcs. I/O</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_trigonometricBehaviour</kbd> : When using trigonometric or arc-functions as per the \"Operation\"-keyvalue, this is used to determine what your input/desired output measure is. You'll usually want to stick to degrees.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>三角函数 I/O</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_trigonometricBehaviour</kbd> : 根据“操作”键值使用三角函数或反三角函数时，此项用于确定你的 input/desired 输出度量。通常你会想坚持使用角度。"
+    },
+    {
+      "key": "fe31406cb3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Append spaces (for strings)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iAppendSpaces</kbd> : When the destination keyvalue is a string, this specifies how many spaces to append after the operations. You'll usually want to use this with either the \"Replace\"- or \"Append\"-operation. This was implemented because Valve Hammer Editor omits any trailing spaces in keyvalues (but not leading ones).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>追加空格（用于字符串）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iAppendSpaces</kbd> : 当目标键值是字符串时，此项指定在运算后追加多少个空格。通常你会希望将其与“替换”或“追加”运算一起使用。之所以实现此功能，是因为 Valve Hammer Editor 会省略键值末尾的空格（但不会省略开头的空格）。"
+    },
+    {
+      "key": "eba17fcb20",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger after action</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">message</kbd> : Entity to trigger after the trigger_changevalue has set the new keyvalue, by targetname as usual. This is very useful when you need a chain of operations to happen in a specific order and without any delay in between. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>动作后触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">message</kbd> : 在 trigger_changevalue 设置好新键值之后要触发的实体，和往常一样按 targetname 触发。当你需要一连串操作按特定顺序发生且中间没有任何延迟时，这会非常有用。触发使用类型为“切换”。"
+    },
+    {
+      "key": "d95c464a89",
+      "src": "Trigger_changevalue supports the use of \"!activator\" and \"!caller\" in the \"Destination Entity\"-field.",
+      "zh": "Trigger_changevalue 支持在“目标实体”字段中使用“!activator”和“!caller”。"
+    },
+    {
+      "key": "c8199cee70",
+      "src": "Trying to write a vector to a float or integer will cause the vector's length to be written. This is in respect to any ignored dimensions as per spawnflags.",
+      "zh": "尝试将向量写入浮点数或整数时，会写入该向量的长度。计算时会考虑根据 spawnflags 被忽略的维度。"
+    }
+  ]
+}

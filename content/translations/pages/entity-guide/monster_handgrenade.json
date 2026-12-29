@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/monster_handgrenade",
+  "units": [
+    {
+      "key": "767a16e587",
+      "src": "Grenade that will explode after a set amount of time after spawned.",
+      "zh": "手榴弹会在生成一段时间后爆炸。"
+    },
+    {
+      "key": "506a84e50e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay before explosion</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : Delay in seconds before grenade explodes after spawn.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>爆炸前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : 手榴弹生成后爆炸前的延迟秒数。"
+    },
+    {
+      "key": "2d7eef61a0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Model</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">new_model</kbd> : Custom grenade model.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义模型</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">new_model</kbd> : 自定义手榴弹模型。"
+    }
+  ]
+}

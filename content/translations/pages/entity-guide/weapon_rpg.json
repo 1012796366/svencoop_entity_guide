@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/weapon_rpg",
+  "units": [
+    {
+      "key": "5c6c83d292",
+      "src": "A Rocket-Propelled Grenade (RPG) launcher. Uses <a href=\"/entity-guide/ammo_rpgclip\">ammo_rpgclip</a>. Primary fire fires a rocket, of which only one can be loaded at a time. Secondary fire toggles rocket laser guide on/off. You can carry 5 rockets as backpack ammunition. Underwater, the rocket will lose speed until, standing still. Rocket can fly into water without detonating, but not out of it. CVars:",
+      "zh": "火箭推进榴弹（RPG）发射器。使用 <a href=\"/entity-guide/ammo_rpgclip\">ammo_rpgclip</a>。主要攻击发射一枚火箭，一次只能装填一枚。次要攻击切换火箭激光制导 on/off. 你可以携带 5 枚火箭作为背包弹药。在水下，火箭会减速直至静止不动。火箭可以飞入水中而不爆炸，但不能从水中飞出。CVar："
+    },
+    {
+      "key": "140a7f5225",
+      "src": "sk_plr_rpg# (Default: 150, 150, 180): Rocket explosion damage. Explosion damage values greater than 200 are known to occasionally cause damage to apply even through walls.",
+      "zh": "sk_plr_rpg#（默认：150, 150, 180）：火箭爆炸伤害。已知爆炸伤害值大于 200 时偶尔会令伤害穿透墙壁生效。"
+    },
+    {
+      "key": "59f0d0af87",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_rpg so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_rpg and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_rpg 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_rpg 并阻止其重生。"
+    }
+  ]
+}

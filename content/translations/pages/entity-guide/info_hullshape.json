@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/info_hullshape",
+  "units": [
+    {
+      "key": "82cf614e3c",
+      "src": "Allows to modify player behavior when standing on spiked ramps by replacing the default cuboid shape of the player when generating collision hulls for certain brushes. You can use brush shape of this info_hullshape as player hull. This is used mostly for \"surf\" maps to prevent player standing on top of curved brushes. You can set this shape globally or use it only on certain brushes. For global hull shape use \"Set as default shape\" keyvalue. To apply hull shapes into desired brushes do the following: firstly, there have to be two 'info_hullshape' entities, one with the shape of a standing player and the other with the shape of a crouching player. Secondly, the ramp should be tied to a brush entity or func_detail or func_group, and then you set the 'zhlt_hull1' and 'zhlt_hull3' keys in that entity to specify the player's shape for the entity's standing hull and crouching hull. Note that the crouching player must not be bigger than the standing player, otherwise the player will get stuck when he presses the crouch key. If the shape is too complex, the brushes that use this shape will consume much more clipnodes than normal brushes.",
+      "zh": "通过在用某些笔刷生成碰撞体时替换玩家的默认长方体形状，可修改玩家站在带尖刺的斜坡上时的行为。你可以将此 info_hullshape 的笔刷形状用作玩家碰撞体。这主要用于“surf”地图，以防止玩家站到弯曲笔刷的顶部。你可以全局设置此形状，也可以仅将其用于某些笔刷。要使用全局碰撞体形状，请使用“设为默认形状”键值。要将碰撞体形状应用到所需笔刷，请按以下步骤操作：首先，必须有两个 'info_hullshape' 实体，一个为站立玩家的形状，另一个为蹲下玩家的形状。其次，斜坡应绑定到某个笔刷实体，或 func_detail，或 func_group，然后在该实体中设置 'zhlt_hull1' 和 'zhlt_hull3' 键，以指定该实体站立碰撞体和蹲下碰撞体所使用的玩家形状。注意，蹲下玩家不能比站立玩家更大，否则玩家按下蹲键时会被卡住。如果形状过于复杂，使用此形状的笔刷会比普通笔刷消耗多得多的 clipnode。"
+    },
+    {
+      "key": "23c722ea46",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Name of this info_hullshape. This name need to be specified in <a href=\"/entity-guide/func_detail\">func_detail</a> or <a href=\"/entity-guide/func_group\">func_group</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 此 info_hullshape 的名称。需要在 <a href=\"/entity-guide/func_detail\">func_detail</a> 或 <a href=\"/entity-guide/func_group\">func_group</a> 中指定此名称。"
+    },
+    {
+      "key": "57a6f61175",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Set as default shape</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">defaulthulls</kbd> : If set, this brush will replace player hull shape globally.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>设为默认形状</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">defaulthulls</kbd> : 如果设置，此笔刷将全局替换玩家的碰撞体形状。"
+    },
+    {
+      "key": "d8f6785842",
+      "src": "<b>0</b> : No : No",
+      "zh": "<b>0</b> : 否 : 否"
+    },
+    {
+      "key": "69fb8d9ef2",
+      "src": "<b>2</b> : Hull 1 : Set this brush as a player standing player hull (hull 1).",
+      "zh": "<b>2</b> : 碰撞体 1 : 将此笔刷设为玩家站立时的碰撞体（碰撞体 1）。"
+    },
+    {
+      "key": "be26c41e41",
+      "src": "<b>4</b> : Hull 2 : Set this brush as big monster's hull (hull 2) but ask yourself- do you really need to change this?.",
+      "zh": "<b>4</b> : 碰撞体 2 : 将此笔刷设为大怪物的碰撞体（碰撞体 2），但先问问自己——你真的需要改这个吗？"
+    },
+    {
+      "key": "c44556251d",
+      "src": "<b>8</b> : Hull 3 : Set this brush as a player crouching hull shape (hull 3).",
+      "zh": "<b>8</b> : 碰撞体 3 : 将此笔刷设为玩家蹲下时的碰撞体形状（碰撞体 3）。"
+    },
+    {
+      "key": "fd8cf800ee",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Disable</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">disabled</kbd> : You can temporarily disable this entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>禁用</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">disabled</kbd> : 你可以暂时禁用此实体。"
+    }
+  ]
+}

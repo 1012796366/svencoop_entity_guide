@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/infodecal",
+  "units": [
+    {
+      "key": "5e82170c51",
+      "src": "This entity is used to place decals onto level geometry, e.g. cracks in walls, supposedly caused by explosions. It can only utilize textures from the decals.wad wad-file located in the svencoop directory. Using decals tool is more efficient and faster.",
+      "zh": "此实体用于将贴花放置到地图几何体上，例如墙上据称由爆炸造成的裂缝。它只能使用位于 svencoop 目录下的 decals.wad 文件中的贴图。使用贴花工具更高效、更快速。"
+    },
+    {
+      "key": "a167ac5690",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of infodecal so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 infodecal 的名称，以便其他实体可以触发它。"
+    },
+    {
+      "key": "d80dd3a451",
+      "src": "<span style=\"color:#9fc5e8;\"><b></b></span> <kbd class=\"tooltip\" data-tooltip=\"decal\">texture</kbd> : Name of the texture to use. Only textures with '{' prefix and white background are supported.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b></b></span> <kbd class=\"tooltip\" data-tooltip=\"decal\">texture</kbd> : 要使用的贴图名称。仅支持带 '{' 前缀且背景为白色的贴图。"
+    }
+  ]
+}

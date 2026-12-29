@@ -1,0 +1,180 @@
+{
+  "page": "entity-guide/env_beam",
+  "units": [
+    {
+      "key": "8376ab3833",
+      "src": "The env_beam entity is used to create a bolt between two entities. The actual beam has the classname \"beam\".",
+      "zh": "env_beam 实体用于在两个实体之间创建电弧。实际生成的光束，其类名为 \"beam\"。"
+    },
+    {
+      "key": "9ea858962a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_beam so other entities can trigger it to enable/disable beam. Depending on trigger use-type: 'On'- enable beam, 'Off'- disable beam, 'Toggle'- toggle beam. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_beam 的名称，以便其他实体触发它来 enable/disable 光束。取决于触发使用类型：'On'——启用光束，'Off'——禁用光束，'Toggle'——切换光束。可被设为移除目标。"
+    },
+    {
+      "key": "41ded5a010",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Start Entity</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">LightningStart</kbd> : Entity at which the beam starts. If this and the \"End Entity\" are not set, the env_beam entity will cast a random bolt hitting a solid surface in the specified radius around itself. This is not guaranteed to work unless there are solid faces in every direction from the env_beam entity within the specified radius.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>起始实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">LightningStart</kbd> : 光束起始的实体。如果此项和 \"End Entity\" 都未设置，env_beam 实体将投射一道随机电弧，击中其自身周围指定半径内的固体表面。除非从 env_beam 实体出发、指定半径内的每个方向都有固体表面，否则无法保证生效。"
+    },
+    {
+      "key": "2cea29c725",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Ending Entity</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">LightningEnd</kbd> : Entity at which the beam ends. If this is not set, the env_beam entity will cast a random bolt hitting a solid surface in the specified radius the start entity. This is not guaranteed to work unless there are solid faces in every direction from the start entity within the specified radius.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>结束实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">LightningEnd</kbd> : 光束结束于其上的实体。如果未设置此项，env_beam 实体将投射一道随机电弧，击中起始实体指定半径内的固体表面。除非从起始实体出发、指定半径内的每个方向都有固体表面，否则无法保证生效。"
+    },
+    {
+      "key": "6b89b222e8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">Radius</kbd> : Maximum distance from the start entity or env_beam, depending on how you have set it up, to the destination of a random strike. Note that this kind of random strike has nothing to do with the flag 'Random strike', which only affects the timing.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">Radius</kbd> : 从起始实体或 env_beam（取决于你的设置方式）到随机打击目的地的最大距离。请注意，这种随机打击与标记 'Random strike' 毫无关系，后者只影响时机。"
+    },
+    {
+      "key": "beb526b85d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Life (seconds 0 = infinite)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">life</kbd> : Time, in seconds, the beam/bolt will be visible after being triggered. A value of '0' makes it last forever.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>寿命（秒，0 = 无限）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">life</kbd> : beam/bolt 在被触发后保持可见的时间（秒）。值为 '0' 时永久持续。"
+    },
+    {
+      "key": "d4380bdeb8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Width of beam (pixels<em>0.1 0-255)</em></b></span><em> <kbd class=\"tooltip\" data-tooltip=\"integer\">BoltWidth</kbd> : Set the width of the bolt-/beam-texture in inches </em> 0.25. Note that one unit in Valve Hammer Editor equals one inch and the beam texture you are using possibly has entirely transparent sides, so the beam may appear a bit thinner than expected.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>光束宽度（像素<em>0.1 0-255）</em></b></span><em> <kbd class=\"tooltip\" data-tooltip=\"integer\">BoltWidth</kbd> : 设置以英寸为单位的 bolt-/beam-texture 宽度 </em> 0.25。请注意，Valve Hammer Editor 中的一个单位等于一英寸，而你使用的光束贴图两侧可能完全透明，所以光束看起来可能比预期的略细。"
+    },
+    {
+      "key": "128e57c56b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">texture</kbd> : Set the sprite to use to display the bolt. Path starts in modification's folder.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">texture</kbd> : 设置用于显示电弧的精灵。路径从模组的文件夹开始。"
+    },
+    {
+      "key": "46f7b5becc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Texture Scroll Rate (0-100)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">TextureScroll</kbd> : The texture of the beam is not supposed to be displayed statically. Setting a texture scroll rate gives a visual effect of an actual, moving electric current. The value you set here specifies how often the texture will scroll for the length of its own height per second.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>贴图滚动速率 (0-100)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">TextureScroll</kbd> : 光束的贴图不应静止显示。设置贴图滚动速率可以营造出真实流动的电流的视觉效果。你在此设置的值指定了贴图每秒滚动其自身高度长度的次数。"
+    },
+    {
+      "key": "6073af56cc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Frames per 10 seconds</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">framerate</kbd> : Set how often the bolt texture should be updated within ten seconds. Now correctly supported.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>每 10 秒帧数</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">framerate</kbd> : 设置电弧贴图在十秒内应更新多少次。现已正确支持。"
+    },
+    {
+      "key": "9f2868e18b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Strike again time (secs)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">StrikeTime</kbd> : Time, in seconds, the env_beam entity will be idle after a bolt has run out, before creating the next one, when the 'Toggle'-flag is set. Negative values allow you to have the next beam fire before the current one runs out. However, setting a negative value that causes the next beam to be created the instant a beam is created causes an infinite amount of beams to be created, eventually causing overflows.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>再次打击时间（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">StrikeTime</kbd> : 当设置了 'Toggle' 标记时，env_beam 实体在一道电弧结束后、创建下一道电弧前的空闲时间（秒）。负值可以让下一道光束在当前光束结束前发射。然而，如果设置的负值导致下一道光束在当前光束创建的瞬间就被创建，就会产生无限多的光束，最终导致溢出。"
+    },
+    {
+      "key": "c57f247011",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage / second</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">damage</kbd> : Average damage per second for beams with infinite lifetime. Damage in the moment of creation for temporary beams.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>每秒伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">damage</kbd> : 无限寿命光束的每秒平均伤害。临时光束则是在创建瞬间造成伤害。"
+    },
+    {
+      "key": "975c32755e",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : Causes the beam to be activated from map load onwards. Only makes sense in combination with the 'Toggle'-flag below.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : 使光束从地图加载起就处于激活状态。只有与下方的 'Toggle' 标记组合时才有意义。"
+    },
+    {
+      "key": "a5d85d5db2",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Toggle</span> : Causes the env_beam entity to be toggleable instead of causing just one temporary beam when triggered.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Toggle</span> : 使 env_beam 实体可切换，而不是在被触发时只产生一道临时光束。"
+    },
+    {
+      "key": "6d62ca9e06",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Random Strike</span> : If the 'Toggle'-flag is set along with this, this causes the env_beam's delay till striking again to be a random number between zero and the 'Strike again time'-value you specified.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Random Strike</span> : 如果同时设置了 'Toggle' 标记，则会使 env_beam 再次打击前的延迟成为 0 到你所指定的 'Strike again time' 值之间的随机数。"
+    },
+    {
+      "key": "a1b108a93c",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Ring</span> : Set it to form a circled beam which uses start and end point as the ring's intersection points, with the ring's center being in the middle between them. This requires start and end entity to be brush entities. Use of two func_trains with origin brushes is encouraged, as that is seen in the Half-Life single player! The ring always aligns itself to lie on the horizon of either of the two points looking at the other in respect to the z-axis.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Ring</span> : 设置后将形成环形光束，以起点和终点作为环的交点，环心位于两者正中间。这要求起始实体和结束实体都是笔刷实体。鼓励使用两个带 origin 笔刷的 func_trains，Half-Life 单人游戏里就见过这种做法！无论从两个点中的哪一点沿 z 轴望向另一点，环始终会自行对齐到该视角的地平面上。"
+    },
+    {
+      "key": "c4fc738755",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">StartSparks</span> : If set, sparks will be emitted at the start entity.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">StartSparks</span> : 如果设置，将在起始实体处迸发火花。"
+    },
+    {
+      "key": "641541a453",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">EndSparks</span> : If set, sparks will be emitted at the end entity.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">EndSparks</span> : 如果设置，将在结束实体处迸发火花。"
+    },
+    {
+      "key": "6ca1522c61",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Decal End</span> : If set, a bullet hole decal will be created whenever the beam hits a surface.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Decal End</span> : 如果设置，每当光束击中表面时都会创建一个弹孔贴花。"
+    },
+    {
+      "key": "d9c429cd5a",
+      "src": "<b>128</b> : <span style=\"color:#9fc5e8;\">Shade Start</span> : If set, the beam will fade invisible towards the start point.",
+      "zh": "<b>128</b> : <span style=\"color:#9fc5e8;\">Shade Start</span> : 如果设置，光束会朝起点逐渐淡出至不可见。"
+    },
+    {
+      "key": "8785caf441",
+      "src": "<b>256</b> : <span style=\"color:#9fc5e8;\">Shade End</span> : If set, the beam will fade invisible towards the end point.",
+      "zh": "<b>256</b> : <span style=\"color:#9fc5e8;\">Shade End</span> : 如果设置，光束会朝终点逐渐淡出至不可见。"
+    },
+    {
+      "key": "c763fe1e41",
+      "src": "In case multiple entities match the name specified under start- and/or end-entity, the env_beam entity will pick one randomly each for every beam created.",
+      "zh": "如果有多个实体与起始实体及/或结束实体（start- and/or end-entity）中指定的名称匹配，则每创建一道光束，env_beam 实体都会随机挑选一个。"
+    },
+    {
+      "key": "f4fe6302ae",
+      "src": "Of the 'Shade start'- and 'Shade end'-flag, you may select one or neither. Using both makes only one function.",
+      "zh": "在 'Shade start' 和 'Shade end' 这两个标记中，你最多只能选择其中一个，也可以都不选。同时使用两者时，只有一个会生效。"
+    },
+    {
+      "key": "badf7757c2",
+      "src": "Ring-beams cannot have 'Shade start' nor 'Shade end' by design.",
+      "zh": "按设计，环形光束不能使用 'Shade start' 或 'Shade end'。"
+    },
+    {
+      "key": "2a6942a50b",
+      "src": "Contrary to what you may have read elsewhere, it is not possible to alter how fine a beam will be, as in, of how many segments it will consist.",
+      "zh": "与你可能在其他地方读到的相反，无法改变光束的精细程度，也就是它由多少个分段组成。"
+    },
+    {
+      "key": "a75eb74111",
+      "src": "The noise-value does not affect the area in which damage will be applied. The damage area only depends on startpoint, endpoint and beam-width.",
+      "zh": "噪点值不影响施加伤害的区域。伤害区域只取决于起点、终点和光束宽度。"
+    },
+    {
+      "key": "e5a975b117",
+      "src": "When turning off a toggleable env_beam entity, its bolts will remain active until they run out of the specified lifetime, unless they are infinite. When reactivated, the next new beam will be created immediately, regardless of when the last one was created.",
+      "zh": "关闭可切换的 env_beam 实体时，其电弧会保持激活，直到用完指定的寿命为止，除非寿命是无限的。重新激活时，下一道新光束会立即创建，无论上一道是什么时候创建的。"
+    },
+    {
+      "key": "7dab9423c9",
+      "src": "Setting \"Sprite name\" to 'sprite_01.spr' with moderate \"Amount of Noise\" makes it look like magical (but not too pretty) fairy.",
+      "zh": "将 \"Sprite name\" 设为 'sprite_01.spr' 并搭配适中的 \"Amount of Noise\"，会让它看起来像一只魔法（但不太漂亮）的仙子。"
+    },
+    {
+      "key": "9fe9285bad",
+      "src": "Ring-beams with infinite lifetime do not react to getting triggered off.",
+      "zh": "无限寿命的环形光束在被触发关闭时不会作出反应。"
+    },
+    {
+      "key": "b2ac07ff60",
+      "src": "If the 'Ring'-flag is set, damage will be applied as if the beam still was linear. (Only on a line between start and end point)",
+      "zh": "如果设置了 'Ring' 标记，伤害仍会像光束是直线时那样施加。（仅限起点与终点之间的连线上）"
+    },
+    {
+      "key": "e6c3cdb68e",
+      "src": "Non-moving ring-beams with infinite lifetime occasionally disappear for specific clients completely. Set a lifetime of e.g. one second and a 'Strike again time'-value of '0' to encounter this issue.",
+      "zh": "寿命无限的静止环形光束偶尔会在特定客户端上完全消失。将寿命设为例如一秒，并将 'Strike again time' 值设为 '0'，就会遇到此问题。"
+    },
+    {
+      "key": "3e4f308019",
+      "src": "Ring-beams always apply damage as if they were temporary beams. (In moment of creation)",
+      "zh": "环形光束始终像临时光束那样造成伤害。（在创建的瞬间）"
+    },
+    {
+      "key": "a6717e9aa4",
+      "src": "Beams with limited lifetime cannot have 'Shade start' nor 'Shade end'.",
+      "zh": "寿命有限的光束不能使用 'Shade start' 或 'Shade end'。"
+    },
+    {
+      "key": "df3719c10f",
+      "src": "Non-toggleable env_beams act as toggleable env_beams do, except that they can never be turned off again.",
+      "zh": "不可切换的 env_beams 与可切换的 env_beams 行为相同，只是它们永远无法再次关闭。"
+    },
+    {
+      "key": "7d086d83d3",
+      "src": "Setting a Render FX makes no change whatsoever.",
+      "zh": "设置渲染 FX 完全不会产生任何变化。"
+    }
+  ]
+}

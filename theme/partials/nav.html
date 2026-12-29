@@ -1,0 +1,7 @@
+<ul{{#if navUlClass}} class="{{navUlClass}}"{{/if}}>
+{{#each nav}}  <li><a href="{{href}}" class="{{class}}">{{label}}</a>{{#if children}}
+    <ul>
+{{#each children}}      <li><a href="{{href}}" class="{{class}}">{{label}}</a></li>
+{{/each}}    </ul>{{/if}}
+  </li>
+{{/each}}</ul>

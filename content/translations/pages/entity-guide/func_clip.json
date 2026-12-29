@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/func_clip",
+  "units": [
+    {
+      "key": "0117572e42",
+      "src": "Allows you to set up a fake clipping object. It's fake in that sense, that it only operates server-side, thus might be laggy, and allows more object filtering than the default collision hulls. For clip brushes that block players, but not monsters, try making a func_wall with clip brushes and add a null-textured brush to it so the compile tools allow it.",
+      "zh": "允许你设置一个假的裁剪物体。所谓假，是因为它只在服务器端运行，因此可能会有延迟，并且允许比默认碰撞体进行更多的对象过滤。对于阻挡玩家但不阻挡怪物的裁剪笔刷，可以尝试用裁剪笔刷制作一个 func_wall，并为其添加一个无贴图笔刷，好让编译工具允许它。"
+    },
+    {
+      "key": "55d9078ca5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_clip so other entities can trigger it to turn clip on and off. Depending on trigger use-type: 'On' or 'Toggle'- enable clipping, 'Off'- disable clipping. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_clip 的名称，使其他实体可以触发它来开启或关闭裁剪。根据触发的使用类型：“开启”或“切换”会启用裁剪，“关闭”会禁用裁剪。可通过“移除目标”移除。"
+    },
+    {
+      "key": "2226d606e9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Direction Tolerance</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">frags</kbd> : If the \"Directional (Angles)\" flag is set, this value specifies the minimum required (smaller) angle between an entity's movement vector and the func_clip's negated blocking vector to still be allowed to pass. E.g., when the func_clip's yaw was 90 degrees (pointing north/up) and direction tolerance was set to 179, you'd only be able to pass the func_clip when walking towards it from south in a straight line pointing quite exactly towards north.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>方向容差</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">frags</kbd> : 如果设置了“Directional (Angles)”标记，此值指定实体的移动向量与 func_clip 的反向阻挡向量之间仍允许通过所需的最小（较小）角度。例如，当 func_clip 的偏航为 90 度（指向 north/up）且方向容差设为 179 时，你只有在从南边沿着几乎正对北方的直线朝它走去时，才能通过 func_clip。"
+    },
+    {
+      "key": "2565ada962",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : If set, the func_clip starts disabled and won't block anything. Turning it on while something is inside might stuck it, depending on whether it is affected by this func_clip and how the directional settings of the func_clip are setup.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : 如果设置，func_clip 将以禁用状态启动，不会阻挡任何东西。如果在有物体位于其中时开启它，可能会卡住该物体，这取决于它是否受此 func_clip 影响以及 func_clip 的方向设置如何配置。"
+    },
+    {
+      "key": "31a40051a9",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Directional (Angles)</span> : If ticked, the func_clip will block only in the direction specified by the angles-keyvalue, using a tolerance of \"Direction tolerance\" keyvalue.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Directional (Angles)</span> : 如果勾选，func_clip 将仅按角度键值指定的方向进行阻挡，并使用“方向容差”键值的容差值。"
+    },
+    {
+      "key": "af1e942b3f",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">No Clients</span> : If set, players can pass the func_clip seamlessly.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">No Clients</span> : 如果设置，玩家可以无缝穿过 func_clip。"
+    },
+    {
+      "key": "a4fe922750",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Monsters</span> : If set, monsters cannot pass.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Monsters</span> : 如果设置，怪物无法通过。"
+    },
+    {
+      "key": "559aec768c",
+      "src": "<b>16 </b> : <span style=\"color:#9fc5e8;\">Pushables</span> : If set, pushables cannot pass.",
+      "zh": "<b>16 </b> : <span style=\"color:#9fc5e8;\">Pushables</span> : 如果设置，可推动物体无法通过。"
+    },
+    {
+      "key": "eed779be10",
+      "src": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Everything else</span> : If set, all other entities not governed by the above three flags cannot pass.",
+      "zh": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Everything else</span> : 如果设置，不受上述三个标记约束的所有其他实体都无法通过。"
+    },
+    {
+      "key": "bcd38d6b62",
+      "src": "<b>64 </b> : <span style=\"color:#9fc5e8;\">item_inv (thrown)</span> : If set, all other entities not governed by the above three flags cannot pass.",
+      "zh": "<b>64 </b> : <span style=\"color:#9fc5e8;\">item_inv (thrown)</span> : 如果设置，不受上述三个标记约束的所有其他实体都无法通过。"
+    }
+  ]
+}

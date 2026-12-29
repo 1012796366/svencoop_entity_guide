@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/weapon_snark",
+  "units": [
+    {
+      "key": "21a0993354",
+      "src": "A nest of 5 snark. You can carry 15. Primary fire throws a snark, which will attack enemies and explode after some time. Donors and Sven Co-op staff can throw a chubby when carrying at least 10 snarks, using secondary fire. Chubby attacks enemies with poisonous gas clouds, dealing massive damage. It is a very strong donor feature. CVars:",
+      "zh": "一窝 5 只斯纳克。你最多可携带 15 只。主射击会投出一只斯纳克，它会攻击敌人并在一段时间后爆炸。捐赠者和 Sven Co-op 工作人员在携带着至少 10 只斯纳克时，可以用副射击投出一只 Chubby。Chubby 会用毒气云攻击敌人，造成巨额伤害。这是一项非常强力的捐赠者专属功能。CVar："
+    },
+    {
+      "key": "513a2a61fc",
+      "src": "sk_snark_health# (Default: 2, 2, 2): Snark health.",
+      "zh": "sk_snark_health#（默认值：2, 2, 2）：斯纳克的生命值。"
+    },
+    {
+      "key": "5901f29117",
+      "src": "sk_snark_dmg_bite# (Default: 10, 12, 24): Snark bite damage.",
+      "zh": "sk_snark_dmg_bite#（默认值：10, 12, 24）：斯纳克的撕咬伤害。"
+    },
+    {
+      "key": "60f4229db3",
+      "src": "sk_snark_dmg_pop# (Default: 5, 6, 15): Snark explosion damage. Explosion damage values greater than 200 are known to occasionally cause damage to apply even through walls.",
+      "zh": "sk_snark_dmg_pop#（默认值：5, 6, 15）：斯纳克的爆炸伤害。已知爆炸伤害值大于 200 时，偶尔会导致伤害甚至能穿墙生效。"
+    },
+    {
+      "key": "9bb5546f9d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_snark so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_snark and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_snark 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，触发时该武器由玩家 '!activator' 拾取。使用 killtarget 移除此实体将移除 weapon_snark 并使其停止重生。"
+    }
+  ]
+}

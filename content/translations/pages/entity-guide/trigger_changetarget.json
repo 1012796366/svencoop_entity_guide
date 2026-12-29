@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/trigger_changetarget",
+  "units": [
+    {
+      "key": "d8381af13c",
+      "src": "The proper method for changing the target-keyvalue of an entity. You should prefer this to using a trigger_changevalue, if you can, because this entity takes several special cases into account.",
+      "zh": "更改实体的目标键值的正确方法。如果可以，应优先使用此方法，而不是使用 trigger_changevalue，因为此实体会考虑几种特殊情况。"
+    },
+    {
+      "key": "a4c61e42d1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_changetarget so other entities can trigger it to apply target change. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_changetarget 的名称，使其他实体可以触发它来应用目标更改。所有触发使用类型的效果都相同。可通过“移除目标”移除。"
+    },
+    {
+      "key": "4f236db722",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity which \"Target\" value will be changed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : “目标”值将被更改的实体。"
+    },
+    {
+      "key": "c30b9e2297",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in trigger_changetarget.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 trigger_changetarget 中不起作用。"
+    },
+    {
+      "key": "9cc199a831",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszNewTarget</kbd> : New \"Target\" value for targeted entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszNewTarget</kbd> : 目标实体的新“目标”值。"
+    },
+    {
+      "key": "2cbd25cc8c",
+      "src": "This entity only changes one entity’s target, likely the first entity that it can find, instead of applying the change to all entity instances whose name matches the target. <a href=\"/entity-guide/trigger_changevalue\">trigger_changevalue</a> can be used to get around this.",
+      "zh": "此实体只会更改一个实体的目标，很可能是它能找到的第一个实体，而不是将更改应用到名称与该目标匹配的所有实体实例。<a href=\"/entity-guide/trigger_changevalue\">trigger_changevalue</a> 可用于绕过此限制。"
+    }
+  ]
+}

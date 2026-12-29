@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/env_bubbles",
+  "units": [
+    {
+      "key": "3b3f189b86",
+      "src": "A brush entity which creates bubbles at random positions inside it, which float up regardless of whether being in water or air and only are removed when hitting a water surface or solid wall. The bubbles sizes and rising-speed will vary slightly randomly.",
+      "zh": "笔刷实体，会在自身内部随机位置生成气泡，这些气泡无论在水中还是空气中都会上浮，并且只有在碰到水面或固体墙壁时才会被移除。气泡的大小和上升速度会略有随机变化。"
+    },
+    {
+      "key": "57e4bcace5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_bubbles so other entities can trigger it to enable or disable bubbles. Depending on trigger use-type: 'On'- enable/reset bubbles, 'Toggle'- toggle bubbles, 'Off'- disable bubbles. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_bubbles 的名称，以便其他实体可以触发它来启用或禁用气泡。取决于触发使用类型：“开启”——enable/reset 气泡，“切换”——切换气泡，“关闭”——禁用气泡。可被作为移除目标。"
+    },
+    {
+      "key": "d617014c3c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Bubble density</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">density</kbd> : The amount of bubbles to create per interval.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>气泡密度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">density</kbd> : 每个间隔要创建的气泡数量。"
+    },
+    {
+      "key": "6f291159d4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Bubble frequency</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frequency</kbd> : How often the amount of bubbles set by \"Bubble Density\" shall be created per second. Maximum is 20.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>气泡频率</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frequency</kbd> : 每秒创建由“气泡密度”设定的气泡数量的频率。最大值为 20。"
+    },
+    {
+      "key": "e54243e212",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed of Current</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">current</kbd> : Sets the horizontal movement speed of the bubbles, to simulate them being in a current. The direction is set by the env_bubble's yaw. You cannot make the bubbles move downwards by trying to rotate the entity upside down.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>水流速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">current</kbd> : 设置气泡的水平移动速度，以模拟它们处于水流中的效果。方向由 env_bubble 的偏航角决定。你无法通过尝试将实体倒置来让气泡向下移动。"
+    },
+    {
+      "key": "23ff1ff7ab",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : The env_bubbles entity will start off.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : env_bubbles 实体初始处于关闭状态。"
+    }
+  ]
+}

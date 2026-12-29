@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/monster_hevsuit_dead",
+  "units": [
+    {
+      "key": "c6297215b2",
+      "src": "Non-solid hevsuit corpse.",
+      "zh": "非固体的 HEV 防护服尸体。"
+    },
+    {
+      "key": "0c19d755f9",
+      "src": "<b>1 </b> : Seated",
+      "zh": "<b>1 </b> : 坐姿"
+    },
+    {
+      "key": "3615d30641",
+      "src": "<b>3 </b> : On Table",
+      "zh": "<b>3 </b> : 在桌上"
+    },
+    {
+      "key": "82266a9d37",
+      "src": "<b>177 </b> : deadback",
+      "zh": "<b>177 </b> : deadback"
+    },
+    {
+      "key": "e1e99c47ca",
+      "src": "<b>178 </b> : deadsitting",
+      "zh": "<b>178 </b> : deadsitting"
+    },
+    {
+      "key": "6c6ffc6189",
+      "src": "<b>179 </b> : deadstomach",
+      "zh": "<b>179 </b> : deadstomach"
+    },
+    {
+      "key": "7a52656bec",
+      "src": "<b>180 </b> : deadtable",
+      "zh": "<b>180 </b> : deadtable"
+    }
+  ]
+}

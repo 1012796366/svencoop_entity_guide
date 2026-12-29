@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/xen_plantlight",
+  "units": [
+    {
+      "key": "9d518ed557",
+      "src": "Plant that emits light and hides when enemies are nearby. To assign a light, place a light, customize it and then type it's name in \"Target\" keyvalue of this xen_plantlight. Also you can change \"Classification\" of this entity- plant only hides from enemies.",
+      "zh": "一种会发光、并在敌人靠近时躲藏起来的植物。要为其指定光源，请放置一个 light 实体，自定义它，然后将其名称填入此 xen_plantlight 的“目标”键值中。你也可以更改此实体的“分类”——植物只会躲避敌人。"
+    },
+    {
+      "key": "d72da0cf72",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of xen_plantlight. Can't be triggered. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 xen_plantlight 的名称。无法被触发。可被设为移除目标。"
+    },
+    {
+      "key": "06ca57e8fe",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : <a href=\"/entity-guide/light\">Light</a> entity to be used by this xen_plantlight.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 供此 xen_plantlight 使用的 <a href=\"/entity-guide/light\">Light</a> 实体。"
+    },
+    {
+      "key": "d00b0e14ea",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned xen_plantlight. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成出的 xen_plantlight 的类别。想一想，尽管僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并相互攻击。这种关系是通过两种实体类型各自的类别建立的。关于不同类别之间如何相互反应的完整表格，请参见 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物类别关系表</a>。"
+    }
+  ]
+}

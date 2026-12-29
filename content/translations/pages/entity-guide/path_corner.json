@@ -1,0 +1,60 @@
+{
+  "page": "entity-guide/path_corner",
+  "units": [
+    {
+      "key": "3addc34f9b",
+      "src": "Entity used to define a path for <a href=\"/entity-guide/func_train\">func_train</a>. Can be also used to make Monsters go into specified direction (type path_corner name into \"Target\" of monster entity). To make it works, create a set of a path_corners entity, and in each path_corner's \"Next Stop Target\" specify a name of next path_corner to go to from this path_corner. If last path_corner targeting first path_corner, the path movement is looped. Note that monsters movement breaks upon combat initiation. Angles values does not affect train, however it's working with monsters like Osprey.",
+      "zh": "用于为 <a href=\"/entity-guide/func_train\">func_train</a> 定义路径的实体。也可用于让怪物朝指定方向移动（在怪物实体的“目标”中填入 path_corner 名称）。要使其生效，请创建一组 path_corners 实体，并在每个 path_corner 的“下一个停靠目标”中指定从此 path_corner 前往的下一个 path_corner 的名称。如果最后一个 path_corner 指向第一个 path_corner，则路径移动会循环。请注意，怪物在进入战斗后移动会中断。角度值不影响列车，但对 Osprey 之类的怪物有效。"
+    },
+    {
+      "key": "c3300b30fb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of path_corner so other entities (monsters, trains, path_corners) can link to this. Can be kill-targeted, any object heading this path_corner will stop.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 path_corner 的名称，以便其他实体（怪物、列车、path_corners）可以链接到它。可设为 Kill 目标；任何朝此 path_corner 前进的物体都会停下。"
+    },
+    {
+      "key": "d04672e0c5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Next stop target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of the next path_corner to go after entity reach this path_corner. Can be kill-targeted, any object heading this path_corner will stop.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>下一个停靠目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 到达此 path_corner 后，实体下一个要前往的 path_corner 的名称。可设为 Kill 目标；任何朝此 path_corner 前进的物体都会停下。"
+    },
+    {
+      "key": "d29b6d1236",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire On Arrive</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">message</kbd> : Entity to trigger when train or NPC reach this path_corner. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>到达时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">message</kbd> : 当列车或 NPC 到达此 path_corner 时要触发的实体。触发使用类型为“切换”。"
+    },
+    {
+      "key": "bfb431fd4f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Wait here (secs)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait</kbd> : Delay before travel continuation to next path_corner. The entity will stop here and wait specified amount of time (in seconds), after that it will proceed to next path_corner (described in \"Next stop target\") if there is any.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>在此等待（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait</kbd> : 继续前往下一个 path_corner 之前的延迟。实体将停在此处并等待指定的时间（秒），之后如果有下一个 path_corner（在“下一个停靠目标”中指定），便会前往。"
+    },
+    {
+      "key": "991cecb5b8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New Train Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Overrides train speed after reaching this point.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新列车速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : 到达此点后覆盖列车速度。"
+    },
+    {
+      "key": "42337fe0d8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New Train rot. Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">yaw_speed</kbd> : Overrides train rotation speed after reaching this point (degrees per seconds).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新列车旋转速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">yaw_speed</kbd> : 到达此点后覆盖列车的旋转速度（度/秒）。"
+    },
+    {
+      "key": "c899f44c36",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Wait for retrigger</span> : The entity stops at this point and won't move until triggered (to continue normal travelling).",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Wait for retrigger</span> : 实体停在此点，在被触发（以继续正常行进）之前不会移动。"
+    },
+    {
+      "key": "f129d4b504",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Teleport to this</span> : Entity is teleported to this path_corner instead of moving to it. Useful when creating infinite trains that travels the whole path and gets back into first point to repeat.Note that setting this to first path_corner (when no loop provided) is useless because train is already teleported to first path_corner at map start.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Teleport to this</span> : 实体会被传送到此 path_corner，而不是移动到那里。适用于创建沿整条路径行驶并返回第一点重复的无限循环列车。注意，将其设为第一个 path_corner（当未提供循环时）没有意义，因为列车在地图开始时就已经被传送到第一个 path_corner 了。"
+    },
+    {
+      "key": "3ac08bb7b3",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">Fire once</span> : Entity will trigger it's \"Fire on Arrive\" target once.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">Fire once</span> : 实体将触发一次其“到达时触发”目标。"
+    },
+    {
+      "key": "737c5831fc",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">Random targets</span> : It requires multiple \"Next stop target\" path_corners with the same name. Picks random path_corner from within same named path_corners and go into it as a next destination target.",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">Random targets</span> : 它要求有多个名称相同的“下一个停靠目标”path_corners。会从同名的 path_corners 中随机挑选一个 path_corner，并将其作为下一个目的地目标前往。"
+    }
+  ]
+}

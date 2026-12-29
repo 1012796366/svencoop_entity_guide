@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/trigger_lookat",
+  "units": [
+    {
+      "key": "6a03bfe17e",
+      "src": "Intended to force one entity to face another entity, once or constantly. It's should set it's angle relative to other's entity position. Changing player's angle is unsupported. This entity is bugged and not 100% usable at the moment.",
+      "zh": "旨在强制一个实体面向另一个实体一次或持续面向它。它应当根据另一个实体的位置来设置自己的角度。不支持改变玩家的角度。此实体存在缺陷，目前无法完全正常使用。"
+    },
+    {
+      "key": "d83017a4e6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_lookat so other entities can trigger it to make target look at specified entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_lookat 的名称，以便其他实体触发它，使目标看向指定的实体。"
+    },
+    {
+      "key": "c9f8d93c54",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target</kbd> : Name of the entity which's angles shall be adjusted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target</kbd> : 要调整其朝向角度的实体的名称。"
+    },
+    {
+      "key": "0d6eea169b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Entity to look at</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Name of the entity which's angles shall be adjusted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要看向的实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 要调整其朝向角度的实体的名称。"
+    },
+    {
+      "key": "9838dde549",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : Causes trigger_lookat to start enabled.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : 使 trigger_lookat 初始为启用状态。"
+    },
+    {
+      "key": "41ba15f336",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Set Once</span> : Trigger_lookat will only set the angles once instead of constantly.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Set Once</span> : Trigger_lookat 只会设置一次角度，而不是持续设置。"
+    },
+    {
+      "key": "78117b8387",
+      "src": "Entity has problems to work in general. High update delays and non-functional once targetting makes this entity unusable.",
+      "zh": "此实体总体上很难正常工作。更新延迟高，且一次性指向功能失效，使此实体无法使用。"
+    }
+  ]
+}

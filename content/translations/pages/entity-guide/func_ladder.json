@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/func_ladder",
+  "units": [
+    {
+      "key": "ede3ca9b80",
+      "src": "Invisible brush entity which allows players to climb on its surface on touch. Player won't stop using the ladder unless jumping off or moving away from the ladder's surface sideways. Ladders on ceilings works as well. Sloped ladders produce unsatisfactory results and should not be used. Touching a ladder while falling will nullify the player's velocity and safe him from falling damage. Usually used in combination with a <a href=\"/entity-guide/func_illusionary\">func_illusionary</a> with ladder-textures for the visual counterpart.",
+      "zh": "不可见的笔刷实体，玩家触碰其表面即可攀爬。除非跳下或从梯子表面向侧面离开，否则玩家不会停止使用梯子。安装在天花板上的梯子也能工作。倾斜的梯子效果不理想，不应使用。在下落时触碰梯子会消除玩家的速度，并使其免受坠落伤害。通常与带有梯子贴图的 <a href=\"/entity-guide/func_illusionary\">func_illusionary</a> 搭配使用，作为视觉上的对应物。"
+    },
+    {
+      "key": "20496aedd9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_ladder so other entities can trigger it to enable or disable it. Depending on trigger use-type: 'On'- enable ladder, 'Toggle'- toggle ladder, 'Off'- disable ladder. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_ladder 的名称，使其他实体可以触发它来启用或禁用它。根据触发的使用类型：“开启”会启用梯子，“切换”会切换梯子，“关闭”会禁用梯子。可通过“移除目标”移除。"
+    },
+    {
+      "key": "ec4faf23ce",
+      "src": "<span style=\"color:#9fc5e8;\"><b></b></span> <kbd class=\"tooltip\" data-tooltip=\"flags\"> spawnflags</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b></b></span> <kbd class=\"tooltip\" data-tooltip=\"flags\"> spawnflags</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "6ae549157b",
+      "src": "<b>1</b> : Start Off : Ladder starts disabled, must be further triggered to be enabled.",
+      "zh": "<b>1</b> : 初始关闭 : 梯子初始为禁用状态，必须再次触发才能启用。"
+    }
+  ]
+}

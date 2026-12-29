@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/item_armorvest",
+  "units": [
+    {
+      "key": "a99913daf6",
+      "src": "Armor Vest implemented specially for Blue Shift campaign support. Provides 25 armor points.",
+      "zh": "专为支持 Blue Shift 战役而实现的护甲背心。提供 25 点护甲。"
+    },
+    {
+      "key": "bdd115edc4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in item_armorvest.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 item_armorvest 中不起作用。"
+    },
+    {
+      "key": "b9413514ed",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of item_armorvest so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove item_armorvest and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 item_armorvest 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，这会使物品被玩家 '!activator' 拾取。将此实体设为移除目标会移除 item_armorvest 并阻止其重生。"
+    }
+  ]
+}

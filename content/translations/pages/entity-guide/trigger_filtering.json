@@ -1,0 +1,60 @@
+{
+  "page": "entity-guide/trigger_filtering",
+  "units": [
+    {
+      "key": "60fdd98ade",
+      "src": "Advanced trigger filtering was introduced in Sven Co-op 4.5. It allows entities to enforce requirements on their target's and caller's targetnames and/or classes in order to receive triggering. Trigger filtering only operates on the direct triggering system. For example, you cannot use this to exclude a player with a specific targetname from triggering a trigger_multiple by walking into it; you'd need to use a trigger_condition entity for that instead.",
+      "zh": "高级触发过滤在 Sven Co-op 4.5 中引入。它允许实体对目标与调用者的 targetname and/or 类名施加要求，以便接受触发。触发过滤仅作用于直接触发系统。例如，你不能用它来排除具有特定 targetname 的玩家通过走入 trigger_multiple 来触发它；你需要改用 trigger_condition 实体来实现。"
+    },
+    {
+      "key": "5912345cb3",
+      "src": "Trigger Filtering-keyvalues",
+      "zh": "触发过滤键值"
+    },
+    {
+      "key": "e97de00893",
+      "src": "The following keyvalues can be set on entities to enable trigger filtering. Note that although this works for all entities, not all entities have these keyvalues; this was done to prevent bloat.",
+      "zh": "以下键值可以在实体上设置以启用触发过滤。请注意，虽然这对所有实体都有效，但并非所有实体都有这些键值；这样做是为了防止臃肿。"
+    },
+    {
+      "key": "471bb96a95",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name Out Filter Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">toutfiltertype</kbd> : Set whether to forbid or require certain targetname(s) on the target entities.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传出名称过滤类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">toutfiltertype</kbd> : 设置是禁止还是要求目标实体具有某些 targetname。"
+    },
+    {
+      "key": "2d39c4702f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name Out Filter</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">toutfilter</kbd> : Semicolon-seperated list of targetnames to either be forbidden or required on targeted entities; can also specify only one.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传出名称过滤</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">toutfilter</kbd> : 以分号分隔的 targetname 列表，这些名称在目标实体上会被禁止或被要求；也可以只指定一个。"
+    },
+    {
+      "key": "1b1abc1493",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Class Out Filter Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">coutfiltertype</kbd> : Set whether to forbid or require certain classname(s) on the target entities.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传出类名过滤类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">coutfiltertype</kbd> : 设置是禁止还是要求目标实体具有某些类名。"
+    },
+    {
+      "key": "3c8845f81b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Class Out Filter</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">coutfilter</kbd> : Semicolon-seperated list of classnames to either be forbidden or required on targeted entities; can also specify only one.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传出类名过滤</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">coutfilter</kbd> : 以分号分隔的类名列表，这些类名在目标实体上会被禁止或被要求；也可以只指定一个。"
+    },
+    {
+      "key": "0cf5817bfd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name In Filter Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">tinfiltertype</kbd> : Set whether to forbid or require certain targetname(s) on the entity which tries to trigger me in order to accept triggering.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传入名称过滤类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">tinfiltertype</kbd> : 设置是禁止还是要求尝试触发我的实体具有某些 targetname，以便接受触发。"
+    },
+    {
+      "key": "72505b5ef0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name In Filter</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">tinfilter</kbd> : Semicolon-seperated list of targetnames to either be forbidden or required on the caller-entity; can also specify only one.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传入名称过滤</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">tinfilter</kbd> : 以分号分隔的 targetname 列表，这些名称在调用者实体上会被禁止或被要求；也可以只指定一个。"
+    },
+    {
+      "key": "598d1e7ecf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Class In Filter Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">cinfiltertype</kbd> : Set whether to forbid or require certain classname(s) on the entity which tries to trigger me in order to accept triggering.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传入类名过滤类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">cinfiltertype</kbd> : 设置是禁止还是要求尝试触发我的实体具有某些类名，以便接受触发。"
+    },
+    {
+      "key": "1519949ff6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Class In Filter</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">cinfilter</kbd> : Semicolon-seperated list of classnames to either be forbidden or required on the caller-entity; can also specify only one.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传入类名过滤</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">cinfilter</kbd> : 以分号分隔的类名列表，这些类名在调用者实体上会被禁止或被要求；也可以只指定一个。"
+    }
+  ]
+}

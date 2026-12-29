@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/trigger_monsterjump",
+  "units": [
+    {
+      "key": "1d13d78f53",
+      "src": "Forces first monster that touches it to jump. This entity works only once, cannot be toggled off or on (except by using \"master\"), cannot be reset in any way. Monster type is not customizable. Usefulness of this entity is questionable.",
+      "zh": "强制第一个碰到它的怪物跳跃。此实体只能工作一次，无法在关闭和开启之间切换（除非使用 \"master\"），也无法以任何方式重置。怪物类型不可自定义。此实体的实用性存疑。"
+    },
+    {
+      "key": "e438b4f5b1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this trigger_monsterjump. If master is specified the trigger_monsterjump will be disabled and monster won't be able to jump. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the trigger_monsterjump will be unlocked. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes locked again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : （临时）禁用此 trigger_monsterjump 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，trigger_monsterjump 将被禁用，怪物将无法跳跃。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体被所有可能的输入 triggered/being 触发时，trigger_monsterjump 将被解锁。当 <a href=\"/entity-guide/multisource\">multisource</a> 至少丢失一个输入信号时，这些实体将再次被锁定。"
+    },
+    {
+      "key": "9e03d2e413",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Jump Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Speed in which jump is simulated.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>跳跃速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : 模拟跳跃的速度。"
+    },
+    {
+      "key": "0b4b26543d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Jump Height</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">height</kbd> : Height of the jump. This must be significantly big value for results to be seen (e.g. 3000).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>跳跃高度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">height</kbd> : 跳跃的高度。必须明显很大（例如 3000）才能看到效果。"
+    }
+  ]
+}

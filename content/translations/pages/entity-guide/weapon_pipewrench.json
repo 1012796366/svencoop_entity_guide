@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/weapon_pipewrench",
+  "units": [
+    {
+      "key": "328d3cc082",
+      "src": "A melee weapon. Primary fire is a normal slash. Secondary fire makes the player reach back his arm to strike with more force. You can charge for about three seconds for 85 bonus damage. Can be used to repair friendly mechanical units or reprogram enemy turrets to be allied ones after destroying them. CVars:",
+      "zh": "一种近战武器。主要攻击是普通挥击。次要攻击会让玩家向后收臂再发力击打。你可以蓄力约三秒，获得 85 点额外伤害。可用于修复友方机械单位，或在摧毁敌人的炮塔后将其重新编程为盟友单位。CVar："
+    },
+    {
+      "key": "cdb4d852db",
+      "src": "sk_plr_wrench# (Default: 22, 22, 45): Wrench primary and secondary attack damage. Secondary attack damage is increased by bonus damage, which cannot be customized.",
+      "zh": "sk_plr_wrench#（默认：22, 22, 45）：扳手主要和次要攻击的伤害。次要攻击的伤害会加上额外伤害，这部分无法自定义。"
+    },
+    {
+      "key": "7976ae21af",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_pipewrench so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_pipewrench and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_pipewrench 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_pipewrench 并阻止其重生。"
+    }
+  ]
+}

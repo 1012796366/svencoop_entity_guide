@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/info_overview_point",
+  "units": [
+    {
+      "key": "5c7bbb45f7",
+      "src": "You can make all visleafs be visible from vis leaf where this entity is created. Also you can make a specified leaf visible from all other visleafs. Just place entity in a place where you want overview point. If reversed, place it at the center of a model/entity enclosed in a hollowed area (that are not always visible despite to player's position in the world) you wish to be visible from within the whole map.",
+      "zh": "你可以让所有可见叶节点都能从创建此实体的可见叶节点处看到。你也可以让指定的叶节点从所有其他可见叶节点处可见。只需将实体放置在你想要作为概览点的位置。如果启用了反向，请将其放置在一个被空心区域包围的 model/entity 的中心位置，而你希望该区域能从整张地图范围内被看到（无论玩家在世界中的位置如何，它并非总是可见）。"
+    },
+    {
+      "key": "0486ff943f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Reversed</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">reverse</kbd> : If set to yes, instead of making this leaf an overview point for all other leafs, make this leaf visible from every place of the map.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>反向</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">reverse</kbd> : 如果设为“是”，则不会让此叶节点成为所有其他叶节点的概览点，而是让此叶节点可以从地图上的每个位置被看到。"
+    }
+  ]
+}

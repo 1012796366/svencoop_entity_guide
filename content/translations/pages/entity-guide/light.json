@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/light",
+  "units": [
+    {
+      "key": "51e16ad1f4",
+      "src": "A point light source.",
+      "zh": "点光源。"
+    },
+    {
+      "key": "f6a2ad2327",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in light, yet need to be left empty in order to make light toggleable.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在光源上不起作用，但必须留空才能使光源可切换。"
+    },
+    {
+      "key": "8300d80606",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of light so other entities can trigger it to turn light on and off. Depending on trigger use-type: 'On'- turn light on, 'Off'- turn light off, 'Toggle'- toggle light. Kill-targeting this entity will remove light but won't remove lightstyles (you might just want to turn it off instead).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置光源的名称，使其他实体可以触发它来开启和关闭光源。根据触发的使用类型：“开启”会打开光源，“关闭”会关闭光源，“切换”会切换光源。对此实体使用“移除目标”会移除光源，但不会移除光照样式（你可能只想把它关掉）。"
+    },
+    {
+      "key": "084d978442",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Remove Entity</span>",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Remove Entity</span>"
+    },
+    {
+      "key": "60af9a152d",
+      "src": "The use of texlights is always more encouraged, as they usually produce more realistic lighting.",
+      "zh": "始终更推荐使用 texlight，因为它们通常能产生更真实的光照。"
+    }
+  ]
+}

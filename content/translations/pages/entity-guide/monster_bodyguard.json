@@ -1,0 +1,50 @@
+{
+  "page": "entity-guide/monster_bodyguard",
+  "units": [
+    {
+      "key": "ebc1d46fe2",
+      "src": "Very dangerous agent who can wield a wide selection of weapon.<br>Class: Human Military.",
+      "zh": "非常危险的探员，可以使用多种武器。<br>分类：人类军方。"
+    },
+    {
+      "key": "4dd9b51fef",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_bodyguard so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_bodyguard 的名称，以便其他实体触发它来激活或停用它。仅在使用 \"Start Inactive\" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。"
+    },
+    {
+      "key": "4e136870b2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_bodyguard. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_bodyguard 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "8d8c40be9f",
+      "src": "<b>0 </b> : Random",
+      "zh": "<b>0 </b> : 随机"
+    },
+    {
+      "key": "21f05d473c",
+      "src": "<b>1 </b> : Pistol",
+      "zh": "<b>1 </b> : 手枪"
+    },
+    {
+      "key": "b71176174b",
+      "src": "<b>3 </b> : Shotgun",
+      "zh": "<b>3 </b> : 霰弹枪"
+    },
+    {
+      "key": "f890df3986",
+      "src": "<b>4 </b> : Akimbo Uzis",
+      "zh": "<b>4 </b> : 双持乌兹冲锋枪"
+    },
+    {
+      "key": "de32f4a800",
+      "src": "<b>6 </b> : Sniper Rifle",
+      "zh": "<b>6 </b> : 狙击步枪"
+    },
+    {
+      "key": "c086f357e2",
+      "src": "<b>7 </b> : Minigun",
+      "zh": "<b>7 </b> : 转管机枪"
+    }
+  ]
+}

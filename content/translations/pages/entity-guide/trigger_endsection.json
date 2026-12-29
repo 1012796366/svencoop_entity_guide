@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/trigger_endsection",
+  "units": [
+    {
+      "key": "6cb11e3ca5",
+      "src": "Obsolete in Sven Co-op. Used to end the game (not the map) in Half-Life. Use <a href=\"/entity-guide/game_end\">game_end</a> instead.",
+      "zh": "在 Sven Co-op 中已过时。在 Half-Life 中用于结束游戏（而非地图）。请改用 <a href=\"/entity-guide/game_end\">game_end</a>。"
+    },
+    {
+      "key": "2ef948ad6c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_endsection so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_endsection 的名称，以便其他实体可以触发它。"
+    },
+    {
+      "key": "90c7876866",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Section</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">section</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>段落</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">section</kbd> :"
+    },
+    {
+      "key": "61820c9d8e",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">USE Only</span>",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">USE Only</span>"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/weapon_357",
+  "units": [
+    {
+      "key": "d37bd5af1d",
+      "src": "A typical Revolver which can have 6 bullets loaded at a time. You can carry a total of 36 bullets as backpack ammo. Uses <a href=\"/entity-guide/ammo_357\">ammo_357</a>. CVars:",
+      "zh": "一把典型的左轮手枪，一次可装填 6 发。你可以总共携带 36 发作为背包弹药。使用 <a href=\"/entity-guide/ammo_357\">ammo_357</a>。CVar："
+    },
+    {
+      "key": "3598a58e46",
+      "src": "weaponmode_357 1/0 (Default: 1): If set to 0, you can zoom with this weapon.",
+      "zh": "weaponmode_357 1/0（默认：1）：如果设为 0，你可以使用此武器进行缩放。"
+    },
+    {
+      "key": "68a3a5e3f3",
+      "src": "sk_plr_357_bullet# (Default: 66, 66, 120): 357 direct hit damage.",
+      "zh": "sk_plr_357_bullet#（默认：66, 66, 120）：357 的直接命中伤害。"
+    },
+    {
+      "key": "b9e6ac0137",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_357 so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_357 and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_357 的名称，以便其他实体触发它。仅接受 'On' 和 'Toggle' 触发使用类型，这将使武器被玩家 '!activator' 拾取。将此实体设为 Kill 目标会移除 weapon_357 并阻止其重生。"
+    }
+  ]
+}

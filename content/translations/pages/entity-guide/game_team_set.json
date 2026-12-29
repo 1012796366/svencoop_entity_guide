@@ -1,0 +1,10 @@
+{
+  "page": "entity-guide/game_team_set",
+  "units": [
+    {
+      "key": "96fb2c6749",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of game_team_set so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 game_team_set 的名称，使其他实体可以触发它。"
+    }
+  ]
+}

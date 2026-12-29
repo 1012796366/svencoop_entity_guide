@@ -1,0 +1,135 @@
+{
+  "page": "entity-guide/monster_otis",
+  "units": [
+    {
+      "key": "6e6790fce0",
+      "src": "Part of Black Mesa Security Team. Uses desert eagle for defense.<br>Class: Player Ally or Human Military when relationship is inverted.",
+      "zh": "黑山安保队伍成员。使用沙漠之鹰进行防御。<br>分类：玩家盟友；关系反转时为人类军方。"
+    },
+    {
+      "key": "b3b33c1e80",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_otis so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_otis 的名称，使其他实体可以触发它来激活或停用它。仅在选中 \"Start Inactive\" 标记时有效。根据触发使用类型：'On'——启用怪物，'Off'——停用怪物，'Toggle'——切换怪物状态。可被指定为移除目标。"
+    },
+    {
+      "key": "d0f45af2f7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_otis. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_otis 的分类。想一想，僵尸和人类士兵默认都是玩家的敌人，却也会互相厌恶并攻击对方。这种关系是由两种实体类型各自的分类产生的。关于不同分类之间如何相互反应的完整表格，请参阅 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "f2ca59c514",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Use Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UseSentence</kbd> : Name of audio or sentence to play when monster_otis is used by player to follow. Doesn't work when \"Pre-Disaster\" flag is selected. Use sentence name from \"default_sentences.txt\" or custom sentences file (which can be added in map properties). Sound file of sentence name from default_sentences.txt. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in \"svencoop/sound/mymap/bell1.wav\", type '+mymap/bell1.wav'. Remember that you need to precache this sound! To do this, place <a href=\"/entity-guide/custom_precache\">custom_precache</a>, and in the any \"sound\" keyvalue write 'mymap/bell1.wav'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>使用语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UseSentence</kbd> : 当玩家使用 monster_otis 命令其跟随时要播放的音频或语句名称。选中 \"Pre-Disaster\" 标记时无效。使用 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）中的语句名称。语句名称对应的音效文件来自 default_sentences.txt。要使用音效文件，请写入 '+' 符号，然后写入带路径的文件名（例如，如果你想设置位于 \"svencoop/sound/mymap/bell1.wav\" 的文件，请输入 '+mymap/bell1.wav'）。请记住，你需要预缓存此音效！为此，请放置 <a href=\"/entity-guide/custom_precache\">custom_precache</a>，并在任意 \"sound\" 键值中写入 'mymap/bell1.wav'。"
+    },
+    {
+      "key": "c6e415615f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Un-Use Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UnUseSentence</kbd> : Name of audio or sentence to play when monster_otis is used by player to stop following. Doesn't work when \"Pre-Disaster\" flag is selected. Use sentence name from \"default_sentences.txt\" or custom sentences file (which can be added in map properties). Sound file of sentence name from default_sentences.txt. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in \"svencoop/sound/mymap/bell1.wav\", type '+mymap/bell1.wav'. Remember that you need to precache this sound! To do this, place <a href=\"/entity-guide/custom_precache\">custom_precache</a>, and in the any \"sound\" keyvalue write 'mymap/bell1.wav'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>取消使用语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UnUseSentence</kbd> : 当玩家使用 monster_otis 命令其停止跟随时要播放的音频或语句名称。选中 \"Pre-Disaster\" 标记时无效。使用 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）中的语句名称。语句名称对应的音效文件来自 default_sentences.txt。要使用音效文件，请写入 '+' 符号，然后写入带路径的文件名（例如，如果你想设置位于 \"svencoop/sound/mymap/bell1.wav\" 的文件，请输入 '+mymap/bell1.wav'）。请记住，你需要预缓存此音效！为此，请放置 <a href=\"/entity-guide/custom_precache\">custom_precache</a>，并在任意 \"sound\" 键值中写入 'mymap/bell1.wav'。"
+    },
+    {
+      "key": "0c0e4d03e7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>bodystate</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">bodystate</kbd> : Otis body state, holstered weapon, drawn weapon or... donut!",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>身体状态</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">bodystate</kbd> : Otis 的身体状态：收起武器、拔出武器，或者……甜甜圈！"
+    },
+    {
+      "key": "4d047483e4",
+      "src": "<b>0 </b> : Gun Holstered",
+      "zh": "<b>0 </b> : 已收枪"
+    },
+    {
+      "key": "01ebc182a5",
+      "src": "<b>1 </b> : Gun Drawn",
+      "zh": "<b>1 </b> : 已拔枪"
+    },
+    {
+      "key": "de3261320c",
+      "src": "<b>3 </b> : Donut",
+      "zh": "<b>3 </b> : 甜甜圈"
+    },
+    {
+      "key": "d710d0a374",
+      "src": "<span style=\"color:#9fc5e8;\"><b>head</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">head</kbd> : This will set which head to use. Heads are different submodels/appearances in model files. Not all models do have multiple heads. '-1' means random.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>头部</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">head</kbd> : 此项设置使用哪个头部。头部对应模型文件中不同的 submodels/appearances。并非所有模型都有多个头部。'-1' 表示随机。"
+    },
+    {
+      "key": "9fa8ed6aac",
+      "src": "<b>0 </b> : Bald Head",
+      "zh": "<b>0 </b> : 光头"
+    },
+    {
+      "key": "cbe205b765",
+      "src": "<b>1 </b> : Head with hair",
+      "zh": "<b>1 </b> : 有头发的头"
+    },
+    {
+      "key": "b142dc5411",
+      "src": "<b>41 </b> : cprbarney",
+      "zh": "<b>41 </b> : cprbarney"
+    },
+    {
+      "key": "c98dfbf3d7",
+      "src": "<b>42 </b> : cprbarneyrevive",
+      "zh": "<b>42 </b> : cprbarneyrevive"
+    },
+    {
+      "key": "c208d2f102",
+      "src": "<b>49 </b> : intropush",
+      "zh": "<b>49 </b> : intropush"
+    },
+    {
+      "key": "e06f3a518f",
+      "src": "<b>50 </b> : fence",
+      "zh": "<b>50 </b> : fence"
+    },
+    {
+      "key": "272a4927d5",
+      "src": "<b>51 </b> : wave",
+      "zh": "<b>51 </b> : wave"
+    },
+    {
+      "key": "2dcbf9e954",
+      "src": "<b>52 </b> : unlatch",
+      "zh": "<b>52 </b> : unlatch"
+    },
+    {
+      "key": "1f0c3be538",
+      "src": "<b>53 </b> : retina",
+      "zh": "<b>53 </b> : retina"
+    },
+    {
+      "key": "0aed8bab9a",
+      "src": "<b>54 </b> : relaxstand",
+      "zh": "<b>54 </b> : relaxstand"
+    },
+    {
+      "key": "2e8cf5e121",
+      "src": "<b>55 </b> : trackswitch",
+      "zh": "<b>55 </b> : trackswitch"
+    },
+    {
+      "key": "840b2d178e",
+      "src": "<b>56 </b> : pepsiswing",
+      "zh": "<b>56 </b> : pepsiswing"
+    },
+    {
+      "key": "238073a01d",
+      "src": "<b>57 </b> : pepsipush",
+      "zh": "<b>57 </b> : pepsipush"
+    },
+    {
+      "key": "ef333613e2",
+      "src": "<b>58 </b> : buttonpush",
+      "zh": "<b>58 </b> : buttonpush"
+    },
+    {
+      "key": "06c1ef4e35",
+      "src": "<b>59 </b> : cowering",
+      "zh": "<b>59 </b> : cowering"
+    },
+    {
+      "key": "2256da7cdd",
+      "src": "<b>60 </b> : candygrab",
+      "zh": "<b>60 </b> : candygrab"
+    }
+  ]
+}

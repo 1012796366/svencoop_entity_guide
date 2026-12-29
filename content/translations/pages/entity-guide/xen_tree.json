@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/xen_tree",
+  "units": [
+    {
+      "key": "ad0858b504",
+      "src": "An aggressive life form that hits his enemy whenever they stand under it. It also react when it's attacked.",
+      "zh": "一种具有攻击性的生命体，只要有敌人站在它下方，它就会发动攻击。它在受到攻击时也会作出反应。"
+    },
+    {
+      "key": "23b386ee7c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of xen_tree so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 xen_tree 的名称，以便其他实体可以触发它。"
+    },
+    {
+      "key": "55ba0e51f1",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Non Solid</span> : Disables collision box of entity. It still can hurt you.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Non Solid</span> : 禁用实体的碰撞箱。它仍然可以伤害你。"
+    }
+  ]
+}

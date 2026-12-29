@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/monster_scientist_dead",
+  "units": [
+    {
+      "key": "dbf9b9f6c7",
+      "src": "Non-solid corpse of <a href=\"/entity-guide/monster_scientist\">Scientist</a>.",
+      "zh": "<a href=\"/entity-guide/monster_scientist\">Scientist</a> 的非固体尸体。"
+    },
+    {
+      "key": "06cea23f5b",
+      "src": "<b>1 </b> : On Stomach",
+      "zh": "<b>1 </b> : 俯卧"
+    },
+    {
+      "key": "1f5a715a98",
+      "src": "<b>2 </b> : Sitting",
+      "zh": "<b>2 </b> : 坐姿"
+    },
+    {
+      "key": "a6e5705ba9",
+      "src": "<b>3 </b> : Hanging",
+      "zh": "<b>3 </b> : 悬挂"
+    },
+    {
+      "key": "c979e78c4a",
+      "src": "<b>4 </b> : Table1",
+      "zh": "<b>4 </b> : Table1"
+    },
+    {
+      "key": "a7106547cd",
+      "src": "<b>5 </b> : Table2",
+      "zh": "<b>5 </b> : Table2"
+    },
+    {
+      "key": "600b64bfe3",
+      "src": "<b>6 </b> : Table3",
+      "zh": "<b>6 </b> : Table3"
+    }
+  ]
+}

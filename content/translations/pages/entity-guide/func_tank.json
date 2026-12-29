@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/func_tank",
+  "units": [
+    {
+      "key": "d5fb16d279",
+      "src": "The func_tank is used to represent a mounted cannon which can be controlled by players as well as monsters, if allowed. For either to be able to use this, it must be hooked up to a single <a href=\"/entity-guide/func_tankcontrols\">func_tankcontrols</a> entity. If you want func_tank to be controllable by player, you need to specify a name of func_tank and use func_tankcontrols entity in addition of this entity. Automatic turret needs \"Active\" flag enabled. Entity requires origin brush tied to barrel, so it can rotate around it.",
+      "zh": "func_tank 用于表示一门固定炮，在允许的情况下，玩家和怪物都可以控制它。无论哪一方要使用它，都必须连接到单个 <a href=\"/entity-guide/func_tankcontrols\">func_tankcontrols</a> 实体。如果你希望 func_tank 可由玩家控制，需要指定 func_tank 的名称，并在本实体之外再使用 func_tankcontrols 实体。自动炮塔需要启用“激活”标记。实体需要一个与枪管绑定的 origin 笔刷，以便围绕它旋转。"
+    },
+    {
+      "key": "713f0b080d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_tank so other entities can trigger it to take control, preferably <a href=\"/entity-guide/func_tankcontrols\">func_tankcontrols</a>. Some others entities like <a href=\"/entity-guide/func_button\">func_button</a> works as well. Does not accept 'Off' use-type. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_tank 的名称，以便其他实体触发它来取得控制权，最好使用 <a href=\"/entity-guide/func_tankcontrols\">func_tankcontrols</a>。像 <a href=\"/entity-guide/func_button\">func_button</a> 这样的其他一些实体也可以。不接受 'Off' 使用类型。可被设为移除目标。"
+    },
+    {
+      "key": "9397d9f3ce",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger whenever a controlled func_tank shot. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 每当受控的 func_tank 开火时要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "7c1e37cff4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Bullets</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">bullet</kbd> : Bullets visual appearance type.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>子弹</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">bullet</kbd> : 子弹的视觉外观类型。"
+    },
+    {
+      "key": "0724103d7e",
+      "src": "<b>1</b> : 9mm",
+      "zh": "<b>1</b> : 9mm"
+    },
+    {
+      "key": "720d673dfa",
+      "src": "<b>3</b> : 12mm",
+      "zh": "<b>3</b> : 12mm"
+    },
+    {
+      "key": "05e4116f44",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Active</span> : Makes this func_tank active on start, which means it will try to kill every enemies in it's view distance.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Active</span> : 使此 func_tank 在启动时即处于激活状态，这意味着它会试图杀死视野距离内的每一个敌人。"
+    },
+    {
+      "key": "d8e5029c00",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Only Direct</span> : If selected, the automatic func_tank will trigger it's target only when they are in it's line of sight.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Only Direct</span> : 如果选择，自动 func_tank 只会在目标处于其视线内时触发其目标。"
+    }
+  ]
+}

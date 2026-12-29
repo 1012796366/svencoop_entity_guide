@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/weapon_shockrifle",
+  "units": [
+    {
+      "key": "6cc495fbc8",
+      "src": "The shockrifle (called also Shock Roach) consumes ammunition directly. Primary fire shot a swift laser that deal moderate amount of damage. Secondary fire produces unstable triple lightning bolt in front of player that may damage multiple enemies. It will only be picked up when the player issues his 'Use'-command on shock roach (dropped by Shock Troopers) before it dies. While holding the weapon, no other weapon can be selected. The Shockrifle has to be dropped first. Shockroach explodes when it's almost out of charge. Dropping it will damage nearby enemies- it act like a electric grenade. Dropped too late or not dropped at all will deal massive amount of damage to carrier. Shock rifle is not rechargeable. CVars:",
+      "zh": "电击步枪（也称为 Shock Roach）直接消耗弹药。主要攻击发射一道快速的激光，造成中等程度的伤害。次要攻击在玩家前方产生不稳定的三重闪电，可以伤害多个敌人。只有玩家在它死亡之前对 shock roach（由 Shock Troopers 掉落）发出“使用”命令时，它才会被拾取。持有该武器时，不能选择其他武器。必须先放下电击步枪。Shockroach 在电量几乎耗尽时会爆炸。放下它会伤害附近的敌人——它的作用就像电击手榴弹。放下得太晚或完全不放下会对携带者造成大量伤害。电击步枪无法重新充能。CVar："
+    },
+    {
+      "key": "c8c74b3952",
+      "src": "sk_shockroach_dmg_xpl_touch# (Default: 350): Damage dealt to carrier on overcharge.",
+      "zh": "sk_shockroach_dmg_xpl_touch#（默认：350）：过载时对携带者造成的伤害。"
+    },
+    {
+      "key": "45f2d5ee63",
+      "src": "sk_shockroach_dmg_xpl_splash_bullet# (Default: 150): Explosion damage.",
+      "zh": "sk_shockroach_dmg_xpl_splash_bullet#（默认：150）：爆炸伤害。"
+    },
+    {
+      "key": "bc873fe76d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_shockrifle so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_shockrifle and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_shockrifle 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_shockrifle 并阻止其重生。"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "page": "entity-guide/func_portal",
+  "units": [
+    {
+      "key": "95381fe01d",
+      "src": "Entity that creates one-way \"portal\" on surfaces, rendering the image \"seen\" from target entity (<a href=\"/entity-guide/info_target\">info_target</a> or another portal), optionally allowing to travel through to it's target. Image can be also scaled making possible to create 3D skybox or miniatures from parts of the map. Origin brush is required for this entity. This entity can be freely triggered to enable/disable rendering.",
+      "zh": "实体，在表面上创建单向的“传送门”，渲染从目标实体（<a href=\"/entity-guide/info_target\">info_target</a> 或另一个传送门）“看到”的图像，并可选择允许穿越到其目标。图像也可以缩放，从而能够用地图的局部创建 3D 天空盒或微缩景观。此实体需要原点笔刷。可以自由触发此实体来 enable/disable 渲染。"
+    },
+    {
+      "key": "193da11af1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_portal so other entities can trigger it to enable or disable it. Depending on trigger use-type: 'On'- enable portal, 'Toggle'- toggle portal, 'Off'- disable portal. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_portal 的名称，以便其他实体可以触发它来启用或禁用它。取决于触发使用类型：“开启”——启用传送门，“切换”——切换传送门，“关闭”——禁用传送门。可被作为移除目标。"
+    },
+    {
+      "key": "2256b055b1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Specify name of info_target or another func_portal that player will be teleported to when walking through surface of this func_portal.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 指定 info_target 或另一个 func_portal 的名称，当玩家走过此 func_portal 的表面时，将被传送至该实体。"
+    },
+    {
+      "key": "d7e5609059",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Zoom</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zoom</kbd> : Scales image the func_portal is displaying.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>缩放</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zoom</kbd> : 缩放 func_portal 正在显示的图像。"
+    },
+    {
+      "key": "ac7cc4027b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max FPS</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">fps</kbd> : Target frames per second rendered by this func_portal. Decreasing improves performance.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大 FPS</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">fps</kbd> : 此 func_portal 渲染的目标每秒帧数。降低该值可提高性能。"
+    },
+    {
+      "key": "71361dc1de",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Min Render Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mindist</kbd> : Minimum render distance in which func_portal is rendering. Leave empty or set to 0 for no minimum distance threshold.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最小渲染距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mindist</kbd> : func_portal 进行渲染的最小渲染距离。留空或设为 0 表示不设最小距离阈值。"
+    },
+    {
+      "key": "bc29983faa",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max Render Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxdist</kbd> : Maximum render distance in which func_portal is rendering. Leave empty or set to 0 for infinite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大渲染距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxdist</kbd> : func_portal 进行渲染的最大渲染距离。留空或设为 0 表示无限。"
+    },
+    {
+      "key": "e4564188b4",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Disabled</span> : If selected, func_portal need to be enabled.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Disabled</span> : 若选中，func_portal 需要被启用。"
+    },
+    {
+      "key": "7b91494d64",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">Teleport</span> : Check this so portal will not only show destination image but also teleport to it.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">Teleport</span> : 勾选此项后，传送门不仅会显示目的地图像，还会传送到那里。"
+    },
+    {
+      "key": "e38c2d5cd1",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">No GL ClipPlanes</span> : Usually when a portal is renderer, everything between the player and the area that the portal shows is clipped away. Usually you want this enabled, but you might want to disable this feature when creating concave portals (e.g. for 3D skyboxes).",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">No GL ClipPlanes</span> : 通常，当传送门被渲染时，玩家与传送门所显示区域之间的所有内容都会被裁剪掉。通常你会希望启用此功能，但在创建凹形传送门（例如用于 3D 天空盒）时，你可能会想禁用此功能。"
+    },
+    {
+      "key": "b3664c9188",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Shoot through</span> : Allow shooting bullets and transporting projectiles through portal.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Shoot through</span> : 允许子弹射击并让投射物穿过传送门。"
+    },
+    {
+      "key": "4de24657a5",
+      "src": "Portals can be moved an rotated by trigger_setorigin.",
+      "zh": "传送门可以通过 trigger_setorigin 移动和旋转。"
+    },
+    {
+      "key": "b22fef6286",
+      "src": "For two-way portals create two separate func_portals then let first portal target second one and vice versa.",
+      "zh": "要创建双向传送门，请创建两个独立的 func_portals，然后让第一个传送门以第二个为目标，反之亦然。"
+    },
+    {
+      "key": "e7ef3443ab",
+      "src": "If target is a portal and 'Teleport' flag is checked, the player will be teleported to the center of target's origin brush.",
+      "zh": "如果目标是一个传送门且勾选了“传送”标记，玩家将被传送到目标的原点笔刷中心。"
+    }
+  ]
+}

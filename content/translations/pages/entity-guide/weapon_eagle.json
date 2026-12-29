@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/weapon_eagle",
+  "units": [
+    {
+      "key": "f48cb79923",
+      "src": "A Desert Eagle with 7 bullets per clip. You can carry 36 bullets as backpack ammo. Uses <a href=\"/entity-guide/ammo_357\">ammo_357</a>. Secondary fire to turn laser pointer on and highly increase accuracy. CVars:",
+      "zh": "沙漠之鹰，弹匣可装 7 发弹药。你可以携带 36 发弹药作为背包储备。使用 <a href=\"/entity-guide/ammo_357\">ammo_357</a>。次要攻击可开启激光瞄准并大幅提高精度。CVar："
+    },
+    {
+      "key": "1aa8d2859c",
+      "src": "sk_plr_357_bullet# (Default: 66, 66, 120): Desert Eagle direct hit damage.",
+      "zh": "sk_plr_357_bullet#（默认：66, 66, 120）：沙漠之鹰直接命中的伤害。"
+    },
+    {
+      "key": "06106e0f6c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_eagle so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_eagle and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_eagle 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_eagle 并阻止其重生。"
+    }
+  ]
+}

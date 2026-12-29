@@ -1,0 +1,120 @@
+{
+  "page": "entity-guide/monster_barney",
+  "units": [
+    {
+      "key": "5e1e4a2d43",
+      "src": "Part of Black Mesa Security Team. Uses 9mm pistols for defense.<br>Class: Player Ally or Human Military when relationship is inverted.",
+      "zh": "黑山安保队伍成员。使用 9mm 手枪进行防御。<br>分类：玩家盟友；关系反转时为人类军方。"
+    },
+    {
+      "key": "2caca49567",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_barney so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_barney 的名称，以便其他实体触发它来激活或停用它。仅在使用 \"Start Inactive\" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。"
+    },
+    {
+      "key": "25683ab0b2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_barney. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_barney 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "63d6705f2e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Use Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UseSentence</kbd> : Name of audio or sentence to play when monster_barney is used by player to follow. Doesn't work when \"Pre-Disaster\" flag is selected. Use sentence name from \"default_sentences.txt\" or custom sentences file (which can be added in map properties). Sound file of sentence name from default_sentences.txt. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in \"svencoop/sound/mymap/bell1.wav\", type '+mymap/bell1.wav'. Remember that you need to precache this sound! To do this, place <a href=\"/entity-guide/custom_precache\">custom_precache</a>, and in the any \"sound\" keyvalue write 'mymap/bell1.wav'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>使用语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UseSentence</kbd> : 当玩家对 monster_barney 使用以使其跟随时要播放的音频或语句名称。选中 \"Pre-Disaster\" 标记时不起作用。使用 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）中的语句名称。也可使用 default_sentences.txt 中语句名称对应的音效文件。要使用音效文件，请先写 '+' 符号，再写带路径的文件名（例如，要设置位于 \"svencoop/sound/mymap/bell1.wav\" 的文件，请输入 '+mymap/bell1.wav'）。请记住，你需要预缓存这个音效！为此，请放置 <a href=\"/entity-guide/custom_precache\">custom_precache</a>，并在任意 \"sound\" 键值中写入 'mymap/bell1.wav'。"
+    },
+    {
+      "key": "0a31158477",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Un-Use Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UnUseSentence</kbd> : Name of audio or sentence to play when monster_barney is used by player to stop following. Doesn't work when \"Pre-Disaster\" flag is selected. Use sentence name from \"default_sentences.txt\" or custom sentences file (which can be added in map properties). Sound file of sentence name from default_sentences.txt. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in \"svencoop/sound/mymap/bell1.wav\", type '+mymap/bell1.wav'. Remember that you need to precache this sound! To do this, place <a href=\"/entity-guide/custom_precache\">custom_precache</a>, and in the any \"sound\" keyvalue write 'mymap/bell1.wav'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>取消使用语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UnUseSentence</kbd> : 当玩家对 monster_barney 使用以停止其跟随时要播放的音频或语句名称。选中 \"Pre-Disaster\" 标记时不起作用。使用 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）中的语句名称。也可使用 default_sentences.txt 中语句名称对应的音效文件。要使用音效文件，请先写 '+' 符号，再写带路径的文件名（例如，要设置位于 \"svencoop/sound/mymap/bell1.wav\" 的文件，请输入 '+mymap/bell1.wav'）。请记住，你需要预缓存这个音效！为此，请放置 <a href=\"/entity-guide/custom_precache\">custom_precache</a>，并在任意 \"sound\" 键值中写入 'mymap/bell1.wav'。"
+    },
+    {
+      "key": "0b3d8d0cf3",
+      "src": "<b>40 </b> : cprbarney",
+      "zh": "<b>40 </b> : cprbarney"
+    },
+    {
+      "key": "13183d970c",
+      "src": "<b>41 </b> : cprbarneyrevive",
+      "zh": "<b>41 </b> : cprbarneyrevive"
+    },
+    {
+      "key": "0d156d3046",
+      "src": "<b>51 </b> : haulbarney",
+      "zh": "<b>51 </b> : haulbarney"
+    },
+    {
+      "key": "f7a608c2c5",
+      "src": "<b>52 </b> : intropush",
+      "zh": "<b>52 </b> : intropush"
+    },
+    {
+      "key": "0f9e253dce",
+      "src": "<b>53 </b> : fence",
+      "zh": "<b>53 </b> : fence"
+    },
+    {
+      "key": "7bbe7e5e9a",
+      "src": "<b>54 </b> : sit1",
+      "zh": "<b>54 </b> : sit1"
+    },
+    {
+      "key": "07fadc37bf",
+      "src": "<b>55 </b> : almostidle",
+      "zh": "<b>55 </b> : almostidle"
+    },
+    {
+      "key": "4717609ba0",
+      "src": "<b>56 </b> : almost",
+      "zh": "<b>56 </b> : almost"
+    },
+    {
+      "key": "6d9db56dbf",
+      "src": "<b>57 </b> : laseridle",
+      "zh": "<b>57 </b> : laseridle"
+    },
+    {
+      "key": "710a2e238b",
+      "src": "<b>60 </b> : barneyfallidle",
+      "zh": "<b>60 </b> : barneyfallidle"
+    },
+    {
+      "key": "f47b8be934",
+      "src": "<b>61 </b> : barneyfall",
+      "zh": "<b>61 </b> : barneyfall"
+    },
+    {
+      "key": "ceddbaad05",
+      "src": "<b>63 </b> : unlatch",
+      "zh": "<b>63 </b> : unlatch"
+    },
+    {
+      "key": "b8430ef220",
+      "src": "<b>65 </b> : relaxstand",
+      "zh": "<b>65 </b> : relaxstand"
+    },
+    {
+      "key": "3b6dbd41d0",
+      "src": "<b>66 </b> : assassinated",
+      "zh": "<b>66 </b> : assassinated"
+    },
+    {
+      "key": "b0dbfb565a",
+      "src": "<b>67 </b> : trackswitch",
+      "zh": "<b>67 </b> : trackswitch"
+    },
+    {
+      "key": "4e802e4d6a",
+      "src": "<b>68 </b> : pepsiswing",
+      "zh": "<b>68 </b> : pepsiswing"
+    },
+    {
+      "key": "5ed5a2486a",
+      "src": "<b>69 </b> : pepsipush",
+      "zh": "<b>69 </b> : pepsipush"
+    },
+    {
+      "key": "f8244d50c7",
+      "src": "<b>70 </b> : buttonpush",
+      "zh": "<b>70 </b> : buttonpush"
+    }
+  ]
+}

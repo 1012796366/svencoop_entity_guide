@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/trigger_relay",
+  "units": [
+    {
+      "key": "f0f5233608",
+      "src": "Point entity which relays a triggering action, and overrides the activator entity with itself to the target entity when triggered. It allows you to choose a specific use-type to trigger the target with, and a delay time value for when to trigger the target. These features make it useful for controlling specifically how and when an entity is triggered.",
+      "zh": "一种点实体，用于转发触发操作，并在被触发时用自身覆盖传递给目标实体的激活者实体。它允许你选择用于触发目标的具体使用类型，以及何时触发目标的延迟时间值。这些特性使它非常适合用来精确控制实体被触发的方式和时机。"
+    },
+    {
+      "key": "dd71d0600b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_relay so other entities can trigger it so trigger_relay fire it's target. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_relay 的名称，以便其他实体可以触发它，使其 trigger_relay 触发它的目标。所有触发使用类型的效果都相同。可被设为移除目标。"
+    },
+    {
+      "key": "032ac1e76c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger whenever trigger_relay is triggered. Trigger use-type is defined in \"Trigger State\" keyvalue.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 每当 trigger_relay 被触发时要触发的实体。触发使用类型在“触发状态”键值中定义。"
+    },
+    {
+      "key": "d2c5be2bfb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when trigger_relay is triggered.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 当 trigger_relay 被触发时要移除的实体。"
+    },
+    {
+      "key": "f6076361ec",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger State</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">triggerstate</kbd> : Set the use-type with which the trigger_relay will trigger its targets. This is set to 'Off' by default, make sure to change this if you want it to be anything else.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发状态</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">triggerstate</kbd> : 设置 trigger_relay 触发其目标时使用的使用类型。此项默认为 'Off'，如果你希望是其他类型，请务必修改。"
+    },
+    {
+      "key": "cd105743da",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay Before Reset</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flDelayBeforeReset</kbd> : Time, in seconds, the trigger_relay can fire it's target again after being triggered. Flag \"Remove on fire\" must be disabled for this to work.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>重置前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flDelayBeforeReset</kbd> : trigger_relay 被触发后到能再次触发其目标之间的时间（秒）。必须禁用“触发后移除”标记，此项才能生效。"
+    },
+    {
+      "key": "e43bf98153",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Remove On fire</span> : If set, trigger_relay will remove itself from the game after firing its targets, making it impossible to use it again.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Remove On fire</span> : 如果设置，trigger_relay 在触发完其目标后会从游戏中移除自身，使其无法再次使用。"
+    },
+    {
+      "key": "5975fa5bdc",
+      "src": "<b>64 </b> : <span style=\"color:#9fc5e8;\">Keep '!activator'</span> : By default trigger_relay overrides activator with itself. With this flag selected trigger_relay will pass original activator to next entity in chain.",
+      "zh": "<b>64 </b> : <span style=\"color:#9fc5e8;\">Keep '!activator'</span> : 默认情况下，trigger_relay 会用自身覆盖激活者。选择此标记后，trigger_relay 会把原始激活者传递给调用链中的下一个实体。"
+    },
+    {
+      "key": "7eb9df8ac6",
+      "src": "If you change a trigger_relay's target while its delay is counting down, the old target will be fired.",
+      "zh": "如果你在 trigger_relay 的延迟倒计时期间更改了它的目标，那么被触发的仍是旧目标。"
+    },
+    {
+      "key": "b933e8668f",
+      "src": "If you killtarget a trigger_relay while its delay is counting down, it will still fire. Trigger_relay passes itself on as the activator when triggered unless 'Keep !activator' flag is selected.",
+      "zh": "如果你在 trigger_relay 的延迟倒计时期间将其设为移除目标，它仍然会触发。触发时，trigger_relay 会把自身作为激活者传递下去，除非选择了 'Keep !activator' 标记。"
+    }
+  ]
+}

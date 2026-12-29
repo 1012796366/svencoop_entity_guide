@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/info_player_deathmatch",
+  "units": [
+    {
+      "key": "eb4fdb9e5e",
+      "src": "Common Sven Co-op player start position. Can be toggled on and off. It's possible to make players rappelling to ground on spawn. The player spawned is passed as !activator to the target.",
+      "zh": "常见的 Sven Co-op 玩家起始位置。可以切换为开启或关闭。可以让玩家在生成时绳降到地面。生成出的玩家会以 !activator 的身份传递给目标。"
+    },
+    {
+      "key": "e076985560",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of info_player_deathmatch so other entities can trigger it to enable/disable this spawn point. Depending on trigger use-type: 'On'- enable spawn point, 'Off'- disable spawn point, 'Toggle'- toggle spawn point. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 info_player_deathmatch 的名称，以便其他实体触发它来 enable/disable 此生成点。取决于触发使用类型：'On'——启用生成点，'Off'——禁用生成点，'Toggle'——切换生成点。可被设为移除目标。"
+    },
+    {
+      "key": "c2452b2927",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when player is spawned at this point, requires \"Trigger on spawn\" flag enabled. Trigger use-type is defined in \"Trigger State\" keyvalue.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 当玩家在此点生成时要触发的实体，需要启用“生成时触发”标记。触发使用类型在“触发状态”键值中定义。"
+    },
+    {
+      "key": "35c6bfb534",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this info_player_deathmatch. If master is specified the info_player_deathmatch won't spawn anyone here. When multisource entity is triggered/being triggering by all possible inputs, the info_player_deathmatch will be enabled and ready to spawn players here. When multisource lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 暂时禁用此 info_player_deathmatch 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体名称。如果指定了主控，info_player_deathmatch 将不会在此生成任何人。当 multisource 实体被所有可能的输入触发（triggered/being）时，info_player_deathmatch 将启用并准备好在此生成玩家。当 multisource 至少失去一个输入信号时，这些实体会再次被禁用。"
+    },
+    {
+      "key": "59c0b1b590",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : If set, info_player_deathmatch will be disabled on map load. Players cannot spawn here until the info_player_deathmatch is triggered by another entity targetting it.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : 如果设置，info_player_deathmatch 将在地图加载时被禁用。在 info_player_deathmatch 被另一个实体指向并触发之前，玩家无法在此生成。"
+    },
+    {
+      "key": "cc9e0dcfe7",
+      "src": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Trigger on spawn</span> : If set, the info_player_deathmatch will trigger its target whenever a player respawns at its position. The player spawned is passed as !activator to the target.",
+      "zh": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Trigger on spawn</span> : 如果设置，每当有玩家在 info_player_deathmatch 的位置重生时，它都会触发其目标。生成出的玩家会以 !activator 的身份传递给目标。"
+    },
+    {
+      "key": "75ab0cf679",
+      "src": "Remember that even when you disabled all info_player_deathmatch entities, the info_player_dm2, then if no info_player_dm2, info_player_coop and info_player_start entities will be used instead.",
+      "zh": "请记住，即使你禁用了所有 info_player_deathmatch 实体，也会改用 info_player_dm2；如果也没有 info_player_dm2 实体，则会改用 info_player_coop 和 info_player_start 实体。"
+    }
+  ]
+}

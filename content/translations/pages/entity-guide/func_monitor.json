@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/func_monitor",
+  "units": [
+    {
+      "key": "1316692d30",
+      "src": "Brush entity that displays view of target <a href=\"/entity-guide/trigger_camera\">trigger_camera</a> on selected surfaces, turning it into display screen. This entity can be freely triggered to enable/disable rendering.",
+      "zh": "笔刷实体，在选定的表面上显示目标 <a href=\"/entity-guide/trigger_camera\">trigger_camera</a> 的画面，将其变成显示屏。此实体可以自由触发，以 enable/disable 渲染。"
+    },
+    {
+      "key": "6539a22ba6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_monitor so other entities can trigger it to enable or disable it. Depending on trigger use-type: 'On'- enable monitor, 'Toggle'- toggle monitor, 'Off'- disable monitor. Disabled monitor still renders the brush. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_monitor 的名称，使其他实体可以触发它来启用或禁用它。根据触发的使用类型：“开启”会启用监视器，“切换”会切换监视器，“关闭”会禁用监视器。被禁用的监视器仍会渲染该笔刷。可通过“移除目标”移除。"
+    },
+    {
+      "key": "d4a7339b17",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Specify <a href=\"/entity-guide/trigger_camera\">trigger_camera</a> to display a view from.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 指定要显示其画面的 <a href=\"/entity-guide/trigger_camera\">trigger_camera</a>。"
+    },
+    {
+      "key": "469cd4925b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Zoom</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zoom</kbd> : Scales image the func_monitor is displaying.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>缩放</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zoom</kbd> : 缩放 func_monitor 正在显示的图像。"
+    },
+    {
+      "key": "f25c111784",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max FPS</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">fps</kbd> : Target frames per second rendered by this func_monitor. Decreasing improves performance.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大 FPS</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">fps</kbd> : 此 func_monitor 渲染的目标每秒帧数。降低该值可提升性能。"
+    },
+    {
+      "key": "b9afae2a7f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Min Render Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mindist</kbd> : Minimum render distance in which func_monitor is rendering. Leave empty or set to 0 for no minimum distance threshold.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最小渲染距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mindist</kbd> : func_monitor 进行渲染的最小距离。留空或设为 0 表示不设最小距离阈值。"
+    },
+    {
+      "key": "f455968553",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max Render Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxdist</kbd> : Maximum render distance in which func_monitor is rendering. Leave empty or set to 0 for infinite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大渲染距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxdist</kbd> : func_monitor 进行渲染的最大距离。留空或设为 0 表示无限。"
+    },
+    {
+      "key": "835fe3b149",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Width (Resolution)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">width</kbd> : Resolution (width). Better keep it low.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>宽度（分辨率）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">width</kbd> : 分辨率（宽度）。最好保持较低。"
+    },
+    {
+      "key": "8373600e34",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Height (Resolution)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">height</kbd> : Resolution (height). Better keep it low.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>高度（分辨率）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">height</kbd> : 分辨率（高度）。最好保持较低。"
+    },
+    {
+      "key": "b569c4369b",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Disabled</span> : If selected, func_monitor need to be enabled.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Disabled</span> : 如果选中，func_monitor 需要被启用。"
+    }
+  ]
+}

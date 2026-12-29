@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/monster_stukabat",
+  "units": [
+    {
+      "key": "46f4371971",
+      "src": "Flying bat-like creature that poisons it's enemies.<br>Class: Alien Predator.",
+      "zh": "飞行的蝙蝠状生物，会使敌人中毒。<br>分类：外星掠食者。"
+    },
+    {
+      "key": "8daeea1cf8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_stukabat so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_stukabat 的名称，以便其他实体可以触发它来启用或停用它。仅在使用“初始未激活”标记时有效。根据触发使用类型的不同：'On'——启用怪物，'Off'——停用怪物，'Toggle'——切换怪物。可被作为移除目标。"
+    },
+    {
+      "key": "a88db73923",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_stukabat. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_stukabat 的类别。可以想想，尽管僵尸和人类步兵默认都是玩家的敌人，却也会彼此厌恶并互相攻击。这种关系是通过两种实体类型各自的类别建立的。不同类别如何相互反应的完整表格，请参见<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物类别关系表</a>。"
+    }
+  ]
+}

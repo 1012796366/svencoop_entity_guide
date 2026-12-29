@@ -1,0 +1,50 @@
+{
+  "page": "entity-guide/env_explosion",
+  "units": [
+    {
+      "key": "39e64b07fb",
+      "src": "Point entity which, when triggered, creates an explosion which damages everything damageable around it.",
+      "zh": "点实体，触发时会创建爆炸，对其周围所有可受到伤害的事物造成伤害。"
+    },
+    {
+      "key": "734c8d5953",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_explosion so other entities can trigger it to create explosion. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_explosion 的名称，以便其他实体可以触发它来创建爆炸。所有触发使用类型的作用方式都相同。可被作为移除目标。"
+    },
+    {
+      "key": "c7af3069f7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Magnitude</b></span> <kbd class=\"tooltip\" data-tooltip=\"Integer\">iMagnitude</kbd> : Explosion magnitude. Greater values mean bigger explosion size and damage. Note that explosion damage values above 200 are known to cause damage even through walls.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>强度</b></span> <kbd class=\"tooltip\" data-tooltip=\"Integer\">iMagnitude</kbd> : 爆炸强度。数值越大，爆炸范围和伤害越大。请注意，已知大于 200 的爆炸伤害值会穿墙造成伤害。"
+    },
+    {
+      "key": "956dceeb54",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">No Damage</span> : If set, the explosion deals no damage.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">No Damage</span> : 若设置，爆炸不会造成伤害。"
+    },
+    {
+      "key": "e6e9bb52f1",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Repeatable</span> : If set, the env_explosion entity won't be removed after being triggered, so you can use it again.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Repeatable</span> : 若设置，env_explosion 实体在被触发后不会被移除，因此你可以再次使用它。"
+    },
+    {
+      "key": "20938d61bc",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">No Fireball</span> : If set, the explosion shows no fireball.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">No Fireball</span> : 若设置，爆炸不会显示火球。"
+    },
+    {
+      "key": "7e77a2a015",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">No Smoke</span> : If set, the explosion shows no smoke.",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">No Smoke</span> : 若设置，爆炸不会显示烟雾。"
+    },
+    {
+      "key": "976de3d9d2",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">No Decal</span> : If set, the explosion causes no decal.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">No Decal</span> : 若设置，爆炸不会产生贴花。"
+    },
+    {
+      "key": "f00f7d6484",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">No Sparks</span> : If set, the explosion creates no sparks.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">No Sparks</span> : 若设置，爆炸不会产生火花。"
+    }
+  ]
+}

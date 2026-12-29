@@ -1,0 +1,190 @@
+{
+  "page": "entity-guide/env_sound",
+  "units": [
+    {
+      "key": "f632a0522f",
+      "src": "Allows you to set up specific ambient effects for increasing the sound experience and making it consistent with the visuals of your map.",
+      "zh": "允许你设置特定的环境效果，以增强音效体验并使其与地图的视觉效果保持一致。"
+    },
+    {
+      "key": "d5bdc6ef25",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_sound so other entities can trigger it to apply sound effect to entities in radius- only when 'Use only' and 'Radius' are used. Every trigger use-type works uniformly. Can be kill-targeted but already applied effects persist.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_sound 的名称，使其他实体可以触发它，从而对半径内的实体施加音效——仅在使用 'Use only' 和 'Radius' 时有效。所有触发使用类型的作用方式都相同。可被指定为移除目标，但已施加的效果会持续存在。"
+    },
+    {
+      "key": "77be9bfbf3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">radius</kbd> : Radius, in units, in which a player has to be for the ambient effect to change for him. The ambient effect will stay after leaving the radius, until another env_sound is entered. If set to 0, the radius won't be used, this is useful when entity is \"Use only\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">radius</kbd> : 玩家必须处于其中的半径（以游戏内距离计），进入后环境效果会针对他发生变化。离开半径后环境效果会保持，直到进入另一个 env_sound。如果设为 0，则不使用半径，这在实体为“仅使用”时很有用。"
+    },
+    {
+      "key": "a55924ce78",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Room Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">roomtype</kbd> : Pick the ambient effect here. There are 29 options.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Room Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">roomtype</kbd> : 在此选择环境效果。共有 29 个选项。"
+    },
+    {
+      "key": "28d0e6f13d",
+      "src": "<b>0 </b> : Normal (off)",
+      "zh": "<b>0 </b> : 普通（关闭）"
+    },
+    {
+      "key": "d8fb12c109",
+      "src": "<b>1 </b> : Generic",
+      "zh": "<b>1 </b> : 通用"
+    },
+    {
+      "key": "830c6872aa",
+      "src": "<b>2 </b> : Metal Small",
+      "zh": "<b>2 </b> : 金属小"
+    },
+    {
+      "key": "89f3f50590",
+      "src": "<b>3 </b> : Metal Medium",
+      "zh": "<b>3 </b> : 金属中等"
+    },
+    {
+      "key": "8a855a65b0",
+      "src": "<b>4 </b> : Metal Large",
+      "zh": "<b>4 </b> : 金属大"
+    },
+    {
+      "key": "bc6decaec0",
+      "src": "<b>5 </b> : Tunnel Small",
+      "zh": "<b>5 </b> : 隧道 小型"
+    },
+    {
+      "key": "b092b8023a",
+      "src": "<b>6 </b> : Tunnel Medium",
+      "zh": "<b>6 </b> : 隧道 中型"
+    },
+    {
+      "key": "d85c91c242",
+      "src": "<b>7 </b> : Tunnel Large",
+      "zh": "<b>7 </b> : 隧道 大型"
+    },
+    {
+      "key": "2f6d4a9021",
+      "src": "<b>8 </b> : Chamber Small",
+      "zh": "<b>8 </b> : 腔室小"
+    },
+    {
+      "key": "9a2162655b",
+      "src": "<b>9 </b> : Chamber Medium",
+      "zh": "<b>9 </b> : 腔室中等"
+    },
+    {
+      "key": "3842a9815b",
+      "src": "<b>10</b> : Chamber Large",
+      "zh": "<b>10</b> : 腔室大"
+    },
+    {
+      "key": "ca1e29ea2f",
+      "src": "<b>11</b> : Bright Small",
+      "zh": "<b>11</b> : 明亮 小型"
+    },
+    {
+      "key": "188c953eff",
+      "src": "<b>12</b> : Bright Medium",
+      "zh": "<b>12</b> : 明亮中等"
+    },
+    {
+      "key": "a33911b0c3",
+      "src": "<b>13</b> : Bright Large",
+      "zh": "<b>13</b> : 明亮 大型"
+    },
+    {
+      "key": "8f4b10df5d",
+      "src": "<b>14</b> : Water Small",
+      "zh": "<b>14</b> : 水小"
+    },
+    {
+      "key": "d5b84a8e96",
+      "src": "<b>15</b> : Water Medium",
+      "zh": "<b>15</b> : 水体 中型"
+    },
+    {
+      "key": "9fc2a8f021",
+      "src": "<b>16</b> : Water Large",
+      "zh": "<b>16</b> : 水大"
+    },
+    {
+      "key": "74fdf76d75",
+      "src": "<b>17</b> : Concrete Small",
+      "zh": "<b>17</b> : 混凝土小"
+    },
+    {
+      "key": "0c1d70abd4",
+      "src": "<b>18</b> : Concrete Medium",
+      "zh": "<b>18</b> : 混凝土中等"
+    },
+    {
+      "key": "efc2b0c8a2",
+      "src": "<b>19</b> : Concrete Large",
+      "zh": "<b>19</b> : 混凝土 大型"
+    },
+    {
+      "key": "e159b07026",
+      "src": "<b>20</b> : Big Room",
+      "zh": "<b>20</b> : 大房间"
+    },
+    {
+      "key": "d7231a6aee",
+      "src": "<b>21</b> : Bigger Room",
+      "zh": "<b>21</b> : 较大的房间"
+    },
+    {
+      "key": "b9df43c6aa",
+      "src": "<b>22</b> : Biggest Room",
+      "zh": "<b>22</b> : 最大的房间"
+    },
+    {
+      "key": "38c651dc6d",
+      "src": "<b>23</b> : Cavern Small",
+      "zh": "<b>23</b> : 洞穴小"
+    },
+    {
+      "key": "c18b5f0639",
+      "src": "<b>24</b> : Cavern Medium",
+      "zh": "<b>24</b> : 洞穴 中型"
+    },
+    {
+      "key": "9a036e727e",
+      "src": "<b>25</b> : Cavern Large",
+      "zh": "<b>25</b> : 洞穴大"
+    },
+    {
+      "key": "8f7396ff35",
+      "src": "<b>26</b> : Weirdo - Drugged",
+      "zh": "<b>26</b> : 怪异 - 迷醉"
+    },
+    {
+      "key": "11b6d72d3c",
+      "src": "<b>27</b> : Weirdo - Dizzy",
+      "zh": "<b>27</b> : 怪异 - 眩晕"
+    },
+    {
+      "key": "bcf40e20a8",
+      "src": "<b>28</b> : Weirdo - Psychotic",
+      "zh": "<b>28</b> : 怪诞 - 精神错乱"
+    },
+    {
+      "key": "89aa18e3e5",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">USE Only</span> : If selected, the env_sound apply sound effect directly (if radius is 0), or will check for players inside that radius single time whenever it is triggered.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">USE Only</span> : 如果选中，env_sound 会直接应用音效（如果半径为 0），或者在每次被触发时检查一次该半径内的玩家。"
+    },
+    {
+      "key": "ecf1af7a36",
+      "src": "When a player spawns within the radius of an env_sound, he won't be affected.",
+      "zh": "当玩家在 env_sound 的半径内生成时，不会受到影响。"
+    },
+    {
+      "key": "42ee9afcdc",
+      "src": "Being in an env_sound for too short of a time won't cause its effects to be applied on the player.",
+      "zh": "在 env_sound 中停留时间过短不会使效果应用到玩家身上。"
+    },
+    {
+      "key": "816e9797f8",
+      "src": "An env_sound effect is not reset to normal after a map change. If you do not want to use env_sounds in your map, you should at least add a few around its start locations to properly reset the effect.",
+      "zh": "地图切换后，env_sound 效果不会重置为正常状态。如果你不想在地图中使用 env_sounds，至少应在其起始位置周围添加几个，以正确重置效果。"
+    }
+  ]
+}

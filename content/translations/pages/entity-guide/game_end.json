@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/game_end",
+  "units": [
+    {
+      "key": "3d405422de",
+      "src": "Entity, which, when triggered, ends the map. The next map in the mapcycle is then loaded. As soon as it is triggered, all entities will stop operating.",
+      "zh": "该实体在被触发时会结束地图，随后会加载地图循环中的下一张地图。一旦它被触发，所有实体都会停止运作。"
+    },
+    {
+      "key": "244bab9967",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of game_end so other entities can trigger it to end the map. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 game_end 的名称，以便其他实体触发它来结束地图。所有触发使用类型的效果相同。可以被“移除目标”指定。"
+    },
+    {
+      "key": "145907e2a6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) locks this game_end. If master is specified the game_end will be disabled and won't work. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the game_end will work again and can end the game when triggered. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes locked again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 会（暂时）锁定此 game_end 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，game_end 将被禁用并且不会工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体由所有可能的输入触发 triggered/being 时，game_end 将再次工作，并可在被触发时结束游戏。当 <a href=\"/entity-guide/multisource\">multisource</a> 失去至少一个输入信号时，实体会再次被锁定。"
+    }
+  ]
+}

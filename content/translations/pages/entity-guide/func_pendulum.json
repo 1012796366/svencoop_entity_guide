@@ -1,0 +1,75 @@
+{
+  "page": "entity-guide/func_pendulum",
+  "units": [
+    {
+      "key": "65e0985856",
+      "src": "Similar to <a href=\"/entity-guide/func_rotating\">func_rotating</a>, this entity simulates a pendulum, using the center of an origin brush tied to it as rotation point.",
+      "zh": "与 <a href=\"/entity-guide/func_rotating\">func_rotating</a> 类似，此实体模拟摆锤，使用与其绑定的原点笔刷的中心作为旋转点。"
+    },
+    {
+      "key": "08f61d5e29",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_pendulum so other entities can trigger it to toggle it's swinging. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_pendulum 的名称，以便其他实体可以触发它来切换其摆动状态。所有触发使用类型的作用方式都相同。可被作为移除目标。"
+    },
+    {
+      "key": "e3794c8ade",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Speed of rotation in a moment of full swing speed. Remember that pendulum smooth it's movement while changing direction. Also the speed is gradually decreased when \"Damping\" keyvalue is set.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : 达到最大摆动速度时的旋转速度。请记住，摆锤在改变方向时会平滑运动。此外，当设置了“阻尼”键值时，速度会逐渐降低。"
+    },
+    {
+      "key": "c481b02b5e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Distance (deg)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">distance</kbd> : Distance in which pendulum is swinging (counter clockwise). It rotates around z axis by default (if either \"X Axis\" and \"Y Axis\" flags are not selected). Remember that starting position of func_pendulum is not it's rotation center. The pendulum will rotate the whole distance e.g. if it's positioned horizontally, and distance is set to 90, func_pendulum will rotate itself from starting horizontal position to ending vertical position.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>距离（度）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">distance</kbd> : 摆锤摆动的距离（逆时针）。默认情况下它绕 z 轴旋转（如果“X 轴”和“Y 轴”标记都未选中）。请记住，func_pendulum 的起始位置不是其旋转中心。摆锤会旋转整个距离——例如，如果它水平放置且距离设为 90，func_pendulum 将自身从起始的水平位置旋转到结束的垂直位置。"
+    },
+    {
+      "key": "3e129c0b43",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damping (0-1000)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">damp</kbd> : If set, the pendulum will slows itself gradually when activated, until it completely stops. Higher values makes pendulum stops quicker. Values like 600, 700 gives only several seconds for pendulum to stop. I you need realistic pendulum deceleration, you should be satisfied with values like 10, 20 or 30. Precise mathematical mechanics behind \"Damping\" are unknown.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>阻尼 (0-1000)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">damp</kbd> : 若设置，摆锤在被激活时会逐渐自行减速，直到完全停止。数值越高，摆锤停止得越快。像 600、700 这样的值只会让摆锤在几秒内停止。如果你需要真实的摆锤减速效果，那么 10、20 或 30 这样的值应该会让你满意。“阻尼”背后精确的数学机制尚不为人知。"
+    },
+    {
+      "key": "78e69bf3f0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage inflicted when blocked</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : Amount of damage to deal to entities that are blocking it. Only makes sense when \"Passable\" flag is not selected.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>被阻挡时造成的伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : 对阻挡它的实体造成的伤害量。仅当未选中“可通行”标记时才有意义。"
+    },
+    {
+      "key": "27cbe6242f",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Start ON</span> : Entity is enabled on start. If \"Damping\" is specified, it will gradually decelerates at map start.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Start ON</span> : 实体在开始时启用。如果指定了“阻尼”，它会在地图开始时逐渐减速。"
+    },
+    {
+      "key": "4542d574c7",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">Passable</span> : Disables collision of func_pendulum.",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">Passable</span> : 禁用 func_pendulum 的碰撞。"
+    },
+    {
+      "key": "16b039a9c6",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Auto-return</span> : If selected, the pendulum returns to it's starting position when triggered. By default, it's stops at position where it has been triggered. Whenever this flag is selected or no, func_pendulum is toggleable entity.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Auto-return</span> : 若选中，摆锤在被触发时会返回其起始位置。默认情况下，它会停在被触发时的位置。无论是否选中此标记，func_pendulum 都是可切换的实体。"
+    },
+    {
+      "key": "ab975be468",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">X Axis</span> : If selected, the pendulum will rotate around X axis. Can be combined with \"Y Axis\". If either this flag and \"Y Axis\" are not selected, the pendulum rotates around z axis.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">X Axis</span> : 若选中，摆锤将绕 X 轴旋转。可与“Y 轴”组合使用。如果此标记和“Y 轴”都未选中，摆锤将绕 z 轴旋转。"
+    },
+    {
+      "key": "72885d3ef1",
+      "src": "<b>128</b> : <span style=\"color:#9fc5e8;\">Y Axis</span> : If selected, the pendulum will rotate around Y axis. Can be combined with \"X Axis\". If either this flag and \"X Axis\" are not selected, the pendulum rotates around z axis.",
+      "zh": "<b>128</b> : <span style=\"color:#9fc5e8;\">Y Axis</span> : 若选中，摆锤将绕 Y 轴旋转。可与“X 轴”组合使用。如果此标记和“X 轴”都未选中，摆锤将绕 z 轴旋转。"
+    },
+    {
+      "key": "b809782d77",
+      "src": "Triggering func_pendulum without \"Auto Return\" flag may break it's rotation range.",
+      "zh": "在没有“自动返回”标记的情况下触发 func_pendulum 可能会破坏其旋转范围。"
+    },
+    {
+      "key": "c94a7e29ae",
+      "src": "Func_pendulum is a little glitchy. Move distance might be increased, decreased or relocated by unknown reasons.",
+      "zh": "Func_pendulum 有点小毛病。移动距离可能会因未知原因被增大、减小或重新定位。"
+    },
+    {
+      "key": "649744856f",
+      "src": "Func_pendulum won't react to frequent triggering properly. It might stay in whatever state it is when triggered consecutively.",
+      "zh": "Func_pendulum 无法正确响应频繁的触发。连续触发时，它可能会停留在它当时所处的任何状态。"
+    }
+  ]
+}

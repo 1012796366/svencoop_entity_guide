@@ -211,3 +211,45 @@ a:focus {
         float: none;
     }
 }
+
+/* ---------- 页面编辑器新增的段落 / 图片块 ---------- */
+.custom-paragraph {
+    margin: 0.65rem 0;
+    line-height: 1.72;
+}
+
+.custom-figure {
+    margin: 0.85rem 0;
+    padding: 0;
+    max-width: 100%;
+}
+
+.custom-figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #2b3b4f;
+}
+
+.custom-figure figcaption {
+    margin-top: 0.35rem;
+    font-size: 0.72rem;
+    line-height: 1.6;
+    color: #9fb0c4;
+}
+
+/* 页面编辑模式（studio iframe）内的辅助样式 */
+.sc-edit-block:hover {
+    outline: 2px dashed rgba(96, 165, 250, 0.85);
+    outline-offset: 2px;
+}
+
+.sc-edit-block:focus {
+    outline: 2px solid #60a5fa;
+    outline-offset: 2px;
+}
+
+.custom-paragraph:empty {
+    min-height: 1.4em;
+}

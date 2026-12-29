@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/ambient_music",
+  "units": [
+    {
+      "key": "1f688f2f0b",
+      "src": "Entity that allows to play sounds, designed to play music clips which volume can be adjusted in option menu (with 'Music Volume' slider), separately from normal game audio effects. Audio played with this entity are not affected by it's position.",
+      "zh": "此实体可播放音效，专用于播放音乐片段；其音量可在选项菜单中（通过 'Music Volume' 滑块）单独调节，独立于普通游戏音效。用此实体播放的音频不受其位置影响。"
+    },
+    {
+      "key": "01c29191e2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of ambient_music so other entities can trigger it to play music. Depending on trigger use-type: 'Off'- stop the music, 'Toggle'- play/stop music interchangeably, 'On'- start the music. Kill-targeting this entity will stop music from playing.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 ambient_music 的名称，以便其他实体触发它播放音乐。具体取决于触发的使用类型：'Off'——停止音乐，'Toggle'——在 play/stop 音乐之间切换，'On'——开始播放音乐。将此实体设为 Kill 的目标会停止音乐播放。"
+    },
+    {
+      "key": "9fb7336e96",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound File</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">message</kbd> : Name of the sound file to play. Supported formats are: AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WAV, WMA, XM. Hammer will only let you select WAV-files, but other formats do work as they are fully supported by the game's sound engine. Type the path in manually in that case. File Path starts in the 'sound'-folder, example: 'mymap/soundfile.ogg'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">message</kbd> : 要播放的音效文件的名称。支持的格式有：AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WAV、WMA、XM。Hammer 只允许你选择 WAV 文件，但其他格式也能用，因为游戏的音效引擎完全支持它们。这种情况下请手动输入路径。文件路径从 'sound' 文件夹开始，例如：'mymap/soundfile.ogg'。"
+    },
+    {
+      "key": "25ac96f29b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Volume (10 = loudest)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">volume</kbd> : Set how loud the sound shall be in a range from 0 (not audible) to 10 (normal).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音量 (10 = 最响)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">volume</kbd> : 设置音效的响度，范围从 0（不可听见）到 10（正常）。"
+    },
+    {
+      "key": "d13230c8a4",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Silent</span> : Entity need to be triggered to start playing music.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Silent</span> : 此实体需要被触发才能开始播放音乐。"
+    },
+    {
+      "key": "076d1e7fe4",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Loop</span> : The sound will play looped when triggered.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Loop</span> : 触发时，音效将循环播放。"
+    },
+    {
+      "key": "a2a0523f5e",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Activator Only</span> : Music will be heard only by player who is an activator of script (e.g. he pressed a button that triggers this entity).",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Activator Only</span> : 只有作为脚本激活者的玩家才能听到音乐（例如，他按下了触发此实体的按钮）。"
+    },
+    {
+      "key": "4ff717a640",
+      "src": "Music will be playing even for players who just connected to the server, it will start playing on appropriate offset.",
+      "zh": "即使是刚刚连接到服务器的玩家，音乐也会继续播放；它会从相应的偏移位置开始播放。"
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "page": "entity-guide/trigger_camera",
+  "units": [
+    {
+      "key": "4ec19d6d69",
+      "src": "When triggered, temporarily swaps the player's view with that of the camera, and has the camera follow a path, if set up that way. This is usually used for cut-scenes. Set the camera target to make trigger_camera look at this target, e.g. set it to <a href=\"/entity-guide/func_train\">func_train</a> and camera will look at this func_train (this train need origin brush), you can also use <a href=\"/entity-guide/info_target\">info_target</a> for this. By default, camera moves among path made by path_corners, smooths it's movement in the whole path, and facing target (when no target specified, the camera takes it's angles). Trigger_camera can also detects mouse clicking on different entities and surfaces to perform actions of your choice. Triggering another camera when previous is still playing overrides first camera.",
+      "zh": "被触发时，会暂时将玩家的视角与镜头的视角互换，并让镜头沿预设的路径移动（如果设置了路径）。这通常用于过场动画。设置镜头目标可使 trigger_camera 注视该目标，例如将其设为 <a href=\"/entity-guide/func_train\">func_train</a>，镜头就会注视这列 func_train（该列车需要 origin 笔刷）；你也可以使用 <a href=\"/entity-guide/info_target\">info_target</a> 来实现。默认情况下，镜头会沿由 path_corners 构成的路径移动，在整个路径上平滑运动，并面向目标（未指定目标时，镜头采用自身角度）。Trigger_camera 还能检测鼠标对不同实体和表面的点击，以执行你选择的操作。当上一个镜头仍在播放时触发另一个镜头，会覆盖第一个镜头。"
+    },
+    {
+      "key": "5b63d04766",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Used mostly for targeting camera view by specifying entity to look at (<a href=\"/entity-guide/func_train\">func_train</a> or <a href=\"/entity-guide/info_target\">info_target</a>). In unusual cases this can be used to trigger an entity. It is advised to use \"Target when player stops using\" and \"Target when player starts using\" for this.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 主要用于通过指定要注视的实体（<a href=\"/entity-guide/func_train\">func_train</a> 或 <a href=\"/entity-guide/info_target\">info_target</a>）来确定镜头视图的目标。在特殊情况下，它也可以用来触发一个实体。对于触发实体的用途，建议改用 \"Target when player stops using\" 和 \"Target when player starts using\"。"
+    },
+    {
+      "key": "0c63bfc4f7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when camera hold time expires.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 镜头保持时间到期时要移除的实体。"
+    },
+    {
+      "key": "575d36c13c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_camera so other entities can trigger it display camera view. Depending on trigger use-type: 'On'- enable camera view, 'Off'- disable camera view, 'Toggle'- toggle camera view. Can be kill-targeted but player would get stuck in camera view if removed while using this!",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_camera 的名称，使其他实体可以触发它来显示镜头视图。根据触发使用类型：'On'——启用镜头视图，'Off'——禁用镜头视图，'Toggle'——切换镜头视图。可被指定为移除目标，但如果在玩家使用镜头时将其移除，玩家会卡在镜头视图中！"
+    },
+    {
+      "key": "0bc1df590c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Hold time</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait</kbd> : How many seconds camera controls player view. Player recovers his view and all camera effects are exterminated after that.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>保持时间</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait</kbd> : 镜头控制玩家视角的秒数。之后玩家会恢复自己的视角，所有镜头效果都会被清除。"
+    },
+    {
+      "key": "af17436af0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Path Corner</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">moveto</kbd> : Name of <a href=\"/entity-guide/path_corner\">path_corner</a> this camera spawns at. Path_corners are entities that connected with each other creates path. For static camera leave this empty. Supports <a href=\"/entity-guide/path_track\">path_track</a> as well (but does no big difference).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>路径拐角</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">moveto</kbd> : 此摄像机生成所在的 <a href=\"/entity-guide/path_corner\">path_corner</a> 名称。路径拐角是相互连接即可创建路径的实体。对于静态摄像机，请将此项留空。也支持 <a href=\"/entity-guide/path_track\">path_track</a>（但差别不大）。"
+    },
+    {
+      "key": "066ec9332a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Initial Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">speed</kbd> : Starting speed of camera when camera is moving.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>初始速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">speed</kbd> : 镜头移动时的起始速度。"
+    },
+    {
+      "key": "72b1920c86",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Acceleration units/sec^2</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">acceleration</kbd> : Amount of units the camera accelerates each second (if it's moving). Doesn't work when \"Instant Move\" is selected.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>加速度 units/sec^2</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">acceleration</kbd> : 镜头（在移动时）每秒加速的单位数。选中 \"Instant Move\" 时无效。"
+    },
+    {
+      "key": "22ae87c25e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Stop Deceleration units/sec^2</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">deceleration</kbd> : Amount of units the camera accelerates each second (if it's moving). It is not required, the camera actually smooth it's movement very well. Doesn't work when \"Instant Move\" is selected.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止减速 units/sec^2</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">deceleration</kbd> : 镜头（在移动时）每秒加速的单位数。此项并非必需，镜头的移动实际上已经非常平滑。选中 \"Instant Move\" 时无效。"
+    },
+    {
+      "key": "e64504e92b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Camera Rotation Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">turnspeed</kbd> : Camera rotation speed. Camera does not rotate itself as that, it also won't rotate within path_corners/path_tracks (only micro rotations when camera moves smoothly (\"Instant Move\" not selected) and tries to keep target on the center of the screen). The camera only rotates from starting angle to face it's target when \"Instant Turn is selected\". The starting angle is a default angle of the camera, if \"start at player\" is set, the starting angle is a player angle.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>摄像机旋转速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">turnspeed</kbd> : 摄像机旋转速度。摄像机本身并不会那样旋转，它在 path_corners/path_tracks 中也不会旋转（只有当摄像机平滑移动（未选中“立即移动”）并试图让目标保持在屏幕中央时，才会有微小的旋转）。只有当选中“立即转向”时，摄像机才会从起始角度旋转以朝向其目标。起始角度是摄像机的默认角度；如果设置了“从玩家开始”，起始角度就是玩家的角度。"
+    },
+    {
+      "key": "628ee8de25",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Left Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_0_0</kbd> : Action to perform when player clicked with left mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>左键单击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_0_0</kbd> : 玩家单击鼠标左键时要执行的动作。"
+    },
+    {
+      "key": "398d25d472",
+      "src": "<b>1 </b> : Trigger Off : Trigger clicked entity with 'Off' use-type.",
+      "zh": "<b>1 </b> : 以关闭触发 : 以 'Off' 使用类型触发被点击的实体。"
+    },
+    {
+      "key": "975e89866a",
+      "src": "<b>2 </b> : Trigger On : Trigger clicked entity with 'On' use-type.",
+      "zh": "<b>2 </b> : 以开启触发 : 以 'On' 使用类型触发被点击的实体。"
+    },
+    {
+      "key": "19a05a8bac",
+      "src": "<b>3 </b> : Trigger Toggle : Trigger clicked entity with 'Toggle' use-type.",
+      "zh": "<b>3 </b> : 以切换触发 : 以 'Toggle' 使用类型触发被点击的实体。"
+    },
+    {
+      "key": "5ae08a4e71",
+      "src": "<b>4 </b> : Remove : Remove (kill-target) clicked entity.",
+      "zh": "<b>4 </b> : 移除 : 移除（作为移除目标）被点击的实体。"
+    },
+    {
+      "key": "6db7d65332",
+      "src": "<b>5 </b> : Hurt : Deal a damage to clicked entity, use \"Click Param\" to specify damage amount.",
+      "zh": "<b>5 </b> : 伤害 : 对被点击的实体造成伤害，使用 \"Click Param\" 指定伤害量。"
+    },
+    {
+      "key": "c15bb73587",
+      "src": "<b>6 </b> : Heal : Heal clicked entity, use \"Click Param\" to specify heal amount.",
+      "zh": "<b>6 </b> : 治疗 : 治疗被点击的实体，使用 \"Click Param\" 指定治疗量。"
+    },
+    {
+      "key": "6e88d112ab",
+      "src": "<b>7 </b> : Spawn : Spawns an entity in clicked location, use \"Click Param\" to specify entity classname.",
+      "zh": "<b>7 </b> : 生成 : 在被点击的位置生成一个实体，使用 \"Click Param\" 指定实体类名。"
+    },
+    {
+      "key": "9a4e5b15e9",
+      "src": "<b>8 </b> : Teleport : Teleports specified entity to clicked location, use \"Click Param\" to specify entity targetname.",
+      "zh": "<b>8 </b> : 传送 : 将指定的实体传送到被点击的位置，使用 \"Click Param\" 指定实体的 targetname。"
+    },
+    {
+      "key": "c75b3b21da",
+      "src": "<b>9 </b> : Teleport Away : Teleports clicked entity to specified location, use \"Click Param\" to specify location: targetname, destination(not tested) or coordinates(not tested).",
+      "zh": "<b>9 </b> : 传送离开 : 将被点击的实体传送到指定位置，使用 \"Click Param\" 指定位置：targetname、destination（未测试）或 coordinates（未测试）。"
+    },
+    {
+      "key": "2eaf37dc88",
+      "src": "<b>10 </b> : Create Explosion : Creates an explosion effect on clicked surface/entity, no damage.",
+      "zh": "<b>10 </b> : 创建爆炸 : 在被点击的 surface/entity 上创建爆炸效果，不造成伤害。"
+    },
+    {
+      "key": "1c2abf1071",
+      "src": "<b>11 </b> : Drag : Drags entities around.",
+      "zh": "<b>11 </b> : 拖动 : 拖动实体四处移动。"
+    },
+    {
+      "key": "b3692d7b86",
+      "src": "<b>255 </b> : Exit Camera (Non-forced only) : Close camera view, leave the camera and return to game (only if \"Force View\" flag is not selected).",
+      "zh": "<b>255 </b> : 退出镜头（仅非强制） : 关闭镜头视图，离开镜头并返回游戏（仅在未选中 \"Force View\" 标记时有效）。"
+    },
+    {
+      "key": "a51275060a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Left Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_0_0</kbd> : When \"Mouse Cursor\" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>左键单击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_0_0</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。"
+    },
+    {
+      "key": "1986bc494a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Right Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_1_0</kbd> : Action to perform when player clicked with right mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>右键单击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_1_0</kbd> : 玩家单击鼠标右键时要执行的动作。"
+    },
+    {
+      "key": "5fbae2d5f9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Right Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_1_0</kbd> : When \"Mouse Cursor\" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>右键单击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_1_0</kbd> : 启用 \"Mouse Cursor\" 时，阻止在按住鼠标按键并移动鼠标期间重复触发动作，例如仅靠按住鼠标按键并稍微晃动鼠标，就不断 open/close 门。"
+    },
+    {
+      "key": "306a6a3477",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Third Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_2_0</kbd> : Action to perform when player clicked with middle mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>中键单击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_2_0</kbd> : 玩家单击鼠标中键时要执行的动作。"
+    },
+    {
+      "key": "e86f47a352",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Third Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_2_0</kbd> : When \"Mouse Cursor\" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>中键单击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_2_0</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。"
+    },
+    {
+      "key": "a504217357",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Left Double Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_0_1</kbd> : Action to perform when player double-clicked with left mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>左键双击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_0_1</kbd> : 玩家用鼠标左键双击时要执行的动作。"
+    },
+    {
+      "key": "05f6dbe80a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Left Double Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_0_1</kbd> : When \"Mouse Cursor\" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>左键双击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_0_1</kbd> : 启用 \"Mouse Cursor\" 时，阻止在按住鼠标按键并移动鼠标期间重复触发动作，例如仅靠按住鼠标按键并稍微晃动鼠标，就不断 open/close 门。"
+    },
+    {
+      "key": "bb91e80c7a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Right Double Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_1_1</kbd> : Action to perform when player double-clicked with right mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>右键双击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_1_1</kbd> : 玩家用鼠标右键双击时要执行的动作。"
+    },
+    {
+      "key": "a60fe728ea",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Right Double Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_1_1</kbd> : When \"Mouse Cursor\" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>右键双击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_1_1</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。"
+    },
+    {
+      "key": "8f888cbe89",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Third Double Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_2_1</kbd> : Action to perform when player double-clicked with middle mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>中键双击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_2_1</kbd> : 玩家用鼠标中键双击时要执行的动作。"
+    },
+    {
+      "key": "cbb505854c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Third Double Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_2_1</kbd> : When \"Mouse Cursor\" is enabled, block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>中键双击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_2_1</kbd> : 启用“鼠标光标”时，当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。"
+    },
+    {
+      "key": "e97e165e7b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Mouse Digital Action Reset Time</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_digital_action_reset</kbd> : When \"Mouse Cursor\" is enabled, change the wait/reset time between each digital mouse action, though there is still a minimum of 0.01 (10ms). Digital mouse action including clicking, double-clicking and wheel up/down. This doesn't apply to analogue actions, being moving or dragging.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>鼠标数字动作重置时间</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_digital_action_reset</kbd> : 启用“鼠标光标”时，更改每次数字鼠标动作之间的 wait/reset 时间，不过最小值仍为 0.01（10ms）。数字鼠标动作包括单击、双击和滚轮 up/down. 这不适用于移动或拖动等模拟动作。"
+    },
+    {
+      "key": "3d1e3e3f21",
+      "src": "<span style=\"color:#9fc5e8;\"><b>AS Mouse Event Callback Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszASMouseEventCallbackName</kbd> : Name of AngelScript method to call on camera mouse events.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>AS 鼠标事件回调名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszASMouseEventCallbackName</kbd> : 在镜头鼠标事件中调用的 AngelScript 方法名称。"
+    },
+    {
+      "key": "1dca7d2abf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>AS Key Input Callback Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszASKeyInputCallbackName</kbd> : Name of AngelScript method to call on camera input events.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>AS 按键输入回调名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszASKeyInputCallbackName</kbd> : 在镜头输入事件中调用的 AngelScript 方法名称。"
+    },
+    {
+      "key": "331d07a0a9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Set Player Targetname</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszOverridePlayerTargetname</kbd> : Set player's targetname to new value when they use the camera, and revert those changes after finishing using it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>设置玩家 targetname</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszOverridePlayerTargetname</kbd> : 当玩家使用镜头时，将玩家的 targetname 设为新值，并在其使用完毕后恢复这些更改。"
+    },
+    {
+      "key": "b89d53bc74",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target when player starts using</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszTargetWhenPlayerStartsUsing</kbd> : Target to trigger when player starts using this camera.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>玩家开始使用时的目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszTargetWhenPlayerStartsUsing</kbd> : 玩家开始使用此摄像机时要触发的目标。"
+    },
+    {
+      "key": "72b5e3ce9f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target when player stops using</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszTargetWhenPlayerStopsUsing</kbd> : Target to trigger when player stops using this camera.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>玩家停止使用时的目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszTargetWhenPlayerStopsUsing</kbd> : 玩家停止使用此摄像机时要触发的目标。"
+    },
+    {
+      "key": "1266a89266",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target when turned off</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszTurnedOffTarget</kbd> : Target to trigger when camera is turned off (e.g. when camera hold time expires).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>关闭时的目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszTurnedOffTarget</kbd> : 镜头关闭时（例如镜头保持时间到期时）要触发的目标。"
+    },
+    {
+      "key": "3d153c3e29",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max Players</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">max_player_count</kbd> : Maximum number of players that can be using this camera at once, only applicable when \"All players\" flag is disabled.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大玩家数</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">max_player_count</kbd> : 同一时间可以使用此镜头的最大玩家数量，仅在禁用 \"All players\" 标记时适用。"
+    },
+    {
+      "key": "048cc07668",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: Player tried to use, but Max Players reached</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">max_player_target</kbd> : Entity to trigger when player attempts to use the camera but \"Max players\" limit has been reached.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：玩家尝试使用，但已达到最大玩家数</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">max_player_target</kbd> : 当玩家尝试使用镜头但已达到 \"Max players\" 上限时要触发的实体。"
+    },
+    {
+      "key": "2e1fb6fedd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>HUD: Health and Battery</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">hud_health</kbd> : Specify if health and battery counters hud elements should be hidden during camera view.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>HUD: 生命值和电池</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">hud_health</kbd> : 指定在镜头视图期间是否隐藏生命值和电池计数器的 HUD 元素。"
+    },
+    {
+      "key": "21436b8261",
+      "src": "<b>0 </b> : Show Health and Battery",
+      "zh": "<b>0 </b> : 显示生命值和电池"
+    },
+    {
+      "key": "27a035030e",
+      "src": "<b>1 </b> : Hide Health and Battery",
+      "zh": "<b>1 </b> : 隐藏生命值和电池"
+    },
+    {
+      "key": "df919ab6e0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>HUD: Flashlight</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">hud_flashlight</kbd> : Specify if flashlight indicator hud element should be hidden during camera view.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>HUD：手电筒</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">hud_flashlight</kbd> : 指定在摄像机视角期间是否应隐藏手电筒指示器 HUD 元素。"
+    },
+    {
+      "key": "eb26ab4fde",
+      "src": "<b>0 </b> : Show Flashlight",
+      "zh": "<b>0 </b> : 显示手电筒"
+    },
+    {
+      "key": "05155a8107",
+      "src": "<b>1 </b> : Hide Flashlight",
+      "zh": "<b>1 </b> : 隐藏手电筒"
+    },
+    {
+      "key": "639ad2bbd6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>HUD: Weapons</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">hud_weapons</kbd> : Specify if weapon belt and ammo bar hud elements should be hidden during camera view.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>HUD: 武器</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">hud_weapons</kbd> : 指定在镜头视图期间是否隐藏武器带和弹药条的 HUD 元素。"
+    },
+    {
+      "key": "c61c5c9e31",
+      "src": "<b>0 </b> : Show Weapons",
+      "zh": "<b>0 </b> : 显示武器"
+    },
+    {
+      "key": "9e85855b35",
+      "src": "<b>1 </b> : Hide Weapons",
+      "zh": "<b>1 </b> : 隐藏武器"
+    },
+    {
+      "key": "e7947fbf78",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Cursor (Sprite)</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">cursor_sprite</kbd> : Name of custom sprite that will be used as the mouse cursor during camera view.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义光标（精灵）</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">cursor_sprite</kbd> : 在摄像机视角期间用作鼠标光标的自定义精灵名称。"
+    },
+    {
+      "key": "916b7b7ef3",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Start At Player</span> : Camera starts at player position, after that it will gradually switch to path_corner route. If no path_corner specified, the camera will move at the direction the player was looking at and won't stop until hold time reach it's limit.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Start At Player</span> : 摄像机从玩家位置开始，之后会逐渐切换到 path_corner 路线。如果未指定 path_corner，摄像机会沿着玩家当时所看的方向移动，直到保持时间达到上限才会停止。"
+    },
+    {
+      "key": "5a14f42f74",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Follow Player</span> : Uses player (!activator) as a target to looking at.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Follow Player</span> : 将玩家（!activator，即激活者）作为注视的目标。"
+    },
+    {
+      "key": "4f303419c3",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">Freeze Player</span> : Players can't move until end of camera movement.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">Freeze Player</span> : 在镜头移动结束之前，玩家无法移动。"
+    },
+    {
+      "key": "5d53c27a07",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">All Players</span> : All players will be affected by trigger_camera (not only the !activator).",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">All Players</span> : 所有玩家都会受到 trigger_camera 的影响（而不只是激活者 !activator）。"
+    },
+    {
+      "key": "239d4b01c1",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Force View</span> : Force camera view whenever player is dead or not.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Force View</span> : 无论玩家是否死亡，都强制使用镜头视图。"
+    },
+    {
+      "key": "041d094e6f",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">No Instant Turn</span> : If selected, the camera won't smooths its rotation FROM starting angles TO face target, instead it will turn instantaneously. If \"Start at Player\" is selected, the player's facing direction is the camera starting angle. If flag is not selected, the camera start facing it's target, and the rotation speed is non-functional. If no \"Target\" specified, the flag is obsolete.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">No Instant Turn</span> : 若选中，镜头不会从起始角度平滑旋转到面向目标（FROM TO），而是瞬间转向。若选中了 \"Start at Player\"，玩家的朝向就是镜头的起始角度。若未选中此标记，镜头在开始时就会面向其目标，旋转速度不起作用。若未指定 \"Target\"，此标记无效。"
+    },
+    {
+      "key": "6f94fb6478",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Instant Move</span> : If selected, the camera is moving from path to path without any movement smoothing.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Instant Move</span> : 若选中，镜头在各条路径之间移动时没有任何运动平滑。"
+    },
+    {
+      "key": "b244b73ad0",
+      "src": "<b>128</b> : <span style=\"color:#9fc5e8;\">Mouse Cursor</span> : Enable mouse cursor. Now all <a href=\"/entity-guide/trigger_cameratarget\">trigger_cameratarget</a> entities are allowed to be clicked (until hold time ends).",
+      "zh": "<b>128</b> : <span style=\"color:#9fc5e8;\">Mouse Cursor</span> : 启用鼠标光标。现在所有 <a href=\"/entity-guide/trigger_cameratarget\">trigger_cameratarget</a> 实体都可以被点击（直到保持时间结束）。"
+    },
+    {
+      "key": "38ca278920",
+      "src": "<b>256</b> : <span style=\"color:#9fc5e8;\">Player Invulnerable</span> : Players cannot be hurt when view is swapped. Use it as often as possible to avoid monster attacking you while cutscene is in progress.",
+      "zh": "<b>256</b> : <span style=\"color:#9fc5e8;\">Player Invulnerable</span> : 切换视角时玩家不会受到伤害。请尽可能经常使用，以免过场动画播放期间怪物攻击你。"
+    },
+    {
+      "key": "b9b677941d",
+      "src": "<b>512</b> : <span style=\"color:#9fc5e8;\">Ignore Hold Time</span> : Camera ignores hold time and will be turned off when re-triggered.",
+      "zh": "<b>512</b> : <span style=\"color:#9fc5e8;\">Ignore Hold Time</span> : 摄像机忽略保持时间，并会在重新触发时关闭。"
+    },
+    {
+      "key": "78e308a29c",
+      "src": "The best way to make camera rotate is to \"Target\" the entity. The camera will face entity specified in \"Target\" field, it could be <a href=\"/entity-guide/info_target\">info_target</a>, monster or even another train. If you make a train that moves in a same path as trigger_camera, but it's a little further in a path, the camera will face always the direction that it moves.",
+      "zh": "让摄像机旋转的最佳方法是将“目标”设为一个实体。摄像机会朝向“目标”字段中指定的实体，该实体可以是 <a href=\"/entity-guide/info_target\">info_target</a>、怪物，甚至另一列列车。如果你让一列列车沿着与 trigger_camera 相同的路径移动，但在路径上稍稍靠前一点，摄像机就会始终朝向它移动的方向。"
+    },
+    {
+      "key": "ac3f4633ab",
+      "src": "When targeting func_train or other brush-based entity, the ORIGIN brush tied to those entities is required.",
+      "zh": "当以 func_train 或其他基于笔刷的实体作为目标时，需要与其绑定的 ORIGIN 笔刷。"
+    }
+  ]
+}

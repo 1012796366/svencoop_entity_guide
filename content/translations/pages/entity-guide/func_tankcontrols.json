@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/func_tankcontrols",
+  "units": [
+    {
+      "key": "2bd1038557",
+      "src": "This entity is used as a <a href=\"/entity-guide/func_tank\">func_tank</a> or <a href=\"/entity-guide/func_tanklaser\">func_tanklaser</a> or <a href=\"/entity-guide/func_tankrocket\">func_tankrocket</a> or <a href=\"/entity-guide/func_tankmortar\">func_tankmortar</a> controlling area. It works like an invisible button, when pressed, player can control the tank. Usage of this entity is very simple- place it in front of func_tank and set \"Tank entity name\" to name of any type of tank. If func_tankcontrols is too far away from tank entity, the func_tankcontrols won't work. Keep in mind that all tanks entities need to have their \"Controllable\" flag checked.",
+      "zh": "此实体用作 <a href=\"/entity-guide/func_tank\">func_tank</a>、<a href=\"/entity-guide/func_tanklaser\">func_tanklaser</a>、<a href=\"/entity-guide/func_tankrocket\">func_tankrocket</a> 或 <a href=\"/entity-guide/func_tankmortar\">func_tankmortar</a> 的控制区域。它的作用就像一个隐形按钮：按下后，玩家便可以控制坦克。此实体的用法非常简单——把它放在 func_tank 前面，并将“坦克实体名称”设为任意类型坦克的名称。如果 func_tankcontrols 离坦克实体太远，func_tankcontrols 将无法工作。请记住，所有坦克实体都需要勾选其“可控制”标记。"
+    },
+    {
+      "key": "1b6ac22ddb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Tank entity name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of <a href=\"/entity-guide/func_tank\">func_tank</a> or <a href=\"/entity-guide/func_tank\">func_tanklaser</a> or <a href=\"/entity-guide/func_tankrocket\">func_tankrocket</a> or <a href=\"/entity-guide/func_tankmortar\">func_tankmortar</a> entity to control.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>坦克实体名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要控制的 <a href=\"/entity-guide/func_tank\">func_tank</a>、<a href=\"/entity-guide/func_tank\">func_tanklaser</a>、<a href=\"/entity-guide/func_tankrocket\">func_tankrocket</a> 或 <a href=\"/entity-guide/func_tankmortar\">func_tankmortar</a> 实体的名称。"
+    }
+  ]
+}

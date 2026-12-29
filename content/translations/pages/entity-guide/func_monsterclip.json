@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/func_monsterclip",
+  "units": [
+    {
+      "key": "e715e753e9",
+      "src": "This is an invisible entity which will block all monsters who have the \"MonsterClip\"-spawnflag enabled. Starts enabled, but can be toggled on and off by trigger. To make func_monsterclip disabled at start use <a href=\"/entity-guide/trigger_auto\">trigger_auto</a>.",
+      "zh": "这是一个不可见的实体，会阻挡所有启用了“MonsterClip”生成标记的怪物。它初始为启用状态，但可以通过触发来切换其开启与关闭。要让 func_monsterclip 在开始时处于禁用状态，请使用 <a href=\"/entity-guide/trigger_auto\">trigger_auto</a>。"
+    },
+    {
+      "key": "1ad961a553",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_monsterclip so other entities can trigger it to enable or disable monster clipping. Depending on trigger use-type: 'On'- enable clip, 'Toggle'- toggle clip, 'Off'- disable clip. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_monsterclip 的名称，使其他实体可以触发它来启用或禁用怪物裁剪。根据触发的使用类型：“开启”会启用裁剪，“切换”会切换裁剪，“关闭”会禁用裁剪。可通过“移除目标”移除。"
+    }
+  ]
+}

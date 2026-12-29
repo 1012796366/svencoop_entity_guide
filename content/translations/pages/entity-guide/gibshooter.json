@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/gibshooter",
+  "units": [
+    {
+      "key": "448732382a",
+      "src": "Similar to <a href=\"/entity-guide/env_shooter\">env_shooter</a>, except that this can only fire human gibs.",
+      "zh": "与 <a href=\"/entity-guide/env_shooter\">env_shooter</a> 类似，只是它只能发射人类碎块。"
+    },
+    {
+      "key": "d2978bd589",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of gibshooter so other entities can trigger it to start shooting gibs. Every trigger use-type works uniformly. Can't be triggered when gibs shooting is in progress. Can be kill-targeted but gibs stay.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 gibshooter 的名称，使其他实体可以触发它开始发射碎块。所有触发使用类型的作用方式都相同。在碎块发射进行期间无法再次触发。可被指定为移除目标，但碎块会保留。"
+    },
+    {
+      "key": "fa4d5ccf12",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Repeatable</span> : If set, the gibshooter can be used more than once.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Repeatable</span> : 若设置，gibshooter 可以被多次使用。"
+    },
+    {
+      "key": "b675e3a636",
+      "src": "If your delay between shots is 0, the game may increase it notably; 0.01 works, though.",
+      "zh": "如果你的射击间隔延迟为 0，游戏可能会将其显著增大；不过 0.01 可以正常工作。"
+    }
+  ]
+}

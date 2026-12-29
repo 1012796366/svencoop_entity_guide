@@ -1,0 +1,10 @@
+{
+  "page": "entity-guide/item_recharge",
+  "units": [
+    {
+      "key": "6ea1cf411a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of item_recharge so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 item_recharge 的名称，使其他实体可以触发它。"
+    }
+  ]
+}

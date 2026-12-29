@@ -1,0 +1,50 @@
+{
+  "page": "entity-guide/game_score",
+  "units": [
+    {
+      "key": "7db3e1bcef",
+      "src": "Gives score points to the triggering player, as can be seen on the multiplayer scoreboard.",
+      "zh": "给触发它的玩家增加分数，可在多人游戏计分板上看到。"
+    },
+    {
+      "key": "5d8358ad14",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of game_score so other entities can trigger it to give points to player (he must be an !activator of triggering chain). Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 game_score 的名称，使其他实体可以触发它给玩家加分（该玩家必须是触发链的激活者，即 !activator）。所有触发使用类型的作用方式都相同。可被指定为移除目标。"
+    },
+    {
+      "key": "f9f9147df9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in game_score.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 game_score 中不起作用。"
+    },
+    {
+      "key": "dee6838aac",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay Before Trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Non-functional in game_score.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 在 game_score 中不起作用。"
+    },
+    {
+      "key": "ba94f651ab",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in game_score.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 game_score 中不起作用。"
+    },
+    {
+      "key": "d0e36f3f3e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Points to add (+/-)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">points</kbd> : Amount of points to add to the score. Can be negative.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>增加的点数（+/-）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">points</kbd> : 要加到分数上的点数。可以为负。"
+    },
+    {
+      "key": "c78ba6c10f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) locks this game_score. If master is specified the game_score will be disabled and it will not give points to activating player. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the game_score will be unlocked. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes locked again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : （暂时）锁定此 game_score 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。若指定了主控，则 game_score 将被禁用，不会向激活它的玩家给分。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体被所有可能的输入触发（triggered/being）时，game_score 将被解锁。当 <a href=\"/entity-guide/multisource\">multisource</a> 失去至少一个输入信号时，这些实体将再次被锁定。"
+    },
+    {
+      "key": "d39427e152",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Allow Negative</span> : When reducing score as a means of penalty, this allows the score to go below zero.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Allow Negative</span> : 以扣分作为惩罚时，此项允许分数降到零以下。"
+    },
+    {
+      "key": "9bdae4934e",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Team Points</span> : All players receive the specified amount of points, instead of only the triggering player.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Team Points</span> : 所有玩家都会获得指定的分数，而不只是触发它的玩家。"
+    }
+  ]
+}

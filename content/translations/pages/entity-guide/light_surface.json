@@ -1,0 +1,140 @@
+{
+  "page": "entity-guide/light_surface",
+  "units": [
+    {
+      "key": "674a152d76",
+      "src": "Allows you to create texture lights (textures that emits lights) in more advanced way than <a href=\"/entity-guide/info_texlights\">info_texlights</a> does. All keyvalues set to default, change \"Texture Name\" keyvalue and it will emit light of this texture color and power of 80. All other keyvalues and flag are optional.",
+      "zh": "允许你以比 <a href=\"/entity-guide/info_texlights\">info_texlights</a> 更高级的方式创建贴图灯光（会发光的贴图）。所有键值均为默认值，只需更改“贴图名称”键值，它就会发出该贴图颜色、功率为 80 的光。其余所有键值和标记都是可选的。"
+    },
+    {
+      "key": "4dd8517477",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Texture name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_tex</kbd> : Name of texture to emit light.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>贴图名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_tex</kbd> : 要发光的贴图名称。"
+    },
+    {
+      "key": "25b3a4b348",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Filter max distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_frange</kbd> : Excludes faces whose centers are far from this light_surface.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>过滤最大距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_frange</kbd> : 排除中心距离此 light_surface 较远的面。"
+    },
+    {
+      "key": "c716dc51a0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Filter max dist to plane</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_fdist</kbd> : Same as above, but checking the distance to the whole texture plane (instead of face center).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>过滤到平面的最大距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_fdist</kbd> : 同上，但检查到整个贴图平面的距离（而不是面中心）。"
+    },
+    {
+      "key": "26a2197979",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Filter entity classname</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_fclass</kbd> : Same as \"Class In Filter\" with <unknown> filter type. </unknown>",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>过滤实体 classname</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_fclass</kbd> : 与“传入类名过滤”相同，使用 <unknown>过滤类型</unknown>。"
+    },
+    {
+      "key": "e9503d8e2e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Filter entity name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_fname</kbd> : Same as \"Name In Filter\" with <unknown> filter type. </unknown>",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>过滤实体名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_fname</kbd> : 与“传入名称过滤”相同，但使用 <unknown>过滤类型</unknown>。"
+    },
+    {
+      "key": "4cc6464cc6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Texture brightness</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">_light</kbd> : The brightness of texture. Works the same way as in <a href=\"/entity-guide/light\">light</a> and <a href=\"/entity-guide/light_spot\">light_spot</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>贴图亮度</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">_light</kbd> : 贴图的亮度。工作方式与 <a href=\"/entity-guide/light\">light</a> 和 <a href=\"/entity-guide/light_spot\">light_spot</a> 中相同。"
+    },
+    {
+      "key": "1b6a2c01c4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Color(replace texture color)</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">_texcolor</kbd> : Leave it empty, so color is auto-generated based on texture color.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>颜色（替换贴图颜色）</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">_texcolor</kbd> : 留空，颜色会根据贴图颜色自动生成。"
+    },
+    {
+      "key": "1461a7e4c2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Inner(bright) angle(90default)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_cone</kbd> : Like in <a href=\"/entity-guide/light_spotlight\">light_spotlight</a>, custom values used to simulate spotlight.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>内（明亮）角度（默认 90）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_cone</kbd> : 与 <a href=\"/entity-guide/light_spotlight\">light_spotlight</a> 中类似，用于模拟聚光灯的自定义数值。"
+    },
+    {
+      "key": "cb3e52a899",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Outer(fading) angle(90default)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_cone2</kbd> : Like in <a href=\"/entity-guide/light_spotlight\">light_spotlight</a>, custom values used to simulate spotlight.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>外圈（渐隐）角度（默认 90）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_cone2</kbd> : 与 <a href=\"/entity-guide/light_spotlight\">light_spotlight</a> 中一样，用于模拟聚光灯的自定义值。"
+    },
+    {
+      "key": "cef136dcd1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Adjust emit scale(1.0default)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_scale</kbd> : When simulating <a href=\"/entity-guide/light_spotlight\">light_spotlight</a>, this is scale value for light emission.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>调整发射缩放（默认 1.0）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_scale</kbd> : 模拟 <a href=\"/entity-guide/light_spotlight\">light_spotlight</a> 时，这是光发射的缩放值。"
+    },
+    {
+      "key": "8eb654d810",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Grid size of sampling</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_chop</kbd> : Grid size of sampling. However lightmap grid cannot be changed. This keyvalue functionality is very limited.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>采样网格大小</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_chop</kbd> : 采样网格大小。不过光照贴图网格无法更改。此键值的功能非常有限。"
+    },
+    {
+      "key": "2792bcfaea",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Dark gap in front of texlight</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">_texlightgap</kbd> : Moves lights out of texture by few units (specified amount or chosen from pre-definied values). It's useful in situations where light leaking out of the brush in opposite direction of light. Example: <img alt=\"\" src=\"/user/pages/03.entity-guide/light_surface/light_surface.jpg\">",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>texlight 前方的暗区间隙</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">_texlightgap</kbd> : 将光源从贴图中向外移出几个单位（可指定数量或从预设值中选择）。当光线从笔刷中泄漏到与光照相反的方向时，这会很有用。示例：<img alt=\"\" src=\"/user/pages/03.entity-guide/light_surface/light_surface.jpg\">"
+    },
+    {
+      "key": "c5ab5ad11e",
+      "src": "<b>\"\"</b> : Default (no gap)",
+      "zh": "<b>\"\"</b> : 默认（无间隙）"
+    },
+    {
+      "key": "b676efecfd",
+      "src": "<b>\"0.0\"</b> : 0.0 - no gap",
+      "zh": "<b>\"0.0\"</b> : 0.0 - 无间隙"
+    },
+    {
+      "key": "9ea032fcfb",
+      "src": "<b>\"3.0\"</b> : 3.0 - small gap",
+      "zh": "<b>\"3.0\"</b> : 3.0 - 小间隙"
+    },
+    {
+      "key": "3773b96a00",
+      "src": "<b>\"12.0\"</b> : 12.0 - large gap",
+      "zh": "<b>\"12.0\"</b> : 12.0 - 大间隙"
+    },
+    {
+      "key": "e47266e441",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fast</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">_fast</kbd> : Determines usage of '-fast' compile parameter for light. Set it to 'Yes' if brightness is low and the face is large.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>快速</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">_fast</kbd> : 决定光照是否使用 '-fast' 编译参数。如果亮度低且面较大，请将其设为 'Yes'。"
+    },
+    {
+      "key": "8d48c50ff4",
+      "src": "<b>\"\"</b> : Auto",
+      "zh": "<b>\"\"</b> : 自动"
+    },
+    {
+      "key": "b1f20941b4",
+      "src": "<b>2</b> : No",
+      "zh": "<b>2</b> : 否"
+    },
+    {
+      "key": "c1cf4abc63",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of light_surface so other entities can trigger it to turn texture lights on and off. Depending on trigger use-type: 'On'- turn light on, 'Off'- turn light off, 'Toggle'- toggle light. Kill-targeting this entity will remove light_surface but won't remove lightstyles (you might want to just turn it off instead).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 light_surface 的名称，以便其他实体触发它以开启或关闭贴图灯光。取决于触发的使用类型：'On'——开启灯光；'Off'——关闭灯光；'Toggle'——切换灯光。用 killtarget 移除此实体将移除 light_surface，但不会移除光照样式（你可能只想将其关闭）。"
+    },
+    {
+      "key": "3268c3a7d7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Appearance (no name allowed)</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">style</kbd> : Allows you to select a light style.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>外观（不允许名称）</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">style</kbd> : 允许你选择一种光照样式。"
+    },
+    {
+      "key": "ec40fed2b9",
+      "src": "<b>\"\" </b> : Normal",
+      "zh": "<b>\"\" </b> : 普通"
+    },
+    {
+      "key": "2ea605eb73",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Appearance</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pattern</kbd> : Allows you to set up a custom appearance of light. To do this, you will have to enter 1 to 64 chars from the alphabet ('a' to 'z'), whereas 'a' stands for being dark and 'z' for very bright. Normal lights' appearances uses 'm'. The program <a href=\"https://twhl.info/wiki/page/VERC:_Custom_Lightstyle_Generator_v1.0\">Custom Lightstyle Generator</a> by Craig \"CRAZG\" McLaren might help you here. Whatever sequence you enter is stepped through at about 8 Hertz. This will only work when a targetname is set. Note that there can be at most 4 different light styles affecting a face in your map. Otherwise, light styles will be discarded from it, causing unrealistic lighting in extreme cases.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义外观</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pattern</kbd> : 允许你设置自定义的光照外观。为此，你需要输入由 1 到 64 个字母（'a' 到 'z'）组成的字符串，其中 'a' 表示最暗，'z' 表示最亮。普通灯光外观使用 'm'。Craig \"CRAZG\" McLaren 编写的程序 <a href=\"https://twhl.info/wiki/page/VERC:_Custom_Lightstyle_Generator_v1.0\">自定义光照样式生成器</a> 可能对你有帮助。你输入的任何序列都会以约 8 赫兹的速率逐步循环。只有在设置了 targetname 时才会生效。注意，一张地图中影响某个面的光照样式最多只能有 4 种。否则，多余的光照样式会被丢弃，极端情况下会导致不真实的光照。"
+    },
+    {
+      "key": "b9636c37c7",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Initially dark</span> : If set, the light emmited from textures will be turned off at map start. This will only work when a targetname is set. This counts as an additional lightstyle. If you have multiple lights by the same name, they will count as one additional lightstyle, even if some of the lights are initially dark while others are not. Note that there can be at most 4 different light styles affecting a face in your map. Otherwise, light styles will be discarded from it, causing unrealistic lighting in extreme cases.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Initially dark</span> : 如果设置，贴图发出的光将在地图开始时关闭。只有在设置了 targetname 时才会生效。这会计为一种额外的光照样式。如果你有多个同名灯光，它们只算作一种额外的光照样式，即使其中一些灯最初是暗的而另一些不是。注意，一张地图中影响某个面的光照样式最多只能有 4 种。否则，多余的光照样式会被丢弃，极端情况下会导致不真实的光照。"
+    },
+    {
+      "key": "045420e865",
+      "src": "The brightness does not work in the same way as in the \"info_texlight\" (it does not scale with texture size) so you don't need to multiply \"Texture brightness\" value to achieve sufficient brightness.",
+      "zh": "其亮度的工作方式与“info_texlight”中的不同（它不会随贴图大小缩放），因此你不需要为了获得足够的亮度而乘以“贴图亮度”值。"
+    },
+    {
+      "key": "0b2e6c10bd",
+      "src": "When you want to set some of the values to '0', you'll need to set them to '0.0' instead. Editor ignores raw '0' value.",
+      "zh": "当你想要将某些值设为“0”时，需要将它们设为“0.0”。编辑器会忽略原始的“0”值。"
+    }
+  ]
+}

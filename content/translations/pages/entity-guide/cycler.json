@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/cycler",
+  "units": [
+    {
+      "key": "59c6d22763",
+      "src": "The cycler entity is used to display models in your map. Its collision hull is solid to bullets and will spill black and white blood. The cycler entity will cycle through the model's animations every time it takes damage, of in case it gets triggered- cycle part of current animation. A better, non-solid alternative to this entity is [item_generic](../item_generic], which allows you to set up your own collisions using clip- or null-textured brushes.",
+      "zh": "cycler 实体用于在地图中显示模型。它的碰撞体对子弹是固体的，并且会溅出黑白相间的血液。cycler 实体每次受到伤害时都会循环播放模型的动画；或者在被触发时，循环播放当前动画的一部分。此实体有一个更好的非固体替代方案：[item_generic](../item_generic]，它允许你使用 clip 贴图或 null 贴图的笔刷来设置自己的碰撞。"
+    },
+    {
+      "key": "9ef110ac11",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of cycler so other entities can trigger it to pause/unpause model. Every trigger use-type works uniformly. Paused model can't be hit to cycle through animations, some current animation frames are skipped instead.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 cycler 的名称，以便其他实体触发它pause/unpause模型。所有触发使用类型的效果都相同。暂停的模型无法通过击中来循环播放动画，而是会跳过当前动画的某些帧。"
+    },
+    {
+      "key": "587f951f0b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Model</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model</kbd> : Specify a valid model-file to display here. Path starts from within modification's folder e.g. 'models/cleansuit_scientist.mdl'",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模型</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model</kbd> : 指定要在此处显示的有效模型文件。路径从模组文件夹内开始，例如 'models/cleansuit_scientist.mdl'"
+    }
+  ]
+}

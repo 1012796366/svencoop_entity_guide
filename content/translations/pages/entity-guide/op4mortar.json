@@ -1,0 +1,75 @@
+{
+  "page": "entity-guide/op4mortar",
+  "units": [
+    {
+      "key": "53fb01a8cb",
+      "src": "A big static mortar which has the mechanical means to turn left/right and change its pitch in order to acquire its target. Can be set to aim and fire automatically or be controllable by players through <a href=\"/entity-guide/func_op4mortarcontroller\">func_op4mortarcontroller</a>. The op4mortar is not solid; you might want to wrap it in a clip brush. It also is indestructible and thus not targeted by its enemies. It shows no HUD information. Its maximum rotation speed is 40 degrees per second for each, pitch and yaw.",
+      "zh": "一种大型固定式迫击炮，具备机械能力来左右转动left/right并改变俯仰角以锁定目标。可以设置为自动瞄准和开火，或由玩家通过 <a href=\"/entity-guide/func_op4mortarcontroller\">func_op4mortarcontroller</a> 控制。op4mortar 不是固体的；你可能需要用 clip 笔刷将它包围起来。它也是不可摧毁的，因此不是其敌人的目标。它不显示任何 HUD 信息。其俯仰和偏航的最大旋转速度均为每秒 40 度。"
+    },
+    {
+      "key": "af4d1715b9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of op4mortar so other entities can trigger it to shoot. Only 'On' trigger use-type is accepted. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 op4mortar 的名称，以便其他实体触发它射击。仅接受 'On' 触发使用类型。可将其设为 Kill 目标。"
+    },
+    {
+      "key": "e5f007f6c8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned op4mortar. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 op4mortar 的类别。想想看，僵尸和人类士兵默认都是玩家的敌人，但彼此也会互相厌恶并攻击。这种关系是由这两种实体类型各自的类别建立的。有关不同类别之间如何反应的完整表格，请参阅 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物类别关系表</a>。"
+    },
+    {
+      "key": "5a2b71e025",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Velocity</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mortar_velocity</kbd> : Speed of the explosive projectile shot by the mortar in units per second. A mortar with high velocity needs to aim higher at the sky than mortars with lower velocity to hit close targets. The mortar won't try using a pitch of less than 45 degrees. A firing angle of 45 degrees provides the greatest distance, under the condition, that there is no air drag and the height at which the object is fired is the same as the height at which the object hits the ground.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mortar_velocity</kbd> : 迫击炮发射的爆炸弹丸的速度，以每秒单位数计。与速度较低的迫击炮相比，速度较高的迫击炮需要以更高的仰角朝天空瞄准才能击中近距离目标。迫击炮不会尝试使用小于 45 度的俯仰角。在无空气阻力且发射点与弹丸触地点高度相同的条件下，45 度的发射角可提供最大射程。"
+    },
+    {
+      "key": "a8f09bdb55",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Horiz MIN</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">h_min</kbd> : Maximum rotation to the left from the given yaw-angle.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>水平 MIN</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">h_min</kbd> : 从给定偏航角向左的最大旋转角度。"
+    },
+    {
+      "key": "4cc29e4386",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Horiz MAX</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">h_max</kbd> : Maximum rotation to the right from the given yaw-angle.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>水平 MAX</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">h_max</kbd> : 从给定偏航角向右的最大旋转角度。"
+    },
+    {
+      "key": "7c37e4bc8f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Min Target Dist</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mindist</kbd> : Minimum distance projectile can travel.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最小目标距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mindist</kbd> : 弹丸可飞行到的最近距离。"
+    },
+    {
+      "key": "68cc5d1aca",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max Target Dist</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxdist</kbd> : Maximum distance projectile can travel.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大目标距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxdist</kbd> : 弹丸可飞行到的最远距离。"
+    },
+    {
+      "key": "a4197735aa",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay between shots (seconds)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">firedelay</kbd> : The delay between shots, in seconds. Minimum accepted by the game is one second, to avoid spamming.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>射击间隔（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">firedelay</kbd> : 射击之间的延迟，以秒为单位。游戏接受的最小值为一秒，以避免刷屏。"
+    },
+    {
+      "key": "2052b6dd78",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Is Player Ally</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">is_player_ally</kbd> : If this op4mortar is set to fire automatically with \"Active\" flag enabled, this defines whether it will handle players as enemies or not. Furthermore, this defines whether players can be damaged by the projectile's explosion in the first place. The firing player can always get hurt.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>是玩家盟友</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">is_player_ally</kbd> : 如果此 op4mortar 在启用 \"Active\" 标记的情况下自动开火，此选项定义它是否将玩家视为敌人。此外，它还决定玩家是否会被弹丸的爆炸所伤害。开火的玩家总是会受伤。"
+    },
+    {
+      "key": "36258d32e6",
+      "src": "<b>0 </b> : No (Default)",
+      "zh": "<b>0 </b> : 否（默认）"
+    },
+    {
+      "key": "93dcf3c9b2",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Active</span> : If set, the mortar will start active and aim and fire automatically. If not set, the op4mortar needs a targetname in order to start off.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Active</span> : 如果设置，迫击炮将初始为激活状态，并自动瞄准和开火。如果未设置，op4mortar 需要一个 targetname 才能启动。"
+    },
+    {
+      "key": "e69abd66f2",
+      "src": "<b>16 </b> : <span style=\"color:#9fc5e8;\">Line of Sight</span> : If set, the op4mortar will only fire if its target is in direct line of sight. Otherwise, it will fire whenever a target is within range, regardless of whether there is a wall blocking the line ('curve') of fire or not.",
+      "zh": "<b>16 </b> : <span style=\"color:#9fc5e8;\">Line of Sight</span> : 如果设置，op4mortar 仅在其目标处于直接视线内时才会开火。否则，只要目标在射程内，它就会开火，无论是否有墙阻挡视线（“弹道”）。"
+    },
+    {
+      "key": "88207b03cf",
+      "src": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Can Control</span> : If set, this op4mortar can be controlled through a <a href=\"/entity-guide/func_op4mortarcontroller\">func_op4mortarcontroller</a>. Obsoletes the \"Active\" flag. Triggering op4mortar will cause it to fire, with respect to its delay between shots.",
+      "zh": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Can Control</span> : 如果设置，此 op4mortar 可通过 <a href=\"/entity-guide/func_op4mortarcontroller\">func_op4mortarcontroller</a> 控制。会使 \"Active\" 标记过时。触发 op4mortar 会使其开火，射击遵循其射击间的延迟。"
+    }
+  ]
+}

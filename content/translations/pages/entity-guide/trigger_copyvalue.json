@@ -1,0 +1,160 @@
+{
+  "page": "entity-guide/trigger_copyvalue",
+  "units": [
+    {
+      "key": "766eb973f2",
+      "src": "Provides options for performing operations on an entity's keyvalue in relation to another keyvalue of another entity. This is a beefier version of <a href=\"/entity-guide/trigger_changevalue\">trigger_changevalue</a>. Supports <a href=\"/entity-guide/custom_keyvalues\">custom keyvalues</a>.",
+      "zh": "提供对某实体的键值进行运算的选项，可结合另一个实体的另一个键值。这是 <a href=\"/entity-guide/trigger_changevalue\">trigger_changevalue</a> 的增强版本。支持<a href=\"/entity-guide/custom_keyvalues\">自定义键值</a>。"
+    },
+    {
+      "key": "dd128b1227",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_copyvalue so other entities can trigger it to apply value change (or enable constant copier when \"Constant\" flag is checked). With \"Constant\" flag enabled the behaviour is based on trigger use-type: 'On'- turn constant copier on, 'Off'- turn constant copier off, 'Toggle'- toggle constant copier. With \"Constant\" flag disabled all use-types are accepted to copy once. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_copyvalue 的名称，以便其他实体触发它来应用值更改（或在勾选 \"Constant\" 标记时启用常量复制器）。启用 \"Constant\" 标记时，行为取决于触发使用类型：'On'——开启常量复制器，'Off'——关闭常量复制器，'Toggle'——切换常量复制器。未启用 \"Constant\" 标记时，接受所有使用类型以复制一次。可设为 Kill 目标。"
+    },
+    {
+      "key": "26438e53ff",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Source entity</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">netname</kbd> : Name of an entity to provide a source keyvalue for the operation.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>源实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">netname</kbd> : 为操作提供源键值的实体的名称。"
+    },
+    {
+      "key": "1b0543cb9e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Source key</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszSrcValueName</kbd> : Name of the source entity's keyvalue - the keyvalue which shall play the later part in the operation.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>源键</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszSrcValueName</kbd> : 源实体的键值名称，也就是在操作中处于后一个位置的键值。"
+    },
+    {
+      "key": "2f9e7b884c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Destination entity</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of the one entity to have a keyvalue altered.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要修改其键值的那个实体的名称。"
+    },
+    {
+      "key": "deccdc3ed2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Destination key</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszDstValueName</kbd> : Name of the keyvalue to be written on the destination entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标键</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszDstValueName</kbd> : 要写入目标实体的键值名称。"
+    },
+    {
+      "key": "cc08a098f2",
+      "src": "<b>9 </b> : Direction to Angles",
+      "zh": "<b>9 </b> : 方向转角度"
+    },
+    {
+      "key": "5ddb5a60ff",
+      "src": "<b>10 </b> : Angles to Direction",
+      "zh": "<b>10 </b> : 角度转方向"
+    },
+    {
+      "key": "87f5d08660",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Float-to-string/-int conversion</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iFloatConversion</kbd> : Specify how floats should be written to strings or converted into integers.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Float-to-string/-int 转换</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iFloatConversion</kbd> : 指定浮点数应如何写入字符串或转换为整数。"
+    },
+    {
+      "key": "2e8cb79771",
+      "src": "<b>0 </b> : 6 decimal places (Default)",
+      "zh": "<b>0 </b> : 6 位小数（默认）"
+    },
+    {
+      "key": "94cb2c3fa4",
+      "src": "<b>1 </b> : 5 d. p., rounded to 5 d. p.",
+      "zh": "<b>1 </b> : 5 位小数，四舍五入到 5 位小数"
+    },
+    {
+      "key": "192f4b220a",
+      "src": "<b>4 </b> : 4 d. p., rounded to 4 d. p.",
+      "zh": "<b>4 </b> : 4 位小数，四舍五入到 4 位小数"
+    },
+    {
+      "key": "deb33210c3",
+      "src": "<b>7 </b> : 3 d. p., rounded to 3 d. p.",
+      "zh": "<b>7 </b> : 3 位小数，四舍五入到 3 位小数"
+    },
+    {
+      "key": "81f898631d",
+      "src": "<b>10 </b> : 2 d. p., rounded to 2 d. p.",
+      "zh": "<b>10 </b> : 2 位小数，四舍五入到 2 位小数"
+    },
+    {
+      "key": "a7a1f27508",
+      "src": "<b>13 </b> : 1 d. p., rounded to 1 d. p.",
+      "zh": "<b>13 </b> : 1 位小数，四舍五入到 1 位小数"
+    },
+    {
+      "key": "b195b2673f",
+      "src": "<b>16 </b> : Integer, rounded",
+      "zh": "<b>16 </b> : 整数，四舍五入"
+    },
+    {
+      "key": "e8af7bcf57",
+      "src": "<b>17 </b> : Integer, rounded up",
+      "zh": "<b>17 </b> : 整数，向上取整"
+    },
+    {
+      "key": "78a1078cd1",
+      "src": "<b>18 </b> : Integer, rounded down",
+      "zh": "<b>18 </b> : 整数，向下取整"
+    },
+    {
+      "key": "e9649cb197",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigonometric funcs. I/O</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_trigonometricBehaviour</kbd> : When using trigonometric or arc-functions, use this to specify what measure you are using as input, or which measure you expect as output (when using arc-functions).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>三角函数 I/O</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_trigonometricBehaviour</kbd> : 使用三角函数或反三角函数时，用此项指定你使用的输入度量，或你期望的输出度量（使用反三角函数时）。"
+    },
+    {
+      "key": "0ee217d472",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Append spaces (for strings)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iAppendSpaces</kbd> : When the destination keyvalue is a string and you are setting it or appending to it, this specifies how many spaces to append to the end of the new string. This was implemented because Valve Hammer Editor cuts trailing spaces in keyvalues.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>追加空格（用于字符串）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iAppendSpaces</kbd> : 当目标键值是字符串且你正在设置或追加它时，此选项指定要在新字符串末尾追加多少个空格。之所以这样实现，是因为 Valve Hammer Editor 会截掉键值末尾的空格。"
+    },
+    {
+      "key": "9c46e0cf78",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger after action</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">message</kbd> : Entity to trigger after the operation. This is very useful when you require a logic chain of operations to achieve a specific effect, e.g. assemble a message for a game_text entity to print. This will also be triggered for every interval in constant mode, when set. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>动作后触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">message</kbd> : 操作完成后要触发的实体。当你需要一连串逻辑操作来实现特定效果时（例如为 game_text 实体拼接一条要显示的消息），这非常有用。在常量模式下设置后，每个间隔也会触发它。触发使用类型为“切换”。"
+    },
+    {
+      "key": "533251f591",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Copy-interval (seconds)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">dmg</kbd> : When using constant mode, use this to specify the delay between intervals where the trigger_copyvalue performs its operation, in seconds. This defaults to 0.0 seconds, meaning once every server frame.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>复制间隔（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">dmg</kbd> : 使用常量模式时，用此项指定 trigger_copyvalue 执行操作的间隔之间的延迟，以秒计。默认为 0.0 秒，即每个服务器帧一次。"
+    },
+    {
+      "key": "c585075bfa",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Constant</span> : Makes trigger_copyvalue toggleable, and perform the specified operation on the destination keyvalue on every update interval (See \"Copy-interval (seconds)\" below) while it is activated.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Constant</span> : 使 trigger_copyvalue 可切换，并在其激活期间，在每个更新间隔（参见下方的 \"Copy-interval (seconds)\"）对目标键值执行指定的操作。"
+    },
+    {
+      "key": "20df92d409",
+      "src": "<b>16 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : Causes this entity to be enabled from level load onward, this only makes sense in combination with \"Constant\".",
+      "zh": "<b>16 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : 使此实体从关卡加载开始便处于启用状态；这仅在与 \"Constant\" 组合时才有意义。"
+    },
+    {
+      "key": "bf86ace828",
+      "src": "<b>128 </b> : <span style=\"color:#9fc5e8;\">Multiple destinations</span> : Causes trigger_copyvalue to affect all destination entities instead of only the first one found.",
+      "zh": "<b>128 </b> : <span style=\"color:#9fc5e8;\">Multiple destinations</span> : 使 trigger_copyvalue 影响所有目标实体，而不仅仅找到的第一个。"
+    },
+    {
+      "key": "dc7ef5c9bf",
+      "src": "When source keyvalue type is a vector and destination keyvalue type is a float or integer, the length of the vector will be used for operation. Any vector-extents excluded with spawnflags will not contribute to the length. If only one vector-extent is used, it will be transmitted directly, meaning the original value, not the length/absolute value of it.",
+      "zh": "当源键值类型为向量而目标键值类型为浮点数或整数时，将使用向量的长度进行运算。被 spawnflags 排除的向量分量不会计入长度。如果只使用一个向量分量，则会直接传递它，即原始值，而不是它的 length/absolute 值。"
+    },
+    {
+      "key": "81a73b66f7",
+      "src": "The spawnflags to exclude vector-dimensions affect source and destination keyvalue. When you set the value of a float or integer to a vector, only those vector-extents not excluded will be set to the value of the float/integer.",
+      "zh": "用于排除向量维度的 spawnflags 会同时影响源键值和目标键值。当你将浮点数或整数的值设置给向量时，只有未被排除的向量分量会被设为 float/integer. 的值"
+    },
+    {
+      "key": "9c1867cde0",
+      "src": "\"Direction to Angles\" and \"Angles to Direction\" are useful if you want to move something in the direction it's facing or force players to look in the direction of a train they are on. It's also very useful when you want to glue one entity to another and have it rotate around it. Direction vector is outputted normalized, meaning with a total length of exactly 1 unit.",
+      "zh": "“方向转角度”和“角度转方向”在你想要让某物沿其朝向移动，或强制玩家看向其所乘列车的方向时很有用。当你想要将一个实体附着到另一个实体上并让它围绕后者旋转时，它也非常有用。输出的方向向量是归一化的，即总长度恰好为 1。"
+    },
+    {
+      "key": "a260302a70",
+      "src": "You cannot copy the model from one brush entity to another brush entity, because additional actions are required for that to work. Use <a href=\"/entity-guide/trigger_changemodel\">trigger_changemodel</a> for that instead.",
+      "zh": "你不能将模型从一个笔刷实体复制到另一个笔刷实体，因为那需要额外的操作才能生效。请改用 <a href=\"/entity-guide/trigger_changemodel\">trigger_changemodel</a>。"
+    },
+    {
+      "key": "7998b02283",
+      "src": "Writing to strings currently does continuously eat away at server memory because of how Valve did string-\"management\" in the Goldsource-engine; that means strings you have set remain in server memory unless it restarts, eventually causing memory to be full and the server to shut down. While this is rather obsolete (strings don't need much memory), try not to write them THAT often, e.g. not every server frame when in constant mode, but only every 0.3 seconds, at least when you assemble larger strings.",
+      "zh": "目前，向字符串写入会持续消耗服务器内存，这是 Valve 在 Goldsource 引擎中处理字符串“管理”的方式所致；这意味着你设置的字符串会留在服务器内存中，除非服务器重启，最终会导致内存占满并使服务器关闭。虽然这已经相当过时（字符串并不需要太多内存），但尽量不要 THAT 频繁地写入它们，例如在常量模式下不要每个服务器帧都写，而是至少间隔 0.3 秒，尤其是在拼接较大的字符串时。"
+    },
+    {
+      "key": "c01851a3ad",
+      "src": "Constant mode with \"Start On\" doesn't work. Use delayed <a href=\"/entity-guide/trigger_auto\">trigger_auto</a> instead to activate this entity on map start.",
+      "zh": "带有 \"Start On\" 的常量模式不起作用。请改用带延迟的 <a href=\"/entity-guide/trigger_auto\">trigger_auto</a> 来在地图开始时激活此实体。"
+    }
+  ]
+}

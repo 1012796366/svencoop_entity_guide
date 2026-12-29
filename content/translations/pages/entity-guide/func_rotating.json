@@ -1,0 +1,150 @@
+{
+  "page": "entity-guide/func_rotating",
+  "units": [
+    {
+      "key": "bfac0376ac",
+      "src": "A brush entity, which rotates constantly. Can be disabled and enabled, at which it may accelerate/decelerate. Requires origin brush around which entity rotates.",
+      "zh": "一种持续旋转的笔刷实体。可以禁用它并将其重新启用，此时它可能会 accelerate/decelerate. 实体围绕 origin 笔刷旋转，因此需要有一个 origin 笔刷。"
+    },
+    {
+      "key": "82bfca2150",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_rotating so other entities can trigger it to start or stop it. Behaviour, when triggered, depends on \"Obey Trigger Mode\" value. See \"Obey Trigger Mode\" for more details on how func_rotating behaves depending on selected mode. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_rotating 的名称，以便其他实体触发它来启动或停止它。被触发时的行为取决于“遵循触发模式”的值。有关 func_rotating 在不同所选模式下的行为详情，请参阅“遵循触发模式”。可以被“移除目标”指定。"
+    },
+    {
+      "key": "519670516b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Rotation Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Rotation speed in degrees per second. E.g., '360' would make it do one whole turn per second, regardless of its size.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>旋转速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : 旋转速度，单位为度每秒。例如，'360' 使它无论大小如何，每秒都完整转一圈。"
+    },
+    {
+      "key": "34ea01c551",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Volume (10 = loudest)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">volume</kbd> : Set the volume of the sound emitted by the func_rotating. Volume value ranges from 0 to 10.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音量 (10 = 最响)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">volume</kbd> : 设置 func_rotating 发出音效的音量。音量值范围为 0 到 10。"
+    },
+    {
+      "key": "28e929b626",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Friction (0 - 100%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">fanfriction</kbd> : Set the friction to be used when the \"Acc/Dcc\" flag is set. Ranges from 0 to 100. Avoid 0 and 100. Theoretically, greater friction means longer spin-up time and shorter spin-down time. However, in game, greater friction means faster spin-up time and faster spin-down time.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>摩擦力 (0 - 100%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">fanfriction</kbd> : 设置启用 \"Acc/Dcc\" 标记时使用的摩擦力。范围为 0 到 100。请避免使用 0 和 100。理论上，摩擦力越大，加速时间越长、减速时间越短。但在游戏中，摩擦力越大，加速和减速时间都越短。"
+    },
+    {
+      "key": "b54b204b75",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fan Sounds</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">sounds</kbd> : Set the sound to be played while the func_rotating is activated.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>风扇音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">sounds</kbd> : 设置 func_rotating 激活期间播放的音效。"
+    },
+    {
+      "key": "33285a1b31",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Fast Whine\"><source src=\"/user/pages/03.entity-guide/audio/fan1.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Fast Whine\"><source src=\"/user/pages/03.entity-guide/audio/fan1.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "87ea85481f",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Slow Rush\"><source src=\"/user/pages/03.entity-guide/audio/fan2.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Slow Rush\"><source src=\"/user/pages/03.entity-guide/audio/fan2.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "bbc1fafc90",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Medium Rickety\"><source src=\"/user/pages/03.entity-guide/audio/fan3.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Medium Rickety\"><source src=\"/user/pages/03.entity-guide/audio/fan3.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "c1a71caf3b",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Fast Beating\"><source src=\"/user/pages/03.entity-guide/audio/fan4.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Fast Beating\"><source src=\"/user/pages/03.entity-guide/audio/fan4.wav?loading=auto\">你的浏览器不支持 audio 标签。</audio>"
+    },
+    {
+      "key": "05e19af4b6",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Slow Smooth\"><source src=\"/user/pages/03.entity-guide/audio/fan5.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Slow Smooth\"><source src=\"/user/pages/03.entity-guide/audio/fan5.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "d80f6607ae",
+      "src": "<span style=\"color:#9fc5e8;\"><b>WAV Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">message</kbd> : Allows you to specify a custom rotation-sound.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>WAV 名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">message</kbd> : 允许你指定自定义的旋转音效。"
+    },
+    {
+      "key": "b81681caf3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Obey Trigger Mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iObeyTriggerMode</kbd> : Controls how func_rotating behave when triggered with different use-types.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>遵循触发模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iObeyTriggerMode</kbd> : 控制通过不同使用类型触发时 func_rotating 的行为。"
+    },
+    {
+      "key": "7c1dd11321",
+      "src": "<b>0 </b> : No : 'Off', 'On' and 'Toggle'- toggle rotating.",
+      "zh": "<b>0 </b> : 否 : 'Off'、'On' 和 'Toggle'——切换旋转状态。"
+    },
+    {
+      "key": "eed59e96bf",
+      "src": "<b>1 </b> : Yes : 'On'- start rotating, 'Off'- stop rotating, 'Toggle'- toggle rotating.",
+      "zh": "<b>1 </b> : 是 : 'On'——开始旋转，'Off'——停止旋转，'Toggle'——切换旋转状态。"
+    },
+    {
+      "key": "3a130c8284",
+      "src": "<span style=\"color:#9fc5e8;\"><b>X Y Z - Move here after lighting</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">spawnorigin</kbd> : This will move func_rotating to specified position on map start, preserving the lightning from original position.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>X Y Z - 光照计算后移动到这里</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">spawnorigin</kbd> : 这会在地图开始时将 func_rotating 移动到指定位置，并保留原位置的光照。"
+    },
+    {
+      "key": "32d38c36b6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage inflicted when blocked</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : Set the amount of damage to inflict on the object blocking the func_rotation's rotation.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>被阻挡时造成的伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : 设置对阻挡 func_rotation 旋转的物体造成的伤害量。"
+    },
+    {
+      "key": "d54c5abe68",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start ON</span> : If set, this func_rotating starts enabled.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start ON</span> : 如果设置，此 func_rotating 启动时即处于启用状态。"
+    },
+    {
+      "key": "5309096f97",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Reverse Direction</span> : If set, this inverts the rotation direction.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Reverse Direction</span> : 设置后，这会反转旋转方向。"
+    },
+    {
+      "key": "75c0da3050",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">X Axis</span> : If set, this will rotate around the x-axis.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">X Axis</span> : 设置后，它会绕 x 轴旋转。"
+    },
+    {
+      "key": "4289da3ee8",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Y Axis</span> : If set, this will rotate around the y-axis.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Y Axis</span> : 设置后，它会绕 y 轴旋转。"
+    },
+    {
+      "key": "7342e68b2a",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Acc/Dcc</span> : If set, the func_rotating will smoothly accelerate and decelerate when turned on/off, based on the friction value.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Acc/Dcc</span> : 设置后，func_rotating 在被 on/off 时会根据摩擦力值平滑地加速和减速。"
+    },
+    {
+      "key": "4bf3797c56",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fan Pain</span> : If set, the func_rotating will inflict damage when touched, instead of only when blocked by something.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fan Pain</span> : 设置后，func_rotating 会在被触碰时造成伤害，而不仅仅是在被物体阻挡时。"
+    },
+    {
+      "key": "e469693be4",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Not Solid</span> : Removes solidity from this func_rotating, making it harmless.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Not Solid</span> : 移除此 func_rotating 的固体属性，使其无害。"
+    },
+    {
+      "key": "2c02b8daa6",
+      "src": "<b>128</b> : <span style=\"color:#9fc5e8;\">Small Radius</span> : Small sound radius, about ~384 units. Can be combined with \"Medium radius\" and \"Large radius\".",
+      "zh": "<b>128</b> : <span style=\"color:#9fc5e8;\">Small Radius</span> : 较小的音效半径，约 384 个单位。可与“中等半径”和“大半径”组合使用。"
+    },
+    {
+      "key": "f649b825af",
+      "src": "<b>256</b> : <span style=\"color:#9fc5e8;\">Medium Radius</span> : Medium sound radius, about ~768 units. Can be combined with \"Small radius\" and \"Large radius\".",
+      "zh": "<b>256</b> : <span style=\"color:#9fc5e8;\">Medium Radius</span> : 中音效半径，约 768 个单位。可与“小半径”和“大半径”组合使用。"
+    },
+    {
+      "key": "d8fb4b3794",
+      "src": "<b>512</b> : <span style=\"color:#9fc5e8;\">Large Radius</span> : Large sound radius, about ~1536 units. Can be combined with \"Small radius\" and \"Medium radius\".",
+      "zh": "<b>512</b> : <span style=\"color:#9fc5e8;\">Large Radius</span> : 大音效半径，约 1536 个单位。可与“小半径”和“中半径”组合使用。"
+    },
+    {
+      "key": "2d01653897",
+      "src": "Func_rotating won't react to frequent triggering properly. It might stay in whatever state it is when triggered consecutively.",
+      "zh": "Func_rotating 无法正确响应频繁触发。连续触发时，它可能会停留在当时的任意状态。"
+    },
+    {
+      "key": "2fd68e134b",
+      "src": "The entity might start to behave unexpectedly after many rotations. You can fix this by performing a modulo 360.0 operation on it's angles using a trigger_copyvalue.",
+      "zh": "经过多次旋转后，该实体可能会开始出现异常行为。你可以使用 trigger_copyvalue 对其角度执行对 360.0 取模的运算来修复。"
+    }
+  ]
+}

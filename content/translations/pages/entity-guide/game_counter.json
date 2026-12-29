@@ -1,0 +1,60 @@
+{
+  "page": "entity-guide/game_counter",
+  "units": [
+    {
+      "key": "51240e4e43",
+      "src": "This is a logic entity which will trigger its target after being triggered a specified amount of times. Toggle-trigger and on-trigger will cause it to count up by 1. Off-trigger will cause it to count down by 1. An equivalent of this entity can be created through the usage of <a href=\"/entity-guide/trigger_condition\">trigger_condition</a> and <a href=\"/entity-guide/trigger_condition\">trigger_changevalue</a>.",
+      "zh": "这是一个逻辑实体，在被触发指定次数后会触发其目标。切换触发和开启触发会使计数加 1，关闭触发会使计数减 1。通过 <a href=\"/entity-guide/trigger_condition\">trigger_condition</a> 和 <a href=\"/entity-guide/trigger_condition\">trigger_changevalue</a> 可以创建与之等效的实体。"
+    },
+    {
+      "key": "6839e0515e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of game_counter so other entities can trigger it to increase or decrease counter. Depending on trigger use-type: 'On' or 'Toggle'- increase counter by one, 'Off'- decrease counter by one. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 game_counter 的名称，以便其他实体触发它来增加或减少计数器。根据触发使用类型：'On' 或 'Toggle' 会使计数器加一，'Off' 会使计数器减一。可以被“移除目标”指定。"
+    },
+    {
+      "key": "9d4b8b91f7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when counter hits it's limit value, or goes above this limit when 'Fire if over limit' flag is selected. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 当计数器达到限制值，或选中“超过限制时触发”标记而超过该限制时要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "e761a00b0b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when counter hits it's limit value.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 当计数器达到限制值时要移除的实体。"
+    },
+    {
+      "key": "963a63e596",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) locks this game_counter. If master is specified the game_counter will be disabled and it will not count up/down when triggered. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the game_counter will be unlocked. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes locked again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 会（暂时）锁定此 game_counter 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，game_counter 将被禁用，被触发时不会计数 up/down。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体由所有可能的输入触发 triggered/being 时，game_counter 将被解锁。当 <a href=\"/entity-guide/multisource\">multisource</a> 失去至少一个输入信号时，实体会再次被锁定。"
+    },
+    {
+      "key": "1eda46c4f9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Initial Value</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frags</kbd> : Starting value of entity. It's also current value when accessing it through other entities like <a href=\"/entity-guide/trigger_copyvalue\">trigger_copyvalue</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>初始值</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frags</kbd> : 实体的起始值。通过 <a href=\"/entity-guide/trigger_copyvalue\">trigger_copyvalue</a> 等其他实体访问它时，这也是当前值。"
+    },
+    {
+      "key": "56fb0fb4a6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Limit Value</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : Required value to trigger target.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>限制值</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : 触发目标所需的数值。"
+    },
+    {
+      "key": "68a1d73b2c",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Remove On fire</span> : Remove entity after firing.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Remove On fire</span> : 触发后移除实体。"
+    },
+    {
+      "key": "cdde135cb2",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Reset On fire</span> : Reset entity Initial value after triggered.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Reset On fire</span> : 触发后将实体重置为初始值。"
+    },
+    {
+      "key": "8c918e966d",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">Fire if over limit</span> : Trigger a target when initial value is higher than limit value.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">Fire if over limit</span> : 当初始值高于限制值时触发目标。"
+    },
+    {
+      "key": "83d880e6f8",
+      "src": "When target is set to ambient_generic, the game_counter need to receive twice more inputs than normal, unless \"Fire if over limit\" spawnflag is selected.",
+      "zh": "当目标设为 ambient_generic 时，game_counter 需要接收正常情况两倍的输入，除非选中“超过限制时触发”生成标记。"
+    }
+  ]
+}

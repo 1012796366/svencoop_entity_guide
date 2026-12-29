@@ -1,2 +1,25 @@
-批次总数 59；通过 59；失败 0；单元 4674/4674；合计 problems=0；warnings=8
+译文校验
+单元 4678（共享 799 / 按页 3879）· 零散文本 82 · 页面覆盖 0 · 文件 328
+problems=0 warnings=20
 
+--- warnings ---
+pages/entity-guide/ambient_generic.json 3f1b34aeb5 [english?] 译文似乎保留了大量英文词：radius, medium, radius', play, everywhere'
+pages/entity-guide/entity_cvars.json 754dfc6aac [english?] 译文似乎保留了大量英文词：alien, grunt, health, punch, distance, melee, berserker, hornet
+pages/entity-guide/entity_cvars.json 9e169d0622 [english?] 译文似乎保留了大量英文词：baby, health, slash, fire, stomp
+pages/entity-guide/entity_cvars.json fcd175df33 [english?] 译文似乎保留了大量英文词：gonarch, health, slash, blast, radius
+pages/entity-guide/entity_cvars.json 48f78c6bed [english?] 译文似乎保留了大量英文词：health, slash, fire, stomp
+pages/entity-guide/entity_cvars.json 6422309a93 [english?] 译文似乎保留了大量英文词：kingpin, health, blast, plasma, melee
+pages/entity-guide/entity_cvars.json d82c0ead2f [english?] 译文似乎保留了大量英文词：pitdrone, health, bite, whip
+pages/entity-guide/env_sentence.json e4d5177c92 [english?] 译文似乎保留了大量英文词：unlocked, maximum, power, hazard, zone, immediately
+pages/entity-guide/func_door.json 961423afa5 [english?] 译文似乎保留了大量英文词：instant, break, breakable, yes', weapon
+pages/entity-guide/func_door.json 47635dc07e [english?] 译文似乎保留了大量英文词：info, breakable, yes', show
+pages/entity-guide/func_water.json 7a2c40228a [english?] 译文似乎保留了大量英文词：instant, break, breakable, yes', weapon
+pages/entity-guide/func_water.json 360c84f6c8 [english?] 译文似乎保留了大量英文词：info, breakable, yes', show
+pages/entity-guide/path_track.json 0809256f97 [english?] 译文似乎保留了大量英文词：disabled, path, branch, reverse
+pages/entity-guide/path_waypoint.json 13e56722d3 [english?] 译文似乎保留了大量英文词：maximum, occupant', animation, departure, animation'
+shared.json 1ff30ce0b9 [english?] 译文似乎保留了大量英文词：pass, ignore, triggers, yes'
+shared.json 375211e576 [english?] 译文似乎保留了大量英文词：pass, ignore, drop, triggers, yes', items
+shared.json ca5a6d1998 [english?] 译文似乎保留了大量英文词：pass, ignore, return, triggers, yes', items
+shared.json 778c1f6c3b [english?] 译文似乎保留了大量英文词：pass, ignore, destroy, triggers, yes', items
+shared.json 944cf0f729 [english?] 译文似乎保留了大量英文词：instant, break, weapon, breakable, yes'
+shared.json 345994657b [english?] 译文似乎保留了大量英文词：angles, pitch, roll, origin

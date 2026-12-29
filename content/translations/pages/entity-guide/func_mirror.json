@@ -1,0 +1,50 @@
+{
+  "page": "entity-guide/func_mirror",
+  "units": [
+    {
+      "key": "c3897df7eb",
+      "src": "Func_mirror is experimental entity that simulates mirror on a brush surfaces with textures of your choice. This entity can be freely triggered to enable/disable rendering. Mirror also supports any movement type (by <a href=\"/entity-guide/trigger_setorigin\">trigger_setorigin</a>).",
+      "zh": "Func_mirror 是一种实验性实体，可在带有你自选贴图的笔刷表面上模拟镜子。此实体可以自由触发，以 enable/disable 渲染。镜子还支持任何移动类型（通过 <a href=\"/entity-guide/trigger_setorigin\">trigger_setorigin</a>）。"
+    },
+    {
+      "key": "3507205787",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_mirror so other entities can trigger it to enable or disable it. Depending on trigger use-type: 'On'- enable mirror, 'Toggle'- toggle mirror, 'Off'- disable mirror. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_mirror 的名称，使其他实体可以触发它来启用或禁用它。根据触发的使用类型：“开启”会启用镜子，“切换”会切换镜子，“关闭”会禁用镜子。可通过“移除目标”移除。"
+    },
+    {
+      "key": "4552cdae13",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in func_mirror.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 func_mirror 中不起作用。"
+    },
+    {
+      "key": "2858e082d9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Zoom</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zoom</kbd> : Scales image the func_mirror is displaying.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>缩放</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zoom</kbd> : 缩放 func_mirror 正在显示的图像。"
+    },
+    {
+      "key": "becb4f8949",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max FPS</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">fps</kbd> : Target frames per second rendered by this func_mirror. Decreasing improves performance.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大 FPS</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">fps</kbd> : 此 func_mirror 渲染的目标每秒帧数。降低该值可提升性能。"
+    },
+    {
+      "key": "903dd88c1f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Min Render Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mindist</kbd> : Minimum render distance in which func_mirror is rendering. Leave empty or set to 0 for no minimum distance threshold.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最小渲染距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mindist</kbd> : func_mirror 进行渲染的最小距离。留空或设为 0 表示不设最小距离阈值。"
+    },
+    {
+      "key": "f832cb90ee",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max Render Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxdist</kbd> : Maximum render distance in which func_mirror is rendering. Leave empty or set to 0 for infinite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大渲染距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxdist</kbd> : func_mirror 进行渲染的最大距离。留空或设为 0 表示无限。"
+    },
+    {
+      "key": "60b1243da7",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Disabled</span> : If selected, func_mirror need to be enabled.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Disabled</span> : 如果选中，func_mirror 需要被启用。"
+    },
+    {
+      "key": "73440b3e94",
+      "src": "Mirrors can be moved an rotated by <a href=\"/entity-guide/trigger_setorigin\">trigger_setorigin</a>. In that case remember to tie origin brush to func_mirror.",
+      "zh": "镜子可以通过 <a href=\"/entity-guide/trigger_setorigin\">trigger_setorigin</a> 进行移动和旋转。在这种情况下，请记得将 origin 笔刷绑定到 func_mirror。"
+    }
+  ]
+}

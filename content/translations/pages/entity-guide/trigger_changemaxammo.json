@@ -1,0 +1,155 @@
+{
+  "page": "entity-guide/trigger_changemaxammo",
+  "units": [
+    {
+      "key": "d2c83a4a96",
+      "src": "This entity, when triggered, changes maximum ammo amount of selected ammo type, also allows to replenish ammo to maximum.",
+      "zh": "此实体被触发时会更改所选弹药类型的最大弹药量，也允许将弹药补充至最大值。"
+    },
+    {
+      "key": "4428049a59",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_changemaxammo so other entities can trigger it to change max ammo. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_changemaxammo 的名称，使其他实体可以触发它来更改最大弹药。所有触发使用类型的效果都相同。可通过“移除目标”移除。"
+    },
+    {
+      "key": "94df7bc433",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger after fire</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger whenever trigger_changemaxammo is triggered. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>开火后触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 每当 trigger_changemaxammo 被触发时要触发的实体。触发使用类型为“切换”。"
+    },
+    {
+      "key": "a550886309",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Ammo name</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">message</kbd> : Choose ammo type to change ammo limit from drop-down menu.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>弹药名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">message</kbd> : 从下拉菜单中选择要更改弹药上限的弹药类型。"
+    },
+    {
+      "key": "2017978931",
+      "src": "<b>\"9mm\" </b> : 9mm Rounds",
+      "zh": "<b>\"9mm\" </b> : 9mm 弹药"
+    },
+    {
+      "key": "1a6fc2bc9f",
+      "src": "<b>\"bolts\" </b> : Crossbow Bolts",
+      "zh": "<b>\"bolts\" </b> : 弩箭"
+    },
+    {
+      "key": "951ae6ea93",
+      "src": "<b>\"357\" </b> : .357 Rounds",
+      "zh": "<b>\"357\" </b> : .357 子弹"
+    },
+    {
+      "key": "667c1fef0d",
+      "src": "<b>\"uranium\" </b> : Uranium Ammo",
+      "zh": "<b>\"uranium\" </b> : 铀弹药"
+    },
+    {
+      "key": "0cd1bb8519",
+      "src": "<b>\"Hand Grenade\" </b> : Hand Grenades",
+      "zh": "<b>\"Hand Grenade\" </b> : 手榴弹"
+    },
+    {
+      "key": "e39a67efe7",
+      "src": "<b>\"Hornets\" </b> : Hornets",
+      "zh": "<b>\"Hornets\" </b> : 黄蜂"
+    },
+    {
+      "key": "9f34e81579",
+      "src": "<b>\"556\" </b> : 5.56 Rounds",
+      "zh": "<b>\"556\" </b> : 5.56 子弹"
+    },
+    {
+      "key": "4a59b70731",
+      "src": "<b>\"ARgrenades\" </b> : AR Grenades",
+      "zh": "<b>\"ARgrenades\" </b> : AR 榴弹"
+    },
+    {
+      "key": "0e8a44af95",
+      "src": "<b>\"health\" </b> : Health (Medkit Ammo)",
+      "zh": "<b>\"health\" </b> : 生命值（医疗包弹药）"
+    },
+    {
+      "key": "a15265bae8",
+      "src": "<b>\"rockets\" </b> : Rockets",
+      "zh": "<b>\"rockets\" </b> : 火箭弹"
+    },
+    {
+      "key": "cfba849b5a",
+      "src": "<b>\"Satchel Charge\" </b> : Satchel Charges",
+      "zh": "<b>\"Satchel Charge\" </b> : 炸药包"
+    },
+    {
+      "key": "0d921491e1",
+      "src": "<b>\"shock charges\" </b> : Shock Rifle Ammo",
+      "zh": "<b>\"shock charges\" </b> : 电击步枪弹药"
+    },
+    {
+      "key": "5bfbf418e6",
+      "src": "<b>\"buckshot\" </b> : Shotgun Ammo",
+      "zh": "<b>\"buckshot\" </b> : 霰弹枪弹药"
+    },
+    {
+      "key": "1321f6696c",
+      "src": "<b>\"m40a1\" </b> : Sniper Rifle Ammo",
+      "zh": "<b>\"m40a1\" </b> : 狙击步枪弹药"
+    },
+    {
+      "key": "bee64e984c",
+      "src": "<b>\"sporeclip\" </b> : Spore Launcher Ammo",
+      "zh": "<b>\"sporeclip\" </b> : 孢子发射器弹药"
+    },
+    {
+      "key": "7083e8b918",
+      "src": "<b>\"Snarks\" </b> : Snarks",
+      "zh": "<b>\"Snarks\" </b> : 斯纳克"
+    },
+    {
+      "key": "4288b1fece",
+      "src": "<b>\"Trip Mine\" </b> : Trip Mines",
+      "zh": "<b>\"Trip Mine\" </b> : 绊雷"
+    },
+    {
+      "key": "ed1eb295d8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Value to use</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iMaxAmmo</kbd> : Value to use along with \"Change max ammo mode\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>使用的数值</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iMaxAmmo</kbd> : 与“更改最大弹药模式”一起使用的数值。"
+    },
+    {
+      "key": "c032ce1cd3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Change Max Ammo Mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_Mode</kbd> : Set up the way the new ammo limit is modified.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>更改最大弹药模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_Mode</kbd> : 设置修改新弹药上限的方式。"
+    },
+    {
+      "key": "4462209ea2",
+      "src": "<b>0 </b> : Set : \"Value to use\" is now maximum ammo amount.",
+      "zh": "<b>0 </b> : 设置 : “Value to use”现在是最大弹药量。"
+    },
+    {
+      "key": "ed2c149c0d",
+      "src": "<b>1 </b> : Reset : \"Value to use\" is added to the current maximum ammo amount.",
+      "zh": "<b>1 </b> : 重置 : “使用的数值”会加到当前最大弹药量上。"
+    },
+    {
+      "key": "271041d752",
+      "src": "<b>2 </b> : Add : \"Value to use\" is subtracted from the current maximum ammo amount.",
+      "zh": "<b>2 </b> : 增加 : 从当前最大弹药量中减去“要使用的值”。"
+    },
+    {
+      "key": "05892e66cd",
+      "src": "<b>3 </b> : Subtract : Maximum ammo amount is reverted to it's default value.",
+      "zh": "<b>3 </b> : 减少 : 最大弹药量会恢复为其默认值。"
+    },
+    {
+      "key": "65efa08c2f",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">All players</span> : Apply new ammo limit rules to all players (normally, the amount affects only '!activator').",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">All players</span> : 将新的弹药上限规则应用于所有玩家（通常情况下，此数值只影响 '!activator'）。"
+    },
+    {
+      "key": "1776f1dcde",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Remove excess ammo</span> : Remove ammo limit completely.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Remove excess ammo</span> : 完全移除弹药上限。"
+    },
+    {
+      "key": "0f766d3eef",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Set ammo to new max</span> : Replenishes player(s) ammo to maximum.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Set ammo to new max</span> : 将玩家的弹药补充到最大值。"
+    }
+  ]
+}

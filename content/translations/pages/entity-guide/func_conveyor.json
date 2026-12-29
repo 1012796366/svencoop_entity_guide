@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/func_conveyor",
+  "units": [
+    {
+      "key": "e6f0ff1320",
+      "src": "The func_conveyor entity is a visible and by default also solid entity used to represent conveyor bands in appearance and function, but can also be used for different purposes, e.g. a water-stream/river. The yaw of the angles-keyvalue specifies the direction of texture moving. Any textures with names beginning with \"SCROLL\" (case-insensitive) will then scroll into that direction. However, notice that any texture rotation and mirroring will also affect its scroll-direction; not the push-direction, though. Scaling a texture on a face will also affect its scroll-speed - not the push-speed - in dependence on the scale-axis' relations to the relative scroll- direction.",
+      "zh": "func_conveyor 是一种可见的实体，默认情况下也是固体实体，在外观和功能上用于表示传送带，但也可用于其他用途，例如它可以是一条 water-stream/river. 角度键值的偏航指定贴图移动的方向。任何名称以“SCROLL”开头（不区分大小写）的贴图都会向该方向滚动。不过请注意，贴图的旋转和镜像也会影响其滚动方向，但不会影响推动方向。缩放某个面上的贴图也会影响其滚动速度——而不是推动速度——具体取决于缩放轴与相对滚动方向之间的关系。"
+    },
+    {
+      "key": "abd41bd7ea",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_conveyor so other entities can trigger it to revert conveyor direction. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_conveyor 的名称，使其他实体可以触发它来反转传送带方向。所有触发使用类型的效果都相同。可通过“移除目标”移除。"
+    },
+    {
+      "key": "fd432286f3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Conveyor Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">speed</kbd> : Push-speed and base-texture-scroll-speed in units per second.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传送带速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">speed</kbd> : 推动速度和基础贴图滚动速度，单位为每秒单位数。"
+    },
+    {
+      "key": "cee57f2e26",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">No Push</span> : If set, the func_conveyor won't push anything nor anyone standing on it.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">No Push</span> : 如果设置，func_conveyor 不会推动任何东西，也不会推动站在其上的任何人。"
+    },
+    {
+      "key": "c6cf422566",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Not Solid</span> : If set, the func_conveyor is entirely non-solid. It also won't push then.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Not Solid</span> : 如果设置，func_conveyor 将完全非固体，也不会再推动任何东西。"
+    }
+  ]
+}

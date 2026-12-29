@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/xen_spore_small",
+  "units": [
+    {
+      "key": "fe9b300316",
+      "src": "Small spore model.",
+      "zh": "小型孢子模型。"
+    },
+    {
+      "key": "80d3c12129",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of xen_spore_small so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 xen_spore_small 的名称，以便其他实体可以触发它。"
+    }
+  ]
+}

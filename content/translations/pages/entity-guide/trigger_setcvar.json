@@ -1,0 +1,235 @@
+{
+  "page": "entity-guide/trigger_setcvar",
+  "units": [
+    {
+      "key": "46f11a6e55",
+      "src": "Point entity which allows you to set several control variables (\"CVars\") such as sv_gravity. To do so, give it a name, set which CVar to change as well as the new desired value and trigger it.",
+      "zh": "一种点实体，允许你设置若干控制变量（\"CVars\"），例如 sv_gravity。操作方法：给它起个名称，设置要更改哪个 CVar 以及期望的新值，然后触发它。"
+    },
+    {
+      "key": "effee95a79",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_setcvar so other entities can trigger it to set cvar. Only 'On' and 'Toggle' trigger use-types are accepted. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_setcvar 的名称，以便其他实体触发它来设置 cvar。仅接受 'On' 和 'Toggle' 触发使用类型。可以被“移除目标”指定。"
+    },
+    {
+      "key": "5d23288149",
+      "src": "<span style=\"color:#9fc5e8;\"><b>CVAR (only these are allowed)</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iszCVarToChange</kbd> : Set the name of the CVar to change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>CVAR（仅允许这些）</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iszCVarToChange</kbd> : 设置要更改的 CVar 名称。"
+    },
+    {
+      "key": "b85ec272d5",
+      "src": "<b>\"mp_allowmonsterinfo\"</b> : Allow players to see information about monsters they see. Disabling this will cause confusion over who is allied and who are enemies.",
+      "zh": "<b>\"mp_allowmonsterinfo\"</b> : 允许玩家查看所看到怪物的信息。禁用此项会导致难以分辨谁是盟友、谁是敌人。"
+    },
+    {
+      "key": "e038c9f637",
+      "src": "<b>\"mp_banana\"</b> : Allow players to throw banana bombs.",
+      "zh": "<b>\"mp_banana\"</b> : 允许玩家投掷香蕉炸弹。"
+    },
+    {
+      "key": "897601ee97",
+      "src": "<b>\"mp_barnacle_paralyze\"</b> : Deny players to use weapons whilst caught by a Barnacle.",
+      "zh": "<b>\"mp_barnacle_paralyze\"</b> : 禁止被 Barnacle 抓住的玩家使用武器。"
+    },
+    {
+      "key": "9797b9e086",
+      "src": "<b>\"mp_disablegaussjump\"</b> : Disable vertical knock back caused by the gauss cannon's charge up shot. This can sometimes be used to exploit maps or get places players aren't meant to go. This is a direct copy of mp_allowgaussjump, which for some reason got inverted in Sven Co-op 3.0.",
+      "zh": "<b>\"mp_disablegaussjump\"</b> : 禁用高斯枪蓄力射击造成的垂直击退。这有时会被用于利用地图漏洞，或到达玩家本不该去的地方。这是 mp_allowgaussjump 的直接复制，但由于某种原因，它在 Sven Co-op 3.0 中被反转了。"
+    },
+    {
+      "key": "3652b2784f",
+      "src": "<b>\"mp_disable_autoclimb\"</b> : Deny players to use the auto-climb feature.",
+      "zh": "<b>\"mp_disable_autoclimb\"</b> : 禁止玩家使用自动攀爬功能。"
+    },
+    {
+      "key": "7e07291731",
+      "src": "<b>\"mp_disable_pcbalancing\"</b> : Disable player weapon damage balancing according to the mp_pcbalancing_factorlist setting.",
+      "zh": "<b>\"mp_disable_pcbalancing\"</b> : 根据 mp_pcbalancing_factorlist 设置禁用玩家武器伤害平衡。"
+    },
+    {
+      "key": "415148ce3a",
+      "src": "<b>\"mp_disable_player_rappel\"</b> : Deny players to use the Barnacle grapple on each other.",
+      "zh": "<b>\"mp_disable_player_rappel\"</b> : 禁止玩家用 Barnacle 抓钩互相抓取。"
+    },
+    {
+      "key": "257bf0d7dc",
+      "src": "<b>\"mp_dropweapons\"</b> : Allow players to drop weapons and ammo. Miniguns and shock rifles can always be dropped.",
+      "zh": "<b>\"mp_dropweapons\"</b> : 允许玩家丢弃武器和弹药。转管机枪和电击步枪始终可以丢弃。"
+    },
+    {
+      "key": "2545be8a4f",
+      "src": "<b>\"mp_falldamage\"</b> : Specify how players receive damage from falling. 1: None, players never receive damage from falling. 0: Simple, a maximum of 10 points of damage is dealt. 1: Realistic, the speed and distance of the fall defines how much damage is dealt.",
+      "zh": "<b>\"mp_falldamage\"</b> : 指定玩家坠落时受到伤害的方式。1：无，玩家永远不会因坠落而受到伤害。0：简单，最多造成 10 点伤害。1：真实，坠落的速度和距离决定造成多少伤害。"
+    },
+    {
+      "key": "85c2e54246",
+      "src": "<b>\"mp_flashlight\"</b> : Allow players to use their flash light. Requires a HEV suit (provided by default).",
+      "zh": "<b>\"mp_flashlight\"</b> : 允许玩家使用手电筒。需要一件 HEV 防护服（默认提供）。"
+    },
+    {
+      "key": "36f9a16f92",
+      "src": "<b>\"mp_forcerespawn\"</b> : Force players to respawn after they die. Disabling this allows players to respawn when they are ready to (recommended).",
+      "zh": "<b>\"mp_forcerespawn\"</b> : 强制玩家死亡后重生。禁用此项则允许玩家在自己准备好时重生（推荐）。"
+    },
+    {
+      "key": "1cb14fd41c",
+      "src": "<b>\"mp_fraglimit\"</b> : Map changes after someone obtains this many points. Not recommended in most cases.",
+      "zh": "<b>\"mp_fraglimit\"</b> : 有人在获得这么多分数后地图会切换。在大多数情况下不推荐。"
+    },
+    {
+      "key": "13c8f562f2",
+      "src": "<b>\"mp_grapple_mode\"</b> : Players are pulled to monsters bigger than headcrabs when grappled rather than the monster being pulled to a player.",
+      "zh": "<b>\"mp_grapple_mode\"</b> : 用抓钩抓住比头蟹更大的怪物时，被拉向怪物的是玩家，而不是怪物被拉向玩家。"
+    },
+    {
+      "key": "83825e27dc",
+      "src": "<b>\"mp_monsterpoints\"</b> : Let players get points for killing monsters, this can be toggled on or off, set it to 0 if you don't want players to get frags for killing monsters.",
+      "zh": "<b>\"mp_monsterpoints\"</b> : 允许玩家通过击杀怪物获得分数；此选项可切换为开启或关闭。如果不希望玩家因击杀怪物获得击杀数，请将其设为 0。"
+    },
+    {
+      "key": "058b578b15",
+      "src": "<b>\"mp_noblastgibs\"</b> : Deny monsters to be gibed (ripped apart) when killed with explosives.",
+      "zh": "<b>\"mp_noblastgibs\"</b> : 禁止怪物被爆炸物杀死时变成碎块（被撕成碎片）。"
+    },
+    {
+      "key": "935547dc16",
+      "src": "<b>\"mp_nomedkit\"</b> : All players by default start the map with a Med Kit that lets them heal other players and NPC's, using this command stops the players starting with the Med Kit. You can let the players pick up the Med Kit in the map by placing a weapon_medkit somewhere in the map.",
+      "zh": "<b>\"mp_nomedkit\"</b> : 默认情况下，所有玩家在开始地图时都会携带一个医疗包，可用来治疗其他玩家和 NPC。使用此命令会阻止玩家以医疗包开局。你可以在地图中某处放置一个 weapon_medkit，让玩家在地图中拾取医疗包。"
+    },
+    {
+      "key": "f30fa2fd3f",
+      "src": "<b>\"mp_no_akimbo_uzis\"</b> : Deny players to have akimbo uzis. This may help balance power on some maps or large player capacities.",
+      "zh": "<b>\"mp_no_akimbo_uzis\"</b> : 禁止玩家持有双持乌兹冲锋枪。这有助于在某些地图或玩家人数较多时平衡强度。"
+    },
+    {
+      "key": "c62e71b91b",
+      "src": "<b>\"mp_npckill\"</b> : Set the behaviour of killing allied NPCs. This replaces the old killnpc setting. 0: Disallows allied NPCs to be killed. 1: Allows allied NPCs to be killed. 2: Allows allied NPCs to be killed by anything other than players, allied NPCs, and human passive class.",
+      "zh": "<b>\"mp_npckill\"</b> : 设置击杀盟友 NPC 的行为。这会取代旧的 killnpc 设置。0：禁止击杀盟友 NPC。1：允许击杀盟友 NPC。2：允许盟友 NPC 被除玩家、盟友 NPC 和人类被动分类之外的事物击杀。"
+    },
+    {
+      "key": "7c828191d9",
+      "src": "<b>\"mp_pcbalancing_factorlist\"</b> : Balance player weapon damage based on the amount of players present based on a sequence of multipliers. The default value (1.0;1.8;1.4;1.2;1.1;1.0) means damage multipliers of 1x for 1 player, 1.8x for 2 players, 1.4x for 3 players, 1.2x for 4 players, 1.5x for 5 players, and 1x for 6 or more players.",
+      "zh": "<b>\"mp_pcbalancing_factorlist\"</b> : 根据在场玩家数量，按一组倍率序列平衡玩家武器伤害。默认值 (1.0;1.8;1.4;1.2;1.1;1.0) 表示：1 名玩家时伤害倍率为 1 倍，2 名玩家时 1.8 倍，3 名玩家时 1.4 倍，4 名玩家时 1.2 倍，5 名玩家时 1.5 倍，6 名或更多玩家时 1 倍。"
+    },
+    {
+      "key": "ae330aa477",
+      "src": "<b>\"mp_respawndelay\"</b> : The time (seconds) a player must wait before respawning. This is 5 seconds by default to help encourage use of the reviving feature.",
+      "zh": "<b>\"mp_respawndelay\"</b> : 玩家重生前必须等待的时间（秒）。默认为 5 秒，以鼓励使用重生功能。"
+    },
+    {
+      "key": "e4f7e495f9",
+      "src": "<b>\"mp_timelimit\"</b> : Map changes after this amount of time (minutes) if the map hasn't been completed already. Time limit is infinite if set to 0, but the server's mp_timelimit_empty will end your map early if there are no players present.",
+      "zh": "<b>\"mp_timelimit\"</b> : 如果地图尚未完成，地图会在这段时间（分钟）后更换。如果设为 0，时间限制为无限，但如果没有玩家在场，服务器的 mp_timelimit_empty 会提前结束你的地图。"
+    },
+    {
+      "key": "7528ea708e",
+      "src": "<b>\"mp_weaponstay\"</b> : Weapons can be picked up multiple times, with the exception of miniguns. Disabling this will result in a couple of players taking all the weapons leaving others with nothing.",
+      "zh": "<b>\"mp_weaponstay\"</b> : 武器可以被多次拾取，转管机枪除外。禁用此项会导致少数几个玩家拿走所有武器，让其他人一无所有。"
+    },
+    {
+      "key": "91364e0bd2",
+      "src": "<b>\"mp_weapon_respawndelay\"</b> : Set a custom respawning delay for weapons. -2: Use game default delay. -1: Never respawn. 0: Instantly respawn. &gt;0: Respawn after this many seconds. Individual entities within the map can override this global setting.",
+      "zh": "<b>\"mp_weapon_respawndelay\"</b> : 为武器设置自定义重生延迟。-2：使用游戏默认延迟。-1：从不重生。0：立即重生。&gt;0：在指定秒数后重生。地图中的单个实体可以覆盖此全局设置。"
+    },
+    {
+      "key": "b0d81ed298",
+      "src": "<b>\"mp_ammo_respawndelay\"</b> : Set a custom respawning delay for ammo. -2: Use game default delay. -1: Never respawn. 0: Instantly respawn. &gt;0: Respawn after this many seconds. Individual entities within the map can override this global setting.",
+      "zh": "<b>\"mp_ammo_respawndelay\"</b> : 为弹药设置自定义重生延迟。-2：使用游戏默认延迟。-1：从不重生。0：立即重生。&gt;0：在指定秒数后重生。地图中的单个实体可以覆盖此全局设置。"
+    },
+    {
+      "key": "94c02354fc",
+      "src": "<b>\"mp_item_respawndelay\"</b> : Set a custom respawning delay for items. -2: Use game default delay. -1: Never respawn. 0: Instantly respawn. &gt;0: Respawn after this many seconds. Individual entities within the map can override this global setting.",
+      "zh": "<b>\"mp_item_respawndelay\"</b> : 为物品设置自定义重生延迟。-2：使用游戏默认延迟。-1：从不重生。0：立即重生。&gt;0：在指定秒数后重生。地图中的单个实体可以覆盖此全局设置。"
+    },
+    {
+      "key": "4b9610243e",
+      "src": "<b>\"npc_dropweapons\"</b> : NPC's will drop their weapon upon death.",
+      "zh": "<b>\"npc_dropweapons\"</b> : NPC 死亡时会掉落其武器。"
+    },
+    {
+      "key": "10dfdc883a",
+      "src": "<b>\"skill\"</b> : The default skill level your server will use. Maps can override this in their configuration. 0: Always let the map choose. 1: Easy, enemies are easy to kill, players are hard to kill. 2: Hard, enemies are hard to kill, players are easy to kill. 3: Realistic, enemies are easy to kill, players are very easy to kill - enables realistic weapon damage. If you want to change a skill variable, make sure to append either 1, 2 or 3 to determine the according skill level. You can also omit the digit or put a hash ('#') instead, in order to have all 3 skill-variants of the skill-CVar changed and the according damage-, health- or miscellaneous value be updated to the game engine. If you change the \"skill\"-CVar itself, all skill-CVars will be reread, which is a relatively expensive operation, so better don't spam it.",
+      "zh": "<b>\"skill\"</b> : 你的服务器将使用的默认技能等级。地图可以在各自的配置中覆盖此项。0：始终由地图选择。1：简单，敌人很容易被杀死，玩家很难被杀死。2：困难，敌人很难被杀死，玩家很容易被杀死。3：真实，敌人很容易被杀死，玩家极易被杀死——启用真实的武器伤害。如果你想更改某个技能变量，请务必附加 1、2 或 3 来指定相应的技能等级。你也可以省略数字，或改用井号（'#'），这样技能 CVar 的全部 3 个技能变体都会被更改，相应的伤害、生命值或其他数值也会更新到游戏引擎中。如果你更改了 \"skill\" 这个 CVar 本身，所有技能 CVar 都会被重新读取，这是一项开销相对较大的操作，所以最好不要频繁执行。"
+    },
+    {
+      "key": "2210802f82",
+      "src": "<b>\"sk_\"</b> : sk_* (see skill.cfg) : All skill variables can be put here e.g. 'sk_headcrab_health'. For complete list of available 'sk_' variables see svencoop/skill.cfg file.",
+      "zh": "<b>\"sk_\"</b> : sk_*（见 skill.cfg） : 所有技能变量都可以放在这里，例如 'sk_headcrab_health'。可用的 'sk_' 变量完整列表请参见 svencoop/skill.cfg 文件。"
+    },
+    {
+      "key": "ba153a484c",
+      "src": "<b>\"sv_ai_enemy_detection_mode\"</b> : Allow NPC's to scan for enemies and fight even while no players are near enough.",
+      "zh": "<b>\"sv_ai_enemy_detection_mode\"</b> : 允许 NPC 在没有玩家足够靠近时也扫描敌人并战斗。"
+    },
+    {
+      "key": "12da865060",
+      "src": "<b>\"sv_accelerate\"</b> : The speed players accelerate while on ground.",
+      "zh": "<b>\"sv_accelerate\"</b> : 玩家在地面上加速的速度。"
+    },
+    {
+      "key": "c9e35e578a",
+      "src": "<b>\"sv_airaccelerate\"</b> : The speed players accelerate while in the air.",
+      "zh": "<b>\"sv_airaccelerate\"</b> : 玩家在空中时的加速度。"
+    },
+    {
+      "key": "309b82d30b",
+      "src": "<b>\"sv_friction\"</b> : The amount of friction created by the ground.",
+      "zh": "<b>\"sv_friction\"</b> : 地面产生的摩擦力大小。"
+    },
+    {
+      "key": "f1e2239acb",
+      "src": "<b>\"sv_gravity\"</b> : The amount of gravity (maximum units/second).",
+      "zh": "<b>\"sv_gravity\"</b> : 重力大小（最大值 units/second）。"
+    },
+    {
+      "key": "373964c2f3",
+      "src": "<b>\"sv_maxspeed\"</b> : The speed players can run on ground -- excluding aid from various triggers and effects (explosions etc) that can allow players to move faster.",
+      "zh": "<b>\"sv_maxspeed\"</b> : 玩家在地面上奔跑的速度——不包括各种触发器和效果（爆炸等）带来的助益，这些助益可以让玩家移动得更快。"
+    },
+    {
+      "key": "39f53eca80",
+      "src": "<b>\"sv_wateraccelerate\"</b> : The speed players accelerate while underwater.",
+      "zh": "<b>\"sv_wateraccelerate\"</b> : 玩家在水下加速的速度。"
+    },
+    {
+      "key": "0890bf1c6e",
+      "src": "<b>\"sv_waterfriction\"</b> : Whether friction also applies to water.",
+      "zh": "<b>\"sv_waterfriction\"</b> : 摩擦力是否同样作用于水中。"
+    },
+    {
+      "key": "c16b56fceb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New Value</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Specify the new CVar value.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新值</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 指定新的 CVar 值。"
+    },
+    {
+      "key": "a20a10c6a0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger after set</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">netname</kbd> : Entity to trigger whenever a CVar is set. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>设置后触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">netname</kbd> : 每当设置 CVar 时要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "9f037a9506",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Which CVARs to set</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">SetType</kbd> : Allows to filter CVAR Types.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要设置的 CVAR</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">SetType</kbd> : 允许过滤 CVAR 类型。"
+    },
+    {
+      "key": "05447a424e",
+      "src": "<b>0 </b> : All",
+      "zh": "<b>0 </b> : 全部"
+    },
+    {
+      "key": "6c5c49f231",
+      "src": "<b>1 </b> : Engine",
+      "zh": "<b>1 </b> : 引擎"
+    },
+    {
+      "key": "36878a38fc",
+      "src": "<b>2 </b> : Angelscript",
+      "zh": "<b>2 </b> : AngelScript"
+    },
+    {
+      "key": "699f951d12",
+      "src": "Players and the server console will receive a console message reading which CVar has changed and to what value. If you set a skill-CVar, only the server console will get information about the change printed.",
+      "zh": "玩家和服务器控制台会收到一条控制台消息，说明哪个 CVar 发生了更改以及改成了什么值。如果你设置的是技能 CVar，则只有服务器控制台会打印有关更改的信息。"
+    }
+  ]
+}

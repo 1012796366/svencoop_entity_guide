@@ -1,0 +1,175 @@
+{
+  "page": "entity-guide/path_waypoint",
+  "units": [
+    {
+      "key": "80179d7f43",
+      "src": "Path_waypoint is a waypointing entity, mostly works correctly but suffers from few minor bugs. Need to be tested, keep in mind that some keyvalues might not work properly. The most important feature of this entity is that monster following it would always finish his route, even when blocked, attacked, disturbed, after overriding his AI or revived. Use entity by specifying name of first path_waypoint in the monster/squadmaker/monstermaker \"Path Name\" keyvalue.",
+      "zh": "Path_waypoint 是一种路径点实体，大部分情况下工作正常，但存在一些小 bug。它需要测试，请记住某些键值可能无法正常工作。此实体最重要的特性是：跟随它的怪物总能完成自己的路线，即使被阻挡、被攻击、被干扰，或在 AI 被覆盖、被复活之后也是如此。使用时，在 monster/squadmaker/monstermaker 的“路径名称”键值中指定第一个 path_waypoint 的名称。"
+    },
+    {
+      "key": "bd657237a0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of path_waypoint so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 path_waypoint 的名称，以便其他实体可以触发它。"
+    },
+    {
+      "key": "b88d031d1e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Next Path_waypoint</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of the next path_waypoint to go after entity reach this path_waypoint.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>下一个路径点</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 实体到达此 path_waypoint 后要前往的下一个 path_waypoint 的名称。"
+    },
+    {
+      "key": "0f1099c6d4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Alternate Next Path_waypoint</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">alternate_target</kbd> : Alternate Waypoint to use.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>备用的下一个 Path_waypoint</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">alternate_target</kbd> : 要使用的备用路径点。"
+    },
+    {
+      "key": "714f7579a8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move to Position</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">movementtype</kbd> : How monster will move to this waypoint.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动到位置</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">movementtype</kbd> : 怪物将如何移动到该路径点。"
+    },
+    {
+      "key": "1da8f40a91",
+      "src": "<b>2 </b> : Teleport",
+      "zh": "<b>2 </b> : 传送"
+    },
+    {
+      "key": "c784305844",
+      "src": "<b>3 </b> : Turn to Face",
+      "zh": "<b>3 </b> : 转向面对"
+    },
+    {
+      "key": "2d8769d781",
+      "src": "<b>4 </b> : Don't Move",
+      "zh": "<b>4 </b> : 不移动"
+    },
+    {
+      "key": "e857fef336",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move within Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">radius</kbd> : When in radius, monster has finished moving to the waypoint. Only works for Walk / Run.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>在半径内移动</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">radius</kbd> : 当进入半径内时，即视为怪物已移动到该路径点。仅适用于行走/奔跑。"
+    },
+    {
+      "key": "bb94a3b7eb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Face Waypoint Direction</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">useangles</kbd> : If set to yes, monster's YAW will change gradually to match the path_waypoint's YAW",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>朝向路径点方向</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">useangles</kbd> : 如果设为“是”，怪物的 YAW 将逐渐变化，以匹配 path_waypoint 的 YAW"
+    },
+    {
+      "key": "c69411ab18",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger on Arrival</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">trigger_on_arrival</kbd> : Entity to trigger whenever monster arrives here.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>到达时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">trigger_on_arrival</kbd> : 每当怪物到达此处时要触发的实体。"
+    },
+    {
+      "key": "fbad4c3623",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Arrival Animation</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">arrival_animation</kbd> : Animation to play on arrival.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>到达动画</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">arrival_animation</kbd> : 到达时播放的动画。"
+    },
+    {
+      "key": "6eea4a42ba",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger after Arrival Animation</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">trigger_after_arrival</kbd> : Entity to trigger upon completing the arrival animation. If no arrival animation, trigger after Trigger on Arrival is triggered.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>到达动画后触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">trigger_after_arrival</kbd> : 完成到达动画时要触发的实体。如果没有到达动画，则在“到达时触发”被触发之后触发。"
+    },
+    {
+      "key": "e96e10e76c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Wait Activity</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">wait_activity</kbd> : Controls monster behaviour when waiting at this path_waypoint.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>等待活动</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">wait_activity</kbd> : 控制怪物在此 path_waypoint 等待时的行为。"
+    },
+    {
+      "key": "8d111f15c3",
+      "src": "<b>0 </b> : Play Wait Animation (default) : Play wait animation specified in \"Wait Animation\".",
+      "zh": "<b>0 </b> : 播放等待动画（默认） : 播放“等待动画”中指定的等待动画。"
+    },
+    {
+      "key": "69c26fc289",
+      "src": "<b>1 </b> : Look around : Stay in place, look around.",
+      "zh": "<b>1 </b> : 环顾四周 : 留在原地，环顾四周。"
+    },
+    {
+      "key": "3a0c1a17ba",
+      "src": "<b>2 </b> : Investigate Area : Wal around close area.",
+      "zh": "<b>2 </b> : 调查区域 : 在附近区域走动。"
+    },
+    {
+      "key": "eda8c6f0f0",
+      "src": "<b>3 </b> : Use AI : Let the monster AI take over while waiting.",
+      "zh": "<b>3 </b> : 使用 AI : 等待时让怪物的 AI 接管。"
+    },
+    {
+      "key": "cb4f199420",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Wait Animation</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">wait_animation</kbd> : Animation to play when waiting at this waypoint. (Looped) If animation is blank, the monster will stand in place. If wait time is zero, this is not used.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>等待动画</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">wait_animation</kbd> : 在此路径点等待时播放的动画。（循环播放）如果动画为空，怪物将站在原地。如果等待时间为零，则不使用此项。"
+    },
+    {
+      "key": "b79663cf83",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Wait Time</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait_time</kbd> : After the position is reached, the monster must wait this long before moving to the next waypoint, and before any targets are triggered.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>等待时间</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait_time</kbd> : 到达该位置后，怪物必须等待这段时间才能移动到下一个路径点，并且要等到这段时间之后才会触发任何目标。"
+    },
+    {
+      "key": "43b674dab6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Wait Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">wait_master</kbd> : Name of the <a href=\"/entity-guide/multisource\">Multisource</a> entity. Monsters will wait here until multisource is activated.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>等待主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">wait_master</kbd> : <a href=\"/entity-guide/multisource\">Multisource</a> 实体的名称。怪物将在此等待，直到 multisource 被激活。"
+    },
+    {
+      "key": "e5b797930b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Wait Here Until Full</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">waituntilfull</kbd> : Force monsters to wait until this waypoint is full before proceeding to the next waypoint. If Maximum Occupants is 0, a level error message will occur.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>等待至满员</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">waituntilfull</kbd> : 强制怪物等待，直到此路径点满员后才能前往下一个路径点。如果“最大占用者数量”为 0，将出现地图错误消息。"
+    },
+    {
+      "key": "63ca326445",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Departure Animation</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">departure_animation</kbd> : Animation to play before leaving waypoint. \"Target On Departure\" is triggered after animation completes if animation is present.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>离开动画</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">departure_animation</kbd> : 离开路径点之前播放的动画。如果存在动画，则在动画完成后触发“离开时目标”。"
+    },
+    {
+      "key": "58b4eb9705",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger on Departure</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">trigger_on_departure</kbd> : Target to trigger when monster finishes the Departure Animation. If no Departure Animation, trigger immediately after waiting.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>离开时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">trigger_on_departure</kbd> : 当怪物完成离开动画时要触发的目标。如果没有离开动画，则在等待结束后立即触发。"
+    },
+    {
+      "key": "6be7aab93c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Occupant Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">occupant_radius_check</kbd> : If an monster is within the radius of this path_waypoint, it takes up an occupant slot.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>占用者半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">occupant_radius_check</kbd> : 如果怪物位于此 path_waypoint 的半径内，它就会占用一个占用者名额。"
+    },
+    {
+      "key": "b3ab6a9a47",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Maximum # Occupants</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">occupant_limit</kbd> : This point only accepts this number of monsters at a time.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大占用者数量</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">occupant_limit</kbd> : 此路径点一次最多只接受这么多怪物。"
+    },
+    {
+      "key": "2d16d43ebd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Overflow Waypoint</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">overflow_waypoint</kbd> : If this waypoint is full, monsters will go to the specified waypoint instead. If the provided overflow point is removed or not available, monster will remain at the previous waypoint or position until room is available.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>溢出路径点</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">overflow_waypoint</kbd> : 如果此路径点已满，怪物将转而前往指定的路径点。如果提供的溢出点已被移除或不可用，怪物将停留在上一个路径点或位置，直到有空位。"
+    },
+    {
+      "key": "3e6888c3d5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Force Waypoint Completion</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">force_complete</kbd> : Forces monster to finish this particular path_waypoint even if a higher priority path is found, provided that the stop conditions are not met. This disables path_condition / path_condition_controller evaluation during the extent of the trip and departure.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>强制完成路径点</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">force_complete</kbd> : 强制怪物即使找到更高优先级的路径，也要完成这个特定的 path_waypoint，前提是未满足停止条件。在行程和离开期间，这会禁用对 path_condition / path_condition_controller 的评估。"
+    },
+    {
+      "key": "5aa665adca",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger on Stop Condition</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">stop_trigger</kbd> : If this path_waypoint releases monster because of a stop condition, (e.g. a new enemy appears) something can be triggered.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止条件时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">stop_trigger</kbd> : 如果此 path_waypoint 因停止条件（例如出现新的敌人）而放走怪物，则可以触发某个目标。"
+    },
+    {
+      "key": "0b23e75398",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay before Return</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">restart_delay</kbd> : If monster has stopped moving because of a stop condition (E.g. hearing a gunshot), the NPC will wait this long before continuing back to this path_waypoint.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>返回前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">restart_delay</kbd> : 如果怪物因停止条件（例如听到枪声）而停止移动，NPC 会在继续返回此 path_waypoint 之前等待这么久。"
+    },
+    {
+      "key": "bf731c583f",
+      "src": "When 'Wait Animation' is not specified, and wait activity is set to 'Play Wait Animation', monster will be playing it's last movement animation during wait time.",
+      "zh": "当未指定“等待动画”且等待活动设为“播放等待动画”时，怪物会在等待期间播放其最后的移动动画。"
+    },
+    {
+      "key": "b57239d6ec",
+      "src": "Monsters can be easily interrupted by blocking their way, interacting with them e.t.c. they will finish their route after dealing with interruptions, but there is also possibility that they will start whole path from beginning instead of continuing from last node.",
+      "zh": "怪物很容易因道路被阻挡、与它们交互等操作而被打断。它们会在处理完干扰后完成路线，但也有可能从头开始整条路径，而不是从上一个节点继续。"
+    },
+    {
+      "key": "fefe5d444f",
+      "src": "When next waypoint is overflowed by 'Maximum # Occupant' monster that are waiting for free slot have problems with their animations.",
+      "zh": "当下一个路径点因 'Maximum # Occupant' 而溢出时，正在等待空位的怪物会出现动画问题。"
+    },
+    {
+      "key": "13e56722d3",
+      "src": "Multiple monsters proceeding nodes with 'Maximum # Occupant' and animation set (e.g. 'Departure Animation') may cause issues with monster walking animation.",
+      "zh": "多个怪物沿着设置了 'Maximum # Occupant' 和动画（例如 'Departure Animation'）的节点行进时，可能会导致怪物行走动画出现问题。"
+    }
+  ]
+}

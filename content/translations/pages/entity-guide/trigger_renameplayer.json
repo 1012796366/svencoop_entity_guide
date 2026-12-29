@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/trigger_renameplayer",
+  "units": [
+    {
+      "key": "51f65c155d",
+      "src": "Sets a targetname on the triggering player (player must be an !activator in this trigger chain). You might as well use a <a href=\"/entity-guide/trigger_changevalue\">trigger_changevalue</a>.",
+      "zh": "为触发此实体的玩家设置 targetname（该玩家必须是此触发链中的 !activator）。你也可以改用 <a href=\"/entity-guide/trigger_changevalue\">trigger_changevalue</a>。"
+    },
+    {
+      "key": "05c45bca07",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_renameplayer so other entities can trigger it to rename player. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_renameplayer 的名称，以便其他实体触发它来重命名玩家。所有触发使用类型的效果都相同。可被设为移除目标。"
+    },
+    {
+      "key": "ac517969e1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New Player Targetname</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">netname</kbd> : New targetname to set onto the player.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新玩家 targetname</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">netname</kbd> : 要设置到玩家身上的新 targetname。"
+    },
+    {
+      "key": "caea72d9a4",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Reusable</span> : Set this if you want the trigger_renameplayer to be usable more than once- it will be removed from the game otherwise.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Reusable</span> : 如果你希望 trigger_renameplayer 可以使用多次，请设置此项——否则它会被从游戏中移除。"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "page": "entity-guide/trigger_teleport",
+  "units": [
+    {
+      "key": "f42d8b8c51",
+      "src": "A brush entity which teleports a player to a destination of your choice as he enters the trigger. Also fires it's target whenever something or someone teleports through it.",
+      "zh": "笔刷实体，会在玩家进入触发器时将其传送到你选择的目的地。每当有物体或人通过它传送时，它还会触发其目标。"
+    },
+    {
+      "key": "add101713e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of <a href=\"/entity-guide/info_teleport_destination\">info_teleport_destination(s)</a> where players will be teleported to. Ideally an <a href=\"/entity-guide/info_teleport_destination\">info_teleport_destination</a> entity, but other entities can be used.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 玩家将被传送到的 <a href=\"/entity-guide/info_teleport_destination\">info_teleport_destination(s)</a> 的名称。理想情况下应为一个 <a href=\"/entity-guide/info_teleport_destination\">info_teleport_destination</a> 实体，但也可以使用其他实体。"
+    },
+    {
+      "key": "69fa5214cc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in trigger_teleport.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 trigger_teleport 中不起作用。"
+    },
+    {
+      "key": "496da3ff85",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_teleport so other entities can trigger it to enable or disable. Depending on trigger use-type: 'On'- enable, 'Toggle'- toggle, 'Off'- disable. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_teleport 的名称，以便其他实体触发它来启用或禁用。根据触发使用类型：'On' 启用，'Toggle' 切换，'Off' 禁用。可以被“移除目标”指定。"
+    },
+    {
+      "key": "f6309a8a5b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this trigger_teleport. If master is specified the trigger_teleport will be disabled and will not work. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the trigger_teleport will work again. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 会（暂时）禁用此 trigger_teleport 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，trigger_teleport 将被禁用并且不会工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体由所有可能的输入触发 triggered/being 时，trigger_teleport 将再次工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 失去至少一个输入信号时，实体会再次被禁用。"
+    },
+    {
+      "key": "6ae88b4906",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Teleport Cooldown Delay</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">teleport_cooldown</kbd> : Time, in seconds, the trigger_teleport can be used (can teleport another entity/player) again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传送冷却延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">teleport_cooldown</kbd> : trigger_teleport 再次可用（可传送另一个 entity/player）所需的时间（秒）。"
+    },
+    {
+      "key": "aaa712d9e4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Ignore Delays</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">teleport_ignore_delay</kbd> : If set to 'Yes', \"Teleport Cooldown Delay\" will be ignored.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>忽略延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">teleport_ignore_delay</kbd> : 如果设为 'Yes'，将忽略“传送冷却延迟”。"
+    },
+    {
+      "key": "0147c1dd0c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Start Inactive</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">teleport_start_inactive</kbd> : If set to 'Yes', this Trigger starts disabled, which means it need to be triggered in order to work.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>初始不激活</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">teleport_start_inactive</kbd> : 如果设为 'Yes'，此触发器初始为禁用状态，这意味着需要触发它才能工作。"
+    },
+    {
+      "key": "321e2176c6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Teleport If Blocked</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">teleport_if_blocked</kbd> : If set to 'Yes', players will be teleported to target even if this target is blocked.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>被阻挡时传送</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">teleport_if_blocked</kbd> : 如果设为 'Yes'，即使目标被阻挡，玩家也会被传送到目标处。"
+    },
+    {
+      "key": "e4a419f677",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Fire On Enter</span> : Not applicable on trigger_teleport- it's already get triggered on enter!",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Fire On Enter</span> : 不适用于 trigger_teleport——它本来就会在进入时触发！"
+    },
+    {
+      "key": "dc037659f2",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : If set, trigger_teleport will trigger as soon as something that entered it left it, instead of the instant something enters it.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : 设置后，trigger_teleport 会在进入它的物体离开时立即触发，而不是在物体进入的瞬间触发。"
+    },
+    {
+      "key": "af8fa607f8",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Random Destination</span> : If multiple targets are set, one will be chosen as the destination randomly for every single player as he enters the trigger.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Random Destination</span> : 如果设置了多个目标，则每位玩家进入触发器时都会随机选择一个作为目的地。"
+    },
+    {
+      "key": "6c657aac21",
+      "src": "<b>128</b> : <span style=\"color:#9fc5e8;\">Relative Teleport</span> : The player's destination will be the location of the destination plus his offset from the trigger_teleport's origin in the moment of the player entering the trigger. If you decide to use this, you will probably want to add an origin brush to your trigger_teleport.",
+      "zh": "<b>128</b> : <span style=\"color:#9fc5e8;\">Relative Teleport</span> : 玩家的目的地将是目的地的位置，加上玩家进入触发器瞬间其相对于 trigger_teleport 原点的偏移。如果你决定使用此选项，可能需要在你的 trigger_teleport 上添加一个 origin 笔刷。"
+    },
+    {
+      "key": "e6f2c3a65b",
+      "src": "<b>256</b> : <span style=\"color:#9fc5e8;\">Keep Angles</span> : Instead of copying the destination entity's angles onto the player as part of the teleportation, let the player keep his angles as they are.",
+      "zh": "<b>256</b> : <span style=\"color:#9fc5e8;\">Keep Angles</span> : 在进行传送时，不将目的地实体的角度复制到玩家身上，而是让玩家保持其原有角度。"
+    },
+    {
+      "key": "2252e9fb81",
+      "src": "<b>512</b> : <span style=\"color:#9fc5e8;\">Keep velocity</span> : Do not set the players velocity to 0 as he enters the trigger_teleport and keep his current velocity instead.",
+      "zh": "<b>512</b> : <span style=\"color:#9fc5e8;\">Keep velocity</span> : 当玩家进入 trigger_teleport 时，不将其速度设为 0，而是保留其当前速度。"
+    },
+    {
+      "key": "63921611d2",
+      "src": "<b>1024</b> : <span style=\"color:#9fc5e8;\">Rotate (Dest Angles)</span> : Add the angles of the trigger_teleport's destination onto the player's angles.",
+      "zh": "<b>1024</b> : <span style=\"color:#9fc5e8;\">Rotate (Dest Angles)</span> : 将 trigger_teleport 目的地的角度加到玩家的角度上。"
+    },
+    {
+      "key": "94d3dc6168",
+      "src": "\"Kill Target\" and \"Delay Before Trigger\" keyvalues does not work on this entity. Also \"Target\" keyvalue can be used only to specify teleportation destination. That means this trigger can't act like touch detectors (to fire it's target when touched).",
+      "zh": "\"Kill Target\" 和 \"Delay Before Trigger\" 键值均对此实体不起作用。此外，\"Target\" 键值只能用于指定传送目的地。这意味着此触发器不能像触碰检测器那样工作（在被触碰时触发其目标）。"
+    }
+  ]
+}

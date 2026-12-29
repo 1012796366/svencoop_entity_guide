@@ -1,0 +1,105 @@
+{
+  "page": "entity-guide/trigger_entity_iterator",
+  "units": [
+    {
+      "key": "9f0ad80b61",
+      "src": "This entity allows you to simulate one or multiple entities triggering a specific other entity. For example, you can have all entities of classname \"player\" trigger a <a href=\"/entity-guide/trigger_condition\">trigger_condition</a>, or all entities with targetname \"zombie\" trigger a <a href=\"/entity-guide/trigger_copyvalue\">trigger_copyvalue</a>. The triggered entity will receive every iterated entity as activator.",
+      "zh": "此实体允许你模拟一个或多个实体触发某个特定的其他实体。例如，你可以让所有类名为 \"player\" 的实体触发 <a href=\"/entity-guide/trigger_condition\">trigger_condition</a>，或者让所有 targetname 为 \"zombie\" 的实体触发 <a href=\"/entity-guide/trigger_copyvalue\">trigger_copyvalue</a>。被触发的实体将收到每个被迭代的实体作为激活者。"
+    },
+    {
+      "key": "3c4dabd276",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_entity_iterator so other entities can trigger it to start iterating. Depending on trigger use-type: 'On'- start iterating or reset it if already running, 'Toggle'- start iterating or stop it if already running, 'Off'- stop iterating. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_entity_iterator 的名称，以便其他实体可以触发它开始迭代。根据触发使用类型的不同：'On'——开始迭代；如果已经在运行则重置它，'Toggle'——开始迭代；如果已经在运行则停止它，'Off'——停止迭代。可被作为移除目标。"
+    },
+    {
+      "key": "f9aff2890a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Filter Entities by Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">name_filter</kbd> : Any entity/entities by the given name will be iterated, given they also are of the specific class set in \"Filter Entities by Classname\" (if set).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>按名称过滤实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">name_filter</kbd> : 任何具有给定名称的 entity/entities 都会被迭代，前提是它们也具有“按类名过滤实体”中设置的特定类（如果设置了）。"
+    },
+    {
+      "key": "eea7bac1cf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Filter Entities by Classname</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">classname_filter</kbd> : Any entity/entities by the given classname will be iterated, given they also match the name set in \"Filter Entities by Name\" (if set).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>按类名过滤实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">classname_filter</kbd> : 任何具有给定类名的 entity/entities 都会被迭代，前提是它们也匹配“按名称过滤实体”中设置的名称（如果设置了）。"
+    },
+    {
+      "key": "a481ed7107",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Filter Entities by Status</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">status_filter</kbd> : Depending on what other option than \"No Filter (default)\" you set, additionally to the filtering by name and classname through the two above keyvalues, either only dead or only alive entities will be iterated over. (An entity is considered alive while the PEV \"deadflag\" is 0)",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>按状态过滤实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">status_filter</kbd> : 根据你设置为“无过滤（默认）”以外的其他选项，除了通过上面两个键值按名称和类名过滤之外，还会只迭代死亡实体或只迭代存活实体。（当 PEV 的 \"deadflag\" 为 0 时，实体被视为存活）"
+    },
+    {
+      "key": "56de11d7f5",
+      "src": "<b>0 </b> : No Filter (default)",
+      "zh": "<b>0 </b> : 无过滤（默认）"
+    },
+    {
+      "key": "c1edf185e8",
+      "src": "<b>1 </b> : Only Living Entities",
+      "zh": "<b>1 </b> : 仅存活实体"
+    },
+    {
+      "key": "74fffc3257",
+      "src": "<b>2 </b> : Only Dead Entities",
+      "zh": "<b>2 </b> : 仅死亡实体"
+    },
+    {
+      "key": "8288c686cd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay between Entities (secs)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay_between_triggers</kbd> : Specify a delay, in seconds, between the individual iterations. E.g. when iterating over several zombies, this would be the delay between iterating every single zombie. A value of 0 disables this (default), causing all iteration-entities to be iterated in one go. A very low value like 0.00001 would mean to iterate over one entity every server frame.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>实体之间的延迟（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay_between_triggers</kbd> : 指定各个迭代之间的延迟，以秒计。例如，在迭代多个僵尸时，这就是迭代每个僵尸之间的延迟。值为 0 表示禁用（默认），导致所有迭代实体一次性迭代完。像 0.00001 这样的极小值意味着每个服务器帧迭代一个实体。"
+    },
+    {
+      "key": "b8ae81506d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Entity's Trigger Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of the entity to be triggered by the individual iteration/activator-entities. It \"carries\" the iteration.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>实体的触发目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 由各个 iteration/activator-entities. 触发的实体名称。它“承载”迭代。"
+    },
+    {
+      "key": "2cb99066a0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Entity's Trigger State</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">triggerstate</kbd> : Set the use-type with which the iterated/activating entities will fire the iteration carrier-entity set by \"Trigger Target\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>实体的触发状态</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">triggerstate</kbd> : 设置 iterated/activating 实体触发由“触发目标”设置的迭代载体实体时使用的使用类型。"
+    },
+    {
+      "key": "23f7de4981",
+      "src": "<b>2 </b> : Toggle",
+      "zh": "<b>2 </b> : 切换"
+    },
+    {
+      "key": "fe9e900ecf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Run Mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">run_mode</kbd> : Set the mode of which targets are triggered.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>运行模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">run_mode</kbd> : 设置触发目标的模式。"
+    },
+    {
+      "key": "4c8c39ae13",
+      "src": "<b>0 </b> : Run Once : Default, single-fire behaviour.",
+      "zh": "<b>0 </b> : 运行一次 : 默认，单次触发行为。"
+    },
+    {
+      "key": "5441930112",
+      "src": "<b>1 </b> : Run Once; Multi-threaded : Every time you trigger this, a temporary copy will be created and perform one full run, then remove itself from the game. You can have multiple copies run simultaneously. This only makes sense with a non-zero \"Delay between Entities (secs)\".",
+      "zh": "<b>1 </b> : 运行一次；多线程 : 每次触发它时，都会创建一个临时副本执行一次完整运行，然后从游戏中移除自身。你可以让多个副本同时运行。这仅在使用非零的“实体之间的延迟（秒）”时才有意义。"
+    },
+    {
+      "key": "a4bb636a54",
+      "src": "<b>2 </b> : Toggle On/Off : This entity becomes toggleable and will have a delay between complete iteration-passes of all iteration-entities, set by \"Delay before Restarting (secs)\".",
+      "zh": "<b>2 </b> : 切换 On/Off : 此实体变为可切换，并且在所有迭代实体的完整迭代轮次之间会有延迟，由“重启前延迟（秒）”设置。"
+    },
+    {
+      "key": "a0dec7eb0c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger at end of each Run</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">trigger_after_run</kbd> : Entity to trigger after a full run has been completed/performed. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>每次运行结束时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">trigger_after_run</kbd> : 在完整的一轮运行 completed/performed. 后要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "62e86fb047",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Maximum Runs (0 for unlimited)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maximum_runs</kbd> : Specify how many complete iteration-passes may be performed before this entity is removed from the game. Set this to 0 to disable this feature.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大运行次数（0 表示无限）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maximum_runs</kbd> : 指定在此实体从游戏中移除之前可以执行多少次完整的迭代轮次。将此值设为 0 可禁用此功能。"
+    },
+    {
+      "key": "74352f37dd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay before Restarting (secs)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay_between_runs</kbd> : Specify a delay, in seconds, between complete iteration-passes. E.g. when iterating several zombies, this would be the delay between iterating all of those zombies and then iterating all of those zombies again. This is only relevant in constant mode and the individual interval will still be considered when this is used. A value of 0 will always cause a delay of a single server frame. The individual interval will not add onto this.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>重启前延迟（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay_between_runs</kbd> : 指定完整迭代轮次之间的延迟，以秒计。例如，当迭代多个僵尸时，这就是迭代完所有僵尸与再次迭代所有僵尸之间的延迟。这仅在持续模式下相关，且使用此项时仍会考虑单独的间隔。值为 0 总是会导致单个服务器帧的延迟。单独的间隔不会叠加到其上。"
+    },
+    {
+      "key": "99ce194b05",
+      "src": "If \"Run Mode\" is set to 'Run Once' and if trigger_entity_iterator is triggered while currently running (delay between triggers greater than zero), it will stop and restart the iteration process immediately when triggered with use-type \"On\", but simply stop when triggered with any other use-type.",
+      "zh": "如果“运行模式”设为 'Run Once'，并且 trigger_entity_iterator 在当前正在运行时（触发之间的延迟大于零）被触发，那么以 \"On\" 使用类型触发时它会立即停止并重新开始迭代过程，但以任何其他使用类型触发时只会停止。"
+    }
+  ]
+}

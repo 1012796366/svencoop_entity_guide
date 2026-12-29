@@ -1,0 +1,115 @@
+{
+  "page": "entity-guide/trigger_effect",
+  "units": [
+    {
+      "key": "92f957b24f",
+      "src": "Apply chosen effects or modifiers to target players or monsters. This includes visual effects like glow shell but also modifiers to speed, friction, gravity and more. Multiple effects can be applied at once. Each effect can be either added or subtracted. Effect can be added and subtracted multiple times, even if an effect name suggests it can be either disabled or enabled, e.g. applying invisibility to player with 'Add' value three times (by triggering trigger_effect three times) makes player invisible at first 'Add' but the second and third trigger still counts. In that case another trigger_effect must apply invisibility with 'Subtract' value to make player visible again.",
+      "zh": "对目标玩家或怪物应用所选的效果或修正。这包括辉光壳层等视觉效果，也包括对速度、摩擦、重力等的修正。可以同时应用多个效果。每个效果都可以增加或减少。效果可以被多次增加和减少，即使某个效果名称暗示它只能被禁用或启用，例如对玩家以“增加”值应用三次隐身（通过触发 trigger_effect 三次）会让玩家在第一次“增加”时隐身，但第二次和第三次触发仍会计数。在这种情况下，必须由另一个 trigger_effect 以“减少”值应用隐身，才能让玩家再次可见。"
+    },
+    {
+      "key": "0672d08a33",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_effect so other entities can trigger it apply effect(s). Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_effect 的名称，以便其他实体可以触发它来应用效果。所有触发使用类型的作用都相同。可被作为移除目标。"
+    },
+    {
+      "key": "9badd8f540",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Target to apply effects on. Supports use of !activator and !caller.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要应用效果的目标。支持使用 !activator（激活者）和 !caller（调用者）。"
+    },
+    {
+      "key": "4d5eaf9df1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Glow shell mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_glow_mode</kbd> : Specify if glow shell effect should be added or subtracted from player. Leave 'No change' to disable effect change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>辉光壳层模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_glow_mode</kbd> : 指定是把辉光壳层效果加到玩家身上，还是从玩家身上减去。保留“无变化”可禁用此效果更改。"
+    },
+    {
+      "key": "906236024b",
+      "src": "<b>0 </b> : No change",
+      "zh": "<b>0 </b> : 无变化"
+    },
+    {
+      "key": "4eaf0fb90e",
+      "src": "<b>1 </b> : Add",
+      "zh": "<b>1 </b> : 增加"
+    },
+    {
+      "key": "905117b1bb",
+      "src": "<b>2 </b> : Subtract",
+      "zh": "<b>2 </b> : 减少"
+    },
+    {
+      "key": "84d6d919c7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Glow shell color (R G B)</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">effect_glow</kbd> : Color to add or subtract if 'Glow Shell Mode' is other than 'No Change'. This allow to mix color when multiple trigger_effects are used e.g. first one can have 'Glow Shell Mode' set to 'Add' with value of 0 255 140, and the second can have 'Glow Shell Mode' set to 'Subtract' with value of 0 155 10. Player would end up with glow shell color of 0 100 130. Note that this value can drop below 0 0 0 and go above 255 255 255 and trigger_effect can add or subtract specified value infinitely every time it's triggered.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>辉光壳层颜色 (R G B)</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">effect_glow</kbd> : 如果“辉光壳层模式”不是“无变化”，要增加或减少的颜色。这允许在使用多个 trigger_effects 时混合颜色，例如第一个可以把“辉光壳层模式”设为“增加”，值为 0 255 140，第二个可以把“辉光壳层模式”设为“减少”，值为 0 155 10。玩家的辉光壳层颜色最终会是 0 100 130。请注意，此值可以降到 0 0 0 以下并升到 255 255 255 以上，而且 trigger_effect 每次被触发时都可以无限次增加或减去指定的值。"
+    },
+    {
+      "key": "8027077c3f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Block weapons</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_block_weapons_mode</kbd> : Add 1 or subtract 1 from effect that prevent usage of weapons. Note that this value can drop below 0 go above 1 because trigger_effect can add or subtract value infinitely every time it's triggered, yet it's always blocks target weapon the same way if total value is more than 0. Leave 'No change' to disable effect change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>禁用武器</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_block_weapons_mode</kbd> : 对阻止使用武器的效果加 1 或减 1。请注意，此值可以降到 0 以下或升到 1 以上，因为 trigger_effect 每次被触发时都可以无限次增加或减少该值，但只要总值大于 0，它就会始终以相同方式禁用目标武器。保留“无变化”可禁用此效果更改。"
+    },
+    {
+      "key": "f9d97e6a6f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Invulnerable</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_invulnerable_mode</kbd> : Add 1 or subtract 1 from effect that makes target invulnerable. Note that this value can drop below 0 go above 1 because trigger_effect can add or subtract value infinitely every time it's triggered, yet it's always makes target invulnerable the same way if total value is more than 0. Leave 'No change' to disable effect change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>无敌</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_invulnerable_mode</kbd> : 对使目标无敌的效果加 1 或减 1。请注意，此值可以降到 0 以下或升到 1 以上，因为 trigger_effect 每次被触发时都可以无限次增加或减少该值，但只要总值大于 0，它就会始终以相同方式使目标无敌。保留“无变化”可禁用此效果更改。"
+    },
+    {
+      "key": "e109d97766",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Invisible</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_invisible_mode</kbd> : Add 1 or subtract 1 from effect that makes target invisible. Note that this value can drop below 0 go above 1 because trigger_effect can add or subtract value infinitely every time it's triggered, yet it's always makes target invisible the same way if total value is more than 0. Leave 'No change' to disable effect change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>不可见</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_invisible_mode</kbd> : 对使目标不可见的效果加 1 或减 1。请注意，此值可以降到 0 以下或升到 1 以上，因为 trigger_effect 每次被触发时都可以无限次增加或减少该值，但只要总值大于 0，它就会始终以相同方式使目标不可见。保留“无变化”可禁用此效果更改。"
+    },
+    {
+      "key": "a0c070e8d2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Non-solid</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_nonsolid_mode</kbd> : Add 1 or subtract 1 from effect that makes target non solid to certain objects. Note that this value can drop below 0 go above 1 because trigger_effect can add or subtract value infinitely every time it's triggered, yet it's always makes target non-solid the same way if total value is more than 0. Leave 'No change' to disable effect change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>非固体</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_nonsolid_mode</kbd> : 对使目标对某些物体变为非固体的效果加 1 或减 1。请注意，此值可以降到 0 以下或升到 1 以上，因为 trigger_effect 每次被触发时都可以无限次增加或减少该值，但只要总值大于 0，它就会始终以相同方式使目标变为非固体。保留“无变化”可禁用此效果更改。"
+    },
+    {
+      "key": "0600e35988",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Time before drown mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_respiration_mode</kbd> : Specify if time before drown modifier effect should be added or subtracted from target. Leave 'No change' to disable effect change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>溺水前时间模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_respiration_mode</kbd> : 指定是把溺水前时间修正效果加到目标上，还是从目标身上减去。保留“无变化”可禁用此效果更改。"
+    },
+    {
+      "key": "946a46b41e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Time before drown (seconds)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_respiration</kbd> : Seconds of time before drown to add or subtract if 'Time Before Drown Mode' is other than 'No Change'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>溺水前时间（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_respiration</kbd> : 如果“溺水前时间模式”不是“无变化”，要增加或减少的溺水前时间秒数。"
+    },
+    {
+      "key": "dc40a1623d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Friction modifier mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_friction_mode</kbd> : Specify if friction modifier effect should be added or subtracted from target. Leave 'No change' to disable effect change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>摩擦修正模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_friction_mode</kbd> : 指定是把摩擦修正效果加到目标上，还是从目标身上减去。保留“无变化”可禁用此效果更改。"
+    },
+    {
+      "key": "67efbcd0e1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Friction modifier (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_friction</kbd> : Friction percentage to add or subtract if 'Friction Modifier Mode' is other than 'No Change'. Value specified is a percentage of target's total friction, so subtracting 50 and adding 50 will end up with normal friction.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>摩擦修正 (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_friction</kbd> : 如果“摩擦修正模式”不是“无变化”，要增加或减少的摩擦百分比。指定的值是目标总摩擦的百分比，因此减去 50 再加 50 最终会恢复到正常摩擦。"
+    },
+    {
+      "key": "bdb3cef4f6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Gravity modifier mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_gravity_mode</kbd> : Specify if gravity modifier effect should be added or subtracted from target. Leave 'No change' to disable effect change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>重力修正模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_gravity_mode</kbd> : 指定是把重力修正效果加到目标上，还是从目标身上减去。保留“无变化”可禁用此效果更改。"
+    },
+    {
+      "key": "2a4bfe6848",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Gravity modifier (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_gravity</kbd> : Gravity percentage to add or subtract if 'Gravity Modifier Mode' is other than 'No Change'. Value specified is a percentage of target's total gravity, so subtracting 50 and adding 50 will end up with normal gravity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>重力修正 (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_gravity</kbd> : 如果“重力修正模式”不是“无变化”，要增加或减少的重力百分比。指定的值是目标总重力的百分比，因此减去 50 再加 50 最终会恢复到正常重力。"
+    },
+    {
+      "key": "0faa4daa4b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed modifier mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_speed_mode</kbd> : Specify if speed modifier effect should be added or subtracted from target. Leave 'No change' to disable effect change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>速度修正模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_speed_mode</kbd> : 指定是把速度修正效果加到目标上，还是从目标身上减去。保留“无变化”可禁用此效果更改。"
+    },
+    {
+      "key": "71e38847a5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed modifier (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_speed</kbd> : Speed percentage to add or subtract if 'Speed Modifier Mode' is other than 'No Change'. Value specified is a percentage of target's total speed, so subtracting 50 and adding 50 will end up with normal speed. This value can go above 100 and below 0 but final target's speed will be kept between 0 and 100 value.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>速度修正 (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_speed</kbd> : 如果“速度修正模式”不是“无变化”，要增加或减少的速度百分比。指定的值是目标总速度的百分比，因此减去 50 再加 50 最终会恢复到正常速度。此值可以高于 100 和低于 0，但目标的最终速度会被限制在 0 到 100 的值之间。"
+    },
+    {
+      "key": "bdd6e7a49f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage modifier mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_damage_mode</kbd> : Specify if damage modifier effect should be added or subtracted from target. Leave 'No change' to disable effect change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>伤害修正模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_damage_mode</kbd> : 指定是把伤害修正效果加到目标上，还是从目标身上减去。保留“无变化”可禁用此效果更改。"
+    },
+    {
+      "key": "8c174cf534",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage modifier (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_damage</kbd> : Damage percentage to add or subtract if 'Damage Modifier Mode' is other than 'No Change'. Value specified is a percentage of target's total damage, so subtracting 50 and adding 50 will end up with normal damage. This can go above 100 and below 0 so damage will heal instead.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>伤害修正 (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_damage</kbd> : 如果“伤害修正模式”不是“无变化”，要增加或减少的伤害百分比。指定的值是目标总伤害的百分比，因此减去 50 再加 50 最终会恢复到正常伤害。此值可以高于 100 和低于 0，因此伤害会改为治疗。"
+    }
+  ]
+}

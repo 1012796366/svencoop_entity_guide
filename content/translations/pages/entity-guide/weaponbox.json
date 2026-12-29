@@ -1,0 +1,90 @@
+{
+  "page": "entity-guide/weaponbox",
+  "units": [
+    {
+      "key": "679ffe0b7a",
+      "src": "The weaponbox originates from Half-Life, where it would be dropped by dead players, containing the weapon they held in the moment of their deaths as well as all their ammunition. In Sven Co-op, the weaponbox can only be explicitly placed into the map by the mapper.",
+      "zh": "weaponbox 起源于 Half-Life，在那里它由死亡玩家掉落，包含他们死亡瞬间持有的武器以及全部弹药。在 Sven Co-op 中，weaponbox 只能由地图制作者显式放置到地图中。"
+    },
+    {
+      "key": "a5ccd0e016",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weaponbox. Can't be triggered. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weaponbox 的名称。无法被触发。可被 killtarget 移除。"
+    },
+    {
+      "key": "1a56e7e863",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed 9mm rounds</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">bullet9mm</kbd> : Amount of 9mm ammo.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的 9mm 弹药</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">bullet9mm</kbd> : 9mm 弹药数量。"
+    },
+    {
+      "key": "e8a3cea5ee",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed 357 rounds</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">bullet357</kbd> : Amount of 357 ammo.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的 357 弹药</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">bullet357</kbd> : 357 弹药数量。"
+    },
+    {
+      "key": "18206a88ad",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed shotgun shells</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">buckshot</kbd> : Amount of buckshot ammo",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的霰弹</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">buckshot</kbd> : 霰弹弹药数量。"
+    },
+    {
+      "key": "4178627015",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed crossbow bolts</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">bolts</kbd> : Amount of crossbow bolts ammo.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的弩箭</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">bolts</kbd> : 弩箭弹药数量。"
+    },
+    {
+      "key": "1e19e2fad0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed 5.56mm rounds</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">bullet556</kbd> : Amount of 556 ammo.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的 5.56mm 弹药</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">bullet556</kbd> : 556 弹药数量。"
+    },
+    {
+      "key": "5da5402782",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed assault rifle grenades</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">ARgrenades</kbd> : Amount of grenades for 9mmAR.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的突击步枪榴弹</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">ARgrenades</kbd> : 9mmAR 的榴弹数量。"
+    },
+    {
+      "key": "6baa04f32a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed rockets</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">rockets</kbd> : Amount of RPG rockets.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的火箭弹</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">rockets</kbd> : RPG 火箭弹的数量。"
+    },
+    {
+      "key": "0188bb1ee0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed gauss charges</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">uranium</kbd> : Amount of gaussclip ammp.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的高斯电荷</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">uranium</kbd> : gaussclip 的弹药数量。"
+    },
+    {
+      "key": "4c2f79a473",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed hand grenades</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">handgrenade</kbd> : Amount of hand grenades.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的手榴弹</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">handgrenade</kbd> : 手榴弹数量。"
+    },
+    {
+      "key": "5f657947fb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed satchels</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">satchelcharge</kbd> : Amount of satchels.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的炸药包</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">satchelcharge</kbd> : 炸药包数量。"
+    },
+    {
+      "key": "393c5dab96",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed trip mines</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">tripmine</kbd> : Amount of tripmines.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的绊雷</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">tripmine</kbd> : 绊雷数量。"
+    },
+    {
+      "key": "cbc9823d08",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed snarks</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">Snarks</kbd> : Amount of snarks.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的斯纳克</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">Snarks</kbd> : 斯纳克数量。"
+    },
+    {
+      "key": "f7e84dafc7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed 7.62mm rounds</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m40a1</kbd> : Amount of 762 ammo.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的 7.62mm 弹药</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m40a1</kbd> : 762 弹药数量。"
+    },
+    {
+      "key": "712ddb998d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Packed spores</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">sporeclip</kbd> : Amount of spores.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装填的孢子</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">sporeclip</kbd> : 孢子数量。"
+    },
+    {
+      "key": "44d17e591e",
+      "src": "If either 'TOUCH only' and 'USE only' flags are selected, the item can only be collected via trigger, but only if player is the !activator.",
+      "zh": "如果选中了 'TOUCH only' 或 'USE only' 标记，该物品只能通过触发拾取，且仅当玩家是激活者（!activator）时才会被拾取。"
+    }
+  ]
+}

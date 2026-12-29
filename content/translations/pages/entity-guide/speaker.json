@@ -1,0 +1,85 @@
+{
+  "page": "entity-guide/speaker",
+  "units": [
+    {
+      "key": "fb48b3cf00",
+      "src": "A black mesa announcer doing random announcements.",
+      "zh": "黑山播音员，随机播放公告。"
+    },
+    {
+      "key": "0c9403c729",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of speaker so other entities can trigger it to enable announcements. Depending on trigger use-type: 'On'- enable announcement, 'Off'- disable announcement, 'Toggle'- toggle announcement. Can be kill-targeted but sound already played won't be removed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置扬声器的名称，以便其他实体触发它来启用公告。根据触发使用类型：'On' 启用公告，'Off' 禁用公告，'Toggle' 切换公告。可以被“移除目标”指定，但已经播放的音效不会被移除。"
+    },
+    {
+      "key": "4c237276b6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Announcement Presets</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">preset</kbd> : Name of announcement group to play. Found in default_senteces.txt, look for grouped \"intercom\" labeled entries.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>公告预设</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">preset</kbd> : 要播放的公告组名称。可在 default_senteces.txt 中找到，查找带有 \"intercom\" 标签的分组条目。"
+    },
+    {
+      "key": "b04657d186",
+      "src": "<b>1</b> : C1A0 Announcer",
+      "zh": "<b>1</b> : C1A0 播音员"
+    },
+    {
+      "key": "ac09213b0b",
+      "src": "<b>2</b> : C1A1 Announcer",
+      "zh": "<b>2</b> : C1A1 播音员"
+    },
+    {
+      "key": "ea803b7309",
+      "src": "<b>3</b> : C1A2 Announcer",
+      "zh": "<b>3</b> : C1A2 播音员"
+    },
+    {
+      "key": "6b88dc0845",
+      "src": "<b>4</b> : C1A3 Announcer",
+      "zh": "<b>4</b> : C1A3 播音员"
+    },
+    {
+      "key": "3d0203951f",
+      "src": "<b>5</b> : C1A4 Announcer",
+      "zh": "<b>5</b> : C1A4 播音员"
+    },
+    {
+      "key": "13eebdbc12",
+      "src": "<b>6</b> : C2A1 Announcer",
+      "zh": "<b>6</b> : C2A1 播音员"
+    },
+    {
+      "key": "2e661c1312",
+      "src": "<b>7</b> : C2A2 Announcer",
+      "zh": "<b>7</b> : C2A2 播音员"
+    },
+    {
+      "key": "1c967a1f4c",
+      "src": "<b>9</b> : C2A4 Announcer",
+      "zh": "<b>9</b> : C2A4 播音员"
+    },
+    {
+      "key": "9bcf8e200c",
+      "src": "<b>11</b> : C3A1 Announcer",
+      "zh": "<b>11</b> : C3A1 播音员"
+    },
+    {
+      "key": "3606b5815a",
+      "src": "<b>12</b> : C3A2 Announcer",
+      "zh": "<b>12</b> : C3A2 播音员"
+    },
+    {
+      "key": "dfc0971ea3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sentence Group Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Better use presets to choose announcement group.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>语句组名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 最好使用预设来选择公告组。"
+    },
+    {
+      "key": "b838984bd1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Volume (10 = loudest)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : Announcement volume.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音量 (10 = 最响)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : 公告音量。"
+    },
+    {
+      "key": "06ae38b5d0",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Start Silent</span> : Speaker need to be triggered in order to be enabled.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Start Silent</span> : 扬声器需要被触发才能启用。"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "page": "entity-guide/trigger_push",
+  "units": [
+    {
+      "key": "daff34dd11",
+      "src": "A simple brush entity for affecting entities inside it with acceleration towards a certain direction.",
+      "zh": "一个简单的笔刷实体，用于对位于其内部的实体施加朝某一方向的加速度。"
+    },
+    {
+      "key": "0bf76fbe32",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in trigger_push.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 trigger_push 中无实际功能。"
+    },
+    {
+      "key": "d1109031d4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in trigger_push.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 trigger_push 中无实际功能。"
+    },
+    {
+      "key": "98669447a9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_push. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_push 的名称。可设为 Kill 目标。"
+    },
+    {
+      "key": "08ea6c3cb6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this trigger_push. If master is specified the trigger_push will be disabled and will not work. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the trigger_push will work again. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : （临时）禁用此 trigger_push 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，trigger_push 将被禁用且无法工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体被所有可能的输入 triggered/being 触发时，trigger_push 将重新工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 至少丢失一个输入信号时，这些实体将再次被禁用。"
+    },
+    {
+      "key": "664b238614",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed of push</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Set the acceleration in units per second to the power of two. That's the same type of acceleration as done by gravity (the default gravity is '800'), just in another direction, which is specified by 'angle' (Pitch Yaw and Roll).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>推动速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : 设置加速度，以每秒平方单位计。这与重力产生的加速度类型相同（默认重力为 '800'），只是方向不同，方向由 'angle'（俯仰、偏航和翻滚）指定。"
+    },
+    {
+      "key": "75e79b45b0",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Once Only</span> : If set, this trigger_push will be active only for as long as the first affected entity entering it remains within it.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Once Only</span> : 如果设置，此 trigger_push 只会在第一个进入它并受影响的实体留在其中期间保持激活。"
+    },
+    {
+      "key": "2888ebdd59",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Off</span> : If set, this trigger_push will start disabled and requires activation per trigger.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Off</span> : 如果设置，此 trigger_push 将初始为禁用状态，并且每次都需要被触发才能激活。"
+    },
+    {
+      "key": "71cb95ce8b",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">No Clients</span> : If set, players won't be affected.",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">No Clients</span> : 如果设置，玩家不会受影响。"
+    },
+    {
+      "key": "bee669e5b8",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">No Monsters</span> : If set, monsters won't be affected.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">No Monsters</span> : 如果设置，怪物不会受影响。"
+    },
+    {
+      "key": "797d3df5d2",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : If set, trigger_push will trigger as soon as something that entered it left it, instead of the instant something enters it.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : 如果设置，trigger_push 会在进入它的东西离开它时立即触发，而不是在东西进入它的瞬间触发。"
+    },
+    {
+      "key": "e5ca364fa3",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Force push</span> : Prevents players and monsters from moving in the opposite direction of the push.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Force push</span> : 阻止玩家和怪物朝推动的反方向移动。"
+    },
+    {
+      "key": "938e616b95",
+      "src": "Master keyvalue doesn't work for this entity.",
+      "zh": "此实体不支持主控键值。"
+    }
+  ]
+}

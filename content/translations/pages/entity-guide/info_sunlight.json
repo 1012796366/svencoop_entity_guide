@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/info_sunlight",
+  "units": [
+    {
+      "key": "c4a5496897",
+      "src": "Overrides <a href=\"/entity-guide/light_environment\">light_environment</a> light affecting, making all models affected by light_environment(s) picks lightning settings from this info_sunlight instead of environment lights. Helpful when light_environment produces dim light, but we need models to be more brightened. Also useful when multiple light_environments are used, and light doesn't suit both lights, so mapper can specify light color and brightness by his own for environmental lights.",
+      "zh": "覆盖 <a href=\"/entity-guide/light_environment\">light_environment</a> 的光照效果，使所有受 light_environment 影响的模型改为从该 info_sunlight 获取光照设置，而不是环境光。当 light_environment 产生的光线较暗、而我们需要模型更明亮时，这会很有帮助。当使用多个 light_environments 且光照不适合两者时也很有用，此时地图制作者可以为环境光自行指定光照颜色和亮度。"
+    },
+    {
+      "key": "65c0a1754e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Not tested.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 未经测试。"
+    },
+    {
+      "key": "6b18d5655b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Pitch Yaw Roll (Y Z X)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">angles</kbd> : Where Z means Y and Y means Z, that is, when you're thinking Hammer-grid. (Hammer uses Z for height and Y for depth, while every other sane 3D-application does this the other way round; nonetheless this keyvalue description has the letters in the conventional order) This, technically, is a 3D-vector containing Euler-angles to describe either the entity's rotation or direction of effect. E.g. a func_door_rotating will use this as its initial rotation, while a trigger_push will keep its original alignment and use this for the direction of its push-effect instead. Euler-angles are a hierarchical system to determine an object's orientation in 3D-space. A yaw-value of 0 would mean the entity would face east. (right in top-down view) 90 would mean it would face north. (up in top-down-view) After yaw, pitch is applied. Think aiming up/down with your character in first person. At last, the roll-value is applied. Think your character falling over sideways in first person. Some entities, mostly point entities, do not use the angles keyvalue for any purpose.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>俯仰 偏航 翻滚 (Y Z X)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">angles</kbd> : 这里的 Z 表示 Y、Y 表示 Z，也就是说，要按 Hammer 网格的坐标习惯来思考。（Hammer 用 Z 表示高度、Y 表示深度，而其他所有正常的三维应用程序都反过来；不过这个键值说明按常规顺序书写字母。）从技术上讲，这是一个包含欧拉角的三维向量，用于描述实体的旋转或效果方向。例如，func_door_rotating 会将其用作初始旋转，而 trigger_push 会保持原有朝向，并将其用作推动效果的方向。欧拉角是一种用于确定物体在三维空间中朝向的层级系统。偏航值为 0 意味着实体面朝东方（俯视图中向右）。90 意味着面朝北方（俯视图中向上）。偏航之后应用俯仰。想象用第一人称角色瞄准 up/down。最后应用翻滚值。想象第一人称角色侧身倒下。有些实体（主要是点实体）不会将 angles 键值用于任何用途。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/env_render",
+  "units": [
+    {
+      "key": "0a3f18b66f",
+      "src": "Point entity which allows you to change render-mode, -fx, -amount and -color of another entity. This entity supports use of !activator and !caller.",
+      "zh": "一种点实体，可让你更改另一个实体的渲染模式、渲染特效、渲染量和渲染颜色。此实体支持使用激活者 !activator 和调用者 !caller。"
+    },
+    {
+      "key": "0e2aa38b0a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_render so other entities can trigger it to apply render mode. Every trigger use-type works uniformly. Can be kill-targeted but already applied render settings stays.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_render 的名称，以便其他实体可以触发它来应用渲染模式。所有触发使用类型的作用都相同。可被作为移除目标，但已应用的渲染设置会保留。"
+    },
+    {
+      "key": "689e15e0bd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>radius (0 disables)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">armorvalue</kbd> : Set the radius, in units, in which to search for the env_render's targets. Set this to 0 if you do not require the targets to be in a specific radius, but anywhere on the map.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>半径（0 表示禁用）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">armorvalue</kbd> : 设置搜索 env_render 目标的半径，以单位计。如果你不需要目标位于特定半径内，而是可以位于地图上的任何位置，请将此值设为 0。"
+    },
+    {
+      "key": "3e2e39df6b",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Auto Apply</span> : If set, the env_render will search for its target within the provided radius and apply the changes to every valid entity found, whenever it is found, regularly instead of only when triggered.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Auto Apply</span> : 如果设置，env_render 会在指定半径内搜索其目标，并定期而不是仅在触发时，对找到的每个有效实体应用更改。"
+    }
+  ]
+}

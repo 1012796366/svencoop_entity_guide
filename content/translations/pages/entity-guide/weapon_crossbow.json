@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/weapon_crossbow",
+  "units": [
+    {
+      "key": "57bfcd31eb",
+      "src": "A Crossbow that can hold 5 bolts in its clip, you can carry a total of 50 bolts as backpack ammo. Uses <a href=\"/entity-guide/ammo_crossbow\">ammo_crossbow</a>. By default, if not zooming with this weapon, bolts fly slower and explode on hit. When zoomed, bolts never explode and arrive instantly, as bullets do. CVars:",
+      "zh": "一把弹匣可装 5 支弩箭的弩，背包弹药总共可以携带 50 支弩箭。使用 <a href=\"/entity-guide/ammo_crossbow\">ammo_crossbow</a>。默认情况下，如果不用此武器缩放，弩箭飞行较慢并在命中时爆炸。缩放时，弩箭永远不会爆炸，并且像普通弹药一样瞬间到达。CVar："
+    },
+    {
+      "key": "274f86815b",
+      "src": "weaponmode_crossbow 1/0 (Default: 0): Set to 1 and bolts won't be explosive.",
+      "zh": "weaponmode_crossbow 1/0（默认：0）：设为 1 后，弩箭不会爆炸。"
+    },
+    {
+      "key": "3337e4700d",
+      "src": "sk_plr_xbow_bolt_monster# (Default: 65, 65, 120): Crossbow direct hit damage.",
+      "zh": "sk_plr_xbow_bolt_monster#（默认：65, 65, 120）：弩直接命中的伤害。"
+    },
+    {
+      "key": "02869abde7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_crossbow so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_crossbow and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_crossbow 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_crossbow 并阻止其重生。"
+    },
+    {
+      "key": "84cfb10598",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Placement</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">sequence</kbd> : Crossbow placement method. It seems that changing option makes no difference.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>放置方式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">sequence</kbd> : 弩的放置方式。似乎更改选项没有任何区别。"
+    },
+    {
+      "key": "488988ecee",
+      "src": "<b>0 </b> : Normal (flat)",
+      "zh": "<b>0 </b> : 普通（平放）"
+    },
+    {
+      "key": "b27e0d3910",
+      "src": "<b>1 </b> : Realistic (tilted)",
+      "zh": "<b>1 </b> : 写实（倾斜）"
+    }
+  ]
+}

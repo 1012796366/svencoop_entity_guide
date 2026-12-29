@@ -1,0 +1,1280 @@
+{
+  "page": "entity-guide/entity_keyvalues",
+  "units": [
+    {
+      "key": "cd1ef9761e",
+      "src": "Within Valve Hammer Editor's .rmf- and .map-file formats, all keyvalues are saved as pairs of two strings - the key's name and the value - even if a value is a number. A string is a row/chain of chars, or simply, a piece of text if that is easier for you to grasp, which's end is defined by a byte with all bits set to zero, called the null-terminator. However, this is not continuously the case in game. When the map loads, known keyvalues are parsed into the entities' internal data structures of different types. If a keyvalue is not know, it will be discarded and then can no longer be read after the map has loaded.",
+      "zh": "在 Valve Hammer Editor 的 .rmf 和 .map 文件格式中，所有键值都以两个字符串成对保存——键的名称和值——即使值本身是数字也是如此。字符串是一串字符（row/chain），或者说得更简单些，如果你更容易理解的话，就是一“段文本”，其结尾由一个所有位都置零的字节界定，该字节称为空终止符。然而，在游戏中情况并非始终如此。当地图加载时，已知键值会被解析为实体不同类型的内部数据结构。如果键值未知，它会被丢弃，并且在地图加载后便再也无法读取。"
+    },
+    {
+      "key": "e149160d61",
+      "src": "Entity-specific keyvalues",
+      "zh": "实体专属键值"
+    },
+    {
+      "key": "c9df47bd7a",
+      "src": "Entity-specific keyvalues are keyvalues which exist for specific entity classes only. They are the direct property of the respective entity and meddling with them from the outside can easily cause undefined behaviour. The entity might rely on an entity-specific keyvalue to manage its internal state, or it only parses it once when it spawns and does not care about it after that. It might also be perfectly safe to change it and work without problems. In short: It depends. If you want to change an entity-specific keyvalue, ask in the SC Forums whether your ambition is safe or not. Some entity-specific keyvalues can be read and written through trigger_changevalue, trigger_copyvalue and trigger_condition; for example, all keyvalues of trigger_entity_iterator are supported. The majority of entity-specific keyvalues is not supported, yet, and can only be replaced directly. I'll spare you from the technical details and let you know the range of supported entity-specific keyvalues is worked on being expanded. Entity-specific keyvalues can often (but not always) be identified through what they read, e.g. \"m_isz<em>\" (usually a string then), \"m_i</em>\" (integer), \"m_f*\" (float), and so forth. However, the underscore may be missing, or the keyvalue may not have any hints like that at all! There is one absolute method to figure out if a keyvalue from the FGD is an entity-specific keyvalue: If it is not a base keyvalue.",
+      "zh": "实体专属键值是指仅对特定实体类存在的键值。它们是相应实体的直接属性，从外部随意改动很容易导致未定义行为。实体可能依赖某个实体专属键值来管理其内部状态，或者它只在生成时解析一次，此后便不再关心。改动它也可能完全安全，不会出现任何问题。简而言之：视情况而定。如果你想修改某个实体专属键值，请在 SC 论坛上询问你的想法是否安全。有些实体专属键值可以通过 trigger_changevalue、trigger_copyvalue 和 trigger_condition 读写；例如，trigger_entity_iterator 的所有键值都受支持。大多数实体专属键值目前尚不受支持，只能直接替换。我就不赘述技术细节了，只需告诉你：受支持的实体专属键值范围正在不断扩展。通常（但并非总是）可以依据其读取方式来识别实体专属键值，例如 \"m_isz<em>\"（通常是字符串）、\"m_i</em>\"（整数）、\"m_f*\"（浮点数）等。不过，下划线可能缺失，或者键值可能根本没有这类提示！有一种绝对可靠的方法可以判断 FGD 中的键值是否为实体专属键值：只要它不是基础键值。"
+    },
+    {
+      "key": "c54163eb4b",
+      "src": "Base Keyvalues/Private Entity Variables",
+      "zh": "基础 Keyvalues/Private 实体变量"
+    },
+    {
+      "key": "ae3f09240c",
+      "src": "By base keyvalues, I am refering to private entity variables (\"PEV\") which are inherited by all entities from the entity base class. This means, that no matter what entity you are dealing with, it has the ability to store these basic keyvalues. There is a total of exactly 123 (what a nice number) private entity variables. These values are often kept up to date between server and client and are supposed to cover all sorts of generic information, like position in the map, velocity, visual appearance, health and armor. As a result, not all entities do require all their base keyvalues; not at all. A lot of them are unused for specific entities. Henceforth, despite making no sense until now, a lot of base keyvalues are abused to store information which is unrelated to what they're called, because of programming convenience. This is good for us, because base keyvalues can be read and written from the outside, while entity-specific keyvalues can only be overwritten, and we can easily tell which base keyvalues correspond to what data by switching Smart-Edit-mode in VHE off or by just checking the FGD. Many of these can be touched without second thought, while some will exact vengeance on you if you do.",
+      "zh": "我所说的基础键值，指的是私有实体变量（“PEV”），所有实体都从实体基类继承了这些变量。这意味着，无论处理哪种实体，它都能存储这些基础键值。私有实体变量总共有整整 123 个（真是个好数字）。这些值通常会在服务器与客户端之间保持同步，旨在涵盖各种通用信息，例如在地图中的位置、速度、外观、生命值与护甲。因此，并非所有实体都需要全部基础键值；完全不是这样，其中很多变量对特定实体并无用处。于是，尽管此前一直显得毫无意义，许多基础键值还是出于编程便利被滥用来存储与其名称无关的信息。这对我们来说很方便，因为基础键值可以从外部读写，而实体专用的键值只能被覆盖；我们只需关闭 VHE 中的 Smart-Edit 模式，或者直接查看 FGD，就能很容易地判断哪些基础键值分别对应哪些数据。其中许多可以毫不犹豫地改动，但有些如果你动了，就会对你施加报复。"
+    },
+    {
+      "key": "0123d70c6a",
+      "src": "Here is a list of all base keyvalues. All entities do have these, even if they do not show up in Valve Hammer Editor. Most of them have an expected functionality/original purpose. However, the exact ways they are used by the respective entities are all up to the game engine.",
+      "zh": "以下是所有基础键值的列表。所有实体都拥有这些键值，即使它们不会显示在 Valve Hammer Editor 中。它们大多具有符合预期的 functionality/original 用途。然而，各个实体具体如何使用它们，完全取决于游戏引擎。"
+    },
+    {
+      "key": "fe2ee8c863",
+      "src": "<b>Key name</b>",
+      "zh": "<b>键名称</b>"
+    },
+    {
+      "key": "cb11b647eb",
+      "src": "<b>Val. type</b>",
+      "zh": "<b>值类型</b>"
+    },
+    {
+      "key": "d0ad0b94f8",
+      "src": "<b>Example value</b>",
+      "zh": "<b>示例值</b>"
+    },
+    {
+      "key": "3df63b7acb",
+      "src": "String",
+      "zh": "字符串"
+    },
+    {
+      "key": "a2ef9b78e3",
+      "src": "Classname of that entity.",
+      "zh": "该实体的类名。"
+    },
+    {
+      "key": "0c6419d850",
+      "src": "Global name used for level transitions.",
+      "zh": "用于地图切换的全局名称。"
+    },
+    {
+      "key": "314e308bb4",
+      "src": "3D-Vector",
+      "zh": "三维向量"
+    },
+    {
+      "key": "c98af8af6b",
+      "src": "Position of the entity in world coordinates.",
+      "zh": "实体在世界坐标系中的位置。"
+    },
+    {
+      "key": "421b9b2955",
+      "src": "Old position. Always 0 0 0 in engine.",
+      "zh": "旧位置。在引擎中始终为 0 0 0。"
+    },
+    {
+      "key": "a9e3050066",
+      "src": "Direction and speed of the entity.",
+      "zh": "实体的方向与速度。"
+    },
+    {
+      "key": "93ff7e7aa3",
+      "src": "Base direction and speed of the entity. (for example if standing on a train)",
+      "zh": "实体的基础方向与速度。（例如站在列车上时）"
+    },
+    {
+      "key": "9ad67d163a",
+      "src": "Used by client.",
+      "zh": "由客户端使用。"
+    },
+    {
+      "key": "ef72881a17",
+      "src": "Movement direction used by trigger_push or func_rotating.",
+      "zh": "trigger_push 或 func_rotating 所使用的移动方向。"
+    },
+    {
+      "key": "5870f6ee1b",
+      "src": "Angles of the entity. (pitch, yaw, roll)",
+      "zh": "实体的角度。（俯仰、偏航、翻滚）"
+    },
+    {
+      "key": "c713eed8d0",
+      "src": "Angular velocity. (rotational speed, degrees per second)",
+      "zh": "角速度。（旋转速度，单位为度每秒）"
+    },
+    {
+      "key": "fdcf22f95a",
+      "src": "Auto-decaying view angle adjustment. (e.g. when an alien grunt punches you)",
+      "zh": "自动衰减的视点角度调整。（例如，当异形士兵拳击你时）"
+    },
+    {
+      "key": "a2fd2b00a5",
+      "src": "Viewing angle. (player only)",
+      "zh": "视角。（仅限玩家）"
+    },
+    {
+      "key": "ba461523a3",
+      "src": "End position; used by some moving entities.",
+      "zh": "终点位置；供部分移动实体使用。"
+    },
+    {
+      "key": "1a7d212aab",
+      "src": "Start position, used by some moving entities",
+      "zh": "起始位置，供某些移动实体使用"
+    },
+    {
+      "key": "64435fd82d",
+      "src": "Float",
+      "zh": "浮点数"
+    },
+    {
+      "key": "9edcffff44",
+      "src": "Integer",
+      "zh": "整数"
+    },
+    {
+      "key": "f685b162bc",
+      "src": "Value to tell the engine, what to do with the entity angles. 0: nothing; 1: force view angles; 2: add avelocity.",
+      "zh": "告知引擎如何处理实体角度的值。0：不处理；1：强制视点角度；2：加上 avelocity。"
+    },
+    {
+      "key": "3fae9e1bb7",
+      "src": "Index of the entity model.",
+      "zh": "实体模型的索引。"
+    },
+    {
+      "key": "3ba00276b6",
+      "src": "Name of the entity model.",
+      "zh": "实体模型的名称。"
+    },
+    {
+      "key": "f0c2731eae",
+      "src": "Player's viewmodel. (what you see in first person)",
+      "zh": "玩家的视图模型。（你在第一人称视角下看到的内容）"
+    },
+    {
+      "key": "d7003df528",
+      "src": "Player's weaponmodel. (what other players see when they look at you)",
+      "zh": "玩家的武器模型。（其他玩家看着你时看到的内容）"
+    },
+    {
+      "key": "36670b1e6e",
+      "src": "Absolute mins; coordinates of the lower left back corner of the entity hull in world space.",
+      "zh": "绝对最小坐标；世界空间中该实体碰撞体左下后角的坐标。"
+    },
+    {
+      "key": "e045de3db4",
+      "src": "Absolute maxs; coordinates of the upper right front corner of the entity hull in world space.",
+      "zh": "绝对 maxs；实体碰撞体在世界空间中右上前角的坐标。"
+    },
+    {
+      "key": "b4d4b087cb",
+      "src": "Entity hull mins; coordinates of the lower left back corner of the entity hull.",
+      "zh": "实体碰撞体 mins；实体碰撞体左后下角的坐标。"
+    },
+    {
+      "key": "7de964bbf0",
+      "src": "Entity hull maxs; coordinates of the upper right front corner of the entity hull.",
+      "zh": "实体碰撞体 maxs；实体碰撞体右前上角的坐标。"
+    },
+    {
+      "key": "ae63fe17f2",
+      "src": "Entity hull size.",
+      "zh": "实体碰撞体尺寸。"
+    },
+    {
+      "key": "7f41e287be",
+      "src": "Time-value of the entity, telling the engine when to call the \"think\"-function of the entity next, which may compute and execute several entity functionalities. (e.g. train movement)",
+      "zh": "实体的时间值，告知引擎下次何时调用该实体的“think”函数；该函数可能会计算并执行若干实体功能。（例如列车移动）"
+    },
+    {
+      "key": "006ee23db6",
+      "src": "(depends on server time value)",
+      "zh": "（取决于服务器时间值）"
+    },
+    {
+      "key": "e6c1e72310",
+      "src": "Movetype-value, telling engine how this entity should behave physically. (see movetype value list below)",
+      "zh": "移动类型值，告知引擎该实体应如何表现物理行为。（参见下方的移动类型值列表）"
+    },
+    {
+      "key": "03f9dbdf6d",
+      "src": "Solid-value, telling engine how OTHER entities should behave physically when they touch this entity. (see solid value list below)",
+      "zh": "固体值，告诉引擎 OTHER 实体在接触此实体时应当如何表现物理行为。（见下方固体值列表）"
+    },
+    {
+      "key": "811ecc9f9b",
+      "src": "Skin of this entity. (texture selection for studiomodels)",
+      "zh": "此实体的皮肤。（用于 studiomodel 的贴图选择）"
+    },
+    {
+      "key": "32d49d13cc",
+      "src": "Body of this entity. (sub-model selection for studiomodels)",
+      "zh": "此实体的身体。（用于 studiomodels 的子模型选择）"
+    },
+    {
+      "key": "cf4526ba71",
+      "src": "Effects-flag, telling the engine how to render this entity. (see effects value list below)",
+      "zh": "效果标记，告知引擎如何渲染该实体。（参见下方的效果值列表）"
+    },
+    {
+      "key": "4071b7e464",
+      "src": "Percentage of \"normal\" gravity.",
+      "zh": "“正常”重力的百分比。"
+    },
+    {
+      "key": "22bb20daa1",
+      "src": "Used by engine when movetype is MOVETYPE_BOUNCE (inverse elasticity); used by several entities for friction. (e.g. func_pushable)",
+      "zh": "当 movetype 为 MOVETYPE_BOUNCE（反向弹性）时由引擎使用；若干实体用它来处理摩擦力。（例如 func_pushable）"
+    },
+    {
+      "key": "35f29f6034",
+      "src": "Current animation sequence.",
+      "zh": "当前动画序列。"
+    },
+    {
+      "key": "e2890f8674",
+      "src": "Movement animation sequence for player. (0 for none)",
+      "zh": "玩家的移动动画序列。（0 表示无）"
+    },
+    {
+      "key": "e467e0ee45",
+      "src": "Percentage of playback position in animation sequences. (0 - 255)",
+      "zh": "动画序列中播放位置的百分比。（0 - 255）"
+    },
+    {
+      "key": "2ff05dca35",
+      "src": "World time when frame was set.",
+      "zh": "设置该帧时的世界时间。"
+    },
+    {
+      "key": "46aa00fde5",
+      "src": "Animation playback rate. (-8x to 8x)",
+      "zh": "动画播放速率。（-8x 到 8x）"
+    },
+    {
+      "key": "c72bf48afd",
+      "src": "byte[4]",
+      "zh": "byte[4]"
+    },
+    {
+      "key": "85b998ad5f",
+      "src": "Bone controller setting. (0 - 255)",
+      "zh": "骨骼控制器设置。(0 - 255)"
+    },
+    {
+      "key": "e9b614c72c",
+      "src": "byte[2]",
+      "zh": "byte[2]"
+    },
+    {
+      "key": "a0807248b8",
+      "src": "Blending-amount between sub-sequences. (0 - 255)",
+      "zh": "子序列之间的混合量。(0 - 255)"
+    },
+    {
+      "key": "7596d2468f",
+      "src": "Sprite rendering scale. (0 - 255)",
+      "zh": "精灵渲染缩放。(0 - 255)"
+    },
+    {
+      "key": "c91458572c",
+      "src": "Render-mode.",
+      "zh": "渲染模式。"
+    },
+    {
+      "key": "9260a97cf6",
+      "src": "(see list of rendermode modes below)",
+      "zh": "（见下方的 rendermode 模式列表）"
+    },
+    {
+      "key": "5ca47a826c",
+      "src": "Render-amount.",
+      "zh": "渲染量。"
+    },
+    {
+      "key": "37f5ace19b",
+      "src": "Render-color for color render-mode.",
+      "zh": "用于颜色渲染模式的渲染颜色。"
+    },
+    {
+      "key": "739f3eeb3b",
+      "src": "Render-effect.",
+      "zh": "渲染特效。"
+    },
+    {
+      "key": "905cc7ad38",
+      "src": "(see list of renderfx modes below)",
+      "zh": "（见下方的 renderfx 模式列表）"
+    },
+    {
+      "key": "a150e0ee29",
+      "src": "Health-points of the entity. Use it in trigger_camera to check if this camera is used (1 for camera is being used, 0 for not).",
+      "zh": "实体的生命值。可在 trigger_camera 中使用它来检查该镜头是否正在被使用（1 表示镜头正在被使用，0 表示未被使用）。"
+    },
+    {
+      "key": "071449d01c",
+      "src": "Frags of the entity.",
+      "zh": "此实体的击杀数。"
+    },
+    {
+      "key": "b93513dd37",
+      "src": "Bit-mask for available weapons.",
+      "zh": "可用武器的位掩码。"
+    },
+    {
+      "key": "fe20595508",
+      "src": "Takedamage-value, telling the engine if and how this entity can take damage. (see list of takedamage values below)",
+      "zh": "Takedamage 值，告知引擎该实体能否以及如何承受伤害。（参见下方的 takedamage 值列表）"
+    },
+    {
+      "key": "2236d97d0f",
+      "src": "Deadflag-value, telling the engine what the life/death status of the entity is. (see list of deadflag values below)",
+      "zh": "死亡状态值（deadflag），告诉引擎该实体的 life/death 状态是什么。（见下方 deadflag 值列表）"
+    },
+    {
+      "key": "c23ee11118",
+      "src": "View offset vector.",
+      "zh": "视点偏移向量。"
+    },
+    {
+      "key": "8e417f678a",
+      "src": "Button-flags, sent from client telling the server, which buttons are pressed. (see list of button values below)",
+      "zh": "按钮标记，由客户端发送给服务器，用于说明按下了哪些按钮。（见下方的按钮值列表）"
+    },
+    {
+      "key": "c7fb317725",
+      "src": "Entity",
+      "zh": "实体"
+    },
+    {
+      "key": "ede19e09ed",
+      "src": "Entity-pointer when linked into a linked list.",
+      "zh": "被链接到链表时的实体指针。"
+    },
+    {
+      "key": "618105e2d0",
+      "src": "Entity-pointer or NULL.",
+      "zh": "实体指针或 NULL。"
+    },
+    {
+      "key": "cb515a215d",
+      "src": "Entity-pointer to the entity that did damage to this entity.",
+      "zh": "指向对本实体造成伤害的实体的实体指针。"
+    },
+    {
+      "key": "b8ad9b7d8f",
+      "src": "Entity-pointer to the current enemy this entity is focusing on.",
+      "zh": "指向此实体当前正关注的敌人的实体指针。"
+    },
+    {
+      "key": "c6679c719c",
+      "src": "Entity-pointer when movetype is MOVETYPE_FOLLOW.",
+      "zh": "移动类型为 MOVETYPE_FOLLOW 时的实体指针。"
+    },
+    {
+      "key": "d83a80f359",
+      "src": "Entity-pointer when this entity is owned by another entity. Examples: When a func_tank is being used by a player, the tank's owner is that player. An RPG fired by a player is owned by that player. Entities have no collision with their owner and vice versa.",
+      "zh": "当本实体归另一个实体所有时的实体指针。例如：当玩家正在使用 func_tank 时，炮塔的所有者就是该玩家。由玩家发射的 RPG 归该玩家所有。实体与其所有者之间不会发生碰撞，反之亦然。"
+    },
+    {
+      "key": "5f331f8f22",
+      "src": "Entity-pointer to the entity where this entity is standing on. (includes \"worldspawn\" for map)",
+      "zh": "指向此实体所站立其上的实体的实体指针。（在地图中包含 \"worldspawn\"）"
+    },
+    {
+      "key": "2bf167dbaf",
+      "src": "Spawnflags, set by mapper.",
+      "zh": "生成标记，由地图制作者设置。"
+    },
+    {
+      "key": "6709d63690",
+      "src": "Flags, set by engine. (see list of flags below)",
+      "zh": "标记，由引擎设置。（见下方标记列表）"
+    },
+    {
+      "key": "0cec83a682",
+      "src": "Low byte topcolor; high byte bottomcolor. This specifies model custom colors, as seen in use on player models.",
+      "zh": "低字节为 topcolor；高字节为 bottomcolor。这指定了模型的自定义颜色，玩家模型上使用的正是这种颜色。"
+    },
+    {
+      "key": "80cb1fb3c3",
+      "src": "Top color of player model.",
+      "zh": "玩家模型的顶部颜色。"
+    },
+    {
+      "key": "cf229bf25b",
+      "src": "Bottom color of player model.",
+      "zh": "玩家模型的底部颜色。"
+    },
+    {
+      "key": "670f848da3",
+      "src": "Classification of this entity used in monsters relationship. Can be used with monsters, breakables (including doors) and any other targetable entity (in mean of attack).",
+      "zh": "此实体的分类，用于怪物关系判定。可用于怪物、可破坏物（包括门）以及任何其他可作为攻击目标的实体。"
+    },
+    {
+      "key": "e997b72281",
+      "src": "(see list of classify values below)",
+      "zh": "（参见下方的分类值列表）"
+    },
+    {
+      "key": "27072abff7",
+      "src": "Maximum health this entity can have.",
+      "zh": "此实体可拥有的最大生命值。"
+    },
+    {
+      "key": "2cbfe503f1",
+      "src": "Maximum armor this entity can have.",
+      "zh": "此实体可拥有的最大护甲。"
+    },
+    {
+      "key": "1eaf888230",
+      "src": "Armor points of this entity.",
+      "zh": "此实体的护甲值。"
+    },
+    {
+      "key": "90246724af",
+      "src": "Value to tell the server if the entity is swimming, on dry ground or wading.",
+      "zh": "告知服务器该实体是在游泳、处于干燥地面还是在涉水的值。"
+    },
+    {
+      "key": "8cf3035f38",
+      "src": "(see list of waterlevel values below)",
+      "zh": "（见下方的 waterlevel 值列表）"
+    },
+    {
+      "key": "1935a420c7",
+      "src": "Watertype. (slime, lava, water)",
+      "zh": "水体类型。（黏液、熔岩、水）"
+    },
+    {
+      "key": "611d22fe80",
+      "src": "Name of the target of this entity.",
+      "zh": "此实体的目标的名称。"
+    },
+    {
+      "key": "72d72dd904",
+      "src": "Name of this entity.",
+      "zh": "此实体的名称。"
+    },
+    {
+      "key": "8f504925f9",
+      "src": "Used in several ways, see FGD or ask someone. For players, this contains their nickname.",
+      "zh": "有多种用途，请参见 FGD 或询问他人。对于玩家，此项包含其昵称。"
+    },
+    {
+      "key": "9d9b1b088d",
+      "src": "Used in several ways, see FGD or ask someone.",
+      "zh": "有多种用途，请参见 FGD 或询问他人。"
+    },
+    {
+      "key": "744c1ba738",
+      "src": "Amount of damage this entity will inflict on others if it deals damage.",
+      "zh": "此实体造成伤害时对他人施加的伤害量。"
+    },
+    {
+      "key": "26055f2846",
+      "src": "Speed of this entity (not current speed; that's what velocity is!)",
+      "zh": "此实体的速度（不是当前速度；当前速度是 velocity 所表示的内容！）"
+    },
+    {
+      "key": "37747b1f18",
+      "src": "Entity-pointer. (?)",
+      "zh": "实体指针。（？）"
+    },
+    {
+      "key": "72fe4792f3",
+      "src": "Entity-pointer or NULL",
+      "zh": "实体指针或 NULL"
+    },
+    {
+      "key": "aeefdb2b12",
+      "src": "Maximum speed of this entity.",
+      "zh": "此实体的最大速度。"
+    },
+    {
+      "key": "677b9bca73",
+      "src": "Field of view",
+      "zh": "视野范围"
+    },
+    {
+      "key": "1adcb99413",
+      "src": "1 if crouching, 0 otherwise.",
+      "zh": "蹲下时为 1，否则为 0。"
+    },
+    {
+      "key": "f59ee1648a",
+      "src": "Time-delay for step sounds. (?)",
+      "zh": "脚步声音效的时间延迟。（？）"
+    },
+    {
+      "key": "868cb27825",
+      "src": "iuser1 - iuser4",
+      "zh": "iuser1 - iuser4"
+    },
+    {
+      "key": "e6d026e0b1",
+      "src": "User-defined integer-values, used by Sven Co-op on several entities in different ways.",
+      "zh": "用户定义的整数值，Sven Co-op 在多个实体上以不同方式使用它们。"
+    },
+    {
+      "key": "5848863d5e",
+      "src": "fuser1 - fuser4",
+      "zh": "fuser1 - fuser4"
+    },
+    {
+      "key": "bc663dd561",
+      "src": "User-defined float-values, used by Sven Co-op on several entities in different ways.",
+      "zh": "用户定义的浮点值，Sven Co-op 会以不同方式将其用于多个实体。"
+    },
+    {
+      "key": "7644b27aab",
+      "src": "vuser1 - vuser4",
+      "zh": "vuser1 - vuser4"
+    },
+    {
+      "key": "c58eeef878",
+      "src": "User-defined vectors, used by Sven Co-op on several entities in different ways.",
+      "zh": "用户定义向量，Sven Co-op 在多个实体上以不同方式使用它们。"
+    },
+    {
+      "key": "db24e9c5bf",
+      "src": "euser1 - euser4",
+      "zh": "euser1 - euser4"
+    },
+    {
+      "key": "dba513732f",
+      "src": "User-defined entity-pointers, used by Sven Co-op on several entities in different ways.",
+      "zh": "用户定义的实体指针，Sven Co-op 在多个实体上以不同方式使用它们。"
+    },
+    {
+      "key": "24298e0511",
+      "src": "<br> What follows is several tables explaining what different values mean for various base keyvalues. Since SC 4.6, you can also write the value name instead of the numeric value, given that it fits the targeted keyvalue type. You then can also put a leading tilde ('~') to perform bitwise negation, which is useful for flags.",
+      "zh": "<br> 接下来是几张表格，解释各种基础键值不同数值的含义。自 SC 4.6 起，只要符合目标键值的类型，你也可以直接写值名称而不用写数值。此外，你还可以在开头加上波浪号（'~'）来执行按位取反，这对标记很有用。"
+    },
+    {
+      "key": "0f2b2b559f",
+      "src": "List of \"flags\"-flags",
+      "zh": "\"flags\" 标记值列表"
+    },
+    {
+      "key": "e42fa63c41",
+      "src": "Flag Value",
+      "zh": "标记值"
+    },
+    {
+      "key": "10b365a306",
+      "src": "Flag Name",
+      "zh": "标记名称"
+    },
+    {
+      "key": "55f8ebc805",
+      "src": "Description",
+      "zh": "描述"
+    },
+    {
+      "key": "4a8dffd706",
+      "src": "Entity can fly.",
+      "zh": "实体可以飞行。"
+    },
+    {
+      "key": "dd79501a1f",
+      "src": "Entity can swim.",
+      "zh": "实体可以游泳。"
+    },
+    {
+      "key": "4962209fe3",
+      "src": "Entity is a conveyor.",
+      "zh": "实体是传送带。"
+    },
+    {
+      "key": "9c317ac603",
+      "src": "Entity is a client/player.",
+      "zh": "该实体是 client/player."
+    },
+    {
+      "key": "fff61a8a2b",
+      "src": "Entity is in water.",
+      "zh": "实体在水中。"
+    },
+    {
+      "key": "398de33fb2",
+      "src": "Entity is a monster.",
+      "zh": "实体是怪物。"
+    },
+    {
+      "key": "f82abf973f",
+      "src": "Entity is invincible.",
+      "zh": "实体无敌。"
+    },
+    {
+      "key": "9064384e9e",
+      "src": "Entity won't be attacked by enemies.",
+      "zh": "实体不会被敌人攻击。"
+    },
+    {
+      "key": "68bc36ba8d",
+      "src": "Don't tell clients abouts this entity; they're predicting this entity by themselves.",
+      "zh": "不要向客户端告知此实体；客户端会自行预测此实体。"
+    },
+    {
+      "key": "10d103be4c",
+      "src": "Entity is on the ground.",
+      "zh": "实体位于地面上。"
+    },
+    {
+      "key": "959e127c7c",
+      "src": "At least one of the 4 corners of this entity's hull does not touch the ground.",
+      "zh": "此实体碰撞体的 4 个角中至少有一个未接触地面。"
+    },
+    {
+      "key": "3a33c4c189",
+      "src": "Player jumping out of water.",
+      "zh": "玩家从水中跃出。"
+    },
+    {
+      "key": "e8657954dc",
+      "src": "Player is frozen. (Whilst a trigger_camera-sequence)",
+      "zh": "玩家被冻结。（在 trigger_camera 序列期间）"
+    },
+    {
+      "key": "ef2639568e",
+      "src": "Fake client, simulated server side; don't send network messages to them. (Used for bots)",
+      "zh": "伪客户端，在服务器端模拟；不要向它们发送网络消息。（用于机器人）"
+    },
+    {
+      "key": "488d5aa278",
+      "src": "Player is fully crouching.",
+      "zh": "玩家完全蹲下。"
+    },
+    {
+      "key": "d5bef3ffa6",
+      "src": "Entity can float on water.",
+      "zh": "实体可以漂浮在水面上。"
+    },
+    {
+      "key": "aab6c80df0",
+      "src": "Denies use of player weapon.",
+      "zh": "禁止使用玩家武器。"
+    },
+    {
+      "key": "9773c5b6cd",
+      "src": "List of \"button\"-flags",
+      "zh": "“button”标记列表"
+    },
+    {
+      "key": "4645da032a",
+      "src": "Primary-button attack pressed.",
+      "zh": "主攻击按钮已按下。"
+    },
+    {
+      "key": "b85d7f4283",
+      "src": "Jump-button pressed.",
+      "zh": "跳跃按钮已按下。"
+    },
+    {
+      "key": "b802989c13",
+      "src": "Duck-button pressed.",
+      "zh": "下蹲按钮已按下。"
+    },
+    {
+      "key": "0cedb88c46",
+      "src": "Forward-button pressed.",
+      "zh": "前进按钮已按下。"
+    },
+    {
+      "key": "f1c69cd43e",
+      "src": "Backward-button pressed.",
+      "zh": "后退按钮被按下。"
+    },
+    {
+      "key": "2085b53ccd",
+      "src": "Use-button pressed.",
+      "zh": "使用按钮已按下。"
+    },
+    {
+      "key": "acd84a607d",
+      "src": "&lt;unknown&gt;",
+      "zh": "&lt;未知&gt;"
+    },
+    {
+      "key": "704de051c3",
+      "src": "Turn left-button pressed.",
+      "zh": "左转按钮已按下。"
+    },
+    {
+      "key": "a639b74cf0",
+      "src": "Turn right-button pressed",
+      "zh": "右转按钮已按下。"
+    },
+    {
+      "key": "42f81fd1e5",
+      "src": "Strafe left-button pressed.",
+      "zh": "左平移按钮已按下。"
+    },
+    {
+      "key": "88e992f90a",
+      "src": "Strafe right-button pressed.",
+      "zh": "向右平移按钮已按下。"
+    },
+    {
+      "key": "dc91370ec2",
+      "src": "Secondary attack-button pressed.",
+      "zh": "次要攻击按钮被按下。"
+    },
+    {
+      "key": "ccf138729f",
+      "src": "Walk-button pressed.",
+      "zh": "行走按钮被按下。"
+    },
+    {
+      "key": "993c490d0b",
+      "src": "Reload-button pressed.",
+      "zh": "装弹按钮已按下。"
+    },
+    {
+      "key": "fbec826ba1",
+      "src": "Left \"Alt\"-button pressed.",
+      "zh": "左“Alt”按钮被按下。"
+    },
+    {
+      "key": "575bacaf4e",
+      "src": "Scoreboard-button pressed.",
+      "zh": "计分板按钮已按下。"
+    },
+    {
+      "key": "82d8dda10d",
+      "src": "List of \"CommonEntityFlags\"-flags",
+      "zh": "“CommonEntityFlags”标记列表"
+    },
+    {
+      "key": "a455637727",
+      "src": "Set this bit on guns and stuff that should never respawn. .",
+      "zh": "为绝不应重生的枪械等物品设置此位。"
+    },
+    {
+      "key": "4191b727b6",
+      "src": "A weapon will be removed from the map after 60sec.",
+      "zh": "武器会在 60 秒后从地图中移除。"
+    },
+    {
+      "key": "c08e3f8e02",
+      "src": "This flag indicates that this entity is a weapon created for players, as opposed to being created by being placed by a mapper.",
+      "zh": "此标记表示该实体是为玩家创建的武器，而非由地图制作者放置创建。"
+    },
+    {
+      "key": "6a7af7638e",
+      "src": "This flag indicates that a player thrown weapon should deal damage to things it hits.",
+      "zh": "此标记表示玩家投掷的武器应对其击中的事物造成伤害。"
+    },
+    {
+      "key": "1f0c46704c",
+      "src": "This item is being given to the player - can't fall out of map.",
+      "zh": "此物品正被交给玩家——不会掉出地图。"
+    },
+    {
+      "key": "222ea12f9a",
+      "src": "Don't allow default ammo to be set. Prevents players from getting too much ammo from cross map inventory.",
+      "zh": "不允许设置默认弹药。防止玩家通过跨地图物品栏获得过多弹药。"
+    },
+    {
+      "key": "fbff6cd734",
+      "src": "List of \"deadflags\"-states",
+      "zh": "“deadflags”状态列表"
+    },
+    {
+      "key": "5a2a26f1dd",
+      "src": "State Value",
+      "zh": "状态值"
+    },
+    {
+      "key": "5a9dd20aaf",
+      "src": "State Name",
+      "zh": "状态名称"
+    },
+    {
+      "key": "2664acff66",
+      "src": "Alive.",
+      "zh": "存活。"
+    },
+    {
+      "key": "0f437bfcdc",
+      "src": "Playing death animation or corpse still falling off of a ledge waiting to hit the ground.",
+      "zh": "正在播放死亡动画，或尸体仍在从边缘坠落、等待落地。"
+    },
+    {
+      "key": "15d19b810d",
+      "src": "Dead; lying still.",
+      "zh": "已死亡；静止平躺。"
+    },
+    {
+      "key": "9e950865e5",
+      "src": "List of \"takedamage\"-states",
+      "zh": "“takedamage”状态列表"
+    },
+    {
+      "key": "c81d32e3d9",
+      "src": "Does not take damage.",
+      "zh": "不承受伤害。"
+    },
+    {
+      "key": "da367eacea",
+      "src": "Does take damage.",
+      "zh": "会受到伤害。"
+    },
+    {
+      "key": "9d3b83a2e6",
+      "src": "Does only take damage from aiming weapons.",
+      "zh": "只会受到瞄准类武器的伤害。"
+    },
+    {
+      "key": "7443e63759",
+      "src": "List of \"solid\"-states",
+      "zh": "“solid”状态列表"
+    },
+    {
+      "key": "b203c37c3e",
+      "src": "No interaction with other objects.",
+      "zh": "不与其他对象交互。"
+    },
+    {
+      "key": "69914bcd9a",
+      "src": "Notice touch, but don't block.",
+      "zh": "注意触碰，但不阻挡。"
+    },
+    {
+      "key": "36c6cd9f96",
+      "src": "Touch on edge, block.",
+      "zh": "接触边缘时阻挡。"
+    },
+    {
+      "key": "32a32698f4",
+      "src": "Touch on edge, but not if other is on ground.",
+      "zh": "接触边缘时触发，但若对方位于地面则不触发。"
+    },
+    {
+      "key": "ce61f2c3d0",
+      "src": "BSP clip, touch on edge, block.",
+      "zh": "BSP 裁剪、接触边缘、阻挡。"
+    },
+    {
+      "key": "a6e13faa34",
+      "src": "List of \"waterlevel\"-states",
+      "zh": "“waterlevel”状态列表"
+    },
+    {
+      "key": "e8e8562d62",
+      "src": "Not in water.",
+      "zh": "不在水中。"
+    },
+    {
+      "key": "3ad7be7379",
+      "src": "Feet underwater.",
+      "zh": "双脚在水下。"
+    },
+    {
+      "key": "5fea53a119",
+      "src": "Waist underwater.",
+      "zh": "腰部在水下。"
+    },
+    {
+      "key": "6f1db38750",
+      "src": "Head underwater.",
+      "zh": "头部浸入水中。"
+    },
+    {
+      "key": "8b74363fd9",
+      "src": "List of \"movetype\"-states",
+      "zh": "“movetype”状态列表"
+    },
+    {
+      "key": "c3f698b8eb",
+      "src": "Never moves.",
+      "zh": "从不移动。"
+    },
+    {
+      "key": "befe6478f8",
+      "src": "Player only; moving on the ground.",
+      "zh": "仅限玩家；在地面上移动。"
+    },
+    {
+      "key": "28456ecb3c",
+      "src": "Gravity, special edge handling; monsters use this.",
+      "zh": "重力，特殊的边缘处理；怪物使用此项。"
+    },
+    {
+      "key": "d2ad74b686",
+      "src": "No gravity, but still collides with stuff.",
+      "zh": "不受重力影响，但仍会与其他物体碰撞。"
+    },
+    {
+      "key": "d966264da8",
+      "src": "Receive gravity and collisions.",
+      "zh": "受重力影响，并会发生碰撞。"
+    },
+    {
+      "key": "c14ddb316f",
+      "src": "No clip to world; push and crush. (e.g. func_train)",
+      "zh": "不与世界发生裁剪；可推动并碾压。（例如 func_train）"
+    },
+    {
+      "key": "1290403c6a",
+      "src": "No gravity; no collisions; still handle velocity and angular velocity.",
+      "zh": "无重力；无碰撞；仍处理速度和角速度。"
+    },
+    {
+      "key": "191034cd67",
+      "src": "Handled as if was larger for monsters. (Collides more easily)",
+      "zh": "对怪物而言，处理时视作体型更大。（更容易发生碰撞）"
+    },
+    {
+      "key": "996220c723",
+      "src": "Just like \"Toss\", but reflect velocity when contacting surfaces. (E.g. when dropping weapons/ammo)",
+      "zh": "与“Toss”类似，但接触表面时会反射速度。（例如掉落 weapons/ammo 时）"
+    },
+    {
+      "key": "d69f84cc90",
+      "src": "Like \"Bounce\", but without gravity.",
+      "zh": "类似“Bounce”，但不受重力影响。"
+    },
+    {
+      "key": "41c9e6be47",
+      "src": "Track movement of aiming entity.",
+      "zh": "跟踪瞄准实体的移动。"
+    },
+    {
+      "key": "10ab3fbf30",
+      "src": "BSP model that needs gravity and world collisions; uses nearest hull for world collision. (e.g. func_pushable)",
+      "zh": "需要重力与世界碰撞的 BSP 模型；使用最近的碰撞体进行世界碰撞。（例如 func_pushable）"
+    },
+    {
+      "key": "62ba3960df",
+      "src": "List of \"effects\"-states",
+      "zh": "\"effects\" 状态列表"
+    },
+    {
+      "key": "debc6567ae",
+      "src": "Swirling cloud of yellow particles. (Used when a monster is stuck in wall to receice the level designer's attention)",
+      "zh": "旋转的黄色粒子云。（当怪物卡在墙里时用于引起地图设计者的注意）"
+    },
+    {
+      "key": "a4713c63a8",
+      "src": "Single frame ELIGHT on entity attachment 0.",
+      "zh": "在实体附加点 0 上显示单帧 ELIGHT。"
+    },
+    {
+      "key": "9475c65002",
+      "src": "DLIGHT centered at entity origin.",
+      "zh": "以实体原点为中心的 DLIGHT。"
+    },
+    {
+      "key": "f5020da617",
+      "src": "Player flashlight.",
+      "zh": "玩家手电筒。"
+    },
+    {
+      "key": "c1e9ef4c3b",
+      "src": "Get model-lighting from ceiling. (Barnacles have this)",
+      "zh": "从天花板获取模型光照。（Barnacle 具有此行为）"
+    },
+    {
+      "key": "682256b798",
+      "src": "Don't interpolate the next frame.",
+      "zh": "不对下一帧进行插值。"
+    },
+    {
+      "key": "c7d707832a",
+      "src": "Rocket flare pulsing glow sprite.",
+      "zh": "火箭照明弹脉冲辉光精灵。"
+    },
+    {
+      "key": "682f9bd76e",
+      "src": "Don't draw entity. (Brush- basedtriggers have this)",
+      "zh": "不绘制实体。（基于笔刷的触发器具有此项）"
+    },
+    {
+      "key": "5026c1ff31",
+      "src": "Never animate a texture on given brush.",
+      "zh": "永不对给定笔刷上的贴图播放动画。"
+    },
+    {
+      "key": "b09a68ec5a",
+      "src": "Never animate a texture on given brush. but if the brush has a \"frame\" value, the corresponding animating texture is used.",
+      "zh": "永不在给定笔刷上播放贴图动画。但如果该笔刷有“frame”值，则使用对应的动画贴图。"
+    },
+    {
+      "key": "34f3981c58",
+      "src": "Override sprite viewport draw mode with the type specified in key \"sequence\".",
+      "zh": "用键 \"sequence\" 中指定的类型覆盖精灵的视口绘制模式。"
+    },
+    {
+      "key": "55d253e260",
+      "src": "No decals will be drawn on this entity.",
+      "zh": "不会在此实体上绘制任何贴花。"
+    },
+    {
+      "key": "5ce872764e",
+      "src": "List of \"renderfx\"-states",
+      "zh": "\"renderfx\" 状态列表"
+    },
+    {
+      "key": "8dce170de2",
+      "src": "Value",
+      "zh": "值"
+    },
+    {
+      "key": "481652259d",
+      "src": "Normal render mode.",
+      "zh": "普通渲染模式。"
+    },
+    {
+      "key": "a0c527db1c",
+      "src": "Slow pulse.",
+      "zh": "慢速脉冲。"
+    },
+    {
+      "key": "c0b2c60ea0",
+      "src": "Fast pulse.",
+      "zh": "快速脉冲。"
+    },
+    {
+      "key": "7edff3bcec",
+      "src": "Slow wide pulse.",
+      "zh": "慢速宽脉冲。"
+    },
+    {
+      "key": "84838ac97f",
+      "src": "Fast wide pulse.",
+      "zh": "快速宽脉冲。"
+    },
+    {
+      "key": "a629e1e2d7",
+      "src": "Slow fade away.",
+      "zh": "慢速淡出消失。"
+    },
+    {
+      "key": "ef0e89aab6",
+      "src": "Fast fade away.",
+      "zh": "快速淡出消失。"
+    },
+    {
+      "key": "e023f05cb6",
+      "src": "Slow become solid.",
+      "zh": "慢速变为固体。"
+    },
+    {
+      "key": "a381507eeb",
+      "src": "Fast become solid.",
+      "zh": "快速变为固体。"
+    },
+    {
+      "key": "baa769d89e",
+      "src": "Slow strobe.",
+      "zh": "慢速频闪。"
+    },
+    {
+      "key": "11f80e4f27",
+      "src": "Fast strobe.",
+      "zh": "快速频闪。"
+    },
+    {
+      "key": "69ce88c690",
+      "src": "Faster strobe.",
+      "zh": "更快的频闪。"
+    },
+    {
+      "key": "c00a86b635",
+      "src": "Slow flicker.",
+      "zh": "慢速闪烁。"
+    },
+    {
+      "key": "36707865e6",
+      "src": "Fast flicker.",
+      "zh": "快速闪烁。"
+    },
+    {
+      "key": "9eece20abb",
+      "src": "Constant glow.",
+      "zh": "恒定辉光。"
+    },
+    {
+      "key": "b5cc62338b",
+      "src": "Distort/scale/translate flicker.",
+      "zh": "Distort/scale/translate 闪烁。"
+    },
+    {
+      "key": "9feb427ded",
+      "src": "kRenderFxDistort + distance fade",
+      "zh": "kRenderFxDistort + 距离淡出"
+    },
+    {
+      "key": "a7f46d1601",
+      "src": "kRenderAmt is the player index",
+      "zh": "kRenderAmt 即玩家索引"
+    },
+    {
+      "key": "5b6e1ca538",
+      "src": "Scale up really big!",
+      "zh": "放大得非常大！"
+    },
+    {
+      "key": "81afcba109",
+      "src": "Glowing Shell",
+      "zh": "辉光壳层"
+    },
+    {
+      "key": "73490ba1b6",
+      "src": "Keep this sprite from getting very small. (sprites only!)",
+      "zh": "防止此精灵变得过小。（仅适用于精灵！）"
+    },
+    {
+      "key": "6401126e17",
+      "src": "List of \"rendermode\"-states",
+      "zh": "\"rendermode\" 状态列表"
+    },
+    {
+      "key": "9bb19c64b5",
+      "src": "Color with transparency render mode.",
+      "zh": "透明度渲染模式下的颜色。"
+    },
+    {
+      "key": "c3be0cce14",
+      "src": "Texture with transparency render mode.",
+      "zh": "带透明度的贴图渲染模式。"
+    },
+    {
+      "key": "6461da37b7",
+      "src": "Glow render mode.",
+      "zh": "辉光渲染模式。"
+    },
+    {
+      "key": "d235e694c7",
+      "src": "Texture with transparency and alpha render mode.<br>",
+      "zh": "带透明度和 alpha 的贴图渲染模式。<br>"
+    },
+    {
+      "key": "d056fc6191",
+      "src": "Additive render mode.",
+      "zh": "叠加渲染模式。"
+    },
+    {
+      "key": "7e4dd322eb",
+      "src": "List of \"classify\"-states",
+      "zh": "“classify”状态列表"
+    },
+    {
+      "key": "89b53ed773",
+      "src": "Forces class override to none.",
+      "zh": "强制将分类覆盖设为无。"
+    },
+    {
+      "key": "6e9391d866",
+      "src": "No classification.",
+      "zh": "无分类。"
+    },
+    {
+      "key": "524b2bbb51",
+      "src": "Is machine.",
+      "zh": "是否为机械。"
+    },
+    {
+      "key": "b9e19af68e",
+      "src": "Is player.",
+      "zh": "是否为玩家。"
+    },
+    {
+      "key": "81704e440b",
+      "src": "Is passive human.",
+      "zh": "是否为人类被动。"
+    },
+    {
+      "key": "223e52028c",
+      "src": "Is military human.",
+      "zh": "是否为人类军方。"
+    },
+    {
+      "key": "b3031c01a5",
+      "src": "Is military alien.",
+      "zh": "是否为外星军方。"
+    },
+    {
+      "key": "8e39d33bd8",
+      "src": "Is passive alien.",
+      "zh": "是否为外星被动。"
+    },
+    {
+      "key": "b2bf61086c",
+      "src": "Is monster alien.",
+      "zh": "是否为外星怪物。"
+    },
+    {
+      "key": "870fff43c6",
+      "src": "Is prey alien.",
+      "zh": "是否为外星猎物。"
+    },
+    {
+      "key": "cbcdb6382c",
+      "src": "Is predator alien.",
+      "zh": "是外星掠食者。"
+    },
+    {
+      "key": "516dbc351b",
+      "src": "Is insect.",
+      "zh": "是否为昆虫。"
+    },
+    {
+      "key": "3d8485b840",
+      "src": "Is player ally.",
+      "zh": "是玩家盟友。"
+    },
+    {
+      "key": "3b27bd13c1",
+      "src": "Is player bioweapon.",
+      "zh": "是否为玩家生化武器。"
+    },
+    {
+      "key": "bd02f88bce",
+      "src": "Is alien bioweapon.",
+      "zh": "是外星生化武器。"
+    },
+    {
+      "key": "9bb31a35a3",
+      "src": "Is X-Race pitdrone",
+      "zh": "是否为 X 种族 Pitdrone"
+    },
+    {
+      "key": "6d6edc06a4",
+      "src": "Is X-Race shock trooper (also Voltigores)",
+      "zh": "是否为 X 种族 Shocktrooper（也包括 Voltigore）"
+    },
+    {
+      "key": "599831f4e1",
+      "src": "Is on Team 1 (used to put players into teams to enable special features)",
+      "zh": "位于队伍 1（用于将玩家分配到队伍，以启用特殊功能）"
+    },
+    {
+      "key": "28358fb883",
+      "src": "Is on Team 2 (used to put players into teams to enable special features)",
+      "zh": "位于队伍 2（用于将玩家分配到队伍，以启用特殊功能）"
+    },
+    {
+      "key": "160148d5aa",
+      "src": "Is on Team 3 (used to put players into teams to enable special features)",
+      "zh": "位于队伍 3（用于将玩家分配到队伍，以启用特殊功能）"
+    },
+    {
+      "key": "f170fc556b",
+      "src": "Is on Team 4 (used to put players into teams to enable special features)",
+      "zh": "属于队伍 4（用于将玩家分入队伍以启用特殊功能）"
+    },
+    {
+      "key": "083f525d21",
+      "src": "Is Barnacle (used by xen trees/spores, Barnacle is Alien Predator)",
+      "zh": "是否为 Barnacle（由 Xen 的 trees/spores 使用，Barnacle 属于外星掠食者）"
+    }
+  ]
+}

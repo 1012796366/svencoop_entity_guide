@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/env_shake",
+  "units": [
+    {
+      "key": "3b7d609bf5",
+      "src": "Causes nearby players' screens to shake. Used for simulating earthquakes.",
+      "zh": "使附近玩家的屏幕震动。用于模拟地震。"
+    },
+    {
+      "key": "5a9e5af23f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_shake so other entities can trigger it to apply a screen shake. Every trigger use-type works uniformly. Multiple triggering will override previous shake. Can be kill-targeted but shake won't stop playing until finished.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_shake 的名称，以便其他实体可以触发它来应用屏幕震动。所有触发使用类型的作用都相同。多次触发会覆盖先前的震动。可被作为移除目标，但在结束之前震动不会停止。"
+    },
+    {
+      "key": "b642149570",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Amplitude (degrees; 0-16)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">amplitude</kbd> : Ranging from 0.0 to 16.0, this sets the amplitude in degrees.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>振幅（度；0-16）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">amplitude</kbd> : 范围为 0.0 到 16.0，设置以度为单位的振幅。"
+    },
+    {
+      "key": "42b1b51e47",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effect radius (if not global)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">radius</kbd> : Radius around the entity in which the rumble affects players. Becomes less noticeable towards the outside of the radius.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果半径（非全局时）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">radius</kbd> : 实体周围使震动影响玩家的半径。越靠近半径边缘，效果越不明显。"
+    },
+    {
+      "key": "4496d3fed5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Duration (seconds; fades out)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">duration</kbd> : The duration, in seconds, which the rumble lasts. This includes a linear fade-out: The rumble starts with the set amplitude, which becomes less towards the duration time running out.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>持续时间（秒；淡出）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">duration</kbd> : 震动持续的时间，以秒计。这包括线性淡出：震动以设定的振幅开始，随着持续时间结束而逐渐减弱。"
+    },
+    {
+      "key": "47c1c0a5ed",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Frequency (Hz; 0-255)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">frequency</kbd> : The frequency of the rumble. A value of 10 would mean that your screen will shake up and down ten times per second.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>频率（Hz；0-255）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">frequency</kbd> : 震动的频率。值为 10 表示你的屏幕每秒上下震动十次。"
+    },
+    {
+      "key": "9e601f3fe7",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Global Shake</span> : The env_shake will affect the whole map equally, instead of a radius around it.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Global Shake</span> : env_shake 将同等影响整个地图，而不是只影响其周围的半径范围。"
+    },
+    {
+      "key": "26e4456d4e",
+      "src": "Env_shakes can safely be triggered while a rumble is still in progress, causing the new rumble to overwrite the old one entirely.",
+      "zh": "可以在震动仍在进行时安全地触发 env_shakes，新震动会完全覆盖旧的震动。"
+    }
+  ]
+}

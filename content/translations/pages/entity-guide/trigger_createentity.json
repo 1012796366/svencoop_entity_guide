@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/trigger_createentity",
+  "units": [
+    {
+      "key": "c89f88070c",
+      "src": "This entity allows you to create any entity at runtime as you trigger it. Set the desired classname and new targetname, if wanted, then disable Valve Hammer Editor's smart edit-mode to set keyvalues to initialize the to-be-spawned entity with. For key, write a minus ('-') followed by the key you want to set, and as value, set the value you want that key to be set to. Alternatively, you can copy a keyvalue from another entity. To do this, prepend a plus ('+') instead of a minus and write the name of the entity to copy from as the value instead of the value itself. You cannot copy from entity-specific keyvalues, as these cannot be read from the outside. Examples: Key \"-health\" with value \"50.0\" to set the health-keyvalue to a value of 50.0. Key \"-message\" with value \"Hello world!\" to set the message-keyvalue to \"Hello world!\". Key \"+model\" with value \"crate_6\" to copy the model-keyvalue of the entity by the targetname \"crate_6\" to the model-keyvalue of the spawned entity.",
+      "zh": "此实体允许你在运行时通过触发它来创建任意实体。设置所需的 classname 和新的 targetname（如需要），然后关闭 Valve Hammer Editor 的智能编辑模式，以设置用于初始化待生成实体的键值。对于键，写入一个减号（'-'）后跟你想要设置的键名；对于值，填入你希望该键被设为的值。另外，你也可以从另一个实体复制键值。为此，请改用加号（'+'）作为前缀而不是减号，并在值的位置写入要复制的实体名称，而不是值本身。你不能复制实体特定的键值，因为这些键值无法从外部读取。例如：键 \"-health\" 的值为 \"50.0\"，即可将生命值键值设为 50.0；键 \"-message\" 的值为 \"Hello world!\"，即可将 message 键值设为 \"Hello world!\"；键 \"+model\" 的值为 \"crate_6\"，即可将 targetname 为 \"crate_6\" 的实体的模型键值复制到生成的实体的模型键值。"
+    },
+    {
+      "key": "a09ff60aa6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_createentity so other entities can trigger it to spawn entity. Every trigger use-type works uniformly. Can be kill-targeted but already spawned entities stays.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_createentity 的名称，以便其他实体触发它生成实体。所有触发使用类型的效果都相同。可设为 Kill 目标，但已经生成的实体会保留下来。"
+    },
+    {
+      "key": "a0a8eafd91",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger whenever a entity is spawned. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 每当有实体生成时要触发的实体。触发使用类型为“切换”。"
+    },
+    {
+      "key": "b0fd918fd7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : This is handled by spawned entities for some reason. Specify entity to remove when any entity spawned with this trigger_createentity is triggered.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 出于某种原因，这由生成的实体处理。指定当任何使用此 trigger_createentity 生成的实体被触发时要移除的实体。"
+    },
+    {
+      "key": "aa9a05ecf8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Child Classname</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszCrtEntChildClass</kbd> : Name of an entity-class to determine what type of entity to spawn. This is required.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>子项 classname</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszCrtEntChildClass</kbd> : 用于确定要生成哪种类型实体的实体类名称。此项为必填。"
+    },
+    {
+      "key": "3033a18f16",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Child Targetname</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszCrtEntChildName</kbd> : New targetname to set on the spawned entity. This is optional. You can also copy the targetname of another entity using the method explained above and leave this empty instead.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>子项 targetname</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszCrtEntChildName</kbd> : 要在生成的实体上设置的新 targetname。这是可选项。你也可以使用上文说明的方法复制另一个实体的 targetname，并将此项留空。"
+    },
+    {
+      "key": "498ec89a0c",
+      "src": "Spawnflags actually are a keyvalue called spawnflags, so you will have to use that instead of setting spawnflags on the trigger_createentity itself. Value of 1 means 1st checkbox is checked; value of 2 means 2nd checkbox is checked; value of 4 means 3rd checkbox is checked; value of 8 means 4th checkbox is checked. As you can see, the value doubles with every further checkbox. To combine spawnflags, add up the values. For example, a value of 5 would mean that the 1st and 3rd checkbox are checked, because it combines only of 1 (1st checkbox) plus 4 (3rd checkbox).",
+      "zh": "Spawnflags 实际上是一个名为 spawnflags 的键值，因此你必须使用它，而不能直接在 trigger_createentity 自身设置 spawnflags。值为 1 表示勾选第 1 个复选框；值为 2 表示勾选第 2 个复选框；值为 4 表示勾选第 3 个复选框；值为 8 表示勾选第 4 个复选框。如你所见，每增加一个复选框，数值就会翻倍。要组合 spawnflags，请将各数值相加。例如，值为 5 表示勾选第 1 个和第 3 个复选框，因为它仅由 1（第 1 个复选框）加上 4（第 3 个复选框）组成。"
+    },
+    {
+      "key": "18865ada39",
+      "src": "If you try to create a brush-entity, make sure you have another brush-entity to copy its model from. Also make sure that that entity has an origin-brush tied to it then, or your new entity will be spawned with an offset from the center of the coordinate system to the entity which's model you copy.",
+      "zh": "如果你尝试创建笔刷实体，请确保你有另一个笔刷实体可供复制其模型。还要确保那个实体绑定了原点笔刷，否则你的新实体生成时会带有一个偏移：从坐标系中心到你所复制模型的实体的偏移。"
+    },
+    {
+      "key": "ce0e5ae2a5",
+      "src": "If you try to copy the model-keyvalue from another entity, but the other entity is not found, the trigger_createentity will refuse to spawn the entity, because spawning a brush-entity with an empty model is prone to crashing the game.",
+      "zh": "如果你尝试从另一个实体复制 model 键值，但找不到另一个实体，trigger_createentity 将拒绝生成该实体，因为生成模型为空的笔刷实体很容易导致游戏崩溃。"
+    },
+    {
+      "key": "56038e3dd1",
+      "src": "Note that the call to finally spawn the created entity is done after all keyvalues have been set, as normally is the case in the game engine. Should the keyvalues you have set require for unprecached model-files to be precached, the game will shut down. This can, for example, happen when you spawn a func_breakable with a material which requires metal-gibs to be precached, but have not otherwise been detected to be required in the map. In that case you'd have to precache them with a custom_precache entity, or make sure you'd have at least one func_breakable which had material-type \"metal\".",
+      "zh": "请注意，最终生成所创建实体的调用发生在所有键值设置完成之后，这与游戏引擎中通常的情况相同。如果你设置的键值要求预缓存尚未预缓存的模型文件，游戏将会关闭。例如，当你生成带有某种材质的 func_breakable，而该材质要求预缓存金属碎块，但地图中此前没有检测到需要它们时，就可能发生这种情况。这种情况下，你必须用 custom_precache 实体预缓存它们，或者确保至少有一个材质类型为 \"metal\" 的 func_breakable。"
+    }
+  ]
+}

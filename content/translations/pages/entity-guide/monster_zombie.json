@@ -1,0 +1,130 @@
+{
+  "page": "entity-guide/monster_zombie",
+  "units": [
+    {
+      "key": "bf7bd775f4",
+      "src": "Scientist possessed by headcrab. Slow but dangerous in close combat.<br>Alien Monster.",
+      "zh": "被猎头蟹寄生的科学家。行动缓慢，但近战十分危险。<br>外星怪物。"
+    },
+    {
+      "key": "639bde6cda",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_zombie so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_zombie 的名称，以便其他实体可以触发它来启用或停用它。仅在使用“初始未激活”标记时有效。根据触发使用类型的不同：'On'——启用怪物，'Off'——停用怪物，'Toggle'——切换怪物。可被作为移除目标。"
+    },
+    {
+      "key": "750343baa1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_zombie. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_zombie 的类别。可以想想，尽管僵尸和人类步兵默认都是玩家的敌人，却也会彼此厌恶并互相攻击。这种关系是通过两种实体类型各自的类别建立的。不同类别如何相互反应的完整表格，请参见<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物类别关系表</a>。"
+    },
+    {
+      "key": "91961b59f4",
+      "src": "<b>19 </b> : getup",
+      "zh": "<b>19 </b> : getup"
+    },
+    {
+      "key": "108dd6c696",
+      "src": "<b>20 </b> : pause",
+      "zh": "<b>20 </b> : pause"
+    },
+    {
+      "key": "eaa40a66bc",
+      "src": "<b>24 </b> : soda",
+      "zh": "<b>24 </b> : soda"
+    },
+    {
+      "key": "f9c08eb8f9",
+      "src": "<b>25 </b> : slideidle",
+      "zh": "<b>25 </b> : slideidle"
+    },
+    {
+      "key": "afb5ad0674",
+      "src": "<b>26 </b> : slidewall",
+      "zh": "<b>26 </b> : slidewall"
+    },
+    {
+      "key": "7effbd0377",
+      "src": "<b>27 </b> : ventclimbidle",
+      "zh": "<b>27 </b> : ventclimbidle"
+    },
+    {
+      "key": "55ea3f0a75",
+      "src": "<b>28 </b> : ventclimb",
+      "zh": "<b>28 </b> : ventclimb"
+    },
+    {
+      "key": "f423c5122d",
+      "src": "<b>29 </b> : deadidle",
+      "zh": "<b>29 </b> : deadidle"
+    },
+    {
+      "key": "679b0f272c",
+      "src": "<b>30 </b> : deadwall",
+      "zh": "<b>30 </b> : deadwall"
+    },
+    {
+      "key": "491c747c08",
+      "src": "<b>31 </b> : freakdie",
+      "zh": "<b>31 </b> : freakdie"
+    },
+    {
+      "key": "49658f68a9",
+      "src": "<b>32 </b> : freak",
+      "zh": "<b>32 </b> : freak"
+    },
+    {
+      "key": "29d23929e7",
+      "src": "<b>33 </b> : eatbodytable",
+      "zh": "<b>33 </b> : eatbodytable"
+    },
+    {
+      "key": "885bf1998f",
+      "src": "<b>34 </b> : eatbody",
+      "zh": "<b>34 </b> : eatbody"
+    },
+    {
+      "key": "228dc76f83",
+      "src": "<b>35 </b> : eatbodystand",
+      "zh": "<b>35 </b> : eatbodystand"
+    },
+    {
+      "key": "10b0b8fdc6",
+      "src": "<b>36 </b> : ripdoor",
+      "zh": "<b>36 </b> : ripdoor"
+    },
+    {
+      "key": "5cf3162dec",
+      "src": "<b>42 </b> : haulzombie",
+      "zh": "<b>42 </b> : haulzombie"
+    },
+    {
+      "key": "efefc9f203",
+      "src": "<b>45 </b> : crush",
+      "zh": "<b>45 </b> : crush"
+    },
+    {
+      "key": "2a7c85b34d",
+      "src": "<b>48 </b> : crushed",
+      "zh": "<b>48 </b> : crushed"
+    },
+    {
+      "key": "4f40737336",
+      "src": "<b>46 </b> : spazhard",
+      "zh": "<b>46 </b> : spazhard"
+    },
+    {
+      "key": "5cd8783c9a",
+      "src": "<b>47 </b> : spaz",
+      "zh": "<b>47 </b> : spaz"
+    },
+    {
+      "key": "0ee233a812",
+      "src": "<b>50 </b> : compthrow",
+      "zh": "<b>50 </b> : compthrow"
+    },
+    {
+      "key": "14a647a749",
+      "src": "<b>51 </b> : iceslip",
+      "zh": "<b>51 </b> : iceslip"
+    }
+  ]
+}

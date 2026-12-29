@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/trigger_once",
+  "units": [
+    {
+      "key": "40ca8c1585",
+      "src": "A simple brush-based trigger which triggers its target once when a players enters it - never a second time. The entity deletes itself from the game regardless if it successfully fires it's target or not. For reusable version, use <a href=\"/entity-guide/trigger_multiple\">trigger_multiple</a>.",
+      "zh": "一个简单的基于笔刷的触发，当玩家进入它时触发其目标一次——绝不会触发第二次。无论是否成功触发其目标，该实体都会从游戏中删除自己。如需可重复使用的版本，请使用 <a href=\"/entity-guide/trigger_multiple\">trigger_multiple</a>。"
+    },
+    {
+      "key": "ff4d7311af",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when trigger_once is touched (or when stop touched if \"Fire On Exit\" flag is selected).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 触摸 trigger_once 时要触发的实体（如果选中 \"Fire On Exit\" 标记，则在停止触摸时触发）。"
+    },
+    {
+      "key": "a913d45bdd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when trigger_once is touched (or when stop touched if \"Fire On Exit\" flag is selected).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 触摸 trigger_once 时要移除的实体（如果选中 \"Fire On Exit\" 标记，则在停止触摸时移除）。"
+    },
+    {
+      "key": "fc5945eac8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_once. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_once 的名称。可设为 Kill 目标。"
+    },
+    {
+      "key": "776cb87472",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this trigger_once. If master is specified the trigger_once will be disabled and will not work. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the trigger_once will work again. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : （临时）禁用此 trigger_once 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，trigger_once 将被禁用且无法工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体被所有可能的输入 triggered/being 触发时，trigger_once 将重新工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 至少丢失一个输入信号时，这些实体将再次被禁用。"
+    },
+    {
+      "key": "ba83006206",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Fire On Enter</span> : Not applicable on trigger_once- it's already get triggered on enter!",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Fire On Enter</span> : 不适用于 trigger_once——它在进入时就已经会被触发！"
+    },
+    {
+      "key": "30e0862e41",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : If set, trigger_once will trigger as soon as something that entered it left it, instead of the instant something enters it.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : 如果设置，trigger_once 会在进入它的东西离开它时立即触发，而不是在东西进入它的瞬间触发。"
+    }
+  ]
+}

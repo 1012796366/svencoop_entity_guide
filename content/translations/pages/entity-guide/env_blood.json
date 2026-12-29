@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/env_blood",
+  "units": [
+    {
+      "key": "92f5e230e0",
+      "src": "Point entity which, when triggered, creates a blood splash at its origin, which can cause blood decals on nearby walls, ceiling and floor.",
+      "zh": "点实体，触发时会在其原点处产生血液飞溅，可在附近的墙壁、天花板和地板上留下血液贴花。"
+    },
+    {
+      "key": "0095c782cf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_blood so other entities can trigger it to emit blood (if place available). Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_blood 的名称，以便其他实体可以触发它来喷出血液（若有可用位置）。所有触发使用类型的作用方式都相同。可被作为移除目标。"
+    },
+    {
+      "key": "e0d7776f6a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Blood Color</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">color</kbd> : Choose from one of two exciting colors.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>血液颜色</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">color</kbd> : 从两种令人兴奋的颜色中选择一种。"
+    },
+    {
+      "key": "3ecde27de8",
+      "src": "<b>0 </b> : Red (Human)",
+      "zh": "<b>0 </b> : 红色（人类）"
+    },
+    {
+      "key": "d3913d19d1",
+      "src": "<b>1 </b> : Yellow (Alien)",
+      "zh": "<b>1 </b> : 黄色（外星）"
+    },
+    {
+      "key": "d49d031f15",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Amount of blood (damage to simulate)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">amount</kbd> : Greater amount causes the decal to be more likely to appear, more blood to appear and the blood to fly faster. Above 255, blood won't fly faster anymore. Basically, greater values simulate greater damage.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>血液量（要模拟的伤害）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">amount</kbd> : 数值越大，越容易出现贴花、出现更多血液，且血液飞得更快。超过 255 后，血液不会再飞得更快。基本上，数值越大模拟的伤害越高。"
+    },
+    {
+      "key": "373cde81a9",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Random Direction</span> : If set, instead of the direction set by the env_blood's angles, a random direction will be used into which the blood splash will splatter.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Random Direction</span> : 若设置，血液飞溅将不会使用由 env_blood 的角度设定的方向，而是使用随机方向。"
+    },
+    {
+      "key": "0908c3df8e",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Blood Stream</span> : Instead of a mere blood splash, a blood stream from multiple particles will fly through the air. Basically, this means more blood.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Blood Stream</span> : 与单纯的血液飞溅不同，由多个粒子组成的血流会在空中飞过。基本上，这意味着更多的血液。"
+    },
+    {
+      "key": "8da4b72b4a",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">On Player</span> : If set, the blood splash will be created somewhere at the activating player's head.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">On Player</span> : 若设置，血液飞溅将生成在激活玩家头部附近的某处。"
+    },
+    {
+      "key": "d11a9a4a77",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">Spray decals</span> : If set, blood will appear on a nearby wall, ceiling or floor.",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">Spray decals</span> : 若设置，血液会出现在附近的墙壁、天花板或地板上。"
+    }
+  ]
+}

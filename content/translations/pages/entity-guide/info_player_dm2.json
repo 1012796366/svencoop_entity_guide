@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/info_player_dm2",
+  "units": [
+    {
+      "key": "31a2e31ba9",
+      "src": "Obsolete entity- you might want to use <a href=\"/entity-guide/info_player_deathmatch\">info_player_deathmatch</a> entity instead. This entity is still functional though, it's used when there is no info_player_deathmatch available for players- when those are either disabled temporary or not put at map at all.",
+      "zh": "已过时的实体——你可能想改用 <a href=\"/entity-guide/info_player_deathmatch\">info_player_deathmatch</a> 实体。不过此实体仍然有效：当没有可供玩家使用的 info_player_deathmatch 时会使用它——无论是被临时禁用，还是根本没有放进地图。"
+    },
+    {
+      "key": "205da82fae",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of info_player_dm2 so other entities can trigger it to enable/disable this spawn point. Depending on trigger use-type: 'On'- enable spawn point, 'Off'- disable spawn point, 'Toggle'- toggle spawn point. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 info_player_dm2 的名称，以便其他实体触发它来 enable/disable 此生成点。取决于触发使用类型：'On'——启用生成点，'Off'——禁用生成点，'Toggle'——切换生成点。可被设为移除目标。"
+    },
+    {
+      "key": "42d9699389",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when player is spawned at this point. Trigger use-type is defined in \"Trigger State\" keyvalue.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 当玩家在此点生成时要触发的实体。触发使用类型在“触发状态”键值中定义。"
+    },
+    {
+      "key": "366484557a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this info_player_dm2. If master is specified the info_player_dm2 won't spawn anyone here. When multisource entity is triggered/being triggering by all possible inputs, the info_player_dm2 will be enabled and ready to spawn players here. When multisource lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 暂时禁用此 info_player_dm2 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体名称。如果指定了主控，info_player_dm2 将不会在此生成任何人。当 multisource 实体被所有可能的输入触发（triggered/being）时，info_player_dm2 将启用并准备好在此生成玩家。当 multisource 至少失去一个输入信号时，这些实体会再次被禁用。"
+    },
+    {
+      "key": "493250995c",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : If set, info_player_dm2 will be disabled on map load. Players cannot spawn here until the info_player_dm2 is triggered by another entity targetting it.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : 如果设置，info_player_dm2 将在地图加载时被禁用。在 info_player_dm2 被另一个实体指向并触发之前，玩家无法在此生成。"
+    },
+    {
+      "key": "881e318d6d",
+      "src": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Trigger on spawn</span> : If set, the info_player_dm2 will trigger its target whenever a player respawns at its position. The player spawned is passed as !activator to the target.",
+      "zh": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Trigger on spawn</span> : 如果设置，每当有玩家在 info_player_dm2 的位置重生时，它都会触发其目标。生成出的玩家会以 !activator 的身份传递给目标。"
+    },
+    {
+      "key": "f48afe5adb",
+      "src": "Remember that even when you disabled all info_player_dm2 entities, the info_player_coop and info_player_start entities (that you might put in your map accidentally) will be used instead..",
+      "zh": "请记住，即使你禁用了所有 info_player_dm2 实体，也会改用 info_player_coop 和 info_player_start 实体（你可能不小心把它们放进了地图）。"
+    }
+  ]
+}

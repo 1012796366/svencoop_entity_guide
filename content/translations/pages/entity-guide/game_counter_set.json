@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/game_counter_set",
+  "units": [
+    {
+      "key": "e25dfccd6a",
+      "src": "Allows you to set the value of a <a href=\"/entity-guide/game_counter\">game_counter</a> and have it trigger if the set value matches the game_counter's target value.",
+      "zh": "允许你设置 <a href=\"/entity-guide/game_counter\">game_counter</a> 的值，并在所设值匹配 game_counter 的目标值时使其触发。"
+    },
+    {
+      "key": "2e0773f508",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of game_counter_set so other entities can trigger it to set it's target game_counter value. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 game_counter_set 的名称，以便其他实体触发它来设置其目标 game_counter 的值。所有触发使用类型的效果相同。可以被“移除目标”指定。"
+    },
+    {
+      "key": "bb952c6766",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of game_counter to set the value.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要设置其值的 game_counter 的名称。"
+    },
+    {
+      "key": "cacaf8913b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when value is set.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 设置值时移除的实体。"
+    },
+    {
+      "key": "1d27cc102d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) locks this game_counter_set. If master is specified the game_counter_set will be disabled and won't work. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the game_counter_set will work again and can set game_counter value. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes locked again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 会（暂时）锁定此 game_counter_set 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，game_counter_set 将被禁用并且不会工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体由所有可能的输入触发 triggered/being 时，game_counter_set 将再次工作，并可以设置 game_counter 的值。当 <a href=\"/entity-guide/multisource\">multisource</a> 失去至少一个输入信号时，实体会再次被锁定。"
+    },
+    {
+      "key": "dc961c5bc3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New Value</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frags</kbd> : Value to set the game_counter's value to. Note that if the targeted game_counter is set to fire if over the value, it will trigger as well.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新值</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frags</kbd> : 要设置为 game_counter 的值的数值。请注意，如果目标 game_counter 设置为超过该值时触发，那么它也会被触发。"
+    },
+    {
+      "key": "e5daac49cc",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Remove On fire</span> : The game_counter_set will be removed from the game after firing.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Remove On fire</span> : game_counter_set 在触发后会从游戏中移除。"
+    }
+  ]
+}

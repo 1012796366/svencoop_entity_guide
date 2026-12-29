@@ -1,0 +1,10 @@
+{
+  "page": "entity-guide/info_node_air",
+  "units": [
+    {
+      "key": "60ab3ca47a",
+      "src": "Equivalent of <a href=\"/entity-guide/info_node\">info_node</a> for flying monsters like <a href=\"/entity-guide/monster_alien_controller\">monster_alien_controller</a> and <a href=\"/entity-guide/monster_stukabat\">monster_stukabat</a>.",
+      "zh": "<a href=\"/entity-guide/info_node\">info_node</a> 的等效实体，适用于 <a href=\"/entity-guide/monster_alien_controller\">monster_alien_controller</a> 和 <a href=\"/entity-guide/monster_stukabat\">monster_stukabat</a> 等飞行怪物。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/weapon_egon",
+  "units": [
+    {
+      "key": "59ee43e99e",
+      "src": "The Egon uses radioactive ammunition to gib your enemies. It consumes the radioactive ammunition, of which you can hold 100 rounds at a time, directly. No clip. No reload. Uses <a href=\"/entity-guide/ammo_gaussclip\">ammo_gaussclip</a>. CVars:",
+      "zh": "Egon 使用放射性弹药将敌人打成碎块。它直接消耗放射性弹药，你一次可以携带 100 发。没有弹匣。无需装填。使用 <a href=\"/entity-guide/ammo_gaussclip\">ammo_gaussclip</a>。CVar："
+    },
+    {
+      "key": "9cfb79eee4",
+      "src": "sk_plr_egon_wide# (Default: 12, 12, 24): Egon damage per consumed round at its impact zone.",
+      "zh": "sk_plr_egon_wide#（默认：12, 12, 24）：Egon 每消耗一发弹药在其冲击区域造成的伤害。"
+    },
+    {
+      "key": "b78b7ab3d4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_egon so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_egon and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_egon 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_egon 并阻止其重生。"
+    }
+  ]
+}

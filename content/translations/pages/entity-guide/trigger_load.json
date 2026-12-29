@@ -1,0 +1,50 @@
+{
+  "page": "entity-guide/trigger_load",
+  "units": [
+    {
+      "key": "a8b8f12e21",
+      "src": "Trigger_load allows to read external map-data into an entity keyvalue from mapname.save in the \"maps\"-folder, which is stored on the server running the map. Its counterpart is <a href=\"/entity-guide/trigger_save\">trigger_save</a>. Supports <a href=\"/entity-guide/custom_keyvalues\">custom keyvalues</a>..",
+      "zh": "Trigger_load 允许从运行地图的服务器上的 \"maps\" 文件夹中的 mapname.save 文件，将外部地图数据读入实体的键值。它的对应物是 <a href=\"/entity-guide/trigger_save\">trigger_save</a>。支持<a href=\"/entity-guide/custom_keyvalues\">自定义键值</a>。"
+    },
+    {
+      "key": "ec4c2a15e2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_load so other entities can trigger it to load keyvalue data into entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_load 的名称，以便其他实体触发它，将键值数据加载到实体中。"
+    },
+    {
+      "key": "b948dd9495",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Alternate Level Save File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszLevelName</kbd> : Need more info.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>备用关卡存档文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszLevelName</kbd> : 需要更多信息。"
+    },
+    {
+      "key": "9168f06dc7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Label to read from</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : A label under which data is stored.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>读取的标签</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : 数据存储在其下的标签。"
+    },
+    {
+      "key": "a4e0f1f6e1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Destination Entity</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target</kbd> : Entity to write value to.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target</kbd> : 要写入值的实体。"
+    },
+    {
+      "key": "35e3ea0574",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Destination Keyvalue</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Name of the keyvalue of the destination entity to write loaded value to.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标键值</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 要写入加载值的目标实体的键值名称。"
+    },
+    {
+      "key": "15dce0d00e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger after loading</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">m_iszTrigger</kbd> : Entity to trigger after the load-operation, even if nothing was loaded.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>加载后触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">m_iszTrigger</kbd> : 加载操作完成后要触发的实体，即使没有加载任何内容。"
+    },
+    {
+      "key": "eeb599dbeb",
+      "src": "If the requested data was not found or no save-file for the map has been created, yet, the target keyvalue won't be touched.",
+      "zh": "如果找不到请求的数据，或者尚未为该地图创建存档文件，则不会改动目标键值。"
+    },
+    {
+      "key": "52e74600bc",
+      "src": "This will only set the keyvalue of the first destination entity found.",
+      "zh": "这只会设置找到的第一个目标实体的键值。"
+    }
+  ]
+}

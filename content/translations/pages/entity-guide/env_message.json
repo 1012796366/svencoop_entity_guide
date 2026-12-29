@@ -1,0 +1,65 @@
+{
+  "page": "entity-guide/env_message",
+  "units": [
+    {
+      "key": "dcb39ea8d4",
+      "src": "An entity to display messages from the titles.txt file on the HUD. You probably are better off with the much more customizable <a href=\"/entity-guide/game_text\">game_text</a> entity.",
+      "zh": "一种用于在 HUD 上显示 titles.txt 文件中消息的实体。你大概最好改用可定制性高得多的 <a href=\"/entity-guide/game_text\">game_text</a> 实体。"
+    },
+    {
+      "key": "44f1fc96bf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_message so other entities can trigger it to display message.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_message 的名称，以便其他实体可以触发它来显示消息。"
+    },
+    {
+      "key": "8a5763eacc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Message Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Name of the message from titles.txt to display.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>消息名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 要显示的 titles.txt 中消息的名称。"
+    },
+    {
+      "key": "d9a7558605",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound Effect</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">messagesound</kbd> : An optional sound effect to play. Path starts in the 'sound'-folder.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">messagesound</kbd> : 要播放的可选音效。路径从 'sound' 文件夹开始。"
+    },
+    {
+      "key": "61d9d8a303",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Volume 0-10</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">messagevolume</kbd> : The volume, from 0 to 10, to play the sound at.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音量 0-10</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">messagevolume</kbd> : 播放音效的音量，范围为 0 到 10。"
+    },
+    {
+      "key": "65ece63c88",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">messageattenuation</kbd> : The radius in which the sound can be heard.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">messageattenuation</kbd> : 可以听到音效的半径范围。"
+    },
+    {
+      "key": "34bb1bb7ac",
+      "src": "<b>0 </b> : Small Radius",
+      "zh": "<b>0 </b> : 小半径"
+    },
+    {
+      "key": "7a8fc5575e",
+      "src": "<b>1 </b> : Medium Radius",
+      "zh": "<b>1 </b> : 中等半径"
+    },
+    {
+      "key": "b176e7b376",
+      "src": "<b>2 </b> : Large Radius",
+      "zh": "<b>2 </b> : 大半径"
+    },
+    {
+      "key": "b0662fb215",
+      "src": "<b>3 </b> : Play Everywhere",
+      "zh": "<b>3 </b> : 全体播放"
+    },
+    {
+      "key": "17d405b01c",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Play Once</span> : The message can show up only once.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Play Once</span> : 消息只能显示一次。"
+    },
+    {
+      "key": "04275e609d",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">All Clients</span> : Everyone will see the message, instead of only the !activator.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">All Clients</span> : 所有人都会看到消息，而不仅仅是激活者（!activator）。"
+    }
+  ]
+}

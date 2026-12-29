@@ -1,0 +1,205 @@
+{
+  "page": "entity-guide/monster_scientist",
+  "units": [
+    {
+      "key": "56e86b8df0",
+      "src": "Scientist. May heal or even revive allies.<br>Class: Human Passive.",
+      "zh": "科学家。可以治疗甚至复活盟友。<br>分类：人类被动。"
+    },
+    {
+      "key": "a5c5251379",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_scientist so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_scientist 的名称，以便其他实体可以触发它来启用或停用它。仅在使用“初始未激活”标记时有效。根据触发使用类型的不同：'On'——启用怪物，'Off'——停用怪物，'Toggle'——切换怪物。可被作为移除目标。"
+    },
+    {
+      "key": "cb21f99ff7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_scientist. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_scientist 的类别。可以想想，尽管僵尸和人类步兵默认都是玩家的敌人，却也会彼此厌恶并互相攻击。这种关系是通过两种实体类型各自的类别建立的。不同类别如何相互反应的完整表格，请参见<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物类别关系表</a>。"
+    },
+    {
+      "key": "eb87b7e198",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Use Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UseSentence</kbd> : Name of audio or sentence to play when monster_scientist is used by player to follow. Doesn't work when \"Pre-Disaster\" flag is selected. Use sentence name from \"default_sentences.txt\" or custom sentences file (which can be added in map properties). Sound file of sentence name from default_sentences.txt. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in \"svencoop/sound/mymap/bell1.wav\", type '+mymap/bell1.wav'. Remember that you need to precache this sound! To do this, place <a href=\"/entity-guide/custom_precache\">custom_precache</a>, and in the any \"sound\" keyvalue write 'mymap/bell1.wav'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>使用语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UseSentence</kbd> : 当玩家使用 monster_scientist 跟随时要播放的音频或语句名称。选中“灾难前”标记时不起作用。请使用来自 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）的语句名称。语句名称对应的音效文件来自 default_sentences.txt。要使用音效文件，请写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于 \"svencoop/sound/mymap/bell1.wav\" 中的文件，请输入 '+mymap/bell1.wav'。请记住，你需要预缓存此音效！要做到这一点，请放置 <a href=\"/entity-guide/custom_precache\">custom_precache</a>，并在任意 \"sound\" 键值中写入 'mymap/bell1.wav'。"
+    },
+    {
+      "key": "ce90558bd4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Un-Use Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UnUseSentence</kbd> : Name of audio or sentence to play when monster_scientist is used by player to stop following. Doesn't work when \"Pre-Disaster\" flag is selected. Use sentence name from \"default_sentences.txt\" or custom sentences file (which can be added in map properties). Sound file of sentence name from default_sentences.txt. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in \"svencoop/sound/mymap/bell1.wav\", type '+mymap/bell1.wav'. Remember that you need to precache this sound! To do this, place <a href=\"/entity-guide/custom_precache\">custom_precache</a>, and in the any \"sound\" keyvalue write 'mymap/bell1.wav'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>取消使用语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UnUseSentence</kbd> : 当玩家使用 monster_scientist 停止跟随时要播放的音频或语句名称。选中“灾难前”标记时不起作用。请使用来自 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）的语句名称。语句名称对应的音效文件来自 default_sentences.txt。要使用音效文件，请写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于 \"svencoop/sound/mymap/bell1.wav\" 中的文件，请输入 '+mymap/bell1.wav'。请记住，你需要预缓存此音效！要做到这一点，请放置 <a href=\"/entity-guide/custom_precache\">custom_precache</a>，并在任意 \"sound\" 键值中写入 'mymap/bell1.wav'。"
+    },
+    {
+      "key": "ec449b872a",
+      "src": "<b>47 </b> : console",
+      "zh": "<b>47 </b> : console"
+    },
+    {
+      "key": "75b1d5fff8",
+      "src": "<b>48 </b> : checktie",
+      "zh": "<b>48 </b> : checktie"
+    },
+    {
+      "key": "62da6e2a27",
+      "src": "<b>76 </b> : cprscientist",
+      "zh": "<b>76 </b> : cprscientist"
+    },
+    {
+      "key": "50b1848d28",
+      "src": "<b>77 </b> : cprscientistrevive",
+      "zh": "<b>77 </b> : cprscientistrevive"
+    },
+    {
+      "key": "58259c8021",
+      "src": "<b>79 </b> : sstruggleidle",
+      "zh": "<b>79 </b> : sstruggleidle"
+    },
+    {
+      "key": "9a3f864ae8",
+      "src": "<b>80 </b> : sstruggle",
+      "zh": "<b>80 </b> : sstruggle"
+    },
+    {
+      "key": "b818325eb9",
+      "src": "<b>81 </b> : headcrabbed",
+      "zh": "<b>81 </b> : headcrabbed"
+    },
+    {
+      "key": "b4e9c7506b",
+      "src": "<b>85 </b> : ventpull1",
+      "zh": "<b>85 </b> : ventpull1"
+    },
+    {
+      "key": "cbaaed152d",
+      "src": "<b>86 </b> : ventpull2",
+      "zh": "<b>86 </b> : ventpull2"
+    },
+    {
+      "key": "b5fef30b20",
+      "src": "<b>87 </b> : ventpullidle1",
+      "zh": "<b>87 </b> : ventpullidle1"
+    },
+    {
+      "key": "6228f4e46f",
+      "src": "<b>88 </b> : ventpullidle2",
+      "zh": "<b>88 </b> : ventpullidle2"
+    },
+    {
+      "key": "0220f57385",
+      "src": "<b>89 </b> : sitidle",
+      "zh": "<b>89 </b> : sitidle"
+    },
+    {
+      "key": "4b135815f9",
+      "src": "<b>90 </b> : sitstand",
+      "zh": "<b>90 </b> : sitstand"
+    },
+    {
+      "key": "9fe23830de",
+      "src": "<b>91 </b> : keypad",
+      "zh": "<b>91 </b> : keypad"
+    },
+    {
+      "key": "fa3103f21d",
+      "src": "<b>93 </b> : lookwindow",
+      "zh": "<b>93 </b> : lookwindow"
+    },
+    {
+      "key": "2467a8c84f",
+      "src": "<b>94 </b> : wave",
+      "zh": "<b>94 </b> : wave"
+    },
+    {
+      "key": "cb8f8e1159",
+      "src": "<b>95 </b> : pulldoor",
+      "zh": "<b>95 </b> : pulldoor"
+    },
+    {
+      "key": "ac51721acf",
+      "src": "<b>96 </b> : beatdoor",
+      "zh": "<b>96 </b> : beatdoor"
+    },
+    {
+      "key": "c6fb4a25bf",
+      "src": "<b>97 </b> : fallingloop",
+      "zh": "<b>97 </b> : fallingloop"
+    },
+    {
+      "key": "da6f19a1ef",
+      "src": "<b>98 </b> : crawlwindow",
+      "zh": "<b>98 </b> : crawlwindow"
+    },
+    {
+      "key": "6876a785b5",
+      "src": "<b>99 </b> : divewindow",
+      "zh": "<b>99 </b> : divewindow"
+    },
+    {
+      "key": "5671e21e40",
+      "src": "<b>104 </b> : handrailidle",
+      "zh": "<b>104 </b> : handrailidle"
+    },
+    {
+      "key": "dfc5c8424b",
+      "src": "<b>105 </b> : handrail",
+      "zh": "<b>105 </b> : handrail"
+    },
+    {
+      "key": "680fd6cb88",
+      "src": "<b>107 </b> : fall",
+      "zh": "<b>107 </b> : fall"
+    },
+    {
+      "key": "0af9da90cb",
+      "src": "<b>113 </b> : haulscientist",
+      "zh": "<b>113 </b> : haulscientist"
+    },
+    {
+      "key": "a8b9711dd7",
+      "src": "<b>117 </b> : helicack",
+      "zh": "<b>117 </b> : helicack"
+    },
+    {
+      "key": "7e76cd3d25",
+      "src": "<b>118 </b> : windive",
+      "zh": "<b>118 </b> : windive"
+    },
+    {
+      "key": "765a4c7baa",
+      "src": "<b>119 </b> : scicrashidle",
+      "zh": "<b>119 </b> : scicrashidle"
+    },
+    {
+      "key": "b53ff6a645",
+      "src": "<b>120 </b> : scicrash",
+      "zh": "<b>120 </b> : scicrash"
+    },
+    {
+      "key": "249335b802",
+      "src": "<b>121 </b> : onguard",
+      "zh": "<b>121 </b> : onguard"
+    },
+    {
+      "key": "3bbb08b50c",
+      "src": "<b>122 </b> : seeya",
+      "zh": "<b>122 </b> : seeya"
+    },
+    {
+      "key": "d1414fdf98",
+      "src": "<b>123 </b> : rocketcrawl",
+      "zh": "<b>123 </b> : rocketcrawl"
+    },
+    {
+      "key": "07cdaef0f3",
+      "src": "<b>124 </b> : portal",
+      "zh": "<b>124 </b> : portal"
+    },
+    {
+      "key": "c51f1689f7",
+      "src": "<b>125 </b> : gluonshow",
+      "zh": "<b>125 </b> : gluonshow"
+    },
+    {
+      "key": "25b4a375ed",
+      "src": "<b>127 </b> : kneel",
+      "zh": "<b>127 </b> : kneel"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "page": "entity-guide/info_monster_goal",
+  "units": [
+    {
+      "key": "03860a55b6",
+      "src": "Non-functional. Use <a href=\"/entity-guide/path_waypoint\">path_waypoint</a> for monster control.",
+      "zh": "不起作用。请使用 <a href=\"/entity-guide/path_waypoint\">path_waypoint</a> 来控制怪物。"
+    },
+    {
+      "key": "b417b9332b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of info_monster_goal so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 info_monster_goal 的名称，以便其他实体可以触发它。"
+    },
+    {
+      "key": "3d116274d4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Priority</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">priority</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>优先级</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">priority</kbd> :"
+    },
+    {
+      "key": "f8f010dca9",
+      "src": "<b>0 </b> : No enemy",
+      "zh": "<b>0 </b> : 无敌人"
+    },
+    {
+      "key": "dd9be42a33",
+      "src": "<b>1 </b> : No enemy/Enemy occluded",
+      "zh": "<b>1 </b> : 无 enemy/Enemy 被遮挡"
+    },
+    {
+      "key": "7b8d75448a",
+      "src": "<b>2 </b> : Ignore enemy",
+      "zh": "<b>2 </b> : 忽略敌人"
+    },
+    {
+      "key": "40121a8f5a",
+      "src": "<b>3 </b> : Goal closer than enemy",
+      "zh": "<b>3 </b> : 目标比敌人更近"
+    },
+    {
+      "key": "5b88c3f5f1",
+      "src": "<b>4 </b> : G.C.T.E./Enemy occluded",
+      "zh": "<b>4 </b> : G.C.T.E./Enemy 被遮挡"
+    },
+    {
+      "key": "a1f08c215d",
+      "src": "<b>5 </b> : Stop only if can attack",
+      "zh": "<b>5 </b> : 仅在可以攻击时停止"
+    },
+    {
+      "key": "cfef8a1698",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Movement Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">movementtype</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">movementtype</kbd> :"
+    },
+    {
+      "key": "389a272fe3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Wait before trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">delay</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前等待</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">delay</kbd> :"
+    },
+    {
+      "key": "394a9c98c6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move-Complete Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">radius</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动完成半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">radius</kbd> :"
+    },
+    {
+      "key": "fd24e7d1ff",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Distance For Inactivity</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">triggerradius</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>不活跃判定距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">triggerradius</kbd> :"
+    },
+    {
+      "key": "a9acc4b071",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Maximum Required Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">requiredradius</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大所需距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">requiredradius</kbd> :"
+    },
+    {
+      "key": "fc57e62b13",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Health Bonus</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">healthbonus</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>生命值加成</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">healthbonus</kbd> :"
+    },
+    {
+      "key": "505d370625",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Action Animation</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sequence</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>动作动画</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sequence</kbd> :"
+    },
+    {
+      "key": "9afa87d450",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target Enemy</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">enemy</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标敌人</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">enemy</kbd> :"
+    },
+    {
+      "key": "4aabed4be2",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Start Off</span>",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Start Off</span>"
+    },
+    {
+      "key": "8d6a1dc006",
+      "src": "<b>16 </b> : <span style=\"color:#9fc5e8;\">Multithreaded</span>",
+      "zh": "<b>16 </b> : <span style=\"color:#9fc5e8;\">Multithreaded</span>"
+    },
+    {
+      "key": "9c819bfd09",
+      "src": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Toggle On Reach</span>",
+      "zh": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Toggle On Reach</span>"
+    }
+  ]
+}

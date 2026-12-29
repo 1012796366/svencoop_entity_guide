@@ -1,0 +1,50 @@
+{
+  "page": "entity-guide/env_fade",
+  "units": [
+    {
+      "key": "8ea5b6c71d",
+      "src": "Point entity which, when triggered, causes the players' screens to have an in- or out-fading color to be drawn over them. It's possible to create static screen color modulation by retriggering this entity in a loop.",
+      "zh": "点实体，触发时会在玩家屏幕上覆盖一层淡入或淡出的颜色。通过循环重新触发该实体，可以实现静态的屏幕颜色调制。"
+    },
+    {
+      "key": "2ab8a0eda9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_fade so other entities can trigger it to start fade effect. Every trigger use-type works uniformly. Triggering fade that is in progress restarts fade. Can be kill-targeted but fade effect will play to it's end.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_fade 的名称，以便其他实体可以触发它来开始淡出效果。所有触发使用类型的作用方式都相同。触发正在进行的淡出会重新开始淡出。可被作为移除目标，但淡出效果会播放到结束。"
+    },
+    {
+      "key": "859924fd3d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Duration (seconds)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">duration</kbd> : Time, in seconds, the effect will fade in/out.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>持续时间（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">duration</kbd> : 效果淡出 in/out. 的时间（秒）。"
+    },
+    {
+      "key": "46adc7b3bf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Hold Fade (seconds)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">holdtime</kbd> : Time, in seconds, the fully faded-in/not yet faded-out state will stay.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>保持淡出（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">holdtime</kbd> : 已完全 faded-in/not 但尚未淡出的状态所保持的时间（秒）。"
+    },
+    {
+      "key": "0bceedd733",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fade Color (R G B)</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">rendercolor</kbd> : The color to use.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>淡出颜色 (R G B)</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">rendercolor</kbd> : 要使用的颜色。"
+    },
+    {
+      "key": "abb573b2bd",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Fade From</span> : If set, instead of fading to the color specified, the screen will fade out from it, meaning the color will apply suddenly. Good for a flashbang effect.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Fade From</span> : 若设置，屏幕将不会淡入到指定的颜色，而是从该颜色淡出，这意味着颜色会突然生效。适合用于闪光弹效果。"
+    },
+    {
+      "key": "d4fc184f3a",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Modulate</span> : If set, instead of drawing the color layer over the screen, the color you set will be used as a color filter. E.g., when you set the color to pure green, any red and blue will be removed from the player's screen.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Modulate</span> : 若设置，设置的颜色不会作为颜色层覆盖在屏幕上，而是用作颜色过滤器。例如，当你将颜色设为纯绿色时，玩家屏幕上的所有红色和蓝色都会被去除。"
+    },
+    {
+      "key": "9f9d9504bf",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">Activator Only</span> : If set, only the player who activated this entity will be affected by it.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">Activator Only</span> : 若设置，只有激活此实体的玩家才会受其影响。"
+    },
+    {
+      "key": "9f27f873ec",
+      "src": "Sum of \"Duration\" and \"Hold Fade\" time can be maximum ~18 seconds long, then env_fade ends. Trigger it multiple times to keep it for longer time, use more than one env_fade if you need first one for color transition, and second one for still target color.",
+      "zh": "“持续时间”与“保持淡出”时间之和最长为约 18 秒，之后 env_fade 就会结束。多次触发它以延长保持时间；如果你需要第一个用于颜色过渡、第二个用于保持目标颜色，请使用多个 env_fade。"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/env_fog",
+  "units": [
+    {
+      "key": "08f5860d0a",
+      "src": "Entity which creates a fog effect within a specific area around it. Fog, unfortunately, will only show to players who have it enabled in their options.",
+      "zh": "实体，会在其周围特定区域内创建雾效。遗憾的是，雾效只会对在选项设置中启用了它的玩家显示。"
+    },
+    {
+      "key": "3f09ea4285",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_fog so other entities can trigger it to control fog. Depending on trigger use-type: 'On'- enable fog, 'Off'- disable fog, 'Toggle'- toggle fog. Can be kill-targeted which removes fog effect as well.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_fog 的名称，以便其他实体可以触发它来控制雾效。取决于触发使用类型：“开启”——启用雾效，“关闭”——禁用雾效，“切换”——切换雾效。可被作为移除目标，这也会移除雾效。"
+    },
+    {
+      "key": "335af13f3f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fog Color (RGB)</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">rendercolor</kbd> : The color of the fog.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>雾颜色 (RGB)</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">rendercolor</kbd> : 雾的颜色。"
+    },
+    {
+      "key": "40805ac554",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Start Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">iuser2</kbd> : Distance, in units, at which the fog starts to be visible. This needs to be greater than zero.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>起始距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">iuser2</kbd> : 雾开始可见的距离，以单位计。该值必须大于零。"
+    },
+    {
+      "key": "dd97e2a1b4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>End Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">iuser3</kbd> : Distance, in units, at which the fog appears opaque. This needs to be greater than the start distance.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>结束距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">iuser3</kbd> : 雾呈现为不透明的距离，以单位计。该值必须大于起始距离。"
+    },
+    {
+      "key": "740d55fd8c",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Start Off</span> : The env_fog entity will start disabled and needs to be triggered in order for fog to show.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Start Off</span> : env_fog 实体初始为禁用状态，需要触发后才能显示雾效。"
+    },
+    {
+      "key": "52008824d6",
+      "src": "Fog works only for OpenGL graphics mode.",
+      "zh": "雾效仅在 OpenGL 图形模式下有效。"
+    },
+    {
+      "key": "5499b9f53d",
+      "src": "Entities with 'Render mode' set to other than 'Normal' (including sprites) are not affected by env_fog.",
+      "zh": "“渲染模式”设置为“普通”以外（包括精灵）的实体不受 env_fog 影响。"
+    }
+  ]
+}

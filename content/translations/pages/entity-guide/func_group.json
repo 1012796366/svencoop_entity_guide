@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/func_group",
+  "units": [
+    {
+      "key": "02dbc95dab",
+      "src": "A func_group is made into solid world brushes upon map compilation. It only exists to be able to group objects in old versions of the Hammer editor, when it was still called Worldcraft. Still, you can use func_group for Vluzacn's compile operations like editing cliphull but it's highly recommended to use <a href=\"/entity-guide/func_detail\">func_detail</a> for this.",
+      "zh": "func_group 在地图编译时会变成固体的世界笔刷。它的存在只是为了在旧版本的 Hammer 编辑器中（当时它还叫 Worldcraft）能够对物体进行编组。不过，你仍可以将 func_group 用于 Vluzacn 的编译操作（例如编辑 cliphull），但强烈建议为此使用 <a href=\"/entity-guide/func_detail\">func_detail</a>。"
+    },
+    {
+      "key": "8d46f5c7d1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Priority when faces overlap</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_coplanarpriority</kbd> : Prevents z-fighting. When two brushes have overlapping faces, this value controls which of those brushes faces have rendering priority.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>面重叠时的优先级</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_coplanarpriority</kbd> : 防止 z-fighting。当两个笔刷的面重叠时，此值决定这些笔刷的面中哪一个具有渲染优先级。"
+    },
+    {
+      "key": "336fb91ffc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Disable clipping</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">zhlt_noclip</kbd> : Enable or disable collision of entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>禁用裁剪</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">zhlt_noclip</kbd> : 启用或禁用实体的碰撞。"
+    }
+  ]
+}

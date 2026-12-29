@@ -1,0 +1,10 @@
+{
+  "page": "entity-guide/item_healthcharger",
+  "units": [
+    {
+      "key": "7594850e4d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of item_healthcharger so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 item_healthcharger 的名称，以便其他实体可以触发它。"
+    }
+  ]
+}

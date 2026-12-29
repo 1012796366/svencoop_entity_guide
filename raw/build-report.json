@@ -1,7 +1,7 @@
 {
- "builtAt": "2026-12-28T16:58:48.012Z",
  "pages": 328,
  "unitsApplied": 21650,
+ "overridesApplied": 0,
  "leftoversApplied": 2746,
  "unmatchedUnits": [],
  "missingAssets": [],
@@ -981,6 +981,30 @@
    "text": "Not in Deathmatch"
   },
   {
+   "page": "func_rot_button",
+   "text": "Not solid"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "Reverse Dir"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "X Axis"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "Y Axis"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "Touch Activates"
+  },
+  {
+   "page": "func_rot_button",
+   "text": "Not in Deathmatch"
+  },
+  {
    "page": "func_rotating",
    "text": "Start ON"
   },
@@ -1018,30 +1042,6 @@
   },
   {
    "page": "func_rotating",
-   "text": "Not in Deathmatch"
-  },
-  {
-   "page": "func_rot_button",
-   "text": "Not solid"
-  },
-  {
-   "page": "func_rot_button",
-   "text": "Reverse Dir"
-  },
-  {
-   "page": "func_rot_button",
-   "text": "X Axis"
-  },
-  {
-   "page": "func_rot_button",
-   "text": "Y Axis"
-  },
-  {
-   "page": "func_rot_button",
-   "text": "Touch Activates"
-  },
-  {
-   "page": "func_rot_button",
    "text": "Not in Deathmatch"
   },
   {
@@ -1317,10 +1317,6 @@
    "text": "Custom Lightstyle Generator"
   },
   {
-   "page": "infodecal",
-   "text": "Not in Deathmatch"
-  },
-  {
    "page": "info_bigmomma",
    "text": "Run To Node"
   },
@@ -1418,6 +1414,10 @@
   },
   {
    "page": "info_teleport_destination",
+   "text": "Not in Deathmatch"
+  },
+  {
+   "page": "infodecal",
    "text": "Not in Deathmatch"
   },
   {
@@ -1791,14 +1791,6 @@
   {
    "page": "momentary_rot_button",
    "text": "Not in Deathmatch"
-  },
-  {
-   "page": "monstermaker",
-   "text": "Start ON"
-  },
-  {
-   "page": "monstermaker",
-   "text": "No Respawn (Collectible)"
   },
   {
    "page": "monster_alien_babyvoltigore",
@@ -3893,6 +3885,14 @@
    "text": "No Dyn Collision"
   },
   {
+   "page": "monstermaker",
+   "text": "Start ON"
+  },
+  {
+   "page": "monstermaker",
+   "text": "No Respawn (Collectible)"
+  },
+  {
    "page": "op4mortar",
    "text": "Line of Sight"
   },
@@ -4063,222 +4063,6 @@
   {
    "page": "squadmaker",
    "text": "Not in Deathmatch"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnAnimationEnd （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnTrigger（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnSentenceStart（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnHitMax/OnOverMax（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnHitMax/"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnValueSet（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnHitMin （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnHitMax"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnEquipModify"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnDamageDeal（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnDisplayText （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "OnReachNode（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnSpawned（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnSpawned（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnPickedUp（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnTouched（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnTouched（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnSpawnMonster （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnTrigger （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnEveryInputReceived （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "@Slave*"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnEveryInputReceived （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "@Slave*"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnAnyInputMissing （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnArrive（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnPassThrough （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnDeadEnd （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> StripWeapons"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> SpeakSentence"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnArrive（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnEndAnimation（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnSpawnMonster （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnMapStart （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnTrigger（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnTrue（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnEveryTickIsTrue"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnFalse ("
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnEveryTickIsFalse"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnTrigger （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnEveryTick"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnSpawnEntity（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnEntityTriggered（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "ForceTrigger- BySpecifiedCaller（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnIterationFinished"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnTrigger （"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnTrigger"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnExecute"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnEndVote"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "-> OnDamagedPressed（"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "Start On"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "'!caller'"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "'!caller'"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "'!caller'"
-  },
-  {
-   "page": "triggering_reference",
-   "text": "（left/right/third）"
   },
   {
    "page": "trigger_auto",
@@ -4929,24 +4713,220 @@
    "text": "Don't move if no path available"
   },
   {
-   "page": "weaponbox",
-   "text": "TOUCH Only"
+   "page": "triggering_reference",
+   "text": "-> OnAnimationEnd （"
   },
   {
-   "page": "weaponbox",
-   "text": "USE Only"
+   "page": "triggering_reference",
+   "text": "-> OnTrigger（"
   },
   {
-   "page": "weaponbox",
-   "text": "Can Use w/o LoS"
+   "page": "triggering_reference",
+   "text": "-> OnSentenceStart（"
   },
   {
-   "page": "weaponbox",
-   "text": "Disable Respawn"
+   "page": "triggering_reference",
+   "text": "-> OnHitMax/OnOverMax（"
   },
   {
-   "page": "weaponbox",
-   "text": "Not in Deathmatch"
+   "page": "triggering_reference",
+   "text": "-> OnHitMax/"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnValueSet（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnHitMin （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnHitMax"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEquipModify"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnDamageDeal（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnDisplayText （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "OnReachNode（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSpawned（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSpawned（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnPickedUp（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTouched（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTouched（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSpawnMonster （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEveryInputReceived （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "@Slave*"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEveryInputReceived （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "@Slave*"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnAnyInputMissing （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnArrive（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnPassThrough （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnDeadEnd （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> StripWeapons"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> SpeakSentence"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnArrive（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEndAnimation（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSpawnMonster （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnMapStart （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrue（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEveryTickIsTrue"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnFalse ("
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEveryTickIsFalse"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEveryTick"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnSpawnEntity（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEntityTriggered（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "ForceTrigger- BySpecifiedCaller（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnIterationFinished"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger （"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnTrigger"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnExecute"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnEndVote"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "-> OnDamagedPressed（"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "Start On"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "'!caller'"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "'!caller'"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "'!caller'"
+  },
+  {
+   "page": "triggering_reference",
+   "text": "（left/right/third）"
   },
   {
    "page": "weapon_357",
@@ -5521,8 +5501,24 @@
    "text": "Not in Deathmatch"
   },
   {
-   "page": "worldspawn",
-   "text": "skyname）"
+   "page": "weaponbox",
+   "text": "TOUCH Only"
+  },
+  {
+   "page": "weaponbox",
+   "text": "USE Only"
+  },
+  {
+   "page": "weaponbox",
+   "text": "Can Use w/o LoS"
+  },
+  {
+   "page": "weaponbox",
+   "text": "Disable Respawn"
+  },
+  {
+   "page": "weaponbox",
+   "text": "Not in Deathmatch"
   },
   {
    "page": "world_items",
@@ -5543,6 +5539,10 @@
   {
    "page": "world_items",
    "text": "Not in Deathmatch"
+  },
+  {
+   "page": "worldspawn",
+   "text": "skyname）"
   },
   {
    "page": "xen_hair",

@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/monster_otis_dead",
+  "units": [
+    {
+      "key": "c1310a3b76",
+      "src": "<b>3 </b> : Stuffed in Vent",
+      "zh": "<b>3 </b> : 塞在通风管道中"
+    },
+    {
+      "key": "430f4a9e2f",
+      "src": "<b>4 </b> : Dead Sitting",
+      "zh": "<b>4 </b> : 坐姿死亡"
+    }
+  ]
+}

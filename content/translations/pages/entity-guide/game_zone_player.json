@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/game_zone_player",
+  "units": [
+    {
+      "key": "c165b0211f",
+      "src": "This brush entity, when triggered, allows to trigger different entities for players, depending on whether they are inside or outside of this entity and to set the value of two different <a href=\"/entity-guide/game_counter\">game_counter</a> entities to the amount of players within this zone and to the amount of players outside of this zone. All targets receive same trigger state as game_zone_player received, and passes players as an '!activator'.",
+      "zh": "此笔刷实体在被触发时，可以根据玩家位于此实体内部还是外部来分别触发不同的实体，并将两个不同 <a href=\"/entity-guide/game_counter\">game_counter</a> 实体的值分别设为该区域内的玩家数量和该区域外的玩家数量。所有目标都会收到与 game_zone_player 所接收相同的触发状态，并将玩家作为 '!activator' 传入。"
+    },
+    {
+      "key": "5c51a01209",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of game_zone_player so other entities can trigger it to check players presence and trigger the targets. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 game_zone_player 的名称，使其他实体可以触发它来检查玩家的存在并触发各目标。所有触发使用类型的作用方式都相同。可被指定为移除目标。"
+    },
+    {
+      "key": "7e971c4229",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target for IN players</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">intarget</kbd> : Target to trigger for every player who is within the game_zone_player entity when triggered, individually. Sends same trigger state signal as received and passes all players inside game_zone_player's volume as !activator's.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>针对 IN 玩家的目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">intarget</kbd> : 触发时，对每个位于 game_zone_player 实体范围内的玩家分别触发此目标。发送与所接收相同的触发状态信号，并将 game_zone_player 体积内的所有玩家作为激活者（!activator）传入。"
+    },
+    {
+      "key": "805a88e504",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target for OUT players</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">outtarget</kbd> : Target to trigger for every player who is outside of the game_zone_player entity when triggered, individually. Sends same trigger state signal as received and passes all players outside game_zone_player's volume as !activator's.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>针对 OUT 玩家的目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">outtarget</kbd> : 触发时，对每个位于 game_zone_player 实体范围之外的玩家分别触发此目标。发送与所接收相同的触发状态信号，并将 game_zone_player 体积之外的所有玩家作为激活者（!activator）传入。"
+    },
+    {
+      "key": "b9b12ed4db",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Counter for IN players</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">incount</kbd> : Name of one or more <a href=\"/entity-guide/game_counter\">game_counter</a> entities whose count values are to be set to the amount of players within the zone.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>针对 IN 玩家的计数器</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">incount</kbd> : 名称，指定一个或多个 <a href=\"/entity-guide/game_counter\">game_counter</a> 实体，其计数值将被设为区域内的玩家数量。"
+    },
+    {
+      "key": "90c03c64fa",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Counter for OUT players</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">outcount</kbd> : Name of one or more <a href=\"/entity-guide/game_counter\">game_counter</a> entities whose count values are to be set to the amount of players outside of the zone.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>针对 OUT 玩家的计数器</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">outcount</kbd> : 名称，指定一个或多个 <a href=\"/entity-guide/game_counter\">game_counter</a> 实体，其计数值将被设为区域外的玩家数量。"
+    },
+    {
+      "key": "bdc795ff00",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Ignore Dead Players</span> : If set, dead players are skipped entirely, as if they weren't on the server in the first place.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Ignore Dead Players</span> : 若设置，死亡的玩家会被完全跳过，就好像他们从一开始就不在服务器上一样。"
+    },
+    {
+      "key": "74ecf281d4",
+      "src": "Gibbed players are always being ignored.",
+      "zh": "被炸成碎块的玩家始终会被忽略。"
+    }
+  ]
+}

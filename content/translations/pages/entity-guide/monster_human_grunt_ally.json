@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/monster_human_grunt_ally",
+  "units": [
+    {
+      "key": "0023d15acd",
+      "src": "Ally grunts.<br>Class: Player Ally.",
+      "zh": "盟友士兵。<br>分类：玩家盟友。"
+    },
+    {
+      "key": "6b50ab3d7e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_human_grunt_ally so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_human_grunt_ally 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。"
+    },
+    {
+      "key": "830c8c7624",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_human_grunt_ally. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_human_grunt_ally 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "7a78aab2b3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Use Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UseSentence</kbd> : Name of audio or sentence to play when monster_human_grunt_ally is used by player to follow. Doesn't work when \"Pre-Disaster\" flag is selected. Use sentence name from \"default_sentences.txt\" or custom sentences file (which can be added in map properties). Sound file of sentence name from default_sentences.txt. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in \"svencoop/sound/mymap/bell1.wav\", type '+mymap/bell1.wav'. Remember that you need to precache this sound! To do this, place <a href=\"/entity-guide/custom_precache\">custom_precache</a>, and in the any \"sound\" keyvalue write 'mymap/bell1.wav'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>使用语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UseSentence</kbd> : 当玩家使用 monster_human_grunt_ally 使其跟随时要播放的音频或语句名称。选中“Pre-Disaster”标记时无效。使用“default_sentences.txt”中的语句名称，或使用自定义语句文件（可在地图属性中添加）。语句名称对应的音效文件来自 default_sentences.txt。要使用音效文件，请先写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于“svencoop/sound/mymap/bell1.wav”中的文件，请输入 '+mymap/bell1.wav'）。请记住，你需要预缓存这个音效！为此，请放置 <a href=\"/entity-guide/custom_precache\">custom_precache</a>，并在任意一个“sound”键值中写入 'mymap/bell1.wav'。"
+    },
+    {
+      "key": "eced38a32a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Un-Use Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UnUseSentence</kbd> : Name of audio or sentence to play when monster_human_grunt_ally is used by player to stop following. Doesn't work when \"Pre-Disaster\" flag is selected. Use sentence name from \"default_sentences.txt\" or custom sentences file (which can be added in map properties). Sound file of sentence name from default_sentences.txt. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in \"svencoop/sound/mymap/bell1.wav\", type '+mymap/bell1.wav'. Remember that you need to precache this sound! To do this, place <a href=\"/entity-guide/custom_precache\">custom_precache</a>, and in the any \"sound\" keyvalue write 'mymap/bell1.wav'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>取消使用语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UnUseSentence</kbd> : 当玩家使用 monster_human_grunt_ally 使其停止跟随时要播放的音频或语句名称。选中“Pre-Disaster”标记时无效。使用“default_sentences.txt”中的语句名称，或使用自定义语句文件（可在地图属性中添加）。语句名称对应的音效文件来自 default_sentences.txt。要使用音效文件，请先写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于“svencoop/sound/mymap/bell1.wav”中的文件，请输入 '+mymap/bell1.wav'）。请记住，你需要预缓存这个音效！为此，请放置 <a href=\"/entity-guide/custom_precache\">custom_precache</a>，并在任意一个“sound”键值中写入 'mymap/bell1.wav'。"
+    },
+    {
+      "key": "0bfe61669f",
+      "src": "<b>32 </b> : None",
+      "zh": "<b>32 </b> : 无"
+    },
+    {
+      "key": "76cd9719a7",
+      "src": "<b>6 </b> : Major",
+      "zh": "<b>6 </b> : 少校"
+    },
+    {
+      "key": "10e2d930ec",
+      "src": "<b>7 </b> : Beret (Black)",
+      "zh": "<b>7 </b> : 贝雷帽（黑色）"
+    }
+  ]
+}

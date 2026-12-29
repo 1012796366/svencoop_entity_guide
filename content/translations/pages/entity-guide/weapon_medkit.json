@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/weapon_medkit",
+  "units": [
+    {
+      "key": "4e99e4cccd",
+      "src": "A Medkit which can be used to heal players and allied NPCs. Can store 100 ammunition. By default, heals 10 health points per use. Secondary fire can revive allied players and NPCs, if you have 50 ammunition. Cannot be used to heal yourself. Recharges slowly. CVars:",
+      "zh": "医疗包，可用于治疗玩家和盟友 NPC。可储存 100 点弹药。默认每次使用治疗 10 点生命值。次要攻击可以复活盟友玩家和 NPC，前提是你有 50 点弹药。不能用来治疗自己。充能缓慢。CVar："
+    },
+    {
+      "key": "be8f5189c6",
+      "src": "sk_plr_HpMedic# (Default: 10, 10, 20): Medkit health points per use.",
+      "zh": "sk_plr_HpMedic#（默认：10, 10, 20）：医疗包每次使用的生命值。"
+    },
+    {
+      "key": "d9ba53fa8c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_medkit so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_medkit and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_medkit 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_medkit 并阻止其重生。"
+    }
+  ]
+}

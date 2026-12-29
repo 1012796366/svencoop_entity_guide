@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/item_suit",
+  "units": [
+    {
+      "key": "6a55edfab8",
+      "src": "The Hazardous Environment (H.E.V.) Protection Suit, which allows the player to use <a href=\"/entity-guide/item_battery\">item_battery</a>, as well as giving him a crosshair to aim and a fully functional Head-up display (HUD) featuring health, armor, ammunition, damage and flashlight power indicators. Private flag:",
+      "zh": "危险环境（H.E.V.）防护服，它允许玩家使用 <a href=\"/entity-guide/item_battery\">item_battery</a>，并为玩家提供瞄准准星和功能齐全的平视显示器（HUD），其中包含生命值、护甲、弹药、伤害和手电筒电量指示。私有标记："
+    },
+    {
+      "key": "889f718474",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in item_suit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 item_suit 中不起作用。"
+    },
+    {
+      "key": "f399fbacaf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of item_suit so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove item_suit and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 item_suit 的名称，使其他实体可以触发它。只接受“开启”和“切换”触发使用类型，这会使物品被玩家 '!activator' 拾取。对此实体使用“移除目标”会移除 item_suit 并阻止其重生。"
+    },
+    {
+      "key": "31be158bf7",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Short Logon</span> : Shorter H.E.V. Suit (item_suit) audio assistant.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Short Logon</span> : 更短的 H.E.V. 防护服（item_suit）语音助手。"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/trigger_counter",
+  "units": [
+    {
+      "key": "a6d06b7ea7",
+      "src": "You might prefer to use <a href=\"/entity-guide/game_counter\">game_counter</a>. Counts how many times trigger_counter is triggered and displays message how many inputs are to go \"Only X more to go...\". After being triggered \"count\" times, it triggers it's target. Placement/shape/texturing of this entity does not matter as it behaves like point entity.",
+      "zh": "你也许更愿意使用 <a href=\"/entity-guide/game_counter\">game_counter</a>。它统计 trigger_counter 被触发的次数，并显示还有多少次输入要进行的消息 \"Only X more to go...\"。在被触发 \"count\" 次后，它会触发其目标。此实体的 Placement/shape/texturing 无关紧要，因为它的行为类似点实体。"
+    },
+    {
+      "key": "a32332c849",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when the counter hits \"count\" value. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 当计数器达到 \"count\" 值时触发的实体。触发使用类型为“切换”。"
+    },
+    {
+      "key": "55a7d47a43",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when counter hits \"count\" value.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 当计数器达到 \"count\" 值时要移除的实体。"
+    },
+    {
+      "key": "e358fdff58",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_counter so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_counter 的名称，以便其他实体触发它。"
+    },
+    {
+      "key": "8d6d876f53",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) locks this trigger_counter. If master is specified the trigger_counter will be disabled and won't work. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the trigger_counter will work again and can be triggered again to use counter. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes locked again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : （临时）锁定此 trigger_counter 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，trigger_counter 将被禁用且无法工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体被所有可能的输入 triggered/being 触发时，trigger_counter 将重新工作，并可再次被触发以使用计数器。当 <a href=\"/entity-guide/multisource\">multisource</a> 至少丢失一个输入信号时，这些实体将再次被锁定。"
+    },
+    {
+      "key": "dd1604d7f0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Count before activation</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">count</kbd> : How many times this entity need to be triggered to trigger it's \"Target\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>激活前计数</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">count</kbd> : 此实体需要被触发多少次才会触发其 \"Target\"。"
+    },
+    {
+      "key": "78bf094b94",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">No Message</span> : If set, message of how many inputs are to go won't be displayed.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">No Message</span> : 如果设置，将不显示还有多少次输入要进行的消息。"
+    },
+    {
+      "key": "6d9f805fb7",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Fire On Enter</span> : Not applicable on trigger_counter- it's already get triggered on enter!",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Fire On Enter</span> : 不适用于 trigger_counter——它在进入时就已经会被触发！"
+    },
+    {
+      "key": "d8837e6045",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : If set, trigger_counter will trigger as soon as something that entered it left it, instead of the instant something enters it.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : 如果设置，trigger_counter 会在进入它的东西离开它时立即触发，而不是在东西进入它的瞬间触发。"
+    },
+    {
+      "key": "517abab226",
+      "src": "Most keyvalues won't work, those are inherited from volume triggers even if it's not behaving like brush entity. Don't ask me why, told you it's an obsolete entity.",
+      "zh": "大多数键值都不会起作用，它们继承自体积触发，即使它的行为并不像笔刷实体。别问我为什么，告诉过你它是个已废弃的实体。"
+    }
+  ]
+}

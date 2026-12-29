@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/xen_spore_large",
+  "units": [
+    {
+      "key": "55490f9b92",
+      "src": "Large spore model.",
+      "zh": "大型孢子模型。"
+    },
+    {
+      "key": "88f8ceca5e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of xen_spore_large so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 xen_spore_large 的名称，以便其他实体可以触发它。"
+    }
+  ]
+}

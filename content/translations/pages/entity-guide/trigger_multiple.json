@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/trigger_multiple",
+  "units": [
+    {
+      "key": "756fe17d7a",
+      "src": "A simple brush-based trigger which triggers its target when a players enters it and whenever something enters it or is still inside of it when its delay before reset runs out. In simple words, this entity works as the <a href=\"/entity-guide/trigger_once\">trigger_once</a> does, except this can be triggered multiple times.",
+      "zh": "一个简单的基于笔刷的触发，当玩家进入它时，以及每当有东西进入它或在其重置前延迟结束时仍在它内部时，都会触发其目标。简单来说，此实体的工作方式与 <a href=\"/entity-guide/trigger_once\">trigger_once</a> 相同，只是它可以被多次触发。"
+    },
+    {
+      "key": "866764fa62",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when trigger_multiple is touched (or when stop touched if \"Fire On Exit\" flag is selected).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 触摸 trigger_multiple 时要触发的实体（如果选中 \"Fire On Exit\" 标记，则在停止触摸时触发）。"
+    },
+    {
+      "key": "2e921eb09b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when trigger_multiple is touched (or when stop touched if \"Fire On Exit\" flag is selected).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 触摸 trigger_multiple 时要移除的实体（如果选中 \"Fire On Exit\" 标记，则在停止触摸时移除）。"
+    },
+    {
+      "key": "44942f917b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_multiple. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_multiple 的名称。可设为 Kill 目标。"
+    },
+    {
+      "key": "d6bdddbb4c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this trigger_multiple. If master is specified the trigger_multiple will be disabled and will not work. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the trigger_multiple will work again. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : （临时）禁用此 trigger_multiple 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，trigger_multiple 将被禁用且无法工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体被所有可能的输入 triggered/being 触发时，trigger_multiple 将重新工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 至少丢失一个输入信号时，这些实体将再次被禁用。"
+    },
+    {
+      "key": "a9bb190062",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay before reset</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait</kbd> : Time, in seconds, the trigger_multiple can fire it's target again after touched.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>重置前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait</kbd> : 触摸后，trigger_multiple 再次触发其目标之前所需的时间（秒）。"
+    },
+    {
+      "key": "cf874d69c8",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Fire On Enter</span> : If set, trigger_multiple will fire on initial entry and not continuously while touching the entity, requiring re-entry to trigger again.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Fire On Enter</span> : 如果设置，trigger_multiple 会在初次进入时触发，而不会在触碰实体期间持续触发；需要再次进入才能再次触发。"
+    },
+    {
+      "key": "bff65f83ed",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : If set, trigger_multiple will trigger as soon as something that entered it left it, instead of the instant something enters it.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : 如果设置，trigger_multiple 会在进入它的东西离开它时立即触发，而不是在东西进入它的瞬间触发。"
+    }
+  ]
+}

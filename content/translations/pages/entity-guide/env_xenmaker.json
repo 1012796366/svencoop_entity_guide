@@ -1,0 +1,120 @@
+{
+  "page": "entity-guide/env_xenmaker",
+  "units": [
+    {
+      "key": "65ef41df8a",
+      "src": "The env_xenmaker allows to spawn monsters with teleportation and beam effects. It can be set to act as a spawn-effect-data-template for <a href=\"/entity-guide/squadmaker\">squadmakers</a>, in case you want to pair this spawn-effect with the customizability-features of the <a href=\"/entity-guide/squadmaker\">squadmaker</a> entity.",
+      "zh": "env_xenmaker 可以借助传送和光束效果生成怪物。你可以将它设为 <a href=\"/entity-guide/squadmaker\">squadmakers</a> 的生成特效数据模板，从而把这种生成效果与 <a href=\"/entity-guide/squadmaker\">squadmaker</a> 实体的可定制特性搭配使用。"
+    },
+    {
+      "key": "0956fbf3a1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_xenmaker so other entities can trigger it to spawn monster (if place available). Every trigger use-type works uniformly. Can be kill-targeted. Monster in queue (those who couldn't spawn because there was no room for them) won't spawn.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_xenmaker 的名称，使其他实体可以触发它来生成怪物（若有可用空间）。所有触发使用类型的效果都相同。可通过“移除目标”移除。队列中的怪物（那些因空间不足而无法生成的怪物）不会生成。"
+    },
+    {
+      "key": "7a02e117b0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Monster Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">monstertype</kbd> : Entity classname of the monster type to spawn here. This must be set even if 'No Spawn' flag is set otherwise it will crash the game with \"Spawned a NULL entity!\" error message.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>怪物类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">monstertype</kbd> : 要在此处生成的怪物类型的实体 classname。即使设置了“No Spawn”标记也必须设置此项，否则游戏会崩溃并报出“生成了一个 NULL 实体！”的错误信息。"
+    },
+    {
+      "key": "2facb95b15",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Beam Radius (max)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_flBeamRadius</kbd> : Maximum beam strike radius.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>光束半径（最大）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_flBeamRadius</kbd> : 光束的最大命中半径。"
+    },
+    {
+      "key": "18be4b0e75",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Beam Alpha</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iBeamAlpha</kbd> : Alpha of the beam. 255 for full opaque beam.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>光束 Alpha</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iBeamAlpha</kbd> : 光束的 Alpha 值。255 表示完全不透明的光束。"
+    },
+    {
+      "key": "4c26f2a6d1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Beam Count</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iBeamCount</kbd> : Number of single beam instances.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>光束数量</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iBeamCount</kbd> : 单个光束实例的数量。"
+    },
+    {
+      "key": "17ef4915ce",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Beam Color</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">m_vBeamColor</kbd> : Set the beam's color. Note that, because of bolts being rendered additively, darker colors mean greater transparency.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>光束颜色</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">m_vBeamColor</kbd> : 设置光束的颜色。请注意，由于光束采用叠加渲染，颜色越暗意味着透明度越高。"
+    },
+    {
+      "key": "38aa7a236f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Light Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_flLightRadius</kbd> : Radius of the light that appears while spawning monster.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>光照半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_flLightRadius</kbd> : 生成怪物时出现的光照半径。"
+    },
+    {
+      "key": "6b9c877698",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Light Color</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">m_vLightColor</kbd> : Color of the light that appears while spawning monster.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>光照颜色</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">m_vLightColor</kbd> : 生成怪物时出现的光照颜色。"
+    },
+    {
+      "key": "21aa0b2d21",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite1 Framerate</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_flStartSpriteFramerate</kbd> : Frame display rate of the first animated sprite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵1 帧率</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_flStartSpriteFramerate</kbd> : 第一个动画精灵的帧显示速率。"
+    },
+    {
+      "key": "aa7e7f83d4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite1 Scale</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flStartSpriteScale</kbd> : Scale of the first sprite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵1 缩放</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flStartSpriteScale</kbd> : 第一个精灵的缩放。"
+    },
+    {
+      "key": "5dce4bdc91",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite1 Alpha</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iStartSpriteAlpha</kbd> : Alpha of the first sprite, 255 for full opaque sprite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵1 Alpha</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iStartSpriteAlpha</kbd> : 第一个精灵的 Alpha 值，255 表示完全不透明的精灵。"
+    },
+    {
+      "key": "564043fa2b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite1 Color</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">m_vStartSpriteColor</kbd> : First prite Color override.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵1 颜色</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">m_vStartSpriteColor</kbd> : 第一个精灵的颜色覆盖。"
+    },
+    {
+      "key": "8e1838c552",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite2 Framerate</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_flEndSpriteFramerate</kbd> : Frame display rate of the second animated sprite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵2 帧率</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_flEndSpriteFramerate</kbd> : 第二个动画精灵的帧显示速率。"
+    },
+    {
+      "key": "3199482e53",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite2 Scale</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flEndSpriteScale</kbd> : Scale of the second sprite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵2 缩放</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flEndSpriteScale</kbd> : 第二个精灵的缩放。"
+    },
+    {
+      "key": "7e4a746814",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite2 Alpha</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iEndSpriteAlpha</kbd> : Alpha of the second sprite, 255 for full opaque sprite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵2 Alpha</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iEndSpriteAlpha</kbd> : 第二个精灵的 Alpha 值，255 表示完全不透明的精灵。"
+    },
+    {
+      "key": "3cf6c56f1d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite2 Color</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">m_vEndSpriteColor</kbd> : Second sprite Color override.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵2 颜色</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">m_vEndSpriteColor</kbd> : 第二个精灵的颜色覆盖。"
+    },
+    {
+      "key": "c748a6677f",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Try Once</span> : If set, the env_xenmaker will attempt to spawn only once when triggered, instead of waiting till the spawn-zone is unobscured.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Try Once</span> : 如果设置，env_xenmaker 被触发时只会尝试生成一次，而不是等到生成区域不再被遮挡。"
+    },
+    {
+      "key": "94e6105228",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">No Spawn</span> : If set, nothing will spawn at this env_xenmaker. Use this when you only want the visual and audible effect. You still must specify monster to spawn in 'Monster Type' keyvalue, otherwise it will crash the game.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">No Spawn</span> : 如果设置，此 env_xenmaker 不会生成任何东西。当你只需要视觉和听觉效果时使用此项。你仍必须在“怪物类型”键值中指定要生成的怪物，否则游戏会崩溃。"
+    },
+    {
+      "key": "4325fbaae6",
+      "src": "If no monstertype type is set, the game will crash with a ''Spawned a NULL entity!'' error, even if the ''No Spawn'' flag was set.",
+      "zh": "如果未设置 monstertype 类型，游戏将崩溃并报出“生成了一个 NULL 实体！”的错误，即使已设置“No Spawn”标记也是如此。"
+    },
+    {
+      "key": "aeebde86ab",
+      "src": "Using multiple env_xenmaker at one time sums up emitted sounds, what makes them very loud. It's not really a bug but it's very unpleasant effect.",
+      "zh": "同时使用多个 env_xenmaker 会叠加它们发出的音效，使其变得非常响亮。这算不上真正的缺陷，但效果非常令人不适。"
+    },
+    {
+      "key": "60aed49522",
+      "src": "When using an env_xenmaker as an effect-template for squadmakers, you may have to ensure its position in the entity list to be after its according squadmaker(s) in order to avoid a crash on map-load. To achieve that, follow these steps: Select all env_xenmakers in your map and group them. Perform a copy-paste-special or clone-drag (hold shift), leaving the copy in the exact same position as its original. Hide the copy. Delete the original group. Unhide the copy and ungroup it. Save your map.",
+      "zh": "将 env_xenmaker 用作 squadmaker 的特效模板时，你可能需要确保它在实体列表中的位置排在其对应的 squadmaker 之后，以避免地图加载时崩溃。为此，请按以下步骤操作：在你的地图中选中所有 env_xenmakers 并将它们编组。执行特殊粘贴或克隆拖拽（按住 Shift），使副本与其原始位置完全重合。隐藏副本。删除原来的组。取消隐藏副本并取消编组。保存你的地图。"
+    },
+    {
+      "key": "cc3deb456b",
+      "src": "Sprites doesn't work.",
+      "zh": "精灵不起作用。"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "page": "entity-guide/func_detail",
+  "units": [
+    {
+      "key": "8cabeda257",
+      "src": "Func_detail is useful brush entity, similar to <a href=\"/entity-guide/func_wall\">func_wall</a> except it doesn't support Render Modes. Detailed brushes like tables, signs, computers, pipes, cars e.t.c. should be turned into func_detail instead of func_wall. Brushes tied into func_detail are Detail Brushes. Detail brushes don't block vis, nor slowing vis processing down. It won't chop other brushes- it helps to avoid many compiling warnings. The one of most important feature of func_detail is that detail brushes won't count into models limit (just like func_walls) which is very easy to exceed in Sven Co-op. You can customize detail level (description below), and collision of func_brush (it's better than func_illusionary because of better lightning receiving and in-game decals support). Using this brush in replace of func_wall is highly recommended. Every keyvalue are optional, it's recommended to leave them as they are (with an except of \"Passable\" key) for beginner mappers.",
+      "zh": "Func_detail 是一种很有用的笔刷实体，类似于 <a href=\"/entity-guide/func_wall\">func_wall</a>，只是不支持渲染模式。桌子、标牌、计算机、管道、汽车等细节笔刷应改为 func_detail，而不是 func_wall。与 func_detail 绑定的笔刷属于细节笔刷。细节笔刷不会阻挡 vis，也不会减慢 vis 处理速度。它不会切割其他笔刷——这有助于避免许多编译警告。func_detail 最重要的特性之一是细节笔刷不计入模型数量上限（就像 func_walls 一样），而在 Sven Co-op 中很容易超出该上限。你可以自定义细节等级（见下文说明）以及 func_brush 的碰撞（它比 func_illusionary 更好，因为能更好地接收光照并支持游戏内贴花）。强烈建议使用这种笔刷代替 func_wall。所有键值都是可选的，对于新手地图制作者，建议保持原样（除了“Passable”键）。"
+    },
+    {
+      "key": "0a120979d4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Detail level</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_detaillevel</kbd> : The brush's detail level. Each level will be chopped by brushes of equal or lower detail level, and always be chopped by world brushes, and only chop brushes of equal or greater level. Use higher amount for smaller details. Try to avoid too many detail levels in the map (it increases .bsp file size). Example: func_detail table made of brushes have detail level of 1. On the table there are another func_details that represents computer screen, keyboard and mug. Those should have detail level value of 2 so they won't chop the faces of the table.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>细节等级</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_detaillevel</kbd> : 笔刷的细节等级。每个等级都会被相同或更低细节等级的笔刷切割，并且始终会被世界笔刷切割，同时只会切割等级相同或更高的笔刷。对于较小的细节，请使用较高的数值。尽量避免在地图中使用过多细节等级（这会增加 .bsp 文件大小）。例如：由笔刷构成的 func_detail 桌子细节等级为 1。桌子上还有另一个 func_details，用来表示计算机屏幕、键盘和杯子。这些应使用细节等级 2，这样它们就不会切割桌子的面。"
+    },
+    {
+      "key": "43702934dc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Lower its level to chop others</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_chopdown</kbd> : If you set this value to no less than a detail level, this brush can chop world brushes (if 'detail level' minus 'lower it's level to chop others' is equal to 0) and brushes from lower detail levels.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>降低自身等级以切割其他笔刷</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_chopdown</kbd> : 如果将此值设为不小于某个细节等级，则该笔刷可以切割世界笔刷（当“细节等级”减去“降低自身等级以切割其他笔刷”的结果等于 0 时）以及来自更低细节等级的笔刷。"
+    },
+    {
+      "key": "b50093b2f1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Raise its level to get chopped</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_chopup</kbd> : Specify to chop brushes from higher detail levels than this func_detail.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>提高自身等级以被切割</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_chopup</kbd> : 指定被细节等级高于此 func_detail 的笔刷切割。"
+    },
+    {
+      "key": "63577de4a0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Priority when faces overlap</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_coplanarpriority</kbd> : Helps prevent z-fighting between two or more overlapping detail brush faces by giving each detail its own priority. Note that both of those brushes must have the same detail level to make use of this priority (use detail level 0 to work with world brushes).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>面重叠时的优先级</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_coplanarpriority</kbd> : 通过为每个细节设置各自的优先级，帮助防止两个或多个重叠的细节笔刷面之间出现 z-fighting。请注意，这两个笔刷必须具有相同的细节等级才能使用此优先级（与世界笔刷配合使用时应将细节等级设为 0）。"
+    },
+    {
+      "key": "8d91728ce2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Detail level of clip hulls</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_clipnodedetaillevel</kbd> : Should always be '0' or '1' unless you are grappling with cliphull errors.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>裁剪碰撞体的细节等级</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">zhlt_clipnodedetaillevel</kbd> : 除非你正在处理裁剪碰撞体错误，否则应始终设为“0”或“1”。"
+    },
+    {
+      "key": "bcacfe07fb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Disable clipping</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">zhlt_noclip</kbd> : Specify whenever func_detail can be walked through ('Yes') or have full collision ('No'). Note that bullets will still hit this entity when it's passable.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>禁用裁剪</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">zhlt_noclip</kbd> : 指定 func_detail 是可以穿过（“是”）还是具有完整碰撞（“否”）。请注意，当它可通行时，子弹仍会击中此实体。"
+    },
+    {
+      "key": "a62bc3a0c5",
+      "src": "<b>1 </b> : Always non-solid",
+      "zh": "<b>1 </b> : 始终非固体"
+    },
+    {
+      "key": "d3d56c00e4",
+      "src": "Detail layers uses an advanced method to decide leafnode content, so they won't cause \"Ambiguous leafnode contents\" compile warning.",
+      "zh": "细节层使用更先进的方法来确定叶节点内容，因此不会产生“叶节点内容不明确”的编译警告。"
+    },
+    {
+      "key": "744e1050f9",
+      "src": "Despite becoming an ordinary world brush during compilation, it cannot be used to seal the map. It is kept separate from ordinary world brushes during processing of Hull 0 and as such cannot be used to prevent leaks. Only ordinary world brushes should be used to close up a map.",
+      "zh": "尽管它在编译期间会变成普通的世界笔刷，但它不能用于封闭地图。在处理碰撞体 0 时，它会与普通的世界笔刷分开保留，因此不能用来防止泄漏。只应使用普通的世界笔刷来封闭地图。"
+    },
+    {
+      "key": "ca35e1cd23",
+      "src": "Even if Passable is set to Yes (zhlt_noclip 1) it will still be affected by decals such as sprays and bullet holes.",
+      "zh": "即使将 Passable 设为“是”（zhlt_noclip 为 1），它仍会受到喷漆和弹孔等贴花的影响。"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/weapon_uziakimbo",
+  "units": [
+    {
+      "key": "48fd9f3d77",
+      "src": "Two uzis, which can store 32 bullets each in their clips. You can carry 250 bullets as backpack ammo. Uses <a href=\"/entity-guide/ammo_9mmar\">ammo_9mmAR</a>/<a href=\"/entity-guide/ammo_9mmbox\">ammo_9mmbox</a>/<a href=\"/entity-guide/ammo_9mmclip\">ammo_9mmclip</a>/<a href=\"/entity-guide/ammo_uziclip\">ammo_uziclip</a>. Some donors and Sven Co-op staff members have the golden uzis in place of the normal uzis, which cause double damage but have less accuracy. CVars:",
+      "zh": "两把 Uzi，每把的弹匣可装 32 发弹药。背包中最多可携带 250 发弹药。使用 <a href=\"/entity-guide/ammo_9mmar\">ammo_9mmAR</a>/<a href=\"/entity-guide/ammo_9mmbox\">ammo_9mmbox</a>/<a href=\"/entity-guide/ammo_9mmclip\">ammo_9mmclip</a>/<a href=\"/entity-guide/ammo_uziclip\">ammo_uziclip</a>。部分捐赠者和 Sven Co-op 工作人员拥有金色的 Uzi 来替代普通 Uzi，它们会造成双倍伤害，但精准度较低。CVar："
+    },
+    {
+      "key": "310a3f78fe",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_uziakimbo so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_uziakimbo and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_uziakimbo 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，触发时该武器由玩家 '!activator' 拾取。使用 killtarget 移除此实体将移除 weapon_uziakimbo 并使其停止重生。"
+    },
+    {
+      "key": "ff5b705143",
+      "src": "If you throw away one of your two uzis and recollect it, you will have both clips refilled without the cost of backpack ammunition.",
+      "zh": "如果你扔掉两把 Uzi 中的一把再重新拾取，两把的弹匣都会补满，且不消耗背包弹药。"
+    }
+  ]
+}

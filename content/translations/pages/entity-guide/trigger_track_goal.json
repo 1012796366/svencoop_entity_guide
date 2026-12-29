@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/trigger_track_goal",
+  "units": [
+    {
+      "key": "4da14ef890",
+      "src": "Allows calling a <a href=\"/entity-guide/func_tracktrain\">func_tracktrain</a> to a specific <a href=\"/entity-guide/path_track\">path_track</a>. The func_train and path_corner entities are not supported and will cause the game to crash if used in combination with this anyway.",
+      "zh": "允许将 <a href=\"/entity-guide/func_tracktrain\">func_tracktrain</a> 调用到特定的 <a href=\"/entity-guide/path_track\">path_track</a>。不支持 func_train 和 path_corner 实体，若仍将其与此配合使用，会导致游戏崩溃。"
+    },
+    {
+      "key": "79412a376f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_track_goal so other entities can trigger it to send a func_tracktrain to specified path. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_track_goal 的名称，以便其他实体触发它将 func_tracktrain 发送到指定路径。所有触发使用类型的效果相同。可以被“移除目标”指定。"
+    },
+    {
+      "key": "2cc391b125",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of a func_tracktrain to send towards a path_track.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要朝 path_track 发送的 func_tracktrain 的名称。"
+    },
+    {
+      "key": "7497bc0386",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Path Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">path_name</kbd> : Name of a path_track entity which the targeted func_tracktrain can reach.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>路径名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">path_name</kbd> : 目标 func_tracktrain 可到达的 path_track 实体的名称。"
+    },
+    {
+      "key": "cd315d630a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound to play if no path is available</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">m_iszSoundNoPath</kbd> : If there is no another path_track this train can be direct to, this is the sound to play when it happens.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>没有可用路径时播放的音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">m_iszSoundNoPath</kbd> : 如果没有另一个可供此列车前往的 path_track，则在此情况下播放此音效。"
+    },
+    {
+      "key": "8b5734e8cf",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Stopped Only</span> : If set, trigger_track_goal will only allow the train to be called when it is currently not moving.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Stopped Only</span> : 设置后，trigger_track_goal 仅在列车当前没有移动时才允许调用它。"
+    },
+    {
+      "key": "ec6ce09d30",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Don't move if no path available</span> : Prevents the train from moving backward if it can't find another path for func_tracktrain.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Don't move if no path available</span> : 如果找不到另一个可用于 func_tracktrain 的路径，则阻止列车向后移动。"
+    },
+    {
+      "key": "7da051c925",
+      "src": "Causing the train to move backwards on its path only works in looped tracks.",
+      "zh": "让列车沿路径向后移动仅在循环轨道上有效。"
+    }
+  ]
+}

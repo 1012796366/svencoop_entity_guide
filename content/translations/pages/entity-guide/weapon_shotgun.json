@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/weapon_shotgun",
+  "units": [
+    {
+      "key": "7dca86bfbf",
+      "src": "A shotgun which can store 8 buckshots at once. You can carry 125 buckshots as backpack ammo. Uses <a href=\"/entity-guide/ammo_buckshot\">ammo_buckshot</a>. CVars:",
+      "zh": "一种霰弹枪，一次可装填 8 发霰弹。背包中最多可携带 125 发霰弹作为弹药。使用 <a href=\"/entity-guide/ammo_buckshot\">ammo_buckshot</a>。CVar："
+    },
+    {
+      "key": "2b9060dd8d",
+      "src": "weaponmode_shotgun 1/0 (Default: 0): If set to 1, secondary fire will be double-barreled fire with a longer cooldown time, yet more damage, than primary fire, instead of low-accuracy fast-fire.",
+      "zh": "weaponmode_shotgun 1/0（默认：0）：如果设为 1，次要攻击将变成双管齐射，冷却时间长于主要攻击，但伤害更高，而不是低精度的快速射击。"
+    },
+    {
+      "key": "fdd95a0149",
+      "src": "sk_plr_buckshot# (Default: 9, 9, 18): Shotgun buckshot pellet direct hit damage. Primary fire fires 6 pellets, secondary fire fires 8 pellets.",
+      "zh": "sk_plr_buckshot#（默认值：9, 9, 18）：霰弹枪弹丸直接命中的伤害。主射击发射 6 颗弹丸，副射击发射 8 颗弹丸。"
+    },
+    {
+      "key": "ee34701b8a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_shotgun so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_shotgun and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_shotgun 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，触发时该武器由玩家 '!activator' 拾取。使用 killtarget 移除此实体将移除 weapon_shotgun 并使其停止重生。"
+    }
+  ]
+}

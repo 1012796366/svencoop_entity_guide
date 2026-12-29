@@ -1,0 +1,100 @@
+{
+  "page": "entity-guide/game_player_equip",
+  "units": [
+    {
+      "key": "fb343fda32",
+      "src": "The game_player_equip entity is a powerful entity for managing player weapons/items/ammo loadout. You can gradually enable more and more game_player_equip entities to increase the players' arsenal as your map progresses, or allow players to trigger it directly. This entity exhibits strange behaviour when used incorrectly, so set it up carefully: Basically, you disable smart edit mode when viewing its properties in Valve Hammer Editor, then add new keyvalues, whereas the key's name be the name of the weapon-/item-/ammo-entity to supply, and value the quantity in which it shall be provided, per player. When providing an uzi, provide either weapon_uzi or weapon_uziakimbo, never both. For weapon quantity, always set 1. Never supply more than the player can pick up/carry. If at least one game_player_equip entity is enabled, the default weapon and ammo loadout from your map's config file will be ignored entirely. So if your map is using game_player_equip entities, you will probably want to have one game_player_equip entity that is always enabled to provide a default loadout. Whether a game_player_equip entity is enabled or not depends on the state of its master. If no master is set, it's always enabled. When the game_player_equip is triggered normally, it will equip the activating player. Be careful with that, as giving a player things he cannot pick up/carry will spawn and lie around till collected, possibly flooding the server.",
+      "zh": "game_player_equip 实体是管理玩家 weapons/items/ammo 装备配置的强大工具。随着地图推进，你可以逐步启用越来越多的 game_player_equip 实体来扩充玩家的武器库，也可以允许玩家直接触发它。此实体在使用不当时会表现出奇怪的行为，因此请小心设置：基本上，在 Valve Hammer Editor 中查看其属性时，你需要禁用智能编辑模式，然后添加新的键值，其中键的名称是要提供的 weapon-/item-/ammo-entity 的名称，值则是每个玩家应获得的数量。提供 uzi 时，请提供 weapon_uzi 或 weapon_uziakimbo 之一，绝不要同时提供两者。对于武器数量，始终设为 1。提供的数量绝不能超过玩家可拾取 up/carry. 如果至少启用了一个 game_player_equip 实体，则地图配置文件中的默认武器和弹药配置将被完全忽略。因此，如果你的地图使用了 game_player_equip 实体，你可能需要一个始终启用的 game_player_equip 实体来提供默认配置。某个 game_player_equip 实体是否启用取决于其主控的状态。如果未设置主控，则它始终启用。当 game_player_equip 被正常触发时，会为激活的玩家配备装备。请小心处理，因为给玩家无法拾取的东西 up/carry 会生成并留在原地直到被拾取，可能导致服务器被大量物品淹没。"
+    },
+    {
+      "key": "98c1174db9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of game_player_equip so other entities can trigger it to apply inventory changes. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 game_player_equip 的名称，以便其他实体触发它来应用物品栏更改。所有触发使用类型的效果相同。可以被“移除目标”指定。"
+    },
+    {
+      "key": "6e583541cf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Set the targetname of a player to be the only one to ever receive equipment from this game_player_equip, if the 'Filter playername'-flag is set. This can be used for creating maps with roleplaying (when paired with the CVar mp_dropweapons set to '0'), or preventing a player from using the same triggerable game_player_equip entity multiple times per life.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 如果设置了 'Filter playername' 标记，则将要接收此 game_player_equip 装备的唯一玩家的 targetname 设为此值。这可用于创建角色扮演地图（与设为 '0' 的 CVar mp_dropweapons 配合使用时），或防止玩家每条命多次使用同一个可触发的 game_player_equip 实体。"
+    },
+    {
+      "key": "8dd414ce3b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when equipment is applied.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 应用装备时要移除的实体。"
+    },
+    {
+      "key": "8a33803af1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Team Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Currently unusable.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>队伍主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 目前无法使用。"
+    },
+    {
+      "key": "4d4e439c60",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Equip mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">equipmode</kbd> : Set equipping mode.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>装备模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">equipmode</kbd> : 设置装备模式。"
+    },
+    {
+      "key": "58a05cedb7",
+      "src": "<b>0</b> : Give items : Provide players with items/weapons/ammo as described above.",
+      "zh": "<b>0</b> : 给予物品 : 按上文所述为玩家提供 items/weapons/ammo。"
+    },
+    {
+      "key": "3d991f8d9c",
+      "src": "<b>1</b> : Modify inventory : Allows to change .cfg file inventory and enable \"Inventory Mode\" to be used.",
+      "zh": "<b>1</b> : 修改物品栏 : 允许更改 .cfg 文件中的物品栏，并启用“物品栏模式”。"
+    },
+    {
+      "key": "9c8405c691",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Inventory mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">inventorymode</kbd> : Allows advanced inventory manipulation, changes player's equip on respawn.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>物品栏模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">inventorymode</kbd> : 允许进行高级物品栏操作，并会在玩家重生时更改其装备。"
+    },
+    {
+      "key": "a0b7002972",
+      "src": "<b>0</b> : Set items : Overrides inventory with given items.",
+      "zh": "<b>0</b> : 设置物品 : 用给定物品覆盖物品栏。"
+    },
+    {
+      "key": "e05b2c54dd",
+      "src": "<b>1</b> : Add items : Adds given items to inventory. If any item already exists, the values are sum together.",
+      "zh": "<b>1</b> : 增加物品 : 向物品栏中添加给定物品。如果物品已存在，则将数值相加。"
+    },
+    {
+      "key": "d76736a437",
+      "src": "<b>2</b> : Subtract items : Removes given items from inventory. If any item already exists, the values are substracted from them.",
+      "zh": "<b>2</b> : 减少物品 : 从物品栏中减少给定物品。如果物品已存在，则从其数值中减去给定值。"
+    },
+    {
+      "key": "a5ce6a9e2b",
+      "src": "<b>3</b> : Remove items : Removes given items from inventory (if they exists).",
+      "zh": "<b>3</b> : 移除物品 : 从物品栏中移除给定物品（如果存在）。"
+    },
+    {
+      "key": "25540a0756",
+      "src": "<b>4</b> : Restock items : Set items if given value is greater than current value.",
+      "zh": "<b>4</b> : 补充物品 : 仅当给定值大于当前值时设置物品。"
+    },
+    {
+      "key": "e77a479c10",
+      "src": "<b>5</b> : Limit items : Set items if given value is lesser than current value.",
+      "zh": "<b>5</b> : 限制物品 : 仅当给定值小于当前值时设置物品。"
+    },
+    {
+      "key": "3076dbe4e4",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">USE Only</span> : If set, the game_player_equip entity will not equip respawning players, but only react to direct triggering, equipping its activator. This makes its master obsolete.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">USE Only</span> : 设置后，game_player_equip 实体不会为重生中的玩家配备装备，而只会响应直接触发，为其激活者配备装备。这使其主控失效。"
+    },
+    {
+      "key": "bc11665266",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Filter Playername</span> : If selected, this game_player_equip will only equip players with a targetname 'Player targetname' (see below).",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Filter Playername</span> : 如果选中，此 game_player_equip 只会为具有 'Player targetname' 的玩家配备装备（见下文）。"
+    },
+    {
+      "key": "a63218226b",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">Re-Equip on Use</span> : If set, the game_player_equip entity will strip all weapons/ammo from the triggering player and then re-equip him. This is useful for preventing the aforementioned overflow.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">Re-Equip on Use</span> : 设置后，game_player_equip 实体将移除触发玩家身上的所有 weapons/ammo，然后重新为其配备装备。这可用于防止前述溢出问题。"
+    },
+    {
+      "key": "8fa256d2a4",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">Append Map CFG</span> : If selected, also give weapons specified in this map configuration file (mapname.cfg) instead of ignoring it.",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">Append Map CFG</span> : 如果选中，还会给予此地图配置文件（mapname.cfg）中指定的武器，而不是忽略它。"
+    }
+  ]
+}

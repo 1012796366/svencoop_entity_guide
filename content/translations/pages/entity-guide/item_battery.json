@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/item_battery",
+  "units": [
+    {
+      "key": "39f51933b9",
+      "src": "Gives the player 25 armor points, by default. The additional armor will be drained by one point every two seconds if it's over the limit.",
+      "zh": "默认给予玩家 25 点护甲。如果额外护甲超出上限，每两秒会流失 1 点。"
+    },
+    {
+      "key": "7c70b5c88d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in item_battery.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 item_battery 中不起作用。"
+    },
+    {
+      "key": "cf7f47fc50",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of item_battery so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove item_battery and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 item_battery 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，这会使物品被玩家 '!activator' 拾取。将此实体设为移除目标会移除 item_battery 并阻止其重生。"
+    },
+    {
+      "key": "a98cd31299",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Charge Supplied</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : Custom armor points to give player instead of default ones.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>提供的充能</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : 代替默认值给予玩家的自定义护甲点数。"
+    },
+    {
+      "key": "46233e3901",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Charge Cap</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">healthcap</kbd> : Amount of armor points over the maximum armor limit this item can provide.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>充能上限</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">healthcap</kbd> : 此物品可提供的超出最大护甲上限的护甲点数。"
+    }
+  ]
+}

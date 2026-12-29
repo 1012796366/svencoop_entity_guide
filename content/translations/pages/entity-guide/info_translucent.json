@@ -1,0 +1,10 @@
+{
+  "page": "entity-guide/info_translucent",
+  "units": [
+    {
+      "key": "9ee982231b",
+      "src": "Allows to customize received color on textures depending on lights sources behind and in front of them. It's perfect for materials like fabric, coarse glass, and other textures that may pass light through. Imagine a well-lit room with a window at night. The texture is brighter when we looking at window from the outside of building, and it's receive darker colors when we looking at it from inside of the room. Entity gives natural feel and it's perfect for making translucent textures. To use info_translucent, simply place it anywhere in your map, open its properties, disable smart edit mode when using Valve Hammer Editor and add custom keyvalues, where key is a name of texture, and the value is amount of translucency from 0.0 (normal light) to 1.0 (100% light receiving from back). It is said that there is support for custom color parameters (R G B), but I never managed to get it works. Note: walls must not be thicker than 2 units, unless command \"-depth x\" is used, where 'x' is maximum thickness (default 2).",
+      "zh": "允许根据贴图前后方的光源来自定义贴图接收到的颜色。它非常适合布料、粗糙玻璃以及其他可能透光的贴图等材质。想象夜晚一间光线充足的房间，墙上有一扇窗。从建筑物外侧看窗户时贴图更亮，而从房间内侧看时它接收到的颜色更暗。此实体能带来自然的感觉，非常适合制作半透明贴图。要使用 info_translucent，只需将它放在地图中的任意位置，打开其属性，在使用 Valve Hammer Editor 时禁用智能编辑模式，然后添加自定义键值：键是贴图的名称，值是从 0.0（普通光照）到 1.0（100% 接收背面光线）的半透明量。据说它支持自定义颜色参数（R G B），但我从未成功让它生效。注意：墙壁的厚度不得超过 2 个单位，除非使用命令 \"-depth x\"，其中 'x' 是最大厚度（默认 2）。"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "page": "entity-guide/material_sounds",
+  "units": [
+    {
+      "key": "566acd32f0",
+      "src": "You can specify materials on your own textures using one of the following 12-character-prefixes inside custom materials file:",
+      "zh": "你可以在自定义材质文件内使用以下 12 字符前缀之一，为你自己的贴图指定材质："
+    },
+    {
+      "key": "b8ddaaf8c6",
+      "src": "VENTTEXTURE_ (Resilient metal/brass sounds)",
+      "zh": "VENTTEXTURE_（有弹性的 metal/brass 音效）"
+    },
+    {
+      "key": "4700707cee",
+      "src": "DIRTTEXTURE_ (Dry dirt/sand/gravel sounds)",
+      "zh": "DIRTTEXTURE_（干燥的 dirt/sand/gravel 音效）"
+    },
+    {
+      "key": "137464478d",
+      "src": "GRATETEXTURE (Reverbing metal grate sounds)",
+      "zh": "GRATETEXTURE（带混响的金属格栅音效）"
+    },
+    {
+      "key": "8372f65cc4",
+      "src": "METALTEXTURE (Solid metal/steel sounds)",
+      "zh": "METALTEXTURE（坚固的 metal/steel 音效）"
+    },
+    {
+      "key": "dfe20253bd",
+      "src": "SLOSHTEXTURE (Mud sounds)",
+      "zh": "SLOSHTEXTURE（泥浆音效）"
+    },
+    {
+      "key": "bcb942a69a",
+      "src": "TILETEXTURE_ (Squeeky plastic tile sounds)",
+      "zh": "TILETEXTURE_（咯吱作响的塑料瓷砖音效）"
+    },
+    {
+      "key": "cbf94ee35c",
+      "src": "WOODTEXTURE_ (Wooden planks sounds)",
+      "zh": "WOODTEXTURE_（木板音效）"
+    },
+    {
+      "key": "89f2196010",
+      "src": "COMPTEXTURE_ (Fragile metal/plastic/electronics sounds (hits only))",
+      "zh": "COMPTEXTURE_（脆弱的 metal/plastic/electronics 音效（仅命中时））"
+    },
+    {
+      "key": "2307e3e380",
+      "src": "GLASSTEXTURE (Glass sounds (hits only))",
+      "zh": "GLASSTEXTURE（玻璃音效（仅命中时））"
+    },
+    {
+      "key": "4ee07a2f16",
+      "src": "FLESHTEXTURE (Flesh sounds; sort of like trampling through a muddy puddle)",
+      "zh": "FLESHTEXTURE（血肉音效；有点像踩过泥泞的水坑）"
+    },
+    {
+      "key": "02260c0348",
+      "src": "SNOWTEXTURE_ (Sound of crunching snow when walking over)",
+      "zh": "SNOWTEXTURE_（走过时踩雪发出的嘎吱音效）"
+    },
+    {
+      "key": "1b955b68c4",
+      "src": "<br> Custom materials file can be selected in map properties.",
+      "zh": "<br> 自定义材质文件可在地图属性中选择。"
+    }
+  ]
+}

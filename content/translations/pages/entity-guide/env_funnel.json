@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/env_funnel",
+  "units": [
+    {
+      "key": "aa8da117d4",
+      "src": "When triggered, this creates a large portal funnel particle effect of green particles being sucked into one point as can be seen in Half-Life's single player mode in the Black Mesa experiment accident scene. This creates many temporary entities and the entity is removed after use. The particles will appear in a large area above the env_funnel and be sucked into it. You can adjust the effect's rotation by changing the env_funnel's angles. This effect is purely visual.",
+      "zh": "触发时，会创建一个大型传送门漏斗粒子效果，绿色的粒子被吸入一个点，就像 Half-Life 单人游戏模式中 Black Mesa 实验事故场景里看到的那样。这会创建许多临时实体，并且该实体在使用后会被移除。粒子会出现在 env_funnel 上方的大片区域内并被吸入其中。你可以通过改变 env_funnel 的角度来调整效果的旋转。该效果完全是视觉上的。"
+    },
+    {
+      "key": "867118e656",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_funnel so other entities can trigger it to create funnel effect. Every trigger use-type works uniformly. Triggering fade that is in progress restarts fade. Can be kill-targeted but funnel will emmit it's end.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_funnel 的名称，以便其他实体可以触发它来创建漏斗效果。所有触发使用类型的作用方式都相同。触发正在进行的淡出会重新开始淡出。可被作为移除目标，但漏斗会一直发射到结束。"
+    },
+    {
+      "key": "cca7b972a6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom sprite</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">sprite</kbd> : Allows you to set a custom sprite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义精灵</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">sprite</kbd> : 允许你设置自定义精灵。"
+    },
+    {
+      "key": "03c45691fe",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Reverse</span> : If set, instead of particles appearing to be sucked into one point, they will be blown out of this point, like particle-explosion.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Reverse</span> : 若设置，粒子不再看起来像是被吸入一个点，而是会从这个点向外被吹出，就像粒子爆炸一样。"
+    },
+    {
+      "key": "ea3a3dcd0c",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Reusable</span> : If set, the env_funnel can be triggered multiple times.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Reusable</span> : 若设置，env_funnel 可以被多次触发。"
+    }
+  ]
+}

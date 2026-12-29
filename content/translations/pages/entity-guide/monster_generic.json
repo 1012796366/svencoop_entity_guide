@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/monster_generic",
+  "units": [
+    {
+      "key": "913b137162",
+      "src": "Used to create custom monsters that can be controlled by <a href=\"/entity-guide/scripted_sequence\">scripted_sequences</a>.<br>Class: Player Ally.",
+      "zh": "用于创建可由 <a href=\"/entity-guide/scripted_sequence\">scripted_sequences</a> 控制的自定义怪物。<br>分类：玩家盟友。"
+    },
+    {
+      "key": "bd0bd917d2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_generic so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_generic 的名称，以便其他实体触发它来激活或停用它。仅在使用 \"Start Inactive\" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。"
+    },
+    {
+      "key": "420d6bb5a3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_generic. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_generic 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "03877b355f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Animation Sequence (Number)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sequence</kbd> : Change model display sequence in editor by specifying it's number.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>动画序列（编号）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sequence</kbd> : 通过指定编号来更改编辑器中模型的显示序列。"
+    },
+    {
+      "key": "4e25618fdb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Disable AI</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">disableai</kbd> : Set if monster_generic should have it's AI disabled.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>禁用 AI</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">disableai</kbd> : 设置是否应禁用 monster_generic 的 AI。"
+    },
+    {
+      "key": "3fe055c1a1",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Not solid</span> : Disable collision.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Not solid</span> : 禁用碰撞。"
+    },
+    {
+      "key": "5536a37fbd",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Head Controller</span> : Make use of head controller of this model.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Head Controller</span> : 使用此模型的头部控制器。"
+    }
+  ]
+}

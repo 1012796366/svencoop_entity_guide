@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/light_bounce",
+  "units": [
+    {
+      "key": "53003c82a0",
+      "src": "Used as compliment for <a href=\"/entity-guide/light_shadow\">light_shadow</a>. Light_bounce can dynamically toggle light bouncing from targeted entity. Works in the same way as light_shadow- triggering this entity will toggle lights that are bouncing from targeted entity. Note that target entity need to have 'Opaque' selected in \"ZHLT Lightflags\". Does not support multiple or switchable light_environments.",
+      "zh": "用作 <a href=\"/entity-guide/light_shadow\">light_shadow</a> 的补充。light_bounce 可以动态切换来自目标实体的光照反弹。其工作方式与 light_shadow 相同——触发此实体会切换来自目标实体的反弹光照。请注意，目标实体需要在“ZHLT 光照标记”中选中“不透明”。不支持多个或可切换的 light_environments。"
+    },
+    {
+      "key": "28d62725a2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target solid entity</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Target solid entity that bounced light will be toggled.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标固体实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 其反弹光照将被切换的目标固体实体。"
+    },
+    {
+      "key": "ff4944ac57",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of light_bounce so other entities can trigger it to toggle light bouncing on \"Target solid entity\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 light_bounce 的名称，使其他实体可以触发它来切换“目标固体实体”上的光照反弹。"
+    },
+    {
+      "key": "76660cec63",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Appearance (no name allowed)</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">style</kbd> : Not tested for light_bounce.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>外观（不允许名称）</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">style</kbd> : 未在 light_bounce 中测试。"
+    },
+    {
+      "key": "4a11025a6c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Appearance</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pattern</kbd> : Not tested for light_bounce.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义外观</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pattern</kbd> : 未在 light_bounce 中测试。"
+    },
+    {
+      "key": "c4ceabba9a",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Initially dark</span> : Bounced lights starts turned ON at start (should be reverted to light_shadow at start). Make sure this is selected when the brush is visible at start.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Initially dark</span> : 反弹光照在开始时处于 ON 状态（开始时应当恢复为 light_shadow）。当笔刷在开始时可见时，请确保选中此项。"
+    }
+  ]
+}

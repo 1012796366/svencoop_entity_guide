@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/monster_sitting_scientist",
+  "units": [
+    {
+      "key": "93176efe5f",
+      "src": "Scientist that is set to be sitting.<br>Class: Human Passive.",
+      "zh": "被设置为坐姿的科学家。<br>分类：人类被动。"
+    },
+    {
+      "key": "d7bc33cdd3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_sitting_scientist so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_sitting_scientist 的名称，以便其他实体可以触发它来启用或停用它。仅在使用“初始未激活”标记时有效。根据触发使用类型的不同：'On'——启用怪物，'Off'——停用怪物，'Toggle'——切换怪物。可被作为移除目标。"
+    },
+    {
+      "key": "f344534be2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_sitting_scientist. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_sitting_scientist 的类别。可以想想，尽管僵尸和人类步兵默认都是玩家的敌人，却也会彼此厌恶并互相攻击。这种关系是通过两种实体类型各自的类别建立的。不同类别如何相互反应的完整表格，请参见<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物类别关系表</a>。"
+    },
+    {
+      "key": "5302e5f44d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Use Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UseSentence</kbd> : Name of audio or sentence to play when monster_sitting_scientist is used by player to follow. Doesn't work when \"Pre-Disaster\" flag is selected. Use sentence name from \"default_sentences.txt\" or custom sentences file (which can be added in map properties). Sound file of sentence name from default_sentences.txt. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in \"svencoop/sound/mymap/bell1.wav\", type '+mymap/bell1.wav'. Remember that you need to precache this sound! To do this, place <a href=\"/entity-guide/custom_precache\">custom_precache</a>, and in the any \"sound\" keyvalue write 'mymap/bell1.wav'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>使用语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UseSentence</kbd> : 当玩家使用 monster_sitting_scientist 跟随时要播放的音频或语句名称。选中“灾难前”标记时不起作用。请使用来自 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）的语句名称。语句名称对应的音效文件来自 default_sentences.txt。要使用音效文件，请写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于 \"svencoop/sound/mymap/bell1.wav\" 中的文件，请输入 '+mymap/bell1.wav'。请记住，你需要预缓存此音效！要做到这一点，请放置 <a href=\"/entity-guide/custom_precache\">custom_precache</a>，并在任意 \"sound\" 键值中写入 'mymap/bell1.wav'。"
+    },
+    {
+      "key": "0582b9afb0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Un-Use Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UnUseSentence</kbd> : Name of audio or sentence to play when monster_sitting_scientist is used by player to stop following. Doesn't work when \"Pre-Disaster\" flag is selected. Use sentence name from \"default_sentences.txt\" or custom sentences file (which can be added in map properties). Sound file of sentence name from default_sentences.txt. To use sound file write '+' symbol and then filename with path (e.g. if you want to set file located in \"svencoop/sound/mymap/bell1.wav\", type '+mymap/bell1.wav'. Remember that you need to precache this sound! To do this, place <a href=\"/entity-guide/custom_precache\">custom_precache</a>, and in the any \"sound\" keyvalue write 'mymap/bell1.wav'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>取消使用语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">UnUseSentence</kbd> : 当玩家使用 monster_sitting_scientist 停止跟随时要播放的音频或语句名称。选中“灾难前”标记时不起作用。请使用来自 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）的语句名称。语句名称对应的音效文件来自 default_sentences.txt。要使用音效文件，请写入 '+' 符号，然后写入带路径的文件名（例如，如果要设置位于 \"svencoop/sound/mymap/bell1.wav\" 中的文件，请输入 '+mymap/bell1.wav'。请记住，你需要预缓存此音效！要做到这一点，请放置 <a href=\"/entity-guide/custom_precache\">custom_precache</a>，并在任意 \"sound\" 键值中写入 'mymap/bell1.wav'。"
+    }
+  ]
+}

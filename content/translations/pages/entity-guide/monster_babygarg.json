@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/monster_babygarg",
+  "units": [
+    {
+      "key": "df0c9a1b2d",
+      "src": "Baby version od <a href=\"/entity-guide/monster_gargantua\">Gargantua</a> that is much smaller and not invulnerable to bullets.<br>Class: Alien Monster.",
+      "zh": "幼年版 <a href=\"/entity-guide/monster_gargantua\">Gargantua</a>，体型小得多，并且无法免疫子弹伤害。<br>分类：外星怪物。"
+    },
+    {
+      "key": "6259ddf554",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_babygarg so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_babygarg 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。"
+    },
+    {
+      "key": "f61ba38792",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_babygarg. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_babygarg 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    }
+  ]
+}

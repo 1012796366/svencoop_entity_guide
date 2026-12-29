@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/weapon_m16",
+  "units": [
+    {
+      "key": "434de58ebb",
+      "src": "The M16 can store 30 bullets in its clip and you can carry 600 bullets as backpack ammo. It fires in bursts of three bullets. Secondary fire loads an AR grenade or fires an already loaded AR grenade. You can carry 10 AR grenades as backpack ammo. Uses <a href=\"/entity-guide/ammo_556\">ammo_556</a>/<a href=\"/entity-guide/ammo_556clip\">ammo_556clip</a> and <a href=\"/entity-guide/ammo_argrenades\">ammo_ARgrenades</a>. CVars:",
+      "zh": "M16 的弹匣可装 30 发弹药，你可以携带 600 发弹药作为背包储备。它以三发点射的方式开火。次要攻击装填一枚 AR 榴弹，或发射已装填的 AR 榴弹。你可以携带 10 枚 AR 榴弹作为背包弹药。使用 <a href=\"/entity-guide/ammo_556\">ammo_556</a>/<a href=\"/entity-guide/ammo_556clip\">ammo_556clip</a> 和 <a href=\"/entity-guide/ammo_argrenades\">ammo_ARgrenades</a>。CVar："
+    },
+    {
+      "key": "b544a29248",
+      "src": "sk_556_bullet# (Default: 15, 15, 25): M16 damage per bullet.",
+      "zh": "sk_556_bullet#（默认：15, 15, 25）：M16 每发子弹的伤害。"
+    },
+    {
+      "key": "85451a7224",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_m16 so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_m16 and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_m16 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_m16 并阻止其重生。"
+    }
+  ]
+}

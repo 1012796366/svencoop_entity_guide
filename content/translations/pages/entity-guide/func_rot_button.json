@@ -1,0 +1,115 @@
+{
+  "page": "entity-guide/func_rot_button",
+  "units": [
+    {
+      "key": "1c6c3091ce",
+      "src": "A brush entity, which can be triggered by the player by issuing his 'Use'-command on it while standing next to it and looking at it. This is a rotating variant of the <a href=\"/entity-guide/func_button\">func_button</a> which can be used to create rotating interactable objects like levers or valves. The origin brush is required for this entity, around which func_rot_button rotates.",
+      "zh": "笔刷实体，玩家站在它旁边并看向它时，对它执行“使用”命令即可触发它。这是 <a href=\"/entity-guide/func_button\">func_button</a> 的旋转版本，可用于创建杠杆或阀门等可旋转的交互物体。此实体需要 origin 笔刷，func_rot_button 会绕其旋转。"
+    },
+    {
+      "key": "2cd012f9e1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_rot_button so other entities can trigger it to press/toggle it. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_rot_button 的名称，以便其他实体触发它并执行 press/toggle。所有触发使用类型的效果相同。可以被“移除目标”指定。"
+    },
+    {
+      "key": "5732fd70f5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when func_rot_button gets pressed. Trigger use-type is defined in \"Use Type\" keyvalue.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 当 func_rot_button 被按下时要触发的实体。触发使用类型由“使用类型”键值定义。"
+    },
+    {
+      "key": "5349aad474",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sound</kbd> : Sound to play when a player tries to use the func_rot_button but it's locked because it has a targetname or uses a <a href=\"/entity-guide/multisource\">multisource</a> entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sound</kbd> : 玩家尝试使用 func_rot_button 但它因具有 targetname 或使用 <a href=\"/entity-guide/multisource\">multisource</a> 实体而被锁定时要播放的音效。"
+    },
+    {
+      "key": "7891033dbf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Unlocked Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">unlocked_sound</kbd> : Sound to play if func_rot_button is pressed/touched while not locked.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>解锁音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">unlocked_sound</kbd> : 如果 func_rot_button 在未锁定时被 pressed/touched，则播放此音效。"
+    },
+    {
+      "key": "0509c4276f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sentence</kbd> : Sentence to play when a player tries to use func_rot_button but it's locked because it has a targetname or uses a <a href=\"/entity-guide/multisource\">multisource</a> entity. Sentences are picked from sound/default_sentences.txt file.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sentence</kbd> : 玩家尝试使用 func_rot_button 但它因具有 targetname 或使用 <a href=\"/entity-guide/multisource\">multisource</a> 实体而被锁定时要播放的语句。语句从 sound/default_sentences.txt 文件中选取。"
+    },
+    {
+      "key": "1226495972",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">locked_sound_override</kbd> : Sound file to use when attempting to open locked func_rot_button. Useful when you don't want to use sound from default sound list. This overrides default \"Locked Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">locked_sound_override</kbd> : 尝试打开锁定的 func_rot_button 时使用的音效文件。当不想使用默认音效列表中的音效时很有用。它会覆盖默认的“锁定音效”音效。请注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。"
+    },
+    {
+      "key": "807b2c75a2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Unlocked Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">unlocked_sound_override</kbd> : Sound file to use when func_rot_button opens. Useful when you don't want to use sound from default sound list. This overrides default \"Unlocked Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>解锁音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">unlocked_sound_override</kbd> : 尝试打开 func_rot_button 时使用的音效文件。当不想使用默认音效列表中的音效时很有用。它会覆盖默认的“解锁音效”音效。请注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。"
+    },
+    {
+      "key": "4d04bd4ab1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sentence Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">locked_sentence_override</kbd> : Sentence from \"default_sentences.txt\" or custom sentences file (which can be added in map properties) to use when attempting to open locked func_rot_button. Useful when you want to override locked sentence with your own sentence.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定语句覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">locked_sentence_override</kbd> : 尝试打开锁定的 func_rot_button 时使用的语句，来自 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）。当你想用自己的语句覆盖锁定语句时很有用。"
+    },
+    {
+      "key": "1d7e8dbb1e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Unlocked Sentence Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">unlocked_sentence_override</kbd> : Sentence from \"default_sentences.txt\" or custom sentences file (which can be added in map properties) to use when func_rot_button opens. Useful when you want to override locked sentence with your own sentence.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>解锁语句覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">unlocked_sentence_override</kbd> : 当 func_rot_button 打开时使用的语句，来自 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）。当你想用自己的语句覆盖锁定语句时很有用。"
+    },
+    {
+      "key": "f80199440b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>ChangeTarget Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">changetarget</kbd> : Non-functional keyvalue. If specified, it supposed to change this func_rot_button's target's \"Target\" field to the name specified in \"ChangeTarget Name\" of this func_rot_button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>ChangeTarget 名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">changetarget</kbd> : 无实际作用的键值。如果指定，它本应将此 func_rot_button 的目标的“目标”字段改为此 func_rot_button 的“ChangeTarget 名称”中指定的名称。"
+    },
+    {
+      "key": "74bd777d85",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this func_rot_button. If master is specified the func_rot_button won't work. When multisource entity is triggered/being triggering by all possible inputs, the func_rot_button will be enabled and ready to be pressed. When multisource lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 会（暂时）禁用此 func_rot_button 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，func_rot_button 将无法工作。当 multisource 实体由所有可能的输入触发 triggered/being 时，func_rot_button 将被启用并可以按下。当 multisource 失去至少一个输入信号时，实体会再次被禁用。"
+    },
+    {
+      "key": "7f4b486fab",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Speed at which the button rotates (around z axis by default) when pressed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : 按下时按钮旋转的速度（默认绕 z 轴）。"
+    },
+    {
+      "key": "cc730c2d2f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Health (shootable if &gt; 0)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : If you enter here value higher than 0, the button becomes shootable only, and can be activated when it's out of health.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>生命值（> 0 时可射击）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : 如果在此输入大于 0 的值，按钮将变为只能通过射击激活，并且只有在生命值耗尽时才能被激活。"
+    },
+    {
+      "key": "97f48e5566",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay before reset</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">wait</kbd> : When the button is pressed, it will remain in its pressed state for this amount of time. This also affects any toggleable textures on it. If set to '-1', the button can be pressed only once, and will then remain in its pressed state forever. If a multisource entity is among the func_rot_button's targets, that multisource entity will recognize the button's input to be active only for this amount of time.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>重置前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">wait</kbd> : 按钮被按下后，会在这段时间内保持按下状态。这也会影响其上所有可切换贴图。如果设为 '-1'，按钮只能按下一次，之后将永远保持按下状态。如果 func_rot_button 的目标中包含 multisource 实体，该 multisource 实体会认为按钮的输入仅在这段时间内有效。"
+    },
+    {
+      "key": "e04b8e8d17",
+      "src": "<b>-1</b> : Stays pressed",
+      "zh": "<b>-1</b> : 保持按下状态"
+    },
+    {
+      "key": "01b3aa0b26",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay before trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Delay before triggering entity specified in \"Target\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 触发“目标”中指定的实体之前的延迟。"
+    },
+    {
+      "key": "ed8c83a6fa",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Not solid</span> : Turns solidity of this entity off.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Not solid</span> : 关闭此实体的固体属性。"
+    },
+    {
+      "key": "f45b251ffc",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Reverse Dir</span> : Reverses the direction of rotation. The same effect is given by making \"Distance\" value negative.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Reverse Dir</span> : 反转旋转方向。将 \"Distance\" 值设为负数也会产生相同的效果。"
+    },
+    {
+      "key": "826b530eac",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Toggle</span> : If set, this func_rot_button will ignore its delay before reset and be toggleable instead, switching between the texture states whenever pressed, if such a texture is assigned on one of its faces. The delay before reset still needs to be greater than zero in order for this to work, though.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Toggle</span> : 设置后，此 func_rot_button 将忽略重置前延迟而改为可切换模式：只要其某个面上指定了此类贴图，每次按下时就会在对应的贴图状态之间切换。不过，要使此功能生效，重置前延迟仍须大于零。"
+    },
+    {
+      "key": "89e761bf6b",
+      "src": "<b>256</b> : <span style=\"color:#9fc5e8;\">Touch Activates</span> : If set, this func_rot_button can be activated by touching it. This disables activating per use-key.",
+      "zh": "<b>256</b> : <span style=\"color:#9fc5e8;\">Touch Activates</span> : 设置后，此 func_rot_button 可以通过触碰来激活。这会禁用通过使用键进行激活。"
+    },
+    {
+      "key": "07f844b169",
+      "src": "Using \"X-axis\" flag causes sparks at world origin due to conflict with flag 64 of func_button.",
+      "zh": "由于与 func_button 的标记 64 冲突，使用 \"X-axis\" 标记会导致火花出现在世界原点。"
+    }
+  ]
+}

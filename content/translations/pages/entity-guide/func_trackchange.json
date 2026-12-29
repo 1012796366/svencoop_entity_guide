@@ -1,0 +1,70 @@
+{
+  "page": "entity-guide/func_trackchange",
+  "units": [
+    {
+      "key": "61a81dbafa",
+      "src": "Brush entity that works as a rotating ascending/descending elevator for func_tracktrain. It connects two path_tracks- elevator takes the train from last path_track of the top path, rotating and descending, and then, after finishing, the train is assigned to path_track of the bottom path. This can be reverted for ascending platform. The func_trackchange platform need origin brush (preferably located at the center of entity), and the top and the bottom path_corners should be centered to this entity for best results. See the picture on the left- the platform with origin brush tied to it (func_trackchange), and orange cubes that represents the top and the bottom path_track. Similar variant to this entity is <a href=\"/entity-guide/func_trackautochange\">func_trackautochange</a>, however you can't trigger func_trackautochange in other way than by path_track's \"Fire on dead end\" value, you would trigger connected train instead.",
+      "zh": "笔刷实体，作为 func_tracktrain 的旋转 ascending/descending 电梯工作。它连接两个 path_tracks——电梯从顶部路径的最后一个 path_track 接走列车，旋转并下降，完成后将列车分配给底部路径的 path_track。对于上行平台，这一过程可以反过来。func_trackchange 平台需要 origin 笔刷（最好位于实体的中心），顶部和底部的 path_corners 应居中对齐到此实体以获得最佳效果。见左侧图片——绑定了 origin 笔刷的平台（func_trackchange），以及代表顶部和底部 path_track 的橙色立方体。与此实体类似的变体是 <a href=\"/entity-guide/func_trackautochange\">func_trackautochange</a>，然而，除了通过 path_track 的“在死胡同触发”值之外，你无法以其他方式触发 func_trackautochange；相反，你触发的是所连接的列车。"
+    },
+    {
+      "key": "8db7596dc4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_trackchange so other entities can trigger it to move platform up and down. If tracktrain is on platform it will travel with it as well. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_trackchange 的名称，以便其他实体可以触发它来上下移动平台。如果 tracktrain 在平台上，它也会随平台一起移动。所有触发使用类型的作用都相同。可被作为移除目标。"
+    },
+    {
+      "key": "19feebb6c8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">movesnd</kbd> : Sound that is played while the func_trackchange is moving.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">movesnd</kbd> : func_trackchange 移动时播放的音效。"
+    },
+    {
+      "key": "eefc05457e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Stop Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">stopsnd</kbd> : Sound which is played once as the func_trackchange stops moving.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">stopsnd</kbd> : func_trackchange 停止移动时播放一次的音效。"
+    },
+    {
+      "key": "8409fa0e79",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise</kbd> : Sound file to use when the func_trackchange is moving. Useful when you don't want to use sound from default sound list. This overrides default \"Move Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise</kbd> : func_trackchange 移动时使用的音效文件。当你不想使用默认音效列表中的音效时很有用。这会覆盖默认的“移动音效”音效。请注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。"
+    },
+    {
+      "key": "cf40771dba",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Stop Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise1</kbd> : Sound file to use when the func_trackchange is stop moving. Useful when you don't want to use sound from default sound list. This overrides default \"Stop Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise1</kbd> : func_trackchange 停止移动时使用的音效文件。当你不想使用默认音效列表中的音效时很有用。这会覆盖默认的“停止音效”音效。请注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。"
+    },
+    {
+      "key": "355347d76a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : Allows you to setup a sound replacement file for the func_trackchange sounds. The path begins in 'svencoop/sound/mapname', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a <a href=\"/entity-guide/custom_precache\">custom_precache</a> point entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效替换文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : 允许你为 func_trackchange 音效设置音效替换文件。路径从 'svencoop/sound/mapname' 开始，其中 'mapname' 是你的地图名称。你可以使用 '../' 进入上级目录。有效的音效替换文件包含一行或多行，每行有两个音效路径，以空格分隔并用引号括起。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始。在这种情况下，你不能使用 '../' 进入上级目录。这些音效不需要使用 <a href=\"/entity-guide/custom_precache\">custom_precache</a> 点实体进行预缓存。"
+    },
+    {
+      "key": "274b105e02",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire On Start</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstart</kbd> : Entity to trigger when func_trackchange starts moving. Trigger use-type can be specified below.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>启动时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstart</kbd> : func_trackchange 开始移动时触发的实体。可以在下方指定触发使用类型。"
+    },
+    {
+      "key": "70b1b8cae8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire On Stop</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstop</kbd> : Entity to trigger when func_trackchange stops moving. Trigger use-type can be specified below.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonstop</kbd> : func_trackchange 停止移动时触发的实体。可以在下方指定触发使用类型。"
+    },
+    {
+      "key": "eeeea34917",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire On Open Start</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonopening</kbd> : Entity to trigger when func_trackchange starts opening. Trigger use-type can be specified below.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>开始打开时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">fireonopening</kbd> : func_trackchange 开始打开时触发的实体。可以在下方指定触发使用类型。"
+    },
+    {
+      "key": "6e93d04d50",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move/Rotate speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Speed in which func_trackchange travel the whole way up/down (units per seconds).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动/旋转速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : func_trackchange 沿全程向上/向下（up/down）移动的速度（单位/秒）。"
+    },
+    {
+      "key": "bb9c4dbbb0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Blocked Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise2</kbd> : Sound file to use when the func_trackchange is blocked. This overrides default \"Stop Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>受阻音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">noise2</kbd> : func_trackchange 被阻挡时使用的音效文件。这会覆盖默认的“停止音效”音效。请注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。"
+    },
+    {
+      "key": "9a44bdad60",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Auto Activate train</span> : If selected, train isn't paused at the top/bottom of the path after func_trackchange finish it's movement. Instead, it's continue moving forward.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Auto Activate train</span> : 如果选中，在 func_trackchange 完成移动后，列车不会在路径的 top/bottom 处暂停，而是继续向前移动。"
+    }
+  ]
+}

@@ -2,31 +2,37 @@
   "name": "svenmanor-entity-guide-zh",
   "version": "1.0.0",
   "private": true,
-  "description": "Sven Co-op Manor Entity Guide 中文离线镜像（抓取 + 汉化 + 术语库 + 校验）",
+  "description": "Sven Co-op 实体指南汉化版（统一主题模板 + 可人工编辑译文源 + 静态双语翻译工作台 + 术语库）",
   "type": "commonjs",
   "scripts": {
     "crawl": "node tools/crawl.mjs",
     "extract": "node tools/extract-units.mjs",
     "analyze": "node tools/analyze.mjs",
     "labels": "node tools/labels.mjs",
-    "prepare": "node tools/prepare-i18n.mjs",
-    "check": "node tools/verify-translations.mjs",
-    "check:batch": "node tools/check-batch.mjs",
+    "check": "node tools/check-translations.mjs",
     "glossary": "node tools/gen-glossary-doc.mjs",
     "build": "node tools/build.mjs",
+    "studio:data": "node tools/make-studio-data.mjs",
+    "deploy:stage": "node tools/make-deployment.mjs",
     "verify": "node tools/verify-site.mjs",
-    "serve": "node tools/serve.mjs"
+    "serve": "node tools/serve.mjs",
+    "test:studio": "node tools/test-studio.mjs",
+    "all": "node tools/check-translations.mjs && node tools/build.mjs && node tools/verify-site.mjs"
   },
   "keywords": [
     "sven-coop",
     "goldsrc",
     "entity-guide",
     "zh-cn",
-    "localization"
+    "localization",
+    "translation-studio"
   ],
   "author": "",
   "license": "UNLICENSED",
   "dependencies": {
     "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1"
   }
 }

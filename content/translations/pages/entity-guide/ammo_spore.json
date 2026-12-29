@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/ammo_spore",
+  "units": [
+    {
+      "key": "152b77de6e",
+      "src": "An organic mechanism to place on any surface, which provides 1 spore every x seconds for <a href=\"/entity-guide/weapon_sporelauncher\">weapon_sporelauncher</a> (Spore launcher). Maximum in supply: 30",
+      "zh": "一种可放置在任何表面的有机装置，每隔 x 秒为 <a href=\"/entity-guide/weapon_sporelauncher\">weapon_sporelauncher</a>（孢子发射器）提供 1 枚孢子。补给上限：30"
+    },
+    {
+      "key": "52d51ad698",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of ammo_spore so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ammo_spore and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 ammo_spore 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，这会使物品被玩家 '!activator' 拾取。将此实体设为移除目标会移除 ammo_spore 并阻止其重生。"
+    },
+    {
+      "key": "ab2b47dec6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Gravity Setting</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">movetype</kbd> : Duplicate?",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>重力设置</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">movetype</kbd> : 重复？"
+    },
+    {
+      "key": "e2e3f1498d",
+      "src": "<b>-1</b> : Unmoveable",
+      "zh": "<b>-1</b> : 无法移动"
+    },
+    {
+      "key": "04e29d3e59",
+      "src": "<b>0</b> : Fall to the ground (OP4 maps only)",
+      "zh": "<b>0</b> : 落到地面（仅限 OP4 地图）"
+    },
+    {
+      "key": "72bfbf3905",
+      "src": "<b>5</b> : Hover in the air",
+      "zh": "<b>5</b> : 悬浮在空中"
+    },
+    {
+      "key": "21c30dc973",
+      "src": "<b>8</b> : Hover in the air, ignore brush collision",
+      "zh": "<b>8</b> : 悬浮在空中，忽略笔刷碰撞"
+    },
+    {
+      "key": "7bf0d91399",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in ammo_spore.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 ammo_spore 中不起作用。"
+    },
+    {
+      "key": "8b3e73f729",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay Before Trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Non-functional in ammo_spore.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 在 ammo_spore 中不起作用。"
+    },
+    {
+      "key": "46e2f171c3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in ammo_spore.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 ammo_spore 中不起作用。"
+    }
+  ]
+}

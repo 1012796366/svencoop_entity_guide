@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/func_healthcharger",
+  "units": [
+    {
+      "key": "d9148c3980",
+      "src": "The func_healthcharger is a visible, solid entity which can be used just as a <a href=\"/entity-guide/func_button\">func_button</a> can, and will refill 15 health points per second while using it. Multiple players can use it at the same time, but the HP restored per second is distributed equally among them. Healthchargers refill themselves 30 seconds after being emptied. You can add targetname manually to this entity. CVars:",
+      "zh": "func_healthcharger 是一种可见的固体实体，使用方式与 <a href=\"/entity-guide/func_button\">func_button</a> 相同，并会在使用时每秒恢复 15 点生命值。多名玩家可以同时使用它，但每秒恢复的 HP 会在他们之间平均分配。healthcharger 在被耗尽 30 秒后会自行重新填充。你可以为此实体手动添加 targetname。CVars："
+    },
+    {
+      "key": "47ba3d969a",
+      "src": "sk_healthcharger # (Default: 80, 80, 80): Sets how many health points health chargers store.",
+      "zh": "sk_healthcharger #（默认：80, 80, 80）：设置 healthcharger 存储的生命值点数。"
+    },
+    {
+      "key": "936e446343",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : Allows you to setup a sound replacement file func_healthcharger sounds. The path begins in 'svencoop/sound/mapname', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a <a href=\"/entity-guide/custom_precache\">custom_precache</a> point entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效替换文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : 允许你为 func_healthcharger 的音效设置一个音效替换文件。路径从 'svencoop/sound/mapname' 开始，其中的 'mapname' 即你的地图名称。你可以使用 '../' 进入上级目录。一个有效的音效替换文件包含一行或多行，每行有两个由空格分隔并用引号括起来的音效路径。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始。在这种情况下，你不能使用 '../' 进入上级目录。这些音效无需使用 <a href=\"/entity-guide/custom_precache\">custom_precache</a> 点实体进行预缓存。"
+    },
+    {
+      "key": "6c375b785f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Recharge Time</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">CustomRechargeTime</kbd> : Time, in seconds, for func_healthcharger to replenish it's charges. '0' for default.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义充能时间</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">CustomRechargeTime</kbd> : func_healthcharger 补充其充能所需的时间（以秒为单位）。“0”表示默认。"
+    },
+    {
+      "key": "28aad94183",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger on Recharged</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">TriggerOnRecharged</kbd> : Entity to trigger when func_healthcharger recharge itself after depleting and waiting \"Custom Recharge Time\". Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>充能完成时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">TriggerOnRecharged</kbd> : 当 func_healthcharger 耗尽并等待“自定义充能时间”后自行重新充能时要触发的实体。触发使用类型为“切换”。"
+    },
+    {
+      "key": "126b2c0cff",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Denied Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">CustomDeniedSound</kbd> : Custom sound file override to play when func_healthcharger holds no more charges, but player is still attempting to drain more.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义拒绝音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">CustomDeniedSound</kbd> : 当 func_healthcharger 不再有充能、但玩家仍在尝试继续消耗时要播放的自定义音效文件覆盖。"
+    },
+    {
+      "key": "a74bf809b5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Start Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">CustomStartSound</kbd> : Custom sound file override to play when player starts using the func_healthcharger.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义启动音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">CustomStartSound</kbd> : 当玩家开始使用 func_healthcharger 时要播放的自定义音效文件覆盖。"
+    },
+    {
+      "key": "3180a44d6f",
+      "src": "The medkit will refill once the player has recharged his health to his maximum health; the healthcharger still needs to have health remaining for that to work.",
+      "zh": "一旦玩家将生命值重新补充至其最大生命值，医疗包就会重新填充；要让此功能生效，healthcharger 仍需要有剩余的生命值。"
+    },
+    {
+      "key": "748d544924",
+      "src": "Charging the medkit won't drain the healthcharger.",
+      "zh": "为医疗包充能不会消耗 healthcharger。"
+    },
+    {
+      "key": "d92522bc4a",
+      "src": "Func_healthcharger supports to have a name (even if it is not listed in object properties). You can set it by adding \"targetname\" key with SmartEdit mode disabled. Now entity can be killed and triggered to heal an activator by one point.",
+      "zh": "Func_healthcharger 支持拥有名称（即使它未列在物体属性中）。你可以在禁用 SmartEdit 模式的情况下添加“targetname”键来设置它。现在，该实体可以被移除，也可以被触发来为激活者治疗 1 点生命值。"
+    }
+  ]
+}

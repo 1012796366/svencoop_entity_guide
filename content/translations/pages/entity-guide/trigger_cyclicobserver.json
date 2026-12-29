@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/trigger_cyclicobserver",
+  "units": [
+    {
+      "key": "e3ca794819",
+      "src": "Changes cyclic observer mode at runtime.",
+      "zh": "在运行时更改循环观察者模式。"
+    },
+    {
+      "key": "ccacc3f0ab",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_cyclicobserver so other entities can trigger it to change cyclic observer mode. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_cyclicobserver 的名称，以便其他实体可以触发它来更改循环观察者模式。所有触发使用类型的作用都相同。可被作为移除目标。"
+    },
+    {
+      "key": "049f6e69ad",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger whenever trigger_cyclicobserver is triggered. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 每当 trigger_cyclicobserver 被触发时要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "8cc2d6c39a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Mode to use</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_Mode</kbd> : Normally all players enters observer mode when no respawn points are available. When enabling this entity, players won't respawn on available spawn point until <a href=\"/entity-guide/trigger_respawn\">trigger_respawn</a> is used (that let mapper control player respawns or disabling them).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要使用的模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_Mode</kbd> : 通常在没有可用重生点时，所有玩家都会进入观察者模式。启用此实体后，玩家不会在可用的生成点重生，直到使用 <a href=\"/entity-guide/trigger_respawn\">trigger_respawn</a>（这让地图制作者可以控制玩家的重生或将其禁用）。"
+    }
+  ]
+}

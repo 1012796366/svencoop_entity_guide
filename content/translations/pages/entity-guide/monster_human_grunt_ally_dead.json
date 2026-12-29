@@ -1,0 +1,50 @@
+{
+  "page": "entity-guide/monster_human_grunt_ally_dead",
+  "units": [
+    {
+      "key": "0487e7c8ed",
+      "src": "Non-solid corpse of <a href=\"/entity-guide/monster_human_grunt_ally\">Ally Grunt</a>.",
+      "zh": "非固体的 <a href=\"/entity-guide/monster_human_grunt_ally\">盟友士兵</a> 尸体。"
+    },
+    {
+      "key": "2e461253ea",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_human_grunt_ally_dead so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_human_grunt_ally_dead 的名称，使其他实体可以触发它。"
+    },
+    {
+      "key": "a84903e657",
+      "src": "<b>3 </b> : Dead On Back",
+      "zh": "<b>3 </b> : 死亡（仰卧）"
+    },
+    {
+      "key": "395a0eb8af",
+      "src": "<b>4 </b> : Dead On Stomach",
+      "zh": "<b>4 </b> : 死亡（俯卧）"
+    },
+    {
+      "key": "5fadb69679",
+      "src": "<b>5 </b> : Head Crabbed",
+      "zh": "<b>5 </b> : 被猎头蟹寄生"
+    },
+    {
+      "key": "5f0f1f79dd",
+      "src": "<b>44 </b> : On stomach",
+      "zh": "<b>44 </b> : 俯卧"
+    },
+    {
+      "key": "91981ab78e",
+      "src": "<b>45 </b> : On side",
+      "zh": "<b>45 </b> : 侧卧"
+    },
+    {
+      "key": "22e1295bdf",
+      "src": "<b>46 </b> : Seated",
+      "zh": "<b>46 </b> : 坐姿"
+    },
+    {
+      "key": "cde59f9119",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Weapons</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">weapons</kbd> : You can choose which weapon the monster holds in hand.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>武器</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">weapons</kbd> : 你可以选择怪物手中持有的武器。"
+    }
+  ]
+}

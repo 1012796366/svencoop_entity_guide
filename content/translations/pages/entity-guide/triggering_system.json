@@ -1,0 +1,120 @@
+{
+  "page": "entity-guide/triggering_system",
+  "units": [
+    {
+      "key": "4c52267398",
+      "src": "The game engine holds all entities in one chained list. Every entity has an internal unique entity id by which it can be referenced. For every entity there is, one edict is required. An edict is a sort of entity slot. The default amount of edicts is 885 + (maxplayers * 15) and cannot be changed while a map is running on a server. The number '885' in that formula can be altered by using the command line parameter 'num_edicts #', whereas the hash has to be replaced with a number greater than 885. This is commonly set to 4095 for Sven Co-op servers. If an entity has to be created, but no free edict is available, the game will crash with the error \"ED_Alloc: No free edicts.\".",
+      "zh": "游戏引擎将所有实体保存在一个链表中。每个实体都有一个内部唯一的实体 ID，可用于引用它。每个实体都需要一个 edict。edict 可以理解为一种实体槽位。edict 的默认数量为 885 + (maxplayers * 15)，并且在地图于服务器上运行时无法更改。该公式中的数字 '885' 可以通过命令行参数 'num_edicts #' 来更改，其中井号必须替换为大于 885 的数字。对于 Sven Co-op 服务器，通常将其设为 4095。如果需要创建一个实体，但没有空闲的 edict 可用，游戏会崩溃并报错 \"ED_Alloc: No free edicts.\"。"
+    },
+    {
+      "key": "beeb9530e0",
+      "src": "Triggering",
+      "zh": "触发"
+    },
+    {
+      "key": "85ddc306ab",
+      "src": "Entities can trigger each other with different inputs. The following is a list of these inputs. This guide may refer to these at some points in order to explain things better, so make sure you remember them.",
+      "zh": "实体之间可以使用不同的输入互相触发。以下是这些输入的列表。本指南有时会提到它们以便更好地解释，所以请务必记住它们。"
+    },
+    {
+      "key": "51b80de458",
+      "src": "<strong>Activator</strong>: The first entity in a trigger chain. E.g.: A player pressing a func_button, which then triggers further entities. Entities which make use of their activator, depending on their configuration, for example, are: Game_text, env_fade or game_player_hurt. For all entities where a delay between them being triggered and them triggering their target is expected, the activator they pass on to their targets is, by default, replaced by themselves. This is to prevent cases of entities which have already been removed from the game being referenced, resulting in unwanted behavior. An activator can, in some cases, be referenced to using the special string '!activator' (without the quotes). This does not consistently apply everywhere. See the specific entity entries in this guide for whether a specific entity supports this or not.",
+      "zh": "<strong>激活者</strong>：触发链中的第一个实体。例如：玩家按下某个 func_button，然后它触发更多实体。根据配置不同，会使用其激活者的实体例如有：Game_text、env_fade 或 game_player_hurt。对于所有在“被触发”与“触发其目标”之间存在预期延迟的实体，它们传递给其目标的激活者默认会被替换为它们自身。这是为了防止引用已经从游戏中移除的实体，从而导致意外行为。在某些情况下，可以使用特殊字符串 '!activator'（不带引号）来引用激活者。这并非在所有地方都一致适用。有关特定实体是否支持此功能，请参阅本指南中的具体实体条目。"
+    },
+    {
+      "key": "22661818e6",
+      "src": "<strong>Caller</strong>: The previous entity in a trigger chain. E.g.: The aforementioned func_button triggers a multi_manager, hence the multi_manager's caller would be the func_button. A caller can, in some cases, be referenced to using the special string '!caller' (without the quotes). This does not consistently apply everywhere. See the specific entity entries in this guide for whether a specific entity supports this or not.",
+      "zh": "<strong>调用者</strong>：触发链中的前一个实体。例如：前述的 func_button 触发了一个 multi_manager，因此 multi_manager 的调用者就是 func_button。在某些情况下，可以使用特殊字符串 '!caller'（不带引号）来引用调用者。这并非在所有地方都一致适用。有关特定实体是否支持此功能，请参阅本指南中的具体实体条目。"
+    },
+    {
+      "key": "4124a8ff86",
+      "src": "<strong>Off</strong>: Turn the targeted entity off.",
+      "zh": "<strong>关闭</strong>：关闭目标实体。"
+    },
+    {
+      "key": "42b9efff5d",
+      "src": "<strong>On</strong>: Turn the targeted entity on.",
+      "zh": "<strong>开启</strong>：开启目标实体。"
+    },
+    {
+      "key": "d5c179754e",
+      "src": "<strong>Set</strong>: A specific value of the target entity, if it supports it, is set and the targeted entity may react accordingly.",
+      "zh": "<strong>设置</strong>：如果目标实体支持，则设置其某个特定值，目标实体可能会做出相应反应。"
+    },
+    {
+      "key": "02d920817e",
+      "src": "<strong>Toggle</strong>: If the targeted entity is on, turn it off. If the targeted entity is off, turn it on.",
+      "zh": "<strong>切换</strong>：如果目标实体处于开启状态，则将其关闭。如果目标实体处于关闭状态，则将其开启。"
+    },
+    {
+      "key": "5bb6d42bba",
+      "src": "<strong>Kill</strong>: Remove the targeted entity from the game.",
+      "zh": "<strong>移除</strong>：从游戏中移除目标实体。"
+    },
+    {
+      "key": "6263fa10e9",
+      "src": "<strong>Value</strong>: A real number, which is used for different purposes, depending on triggering and targeted entity. E.g., a game_zone_player, when triggered, will trigger its 'out-counter' (which should be a game_counter entity) with use-type 'Set' and set the transmitted value to the amount of players outside of its collision hull. The game_counter will recognize the use-type 'Set' and set its current value to the one forwarded by the game_zone_player entity. Furthermore, the game_counter will then check if the new value matches its \"Limit value\" and trigger its target(s) in case that is true. A completely different usage, however, can, for example, be seen when a func_button triggers an entity. The func_button puts its delay before reset as the value, but does not allow use-type 'Set'. You can see the effect of this when triggering a multisource entity with a func_button. The multisource entity's state will only be 'unlocked' for as long as the func_button's delay before reset has not been reached. This is because the multisource entity knows the exact delay from when it was triggered by the func_button with its delay before reset being set as the transmitted value.",
+      "zh": "<strong>值</strong>：一个实数，其用途取决于触发者和目标实体。例如，game_zone_player 在被触发时，会以使用类型 'Set' 触发其 'out-counter'（应当是一个 game_counter 实体），并将传递的值设为在其碰撞体之外的玩家数量。game_counter 会识别使用类型 'Set'，并将其当前值设为 game_zone_player 实体转发来的值。此外，game_counter 随后会检查新值是否与其“Limit value”匹配，如果匹配则触发其目标。不过，也可以看到完全不同的用法，例如当 func_button 触发某个实体时。func_button 会将重置前延迟作为值传递，但不允许使用类型 'Set'。你可以通过用 func_button 触发 multisource 实体来观察这一效果。multisource 实体的状态只会持续保持为“解锁”，直到 func_button 的重置前延迟结束。这是因为 multisource 实体确切知道它被 func_button 触发时以其重置前延迟作为传递值所设定的延迟。"
+    },
+    {
+      "key": "f4138f2266",
+      "src": "Wildcards",
+      "zh": "通配符"
+    },
+    {
+      "key": "381ba29fc7",
+      "src": "There is possibility to trigger multiple entities with same prefix at once, making it faster to target or killtarget them without using multimanager or relays. Just write an entity name in the target field and add asterisk (*) at the end of string. Any entity that begins with that string will be targeted. Example: func_door target is 'action_*', so it will fire entities like 'action_door', 'action_wall', 'action_grunts' e.t.c. You can do the same with kill targeting entities.",
+      "zh": "可以一次性触发多个具有相同前缀的实体，这样无需使用 multimanager 或中继，就能更快地对它们执行目标或 Kill 目标操作。只需在目标字段中写入一个实体名称，并在字符串末尾加上星号（*）。任何以该字符串开头的实体都会成为目标。例如：func_door 的目标是 'action_*'，因此它会触发像 'action_door'、'action_wall'、'action_grunts' 等实体。对实体执行 Kill 目标操作时也可以这样做。"
+    },
+    {
+      "key": "7b57ba1fca",
+      "src": "Expected Default Behavior",
+      "zh": "预期的默认行为"
+    },
+    {
+      "key": "dadfa004f7",
+      "src": "Some default behaviour is to be expected from most entities, in which cases this guide will not specifically explain the according keyvalue(s) and/or spawnflag(s). Whenever an entity can have a target, it will usually mean that all entities by the name specified as the target will be fired. Same goes for kill-target, which will remove all targeted entities from the game. Whenever an entity allows 'Trigger-state' to be set, this guide should not be expected to explain what that means, as you should already have read about use-types above. This guide, for most of it, only explains things which work different from the normally to-be-expected default behaviour. I am not here to copy and paste the same basic keyvalues a thousand times for every entity, as this guide is written in pure HTML entirely, without any help from programs other than Notepad2. I also do not intend to make this a guide about mapping in general. It is mainly for reference on how specific entities work in Sven Co-op 4.5. Mapping experience with some GoldSource mod is expected.",
+      "zh": "大多数实体都会表现出某些默认行为，因此在这些情况下，本指南不会特别解释相应的键值and/or标记。只要某个实体可以设置目标，通常就意味着名称与所指定目标相同的所有实体都会被触发。Kill 目标也是如此，它会从游戏中移除所有目标实体。只要某个实体允许设置 'Trigger-state'，就不应期望本指南解释其含义，因为你应当已经在上文读过关于使用类型的内容。本指南的大部分内容只解释那些与通常预期的默认行为不同的地方。我来这里不是为了给每个实体上千次地复制粘贴相同的基础键值，因为本指南完全是用纯 HTML 写成的，除了 Notepad2 之外没有使用任何程序协助。我也不打算把它写成一本关于一般地图制作方法的指南。它主要用作参考，说明特定实体在 Sven Co-op 4.5 中的运作方式。读者应具备使用某个 GoldSource 模组进行地图制作的经验。"
+    },
+    {
+      "key": "434e84df82",
+      "src": "Special Targetnames",
+      "zh": "特殊 targetname"
+    },
+    {
+      "key": "26d7befd15",
+      "src": "The game engine knows five special targetnames. Entities which are named with these are triggered with use-type 'Toggle' whenever the according player-event occurs. Activator and caller are set to the player who causes the event.",
+      "zh": "游戏引擎知道五个特殊的 targetname。使用这些名称命名的实体，会在相应的玩家事件发生时以使用类型“切换”被触发。激活者和调用者被设为引发该事件的玩家。"
+    },
+    {
+      "key": "06a70ab7b8",
+      "src": "<strong><em>\"game_playerkill\"</em></strong>: A player kills another player. Activator and caller are set to the player who killed.",
+      "zh": "<strong><em>\"game_playerkill\"</em></strong>：玩家杀死另一名玩家。激活者和调用者被设为该击杀者。"
+    },
+    {
+      "key": "89e81a7fa8",
+      "src": "<strong><em>\"game_playerdie\"</em></strong>: A player dies. Activator and caller are set to the player who died.",
+      "zh": "<strong><em>\"game_playerdie\"</em></strong>：玩家死亡。激活者和调用者被设为死亡的玩家。"
+    },
+    {
+      "key": "f4a3c6d36a",
+      "src": "<strong><em>\"game_playerjoin\"</em></strong>: A player joins the game. Activator and caller are set to the joining player.",
+      "zh": "<strong><em>\"game_playerjoin\"</em></strong>：玩家加入游戏。激活者和调用者被设为加入的玩家。"
+    },
+    {
+      "key": "1e5cbe266f",
+      "src": "<strong><em>\"game_playerleave\"</em></strong>: A player leaves the game. Activator and caller are set to the leaving player.",
+      "zh": "<strong><em>\"game_playerleave\"</em></strong>：玩家离开游戏。激活者和调用者被设为离开的玩家。"
+    },
+    {
+      "key": "9d0a64949d",
+      "src": "<strong><em>\"game_playerspawn\"</em></strong>: A player spawns or respawns. Activator and caller are set to the spawning/respawning player.",
+      "zh": "<strong><em>\"game_playerspawn\"</em></strong>：玩家生成或重生。激活者和调用者被设为spawning/respawning玩家。"
+    },
+    {
+      "key": "f54d663006",
+      "src": "<br>On another note, entity names should never start with '0'.",
+      "zh": "<br>另外，实体名称绝不应以 '0' 开头。"
+    }
+  ]
+}

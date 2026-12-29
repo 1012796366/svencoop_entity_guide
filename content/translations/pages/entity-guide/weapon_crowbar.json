@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/weapon_crowbar",
+  "units": [
+    {
+      "key": "6038f906ba",
+      "src": "A melee weapon. Donators and Sven Co-op staff can electrify their crowbar with secondary fire, causing the crowbar to deal double damage, but consume HEV-suit armor. If you create a game in LAN, everyone can use the electric crowbar. CVars:",
+      "zh": "一种近战武器。捐赠者和 Sven Co-op 工作人员可以用次要攻击为其撬棍通电，使撬棍造成双倍伤害，但会消耗 HEV 防护服护甲。如果你在 LAN 中创建游戏，所有人都可以使用电击撬棍。CVar："
+    },
+    {
+      "key": "0909e5fb8c",
+      "src": "sk_plr_crowbar# (Default: 15, 15, 28): Crowbar hit damage.",
+      "zh": "sk_plr_crowbar#（默认：15, 15, 28）：撬棍命中的伤害。"
+    },
+    {
+      "key": "919841adb3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_crowbar so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_crowbar and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_crowbar 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_crowbar 并阻止其重生。"
+    }
+  ]
+}

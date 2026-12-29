@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/button_target",
+  "units": [
+    {
+      "key": "a2300fbe89",
+      "src": "A brush entity, which, in its essence, acts like a <a href=\"/entity-guide/func_button\">func_button</a>, except that it has been designed specifically for triggering only when damaged unless set up otherwise. The damage it receives does not matter.",
+      "zh": "一种笔刷实体，本质上与 <a href=\"/entity-guide/func_button\">func_button</a> 类似，但它的设计初衷是仅在受到伤害时触发，除非另有设置。它受到的伤害多少无关紧要。"
+    },
+    {
+      "key": "f77ed53c4d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger whenever a button is pressed. Trigger use-type is defined in \"Use Type\" keyvalue.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 每次按下按钮时要触发的实体。触发使用类型在“使用类型”键值中定义。"
+    },
+    {
+      "key": "320db6ab97",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this button_target. If master is specified the button_target won't work. When multisource entity is triggered/being triggering by all possible inputs, the button_target will be enabled and ready to be pressed. When multisource lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 暂时禁用此 button_target 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，button_target 将无法工作。当 multisource 实体被所有可能的输入触发（triggered/being）时，button_target 将启用并准备好被按下。当 multisource 至少失去一个输入信号时，这些实体会再次被禁用。"
+    },
+    {
+      "key": "6c5f853db3",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Use Activates</span> : If set, the button_target can also be activated by a player using it. This is enabled by default!",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Use Activates</span> : 如果设置，玩家使用 button_target 时也可以激活它。此选项默认启用！"
+    },
+    {
+      "key": "2a1143f0a2",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start On</span> : Deprecated in Sven Co-op.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start On</span> : 在 Sven Co-op 中已弃用。"
+    },
+    {
+      "key": "e0d993385b",
+      "src": "Button_target supports to have a name (even if it is not listed in object properties). You can set it by adding \"targetname\" key with SmartEdit mode disabled. Now entity can be killed and when triggered, it's behaviour depends on use-type: 'On'- press button on, 'Off'- press button off, 'Toggle'- toggle button.",
+      "zh": "button_target 可以拥有名称（即使它未列在属性中）。你可以在禁用 SmartEdit 模式的情况下添加 \"targetname\" 键来设置它。现在实体可以被移除；被触发时，其行为取决于使用类型：'On'——按下按钮开启，'Off'——按下按钮关闭，'Toggle'——切换按钮。"
+    }
+  ]
+}

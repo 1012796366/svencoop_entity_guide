@@ -1,0 +1,160 @@
+{
+  "page": "entity-guide/path_condition",
+  "units": [
+    {
+      "key": "edc7962ce5",
+      "src": "Path_condition is non-functional entity that awaits future implementation.",
+      "zh": "Path_condition 是尚未实现、有待未来完成的无功能实体。"
+    },
+    {
+      "key": "6936c2344c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of path_condition so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 path_condition 的名称，以便其他实体触发它。"
+    },
+    {
+      "key": "952b0a39de",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay Interval</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay_interval</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>延迟间隔</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay_interval</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "4a33255dc3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Conditions (Definition Name)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">conditions_reference</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>条件（定义名称）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">conditions_reference</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "6c1289df94",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Min Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mindistance</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最小距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">mindistance</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "cd1abc78dd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max Distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxdistance</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxdistance</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "3f15af24df",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Trigger on Stop Condition</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">starttrigger</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>停止条件时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">starttrigger</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "eb2e4f1e60",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Priority Level</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">priority</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>优先级</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">priority</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "6645a4684e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Waypoint Selection</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">selecttype</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>路径点选择</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">selecttype</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "2b152eec71",
+      "src": "<b>0 </b> : Start Waypoint",
+      "zh": "<b>0 </b> : 起始路径点"
+    },
+    {
+      "key": "26edb22a74",
+      "src": "<b>1 </b> : Nearest Waypoint to NPC",
+      "zh": "<b>1 </b> : 距离 NPC 最近的路径点"
+    },
+    {
+      "key": "96eb4e32fe",
+      "src": "<b>2 </b> : Random Waypoint",
+      "zh": "<b>2 </b> : 随机路径点"
+    },
+    {
+      "key": "85925ba9a3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Pre-Waypoint Destination</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">pre_location</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>路径点前目的地</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">pre_location</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "00025cc08a",
+      "src": "<b>0 </b> : None (Default)",
+      "zh": "<b>0 </b> : 无（默认）"
+    },
+    {
+      "key": "06b4328035",
+      "src": "<b>1 </b> : Use This Origin",
+      "zh": "<b>1 </b> : 使用此原点"
+    },
+    {
+      "key": "1335018a2e",
+      "src": "<b>2 </b> : Enemy",
+      "zh": "<b>2 </b> : 敌人"
+    },
+    {
+      "key": "2624392b8e",
+      "src": "<b>3 </b> : Dead Enemy",
+      "zh": "<b>3 </b> : 死亡的敌人"
+    },
+    {
+      "key": "24972a62d6",
+      "src": "<b>4 </b> : Sound",
+      "zh": "<b>4 </b> : 音效"
+    },
+    {
+      "key": "7fd166329b",
+      "src": "<b>5 </b> : Scent",
+      "zh": "<b>5 </b> : 气味"
+    },
+    {
+      "key": "7c4647e4fb",
+      "src": "<b>6 </b> : Near Hiding Spot",
+      "zh": "<b>6 </b> : 近处躲藏点"
+    },
+    {
+      "key": "30ebb77bd1",
+      "src": "<b>7 </b> : Far Hiding Spot",
+      "zh": "<b>7 </b> : 远处躲藏点"
+    },
+    {
+      "key": "938afe145b",
+      "src": "<b>8 </b> : Named Entity",
+      "zh": "<b>8 </b> : 有名称的实体"
+    },
+    {
+      "key": "2d7cc22924",
+      "src": "<b>9 </b> : Entity by Key:Value",
+      "zh": "<b>9 </b> : 按 Key:Value 指定的实体"
+    },
+    {
+      "key": "81d75ac283",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Pre-Waypoint Parameters</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pre_location_values</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>路径点前参数</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pre_location_values</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "8271ccdbd7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Start Waypoint</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">path_start</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>起始路径点</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">path_start</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "6f293750a5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Path_Waypoint List</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">waypoint_list</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Path_Waypoint 列表</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">waypoint_list</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "0c61a1e801",
+      "src": "<span style=\"color:#9fc5e8;\"><b>NPC Keyvalue Filter</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">key_filter</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>NPC 键值过滤</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">key_filter</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "1aa04bd3f1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>NPC Trigger Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">npc_trigger_target</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>NPC 触发目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">npc_trigger_target</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "4d564b17e8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>NPC Trigger Interval</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">npc_trigger_interval</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>NPC 触发间隔</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">npc_trigger_interval</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "3cb67a32ca",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Angelscript condition name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_szASConditionsName</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Angelscript 条件名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_szASConditionsName</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "5d0fba1cf7",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : If selected, path_condition is disabled at map start, which means it need to be triggered in order to be enabled.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : 如果选中，path_condition 在地图开始时处于禁用状态，这意味着需要触发它才能启用。"
+    }
+  ]
+}

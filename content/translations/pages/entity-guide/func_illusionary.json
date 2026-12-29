@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/func_illusionary",
+  "units": [
+    {
+      "key": "9c5be72e45",
+      "src": "Essentially an entirely non-solid func_wall. If it has toggleable textures, they will toggle when the entity is triggered.",
+      "zh": "本质上是一个完全非固体的 func_wall。如果它有可切换的贴图，这些贴图会在实体被触发时进行切换。"
+    },
+    {
+      "key": "3f6160cd16",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_illusionary. Can't be triggered. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_illusionary 的名称。无法被触发。可通过“移除目标”移除。"
+    },
+    {
+      "key": "3207307da0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Contents</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">skin</kbd> : It's used to change the 'contents' of this brush.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>内容</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">skin</kbd> : 用于更改此笔刷的“contents”。"
+    },
+    {
+      "key": "9d57914112",
+      "src": "<b>-1</b> : Empty : Default, empty content. Nothing special happens when walking through func_illusionary.",
+      "zh": "<b>-1</b> : 空 : 默认，空内容。穿过 func_illusionary 时不会发生任何特殊效果。"
+    },
+    {
+      "key": "9764f7b125",
+      "src": "<b>-7</b> : Volumetric Light : Mimic water behaviour.",
+      "zh": "<b>-7</b> : 体积光 : 模拟水的行为。"
+    },
+    {
+      "key": "be54cadb91",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Use Angles</span> : If set, the func_illusionary will use its angles (Pitch Yaw Roll). This requires origin brush tied to it, otherwise it will pick world origin.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Use Angles</span> : 如果设置，func_illusionary 将使用其角度（俯仰 偏航 翻滚）。这需要一个与其绑定的 origin 笔刷，否则它将采用世界原点。"
+    },
+    {
+      "key": "cc680fbecb",
+      "src": "Even if non-solid, this entity still adds clipnodes. Set \"ZHLT Disable Clipping\" to 'Always non-solid' to prevent that or add zhlt_noclip key with value of 1. Alternatively, use SKIP texture instead of NULL on faces that have the texture on the entity.",
+      "zh": "即使是非固体，此实体仍会添加 clipnode。将“ZHLT 禁用裁剪”设为“始终非固体”可以阻止这一点，或者添加值为 1 的 zhlt_noclip 键。或者，在实体上带有该贴图的面改用 SKIP 贴图，而不是 NULL。"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "page": "entity-guide/game_player_counter",
+  "units": [
+    {
+      "key": "44e2abbb3b",
+      "src": "This entity keeps track of the total number of players currently on or connecting to the server. It will trigger its \"Min Target\" when \"Min Value\" is reach and its \"Max Target\" when \"Max Value\" is reached. You don't need to use minimum and maximum value and target. In fact they are completely unrelated and are named like that only to imply the intended use of toggling something in the map based on a player count threshold. You can use \"dmg\" key to get current number of players e.g. by using <a href=\"/entity-guide/trigger_copyvalue\">trigger_copyvalue</a> or <a href=\"/entity-guide/trigger_condition\">trigger_condition</a>.",
+      "zh": "此实体会追踪当前在服务器上或正在连接服务器的玩家总数。达到“最小值”时，它会触发其“最小目标”；达到“最大值”时，会触发其“最大目标”。你不必同时使用最小值和最大值及其目标。实际上它们完全无关，之所以这样命名，只是为了提示预期用法：根据玩家数量阈值切换地图中的某些内容。你可以使用 \"dmg\" 键获取当前玩家数量，例如通过 <a href=\"/entity-guide/trigger_copyvalue\">trigger_copyvalue</a> 或 <a href=\"/entity-guide/trigger_condition\">trigger_condition</a>。"
+    },
+    {
+      "key": "8cf07bdfbd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Min Value</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frags</kbd> : Player-count required to trigger \"Min Target\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最小值</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frags</kbd> : 触发“最小目标”所需的玩家数量。"
+    },
+    {
+      "key": "8b42b52860",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max Value</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : Player-count required to trigger \"Max Target\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大值</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : 触发“最大目标”所需的玩家数量。"
+    },
+    {
+      "key": "aafc258c10",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Min Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when \"Min Value\" is reached. Trigger use-type is 'On'",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最小目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 达到“最小值”时要触发的实体。触发使用类型为 'On'"
+    },
+    {
+      "key": "277463255e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">netname</kbd> : Target to trigger when \"Max Value\" is reached. Trigger use-type is 'On'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">netname</kbd> : 达到“最大值”时要触发的目标。触发使用类型为 'On'。"
+    },
+    {
+      "key": "9de0d8b64d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Filter Player Targetname</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">message</kbd> : If set, only players by that targetname will cause the game_player_counter to count up/down. It's not possible to set a targetname on a player before he connects, so don't ask me how to make use of this.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>过滤玩家 targetname</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">message</kbd> : 设置后，只有具有该 targetname 的玩家才会让 game_player_counter 计数 up/down. 在玩家连接之前无法为其设置 targetname，所以别问我要怎么用这个功能。"
+    },
+    {
+      "key": "c9cea0b4ac",
+      "src": "Unlike other entities, game_player_counter sends 'On' output instead of 'Toggle'.",
+      "zh": "与其他实体不同，game_player_counter 发送的是 'On' 输出而不是 'Toggle' 输出。"
+    },
+    {
+      "key": "5675afc049",
+      "src": "You can access current player value of this entity by refering to \"dmg\" keyvalue.",
+      "zh": "你可以通过引用 \"dmg\" 键值来访问此实体的当前玩家数值。"
+    },
+    {
+      "key": "810063c0be",
+      "src": "This entity is partially broken, it doesn’t work correctly after a level change for instance, and you cannot access the current number of connected players with it. You can instead replace this entity’s behaviour with a trigger_entity_iterator and a game_counter.",
+      "zh": "此实体部分损坏，例如在地图切换后无法正常工作，而且你无法用它访问当前已连接的玩家数量。你可以改用 trigger_entity_iterator 和 game_counter 来替代此实体的行为。"
+    }
+  ]
+}

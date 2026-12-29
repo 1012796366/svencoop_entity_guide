@@ -1,5 +1,4 @@
 {
- "verifiedAt": "2026-12-28T16:58:50.524Z",
  "pages": 328,
  "hardFailures": {
   "brokenLinks": 0,
@@ -175,8 +174,8 @@
  ],
  "lowCjkPages": 0,
  "searchItems": 328,
- "cjkChars": 706553,
- "textChars": 1305283,
+ "cjkChars": 706987,
+ "textChars": 1304992,
  "brokenSamples": [],
  "absRefSamples": [],
  "perPageCjk": [

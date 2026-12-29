@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/path_condition_controller",
+  "units": [
+    {
+      "key": "cb0136192f",
+      "src": "Path_condition_controller is non-functional entity that awaits future implementation.",
+      "zh": "Path_condition_controller 是尚未实现、有待未来完成的无功能实体。"
+    },
+    {
+      "key": "eba9226917",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of path_condition_controller so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 path_condition_controller 的名称，以便其他实体触发它。"
+    },
+    {
+      "key": "9696d528e6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Path_condition List</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pathcondition_list</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Path_condition 列表</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pathcondition_list</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "747e4a5bb9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Selection Mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">selecttype</kbd> : Keyvalue_Description_here",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>选择模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">selecttype</kbd> : Keyvalue_Description_here"
+    },
+    {
+      "key": "ec769e5469",
+      "src": "<b>0 </b> : First Found (Default)",
+      "zh": "<b>0 </b> : 首个找到的（默认）"
+    },
+    {
+      "key": "443cc57da1",
+      "src": "<b>1 </b> : Random",
+      "zh": "<b>1 </b> : 随机"
+    },
+    {
+      "key": "cbd62e7c01",
+      "src": "<b>2 </b> : Nearest to NPC",
+      "zh": "<b>2 </b> : 距离 NPC 最近"
+    },
+    {
+      "key": "9b1ad54972",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : If selected, this entity is disabled at map start, which means it need to be triggered in order to be enabled.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : 如果选中，此实体在地图开始时处于禁用状态，这意味着需要触发它才能启用。"
+    }
+  ]
+}

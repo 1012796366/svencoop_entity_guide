@@ -1,0 +1,75 @@
+{
+  "page": "entity-guide/trigger_hurt",
+  "units": [
+    {
+      "key": "0578922c17",
+      "src": "This brush entity applies damage to anything inside it. It will also fire it's target each time entities inside of it gets hurt (by this entity). You can also heal entities by setting negative damage value. You can add killtarget keyvalue manually to this entity.",
+      "zh": "此笔刷实体对其内部的任何东西施加伤害。每当其内部的实体（被此实体）伤害时，它还会触发其目标。你也可以通过设置负的伤害值来治疗实体。你可以手动为此实体添加 killtarget 键值。"
+    },
+    {
+      "key": "00e341d9ac",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_hurt so other entities can trigger it enable or disable it. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_hurt 的名称，以便其他实体可以触发它来启用或禁用它。所有触发使用类型的作用都相同。可被作为移除目标。"
+    },
+    {
+      "key": "86c19a025b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger whenever a damage is dealt. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 每当造成伤害时要触发的实体。触发使用类型为“切换”。"
+    },
+    {
+      "key": "a06d5100f6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this trigger_hurt. If master is specified the trigger_hurt will be disabled and will not hurt anyone. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the trigger_hurt will work again. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : （临时）禁用此 trigger_hurt 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。如果指定了主控，trigger_hurt 将被禁用，且不会伤害任何人。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体被所有可能的输入 triggered/being 触发时，trigger_hurt 将重新工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 至少丢失一个输入信号时，这些实体将再次被禁用。"
+    },
+    {
+      "key": "f11a2f62b7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : Regularly applied damage. Can be negative for a healing-effect.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : 定期施加的伤害。可以为负值以产生治疗效果。"
+    },
+    {
+      "key": "27c4e76aa5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay before trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Delay before the trigger_hurt triggers its target after being activated by an entering player or monster.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 在被进入的玩家或怪物激活后，trigger_hurt 触发其目标之前的延迟。"
+    },
+    {
+      "key": "3bcaa3cc1d",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Target Once</span> : If set, the damage will apply on one time for the first affected entity to enter the trigger_hurt.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Target Once</span> : 如果设置，伤害只会对第一个进入 trigger_hurt 的受影响实体施加一次。"
+    },
+    {
+      "key": "38ac27462b",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Off</span> : If set, the trigger_hurt will start disabled.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Off</span> : 如果设置，trigger_hurt 将在开始时处于禁用状态。"
+    },
+    {
+      "key": "8483da3637",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">No clients</span> : If set, players won't take damage.",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">No clients</span> : 如果设置，玩家不会受到伤害。"
+    },
+    {
+      "key": "20a150bf7a",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">FireClientOnly</span> : If set, only players will cause this trigger to trigger its target.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">FireClientOnly</span> : 如果设置，只有玩家会使此触发触发其目标。"
+    },
+    {
+      "key": "3bcd48b766",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">TouchClientOnly</span> : If set, only players will take damage here.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">TouchClientOnly</span> : 如果设置，只有玩家会在这里受到伤害。"
+    },
+    {
+      "key": "1889ebf3f4",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Affect non-moving NPC's</span> : If set, monster are properly affected by trigger_hurt. If this item is not selected, monsters are damaged only when moving inside brush of this entity.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Affect non-moving NPC's</span> : 如果设置，怪物会被 trigger_hurt 正确影响。如果未选中此物品，怪物只有在对此实体的笔刷内部移动时才会受到伤害。"
+    },
+    {
+      "key": "aaa3cb6bbf",
+      "src": "Monsters gets hurt only while moving inside of trigger_hurt- use \"Affect non-moving NPC's\" flag to fix it.",
+      "zh": "怪物只有在 trigger_hurt 内部移动时才会受伤——请使用“影响不移动的 NPC”标记来解决此问题。"
+    },
+    {
+      "key": "b2fb7600cc",
+      "src": "Trigger_hurt supports to have a killtarget (even if it is not listed in object properties). You can set it by adding \"killtarget\" key with SmartEdit mode disabled. When damage is dealt to anyone the specified target is removed.",
+      "zh": "Trigger_hurt 支持设置 killtarget（即使它并未列在对象属性中）。你可以在禁用 SmartEdit 模式的情况下添加 \"killtarget\" 键来设置它。当对任何人造成伤害时，指定的目标会被移除。"
+    }
+  ]
+}

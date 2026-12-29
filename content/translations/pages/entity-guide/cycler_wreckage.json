@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/cycler_wreckage",
+  "units": [
+    {
+      "key": "7f9eb9593b",
+      "src": "The cycler_wreckage entity emits smoke and shows a custom sprite.",
+      "zh": "cycler_wreckage 实体会喷出烟雾并显示自定义精灵。"
+    },
+    {
+      "key": "cdcb93932e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of cycler_wreckage so other entities can kill-target it (can't be triggered).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 cycler_wreckage 的名称，使其他实体能够将其作为移除目标（无法触发它）。"
+    },
+    {
+      "key": "77f74a5a51",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Framerate</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">framerate</kbd> : Set the sprite's framerate in Hertz. Only makes sense for animated sprites.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>帧率</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">framerate</kbd> : 以赫兹为单位设置精灵的帧率。仅对动画精灵有意义。"
+    },
+    {
+      "key": "3b8b1caaf0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">model</kbd> : Specify a valid sprite-file to display here. Path starts from within the modification's folder e.g.'models/cleansuit_scientist.mdl'",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">model</kbd> : 在此指定有效的精灵文件。路径从模组文件夹内开始，例如 'models/cleansuit_scientist.mdl'"
+    },
+    {
+      "key": "2871957364",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Scale</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">scale</kbd> : Set the sprite's y- and x-scale.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>缩放</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">scale</kbd> : 设置精灵的 y 轴和 x 轴缩放。"
+    },
+    {
+      "key": "226b1e4b47",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Toggle</span> : Non-functional in cycler_wreckage.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Toggle</span> : 在 cycler_wreckage 中无效。"
+    },
+    {
+      "key": "3147160e99",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Start ON</span> : Non-functional in cycler_wreckage.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Start ON</span> : 在 cycler_wreckage 中无效。"
+    },
+    {
+      "key": "3401454fd9",
+      "src": "Sprites are barely visible under emitted smoke.",
+      "zh": "在喷出的烟雾下，精灵几乎不可见。"
+    }
+  ]
+}

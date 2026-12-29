@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="{{htmlLang}}">
+<head>
+{{> head}}
+</head>
+<body id="top" class="{{bodyClass}}">
+    <div id="page-wrapper">
+{{> header}}
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+{{{content}}}
+                </section>
+            </section>
+        </section>
+    </div>
+{{> footer}}
+{{> mobile-menu}}
+    <script>window.__SC_SEARCH_ROOT__ = {{{searchRootJson}}};</script>
+{{> scripts}}
+</body>
+</html>

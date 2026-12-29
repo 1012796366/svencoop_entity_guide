@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/weapon_handgrenade",
+  "units": [
+    {
+      "key": "c2e4c0cb50",
+      "src": "A pack of 5 hand grenades, although visually only 1 is seen. You can carry 10. After activation, it will explode in 5 seconds. Bounces off of walls, enemies and allies without detonating, dealing 1 damage if the target is an enemy. You can throw banana bomb with secondary fire when 10 grenades are in backpack. CVars:",
+      "zh": "一包 5 枚手榴弹，尽管看起来只有 1 枚。你可以携带 10 枚。激活后，它会在 5 秒后爆炸。会从墙壁、敌人和盟友身上弹开而不会引爆，如果目标是敌人则造成 1 点伤害。当背包中有 10 枚手榴弹时，可以用次要攻击投掷香蕉炸弹。CVar："
+    },
+    {
+      "key": "57c8bd29af",
+      "src": "mp_banana 1/0 (Default: 1): If set to 1, the player can use 10 grenades with secondary fire mode to throw a banana cluster bomb. Will also cause a familiar sound to play and print \"BANANA ATTACK!\" on the screen.",
+      "zh": "mp_banana 1/0（默认：1）：如果设为 1，玩家在次要攻击模式下可以使用 10 枚手榴弹投掷香蕉集束炸弹。还会播放一个熟悉的音效，并在屏幕上打印 \"BANANA ATTACK!\"。"
+    },
+    {
+      "key": "6167dffe40",
+      "src": "sk_plr_hand_grenade# (Default: 110, 120, 165): grenade explosion damage. Explosion damage values greater than 200 are known to occasionally cause damage to apply even through walls.",
+      "zh": "sk_plr_hand_grenade#（默认：110, 120, 165）：手榴弹爆炸伤害。已知爆炸伤害值大于 200 时偶尔会令伤害穿透墙壁生效。"
+    },
+    {
+      "key": "fcdfc21285",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_handgrenade so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_handgrenade and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_handgrenade 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_handgrenade 并阻止其重生。"
+    }
+  ]
+}

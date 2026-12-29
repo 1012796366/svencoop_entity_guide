@@ -1,0 +1,105 @@
+{
+  "page": "entity-guide/weapon_displacer",
+  "units": [
+    {
+      "key": "75895a5965",
+      "src": "Displacer uses gaussclip, no reload. Uses <a href=\"/entity-guide/ammo_gaussclip\">ammo_gaussclip</a>. You can carry 100 rounds at a time. Primary fire consumes 20 rounds and secondary fire (teleporter) 60 rounds. Tertiary mode is available for this weapon (crowbar throw key) that shoot even more powerful and faster projectiles but consumes 50 rounds. CVars:",
+      "zh": "Displacer 使用 gaussclip，无需装填。使用 <a href=\"/entity-guide/ammo_gaussclip\">ammo_gaussclip</a>。你一次可以携带 100 发。主要攻击消耗 20 发，次要攻击（传送器）消耗 60 发。此武器还有第三模式（撬棍投掷键），可发射威力更大、速度更快的弹丸，但消耗 50 发。CVar："
+    },
+    {
+      "key": "72a8eca26a",
+      "src": "sk_plr_displacer_other# (Default: 250, 250, 250): Portal projectile damage.",
+      "zh": "sk_plr_displacer_other#（默认：250, 250, 250）：传送门弹丸伤害。"
+    },
+    {
+      "key": "bad44e5783",
+      "src": "sk_plr_displacer_radius# (Default: 300, 300, 300): Teleportation radius damage.",
+      "zh": "sk_plr_displacer_radius#（默认：300, 300, 300）：传送半径伤害。"
+    },
+    {
+      "key": "4159f3e1e1",
+      "src": "weaponmode_displacer# (Default: 0): Determines if tertiary mode is enabled.",
+      "zh": "weaponmode_displacer#（默认：0）：决定是否启用第三模式。"
+    },
+    {
+      "key": "b58c970cd7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_displacer so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_displacer and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_displacer 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_displacer 并阻止其重生。"
+    },
+    {
+      "key": "9f43aa6770",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Tertiary fire mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_TertiaryMode</kbd> : Deteremines if tertiary mode can be used on that weapon, or if map setting should be used.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>第三攻击模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_TertiaryMode</kbd> : 决定该武器是否可以使用第三模式，或者是否应使用地图设置。"
+    },
+    {
+      "key": "dde45c9ec1",
+      "src": "<b>0 </b> : Default (weaponmode_displacer)",
+      "zh": "<b>0 </b> : 默认（weaponmode_displacer）"
+    },
+    {
+      "key": "245e8037a4",
+      "src": "<b>1 </b> : Disable",
+      "zh": "<b>1 </b> : 禁用"
+    },
+    {
+      "key": "065e953ba5",
+      "src": "<b>2 </b> : Enable",
+      "zh": "<b>2 </b> : 启用"
+    },
+    {
+      "key": "a9ad5b2c42",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Portal Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flPortalSpeed</kbd> : Overrides default portal projectile speed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传送门速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flPortalSpeed</kbd> : 覆盖默认的传送门弹丸速度。"
+    },
+    {
+      "key": "a3cb76f438",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Portal Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flPortalRadius</kbd> : Overrides default portal Area of Effect radius.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传送门半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flPortalRadius</kbd> : 覆盖默认的传送门范围效果半径。"
+    },
+    {
+      "key": "38b2d0f640",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Teleport destination</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">m_iszTeleportDestination</kbd> : Name of teleport destination of secondary fire mode (<a href=\"/entity-guide/info_teleport_destination\">info_teleport_destination</a>). If not specified, all teleport destinations with name \"displacer_global_target\" will be picked.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传送目的地</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">m_iszTeleportDestination</kbd> : 次要攻击模式的传送目的地（<a href=\"/entity-guide/info_teleport_destination\">info_teleport_destination</a>）名称。如果未指定，将选取所有名称为 \"displacer_global_target\" 的传送目的地。"
+    },
+    {
+      "key": "60c1b1207d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Ammo needed/used to fire primary</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flPrimaryAmmoNeeded</kbd> : Ammo cost of primary fire.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>用于主要攻击的弹药 needed/used</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flPrimaryAmmoNeeded</kbd> : 主要攻击的弹药消耗。"
+    },
+    {
+      "key": "51f43da050",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Ammo needed/used to fire secondary</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flSecondaryAmmoNeeded</kbd> : Ammo cost of secondary (teleportation) fire.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>用于次要攻击的弹药 needed/used</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flSecondaryAmmoNeeded</kbd> : 次要（传送）攻击的弹药消耗。"
+    },
+    {
+      "key": "248bcd1cb1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Ammo needed/used to fire tertiary</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flTertiaryAmmoNeeded</kbd> : Ammo cost of tertiary fire.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>用于第三攻击的弹药 needed/used</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flTertiaryAmmoNeeded</kbd> : 第三攻击的弹药消耗。"
+    },
+    {
+      "key": "9185cd32b2",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Random Destination</span> : If multiple destinations are set, one will be chosen randomly.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Random Destination</span> : 如果设置了多个目的地，将随机选择一个。"
+    },
+    {
+      "key": "3f6b0fb896",
+      "src": "<b>128 </b> : <span style=\"color:#9fc5e8;\">Rotate (Dest Angles)</span> : Add the angles of the trigger_teleport's destination onto the player's angles.",
+      "zh": "<b>128 </b> : <span style=\"color:#9fc5e8;\">Rotate (Dest Angles)</span> : 将 trigger_teleport 目的地的角度加到玩家的角度上。"
+    },
+    {
+      "key": "d1a4b1abc7",
+      "src": "<b>256 </b> : <span style=\"color:#9fc5e8;\">Keep Angles</span> : Instead of copying the destination entity's angles onto the player as part of the teleportation, let the player keep his angles as they are.",
+      "zh": "<b>256 </b> : <span style=\"color:#9fc5e8;\">Keep Angles</span> : 作为传送的一部分，不将目的地实体的角度复制到玩家身上，而是让玩家保持其当前角度。"
+    },
+    {
+      "key": "568cdf86df",
+      "src": "<b>512 </b> : <span style=\"color:#9fc5e8;\">Keep velocity</span> : Do not set the players velocity to 0 as he uses secondary mode, and keep his current velocity instead.",
+      "zh": "<b>512 </b> : <span style=\"color:#9fc5e8;\">Keep velocity</span> : 在玩家使用次要模式时，不将其速度设为 0，而是保留其当前速度。"
+    },
+    {
+      "key": "37f1c60ef3",
+      "src": "<b>4096 </b> : <span style=\"color:#9fc5e8;\">Ignore delay</span> : If selected, all teleport delays will be removed.",
+      "zh": "<b>4096 </b> : <span style=\"color:#9fc5e8;\">Ignore delay</span> : 如果选中，将移除所有传送延迟。"
+    }
+  ]
+}

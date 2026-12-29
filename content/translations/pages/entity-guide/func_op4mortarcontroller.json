@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/func_op4mortarcontroller",
+  "units": [
+    {
+      "key": "e727784d31",
+      "src": "A button to control an op4mortar with the 'Can control'-flag set. Holding your 'Use'-key on this button makes the target op4mortar either rotate on its horizontal or vertical axis (depending on your setup) in a direction at 40 degrees per second and change the rotation direction when the rotation limit for that direction has been reached (pitch always ranges from 0 to 90 degrees). Using this controller consecutively gives more control over the op4mortar's angle as it will rotate slower. When not using the controller for a half second, the direction into which it will make the op4mortar turn the next time you use the func_op4mortarcontroller is reversed for convenience, so players don't have to turn the op4mortar all the way to its rotation limit in order to adjust into the other direction. You can add targetname manually to this entity.",
+      "zh": "按钮，用于控制设置了“可控制”标记的 op4mortar。按住此按钮上的“使用”键会使目标 op4mortar 沿其水平轴或垂直轴（取决于你的设置）以每秒 40 度的速度向某个方向旋转，并在达到该方向的旋转极限时改变旋转方向（俯仰角始终在 0 到 90 度之间）。连续使用此控制器可以更好地控制 op4mortar 的角度，因为它会旋转得更慢。当停止使用控制器半秒后，下次你使用 func_op4mortarcontroller 时它使 op4mortar 转动的方向会为了方便而反转，这样玩家就不必为了向另一个方向调整而把 op4mortar 一直转到旋转极限。你可以手动为此实体添加 targetname。"
+    },
+    {
+      "key": "9d2f349477",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of an op4mortar entity to control. If bad value specified, the game crashes.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要控制的 op4mortar 实体的名称。如果指定了错误的值，游戏会崩溃。"
+    },
+    {
+      "key": "2692e19e48",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Axis</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">mortar_axis</kbd> : Set which axis of the targeted op4mortar to control.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>轴</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">mortar_axis</kbd> : 设置要控制的目标 op4mortar 的轴。"
+    },
+    {
+      "key": "2f5de2fbb2",
+      "src": "<b>0 </b> : Vertical : Yaw (left and right).",
+      "zh": "<b>0 </b> : 垂直 : 偏航（左和右）。"
+    },
+    {
+      "key": "54efd325f5",
+      "src": "<b>1 </b> : Horizontal : Pitch (up and down).",
+      "zh": "<b>1 </b> : 水平 : 俯仰（上和下）。"
+    },
+    {
+      "key": "65347e610b",
+      "src": "Func_op4mortarcontroller supports to have a name (even if it is not listed in object properties). You can set it by adding \"targetname\" key with SmartEdit mode disabled. It can be kill-targeted.",
+      "zh": "Func_op4mortarcontroller 支持拥有名称（即使它未列在实体属性中）。你可以在禁用 SmartEdit 模式的情况下添加 \"targetname\" 键来设置它。它可以被作为移除目标。"
+    }
+  ]
+}

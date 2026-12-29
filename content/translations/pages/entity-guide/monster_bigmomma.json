@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/monster_bigmomma",
+  "units": [
+    {
+      "key": "3393ad3477",
+      "src": "Big four-legged monstrous creature Gonarch. Spawn <a href=\"/entity-guide/monster_babycrab\">baby headcrabs</a>, split spores and uses his legs in closer combat.<br>Class: Alien Monster.",
+      "zh": "大型四足怪物 Gonarch。生成<a href=\"/entity-guide/monster_babycrab\">幼年头蟹</a>，分裂孢子，并在近身战斗中使用腿部攻击。<br>分类：外星怪物。"
+    },
+    {
+      "key": "ac1827e9bf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_bigmomma so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_bigmomma 的名称，以便其他实体触发它来激活或停用它。仅在使用 \"Start Inactive\" 标记时有效。根据触发使用类型：'On' 启用怪物，'Off' 停用怪物，'Toggle' 切换怪物状态。可以被“移除目标”指定。"
+    },
+    {
+      "key": "98c09ca98a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_bigmomma. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_bigmomma 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "983f066053",
+      "src": "<span style=\"color:#9fc5e8;\"><b>First node</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : Name of the first <a href=\"/entity-guide/info_bigmomma\">info_bigmomma</a> entity to control scripted sequence of this gonarch.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>首个节点</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : 控制此 gonarch 脚本序列的第一个 <a href=\"/entity-guide/info_bigmomma\">info_bigmomma</a> 实体的名称。"
+    },
+    {
+      "key": "0c2eaf4c97",
+      "src": "<b>1024</b> : <span style=\"color:#9fc5e8;\">No Babycrabs</span> : Do not split babycrabs.",
+      "zh": "<b>1024</b> : <span style=\"color:#9fc5e8;\">No Babycrabs</span> : 不分裂出幼年头蟹。"
+    }
+  ]
+}

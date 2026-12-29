@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/game_player_team",
+  "units": [
+    {
+      "key": "2f39186816",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of game_player_team so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 game_player_team 的名称，以便其他实体触发它。"
+    },
+    {
+      "key": "382e9a16c8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>game_team_master to use</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要使用的 game_team_master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target</kbd> :"
+    },
+    {
+      "key": "4d77d6ec40",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Remove On fire</span>",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Remove On fire</span>"
+    },
+    {
+      "key": "c22a194cc4",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Kill Player</span>",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Kill Player</span>"
+    },
+    {
+      "key": "6725e1a128",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Gib Player</span>",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Gib Player</span>"
+    }
+  ]
+}

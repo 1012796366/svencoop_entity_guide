@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/item_security",
+  "units": [
+    {
+      "key": "a79f06099f",
+      "src": "This works exactly the same way as <a href=\"/entity-guide/item_generic\">item_generic</a> does, except that this entity will automatically remove itself from the game when touched, so it allows to create custom collectibles by specifying custom model name.",
+      "zh": "其工作方式与 <a href=\"/entity-guide/item_generic\">item_generic</a> 完全相同，只是此实体在被触碰时会自动从游戏中移除，因此你可以通过指定自定义模型名称来创建自定义的收集品。"
+    },
+    {
+      "key": "dba2e33f04",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in item_security.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 item_security 中不起作用。"
+    },
+    {
+      "key": "f47ffba121",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of item_security so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove item_security and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 item_security 的名称，使其他实体可以触发它。只接受“开启”和“切换”触发使用类型，这会使物品被玩家 '!activator' 拾取。对此实体使用“移除目标”会移除 item_security 并阻止其重生。"
+    }
+  ]
+}

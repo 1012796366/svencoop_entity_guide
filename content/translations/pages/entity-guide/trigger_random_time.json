@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/trigger_random_time",
+  "units": [
+    {
+      "key": "d103431445",
+      "src": "Obsolete, use <a href=\"/entity-guide/trigger_random\">trigger_random</a> with \"Timed\" flag. Trigger which will wait a random amount of time, then fire one of it's targets randomly, and then repeat that process while activated.",
+      "zh": "已过时，请使用带有“定时”标记的 <a href=\"/entity-guide/trigger_random\">trigger_random</a>。该触发器会等待一段随机时间，然后随机触发它的一个目标，并在保持激活期间重复此过程。"
+    },
+    {
+      "key": "8d1396d8c0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_random_time so other entities can trigger it to pick random target.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_random_time 的名称，以便其他实体触发它来挑选随机目标。"
+    }
+  ]
+}

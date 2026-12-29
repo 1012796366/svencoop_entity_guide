@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/monster_osprey",
+  "units": [
+    {
+      "key": "5cacc02b9d",
+      "src": "Osprey delivers human grunts. Shoot it's rotor to destroy it. Also care for explosion he made after destroyed.<br>Class: Machine.",
+      "zh": "Osprey 会运送人类士兵。射击其旋翼即可摧毁它。还要小心它被摧毁后产生的爆炸。<br>分类：机械。"
+    },
+    {
+      "key": "65edc20192",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_osprey so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_osprey 的名称，使其他实体可以触发它来激活或停用它。仅在选中 \"Start Inactive\" 标记时有效。根据触发使用类型：'On'——启用怪物，'Off'——停用怪物，'Toggle'——切换怪物状态。可被指定为移除目标。"
+    },
+    {
+      "key": "98c479a465",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_osprey. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_osprey 的分类。想一想，僵尸和人类士兵默认都是玩家的敌人，却也会互相厌恶并攻击对方。这种关系是由两种实体类型各自的分类产生的。关于不同分类之间如何相互反应的完整表格，请参阅 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "1207216cbb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Grunt Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">grunttype</kbd> : Grunt type that osprey is continuously dropping until destroyed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>士兵类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">grunttype</kbd> : Osprey 在被摧毁前会持续投放的士兵类型。"
+    },
+    {
+      "key": "af9ceeb09e",
+      "src": "<b>0 </b> : Human Grunts (default)",
+      "zh": "<b>0 </b> : 人类士兵（默认）"
+    },
+    {
+      "key": "cb99d2e59b",
+      "src": "<b>1 </b> : Opposing Force Grunts",
+      "zh": "<b>1 </b> : Opposing Force 士兵"
+    },
+    {
+      "key": "d94d5afcc1",
+      "src": "<b>2 </b> : Random",
+      "zh": "<b>2 </b> : 随机"
+    },
+    {
+      "key": "ba3f71c1cc",
+      "src": "<b>3 </b> : Random + HWGrunt",
+      "zh": "<b>3 </b> : 随机 + HWGrunt"
+    },
+    {
+      "key": "98e76f7f46",
+      "src": "<b>4 </b> : Random + HWGrunt/Sniper",
+      "zh": "<b>4 </b> : 随机 + HWGrunt/Sniper"
+    },
+    {
+      "key": "6456fe48c2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>(Override) Number of Grunts</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">num</kbd> : Overrides default number of grunts each wave. Leave empty for default.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>（覆盖）士兵数量</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">num</kbd> : 覆盖每波的默认士兵数量。留空则使用默认值。"
+    }
+  ]
+}

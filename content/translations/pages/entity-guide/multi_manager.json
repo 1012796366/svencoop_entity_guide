@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/multi_manager",
+  "units": [
+    {
+      "key": "7e6a6dd7a3",
+      "src": "Entity that allows to trigger multiple targets when triggered (max 64), each having it's own time delay and triggering use-type (On, Off, Toggle or Kill). Useful when we need to trigger more than one target with different names. In order to do this, you will have to disable Valve Hammer Editor's smart edit mode while viewing a multi_manager entity properties. There, you may add custom keyvalues. The name of the key be the targetname of the entity/entities to be triggered. The value be the time, in seconds, till the target will be triggered after the multi_manager entity is triggered (E.g.: \"2.5\"). The default use-type is 'Toggle'. For other use-types, you must add a token to the value (without the quotes):<br>For 'Off', add \"#0\".<br>For 'On', add \"#1\".<br>For 'Kill', add \"#2\".<br>E.g. a value could be \"3.25#2\" to killtarget after 3.25 seconds. You may add the same targetnames/keys multiple times. Valve Hammer Editor will automatically add a hash ('#') followed by an ID to the key, as identical keys in the same entity aren't originally supported.",
+      "zh": "一种在被触发时能触发多个目标（最多 64 个）的实体，每个目标都有各自的时间延迟和触发使用类型（On、Off、Toggle 或 Kill）。当需要用不同的名称触发多个目标时很有用。要做到这一点，你必须在查看 multi_manager 实体属性时禁用 Valve Hammer Editor 的智能编辑模式。在那里，你可以添加自定义键值。键的名称应为要触发的 entity/entities 的 targetname。值应为 multi_manager 实体被触发后到触发目标所需的时间，以秒计（例如：\"2.5\"）。默认使用类型为 'Toggle'。其他使用类型需要向值中添加标记（不带引号）：<br>对于 'Off'，添加 \"#0\"。<br>对于 'On'，添加 \"#1\"。<br>对于 'Kill'，添加 \"#2\"。<br>例如，值可以是 \"3.25#2\"，表示在 3.25 秒后 killtarget。你可以多次添加同一个 targetnames/keys。Valve Hammer Editor 会自动在键后添加井号（'#'）加一个 ID，因为同一实体中的相同键原本不受支持。"
+    },
+    {
+      "key": "85f7e1badc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of multi_manager so other entities can trigger it to fire targets. Can be kill-targeted in which case all already running actions are terminated.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 multi_manager 的名称，以便其他实体可以触发它来触发目标。可被作为移除目标，此时所有已在运行的动作都会被终止。"
+    },
+    {
+      "key": "5731dc047e",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">multithreaded</span> : If set, a single multi_manager can have multiple instances. That means, it can be activated while already running, causing a temporary copy of it to be created and run on its own. It is worth remembering that if you have problems when attempting to trigger multi_manager again (in case all events were supposed to be completed before retriggering, but somehow multi_manager is still blocked), this key may help you fix an issue.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">multithreaded</span> : 如果设置，单个 multi_manager 可以有多个实例。也就是说，它可以在已经运行时被再次激活，从而创建一个临时副本并独立运行。请记住，如果你在尝试再次触发 multi_manager 时遇到问题（例如所有事件本应在重新触发前完成，但不知为何 multi_manager 仍被阻塞），这个键也许能帮你解决问题。"
+    },
+    {
+      "key": "0dd21c7bf5",
+      "src": "Removing a multi_manager from the game while it is running results in it properly ceasing all of its triggering-actions. A running multi_manager entity cannot be stopped through other means than removing it.",
+      "zh": "在 multi_manager 运行时将其从游戏中移除，会使它正确停止其所有触发动作。正在运行的 multi_manager 实体除了将其移除之外无法通过其他方式停止。"
+    }
+  ]
+}

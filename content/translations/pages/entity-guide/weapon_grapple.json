@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/weapon_grapple",
+  "units": [
+    {
+      "key": "de94a81b40",
+      "src": "A barnacle you can use to climb to places or safely rappel down any abyss without the danger of falling damage. Change between pull- and rappel-mode with secondary fire. Can be used as a melee weapon against enemies. Can only be used to pull towards surfaces whichs' texturenames start with 'xeno_grapple' (case sensitive) and other players. No ammo. CVars:",
+      "zh": "一种藤壶，你可以用它攀爬到高处，或安全地绳降下任何深渊而不用担心坠落伤害。用次要攻击在拉拽模式和绳降模式之间切换。可以作为近战武器对抗敌人。只能用于拉向贴图名称以 'xeno_grapple' 开头（区分大小写）的表面和其他玩家。没有弹药。CVar："
+    },
+    {
+      "key": "1e15e140a5",
+      "src": "mp_grapple_mode 1/0 (Default: 0): If set to 1, weapon_grapple can also be used to pull yourself towards monsters. Small monsters like headcrabs will be pulled to you instead.",
+      "zh": "mp_grapple_mode 1/0（默认：0）：如果设为 1，也可以使用 weapon_grapple 将自己拉向怪物。像猎头蟹这样的小型怪物反而会被拉向你。"
+    },
+    {
+      "key": "034c8f0511",
+      "src": "mp_disable_player_rappel 1/0 (Default: 0): If set to 1, weapon_grapple cannot be used to pull yourself towards other players.",
+      "zh": "mp_disable_player_rappel 1/0（默认：0）：如果设为 1，则不能使用 weapon_grapple 将自己拉向其他玩家。"
+    },
+    {
+      "key": "165213cf00",
+      "src": "sk_plr_grapple# (Default: 25, 25, 50): Grapple damage per bite.",
+      "zh": "sk_plr_grapple#（默认：25, 25, 50）：抓钩每次咬合的伤害。"
+    },
+    {
+      "key": "547a26a04e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_grapple so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_grapple and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_grapple 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_grapple 并阻止其重生。"
+    }
+  ]
+}

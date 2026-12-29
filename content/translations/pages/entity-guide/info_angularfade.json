@@ -1,0 +1,10 @@
+{
+  "page": "entity-guide/info_angularfade",
+  "units": [
+    {
+      "key": "6a118a26eb",
+      "src": "Changes light fading contrast of specified textures to make them look darker. To use this entity, simply place it anywhere in your map, open its properties, disable smart edit mode when using Valve Hammer Editor and add custom keyvalues, whereas the key's name be the name of the texture to change light fading and the value be the scale. 1.0 is normal, higher values makes light fades faster from light sources, which generally darken lightning on that texture.",
+      "zh": "更改指定贴图的光照淡出对比度，使它们看起来更暗。要使用此实体，只需将其放置在地图的任意位置，打开其属性，在使用 Valve Hammer Editor 时禁用智能编辑模式并添加自定义键值，其中键的名称是要更改光照淡出的贴图名称，值为缩放系数。1.0 为正常值，较高的值会使光照从光源处淡出得更快，通常会让该贴图上的光照显得更暗。"
+    }
+  ]
+}

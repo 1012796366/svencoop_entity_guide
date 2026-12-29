@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/item_airtank",
+  "units": [
+    {
+      "key": "da36b87c0d",
+      "src": "The Air Tank is a non-collectible item which provides any player touching it with an additional 12 seconds worth of air when swimming underwater. It recharges 30 seconds after use and is destructible. It has 20 health points. Causes an explosion when destroyed and never respawns.",
+      "zh": "氧气罐是一种不可拾取的物品，任何玩家接触它时，在水下游泳都可获得额外 12 秒的空气。它使用后 30 秒重新充能，并且可以被破坏。它有 20 点生命值。被摧毁时会发生爆炸，而且永远不会重生。"
+    },
+    {
+      "key": "cdf5fafb8f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when player touched it or air tank has been recharged (after 30 seconds cooldown). Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 当玩家接触它或氧气罐重新充能完毕时（30 秒冷却后）要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "0a207ec3f1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when air tank is touched by player.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 当玩家接触氧气罐时要移除的实体。"
+    },
+    {
+      "key": "ca4dfc3b0b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of item_airtank so other entities can kill-target it (can't be triggered).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 item_airtank 的名称，以便其他实体可以将其设为移除目标（无法被触发）。"
+    },
+    {
+      "key": "8c08e62d3e",
+      "src": "As opposed to other items entities, this cannot be triggered to collect/use.",
+      "zh": "与其他物品实体不同，此实体无法通过触发来 collect/use."
+    }
+  ]
+}

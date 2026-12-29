@@ -1,0 +1,65 @@
+{
+  "page": "entity-guide/trigger_hurt_remote",
+  "units": [
+    {
+      "key": "bcb2ffe9e6",
+      "src": "This is a more feature-rich variant of <a href=\"/entity-guide/game_player_hurt\">game_player_hurt</a>.",
+      "zh": "这是 <a href=\"/entity-guide/game_player_hurt\">game_player_hurt</a> 的功能更丰富的变体。"
+    },
+    {
+      "key": "e411989998",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_hurt_remote so other entities can trigger it to apply damage (or enable constant damage when \"Constant\" flag is checked). With \"Constant\" flag enabled the behaviour is based on trigger use-type: 'On'- turn constant damage on, 'Off'- turn constant damage off, 'Toggle'- toggle constant damage. With \"Constant\" flag disabled only \"On\" and \"Toggle\" trigger use-types are accepted to apply damage. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_hurt_remote 的名称，以便其他实体触发它来施加伤害（或在勾选 \"Constant\" 标记时启用常量伤害）。启用 \"Constant\" 标记时，行为取决于触发使用类型：'On'——开启常量伤害，'Off'——关闭常量伤害，'Toggle'——切换常量伤害。未启用 \"Constant\" 标记时，仅接受 \"On\" 和 \"Toggle\" 触发使用类型来施加伤害。可设为 Kill 目标。"
+    },
+    {
+      "key": "c5bdca9ba5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Target entity to deal a damage. Write '!activator' to make it hurt activator of the script.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要造成伤害的目标实体。写入 '!activator' 可使其伤害脚本的激活者。"
+    },
+    {
+      "key": "962209a286",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target Class</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">targetclass</kbd> : If specified, all entities with the given class will be affected. Write 'player' in this field to make it hurt players.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标类名</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">targetclass</kbd> : 如果指定，所有具有给定类名的实体都会受影响。在此字段中写入 'player' 可使其伤害玩家。"
+    },
+    {
+      "key": "454423d7f5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : Damage to deal. If \"Constant\" flag is selected, this is a damage to deal every \"Delay\" seconds. Can be negative to provide healing instead of dealing damage.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">dmg</kbd> : 要造成的伤害。如果选中 \"Constant\" 标记，则这是每隔 \"Delay\" 秒要造成的伤害。可以为负值，以提供治疗而非造成伤害。"
+    },
+    {
+      "key": "92082631fa",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Armor Damage</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">armordmg</kbd> : Armor damage to deal, works only if \"Do Armor\" flag is selected. When target is out of armor, the damage is not dealt. Can be negative to give an armor instead of draining it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>护甲伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">armordmg</kbd> : 要造成的护甲伤害，仅在选中 \"Do Armor\" 标记时有效。当目标的护甲耗尽时，不会造成伤害。可以为负值，以给予护甲而非吸取护甲。"
+    },
+    {
+      "key": "ef2ed3cf30",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay (Only when Constant)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Delay between hurts when \"Constant\" flag is selected.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>延迟（仅常量模式）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 选中 \"Constant\" 标记时，每次伤害之间的延迟。"
+    },
+    {
+      "key": "13667aafd3",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Instant Kill</span> : Kill the target instantly. That will heal the target instantly when \"Damage\" value is negative.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Instant Kill</span> : 立即杀死目标。当 \"Damage\" 值为负数时，则会立即治疗目标。"
+    },
+    {
+      "key": "44d5d9df6a",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Constant</span> : Make use of \"Delay\" keyvalue and affect target entities repeatedly.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Constant</span> : 利用 \"Delay\" 键值并反复影响目标实体。"
+    },
+    {
+      "key": "52ad6afe3f",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : Trigger_hurt_remote is enabled at start, this only makes sense when \"Constant\" flag is selected.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : Trigger_hurt_remote 在开始时处于启用状态；这仅在选中 \"Constant\" 标记时才有意义。"
+    },
+    {
+      "key": "90dd0303bb",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Do Armor</span> : Allows to use \"Armor Damage\" keyvalue.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Do Armor</span> : 允许使用“护甲伤害”键值。"
+    },
+    {
+      "key": "6bcee7c57f",
+      "src": "Constant feature is unstable for server, it's recommended to trigger this entity with looped <a href=\"/entity-guide/multi_manager\">multi_manager</a> to achieve similar effect.",
+      "zh": "常量功能对服务器来说并不稳定，建议使用循环的 <a href=\"/entity-guide/multi_manager\">multi_manager</a> 来触发此实体，以实现类似效果。"
+    }
+  ]
+}

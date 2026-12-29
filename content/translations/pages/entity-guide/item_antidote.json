@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/item_antidote",
+  "units": [
+    {
+      "key": "e2b6605435",
+      "src": "This item is an antidote against poison damage. Unimplemented in Half-Life but is functional in Sven Co-op. The usefulness of this item is questionable, as there are no strong, long-lasting poison damage-effects in game.",
+      "zh": "此物品是一种对抗毒素伤害的解毒剂。它在 Half-Life 中未实现，但在 Sven Co-op 中可以正常使用。此物品的实用性值得怀疑，因为游戏中并没有强烈且持久的毒素伤害效果。"
+    },
+    {
+      "key": "f73dd3116d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in item_antidote.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 item_antidote 中不起作用。"
+    },
+    {
+      "key": "e5ef8ac1b0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of item_antidote so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove item_antidote and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 item_antidote 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，这会使物品被玩家 '!activator' 拾取。将此实体设为移除目标会移除 item_antidote 并阻止其重生。"
+    }
+  ]
+}

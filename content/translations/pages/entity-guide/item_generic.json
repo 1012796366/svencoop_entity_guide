@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/item_generic",
+  "units": [
+    {
+      "key": "0191280e59",
+      "src": "Widely used as a reliable way to display prop models in the map. This item ignores all player touch (even if flag selected) and can be only triggered by use when appropriate flag is selected. For custom items that recognizes collision use <a href=\"/entity-guide/item_security\">item_security</a> with custom model. For item that can be also stored in inventory and add additional effects to carrier use <a href=\"/entity-guide/item_inventory\">item_inventory</a>.",
+      "zh": "广泛用作在地图中展示装饰模型的一种可靠方式。此物品会忽略所有玩家触碰（即使选中了标记），并且只有在选中相应标记时才能通过使用来触发。对于能识别碰撞的自定义物品，请使用带自定义模型的 <a href=\"/entity-guide/item_security\">item_security</a>。对于还能存入物品栏并为携带者添加额外效果的物品，请使用 <a href=\"/entity-guide/item_inventory\">item_inventory</a>。"
+    },
+    {
+      "key": "245f8c99dd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Non-functional in item_generic.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 在 item_generic 中无功能。"
+    },
+    {
+      "key": "1fe09abd55",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Model</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model</kbd> : You need to specify model of item_generic.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义模型</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model</kbd> : 你需要为 item_generic 指定模型。"
+    },
+    {
+      "key": "2b7074c2a7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in item_generic.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 item_generic 中无功能。"
+    },
+    {
+      "key": "cad666e6bb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in item_generic.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 item_generic 中无功能。"
+    }
+  ]
+}

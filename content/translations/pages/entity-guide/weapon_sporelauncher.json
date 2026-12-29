@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/weapon_sporelauncher",
+  "units": [
+    {
+      "key": "dd8d2af1c0",
+      "src": "A creature which can launch deadly, explosive spores at enemies. Can have 5 spores loaded at a time. You can carry 15 spores as backpack ammo. Uses <a href=\"/entity-guide/ammo_spore\">ammo_spore</a>/<a href=\"/entity-guide/ammo_sporeclip\">ammo_sporeclip</a>. Primary fire shoots a bouncy spore which will detonate after a set amount of time. Secondary fire shoots a spore with a lot of force, causing it to fly far, but explode directly on impact. CVars:",
+      "zh": "一种能向敌人发射致命且会爆炸的孢子的生物。一次可装填 5 枚孢子。背包中最多可携带 15 枚孢子作为背包弹药。使用 <a href=\"/entity-guide/ammo_spore\">ammo_spore</a>/<a href=\"/entity-guide/ammo_sporeclip\">ammo_sporeclip</a>。主射击发射一枚会弹跳的孢子，它会在设定的时间后引爆。副射击以很大的力量发射一枚孢子，使其飞得很远，但一接触就会爆炸。CVar："
+    },
+    {
+      "key": "f267351a1f",
+      "src": "sk_plr_spore# (Default: 120, 120, 200): Spore explosion damage. Explosion damage values greater than 200 are known to occasionally cause damage to apply even through walls.",
+      "zh": "sk_plr_spore#（默认值：120, 120, 200）：孢子爆炸伤害。已知爆炸伤害值大于 200 时，偶尔会导致伤害甚至能穿墙生效。"
+    },
+    {
+      "key": "f0a783a45f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_sporelauncher so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_sporelauncher and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_sporelauncher 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，触发时该武器由玩家 '!activator' 拾取。使用 killtarget 移除此实体将移除 weapon_sporelauncher 并使其停止重生。"
+    }
+  ]
+}

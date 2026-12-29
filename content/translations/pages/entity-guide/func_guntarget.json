@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/func_guntarget",
+  "units": [
+    {
+      "key": "415f36524f",
+      "src": "Func_guntarget is a <a href=\"/entity-guide/func_train\">func_train</a> able to fire it's target once, on receiving specified amount of damage. It need to be turned on (to make it move) in order to take a damage. Once it's gets activated it won't stop it's movement unless \"killed\". This entity cannot be stopped by triggering it nor reactivated. It is used in the Half-Life training course as gun target, hence the name.",
+      "zh": "Func_guntarget 是一种 <a href=\"/entity-guide/func_train\">func_train</a>，在受到指定量的伤害后可以触发其目标一次。它需要被开启（以使其移动）才能受到伤害。一旦被激活，除非被“移除”，否则它不会停止移动。此实体无法通过触发来停止，也无法重新激活。它在 Half-Life 训练课程中用作枪靶，因此得名。"
+    },
+    {
+      "key": "0403a11ba3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_guntarget so other entities can trigger it to start it's movement. Only 'On' and 'Toggle' trigger use-types are accepted. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_guntarget 的名称，使其他实体可以触发它来开始移动。只接受“开启”和“切换”触发使用类型。可通过“移除目标”移除。"
+    },
+    {
+      "key": "1ac463bf62",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned func_guntarget. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 func_guntarget 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "093380284e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>First stop target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">target</kbd> : The name of the first <a href=\"/entity-guide/path_corner\">path_corner</a> (where the train starts). The func_guntarget is teleported to this position on map start, no matter where it's placed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>首个停靠目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">target</kbd> : 第一个 <a href=\"/entity-guide/path_corner\">path_corner</a> 的名称（列车的起点）。无论 func_guntarget 放置在哪里，它都会在地图开始时被传送到此位置。"
+    },
+    {
+      "key": "9a982b1465",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire on damage</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">message</kbd> : Entity to trigger when func_guntarget receive a specified in \"Damage to Take\" amount of damage. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>受伤时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">message</kbd> : 当 func_guntarget 受到“承受伤害”中指定量的伤害时要触发的实体。触发使用类型为“切换”。"
+    },
+    {
+      "key": "0e7b8a44ee",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Damage to Take</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : Point of damage to take before guntarget trigger an entity typed in \"Fire on damage\". Should be different than 0.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>承受伤害</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : guntarget 在触发“受伤时触发”中指定的实体之前需要承受的伤害点数。不应为 0。"
+    },
+    {
+      "key": "1add22ee86",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : If set, this func_guntarget starts enabled.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : 如果设置，此 func_guntarget 启动时处于启用状态。"
+    },
+    {
+      "key": "63794d37eb",
+      "src": "When moving, func_guntarget can receive the damage like regular breakable entity, but when it stops, it behaves like regular func_train- some projectiles would bounce off out of it's surface.",
+      "zh": "移动时，func_guntarget 可以像普通的可破坏实体那样受到伤害，但当它停下来时，其行为就像普通的 func_train——某些抛射物会从它的表面弹开。"
+    }
+  ]
+}

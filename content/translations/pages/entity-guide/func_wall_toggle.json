@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/func_wall_toggle",
+  "units": [
+    {
+      "key": "737e35db4c",
+      "src": "This is a <a href=\"/entity-guide/func_wall\">func_wall</a> which can be toggled between visible and invisible. In invisible state, it will also be non-solid. Be careful not to unintentionally trap players when making a func_wall_toggle visible. While invisible, it does not affect the game's graphics performance.",
+      "zh": "这是一个可在可见与不可见之间切换的 <a href=\"/entity-guide/func_wall\">func_wall</a>。在不可见状态下，它同时也是非固体的。让 func_wall_toggle 变为可见时，注意不要无意中困住玩家。不可见时，它不会影响游戏的图形性能。"
+    },
+    {
+      "key": "cc50362358",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_wall_toggle so other entities can trigger it to turn wall on or off. Depending on trigger use-type: 'On'- turn on (hide), 'Toggle'- toggle, 'Off'- turn off (show). Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_wall_toggle 的名称，使其他实体可以触发它以开启或关闭墙壁。根据触发使用类型：'On'——开启（隐藏），'Toggle'——切换，'Off'——关闭（显示）。可被指定为移除目标。"
+    },
+    {
+      "key": "a24486a30a",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Starts Invisible</span> : Func_wall is turned off (invisible) at map start. By default it's visible at start.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Starts Invisible</span> : 若设置（从不可见状态开始），Func_wall 在地图开始时处于关闭（不可见）状态。默认情况下它在开始时可见。"
+    }
+  ]
+}

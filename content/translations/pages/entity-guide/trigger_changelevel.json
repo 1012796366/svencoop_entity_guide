@@ -1,0 +1,75 @@
+{
+  "page": "entity-guide/trigger_changelevel",
+  "units": [
+    {
+      "key": "c690d4debc",
+      "src": "Entity which causes a level-change when entered, without showing up a scoreboard. Scores are no transferred. Can be set to only react to triggering. You can add \"master\" keyvalue manually to this entity.",
+      "zh": "实体，进入时会引发地图切换，且不会显示计分板。分数不会被转移。可以设置为仅响应触发。你可以手动为此实体添加 \"master\" 键值。"
+    },
+    {
+      "key": "7a4ec1c635",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_changelevel so other entities can trigger it to change level. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_changelevel 的名称，以便其他实体可以触发它来切换地图。所有触发使用类型的作用方式都相同。可被作为移除目标。"
+    },
+    {
+      "key": "7f92e936e6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New map name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">map</kbd> : Name of the map to switch to.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新地图名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">map</kbd> : 要切换到的地图名称。"
+    },
+    {
+      "key": "1160237683",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Landmark name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">landmark</kbd> : Landmark used to work as an orientation point between two maps in a center of both trigger_changelevels of maps. It doesn't work in Sven Co-op, cause players starts at spawn points normally when new map loads.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>地标名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">landmark</kbd> : 地标曾用于在两幅地图的 trigger_changelevels 中心处充当两张地图之间的方位点。它在 Sven Co-op 中不起作用，因为新地图加载时玩家通常会从生成点开始。"
+    },
+    {
+      "key": "a86a50ddce",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Players take inventory to new map</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">keep_inventory</kbd> : If set to \"Yes\", player's ammo, armor and weapons are carried to target map.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>玩家将物品栏带到新地图</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">keep_inventory</kbd> : 如果设为“是”，玩家的弹药、护甲和武器会被带到目标地图。"
+    },
+    {
+      "key": "cb2e403338",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Change Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">changetarget</kbd> : Unknown purpose. Maybe it triggers a target in goal map.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>更改目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">changetarget</kbd> : 用途未知。也许会触发目标地图中的某个目标。"
+    },
+    {
+      "key": "063bd19a41",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay before change target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">changedelay</kbd> : Delays \"Change Target\" action, whatever that action does.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>更改目标前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">changedelay</kbd> : 延迟“更改目标”动作，无论该动作是什么。"
+    },
+    {
+      "key": "44d3e1e754",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Percentage of players needed</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">percent_of_players</kbd> : Percentage of total amount of players needed to reach this point in order for level change.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>所需玩家百分比</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">percent_of_players</kbd> : 需要到达此点才能切换地图的玩家占总玩家数的百分比。"
+    },
+    {
+      "key": "6bf024d4ec",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">No Intermission</span> : Obsolete leftover from Quake.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">No Intermission</span> : 来自 Quake 的过时遗留项。"
+    },
+    {
+      "key": "d933c28c38",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">USE Only</span> : Cause trigger_changelevel to work like point entity, which means it need to be triggered to perform map change.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">USE Only</span> : 使 trigger_changelevel 像点实体一样工作，这意味着它需要被触发才能执行地图切换。"
+    },
+    {
+      "key": "cd415e0e93",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">No CVAR override</span> : Do not override CVARs of destination map.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">No CVAR override</span> : 不要覆盖目标地图的 CVAR。"
+    },
+    {
+      "key": "cb65173520",
+      "src": "Trigger_changelevel supports \"master\" key (even if it is not listed in object properties). You can set it by adding \"master\" key with SmartEdit mode disabled, using the targetname of a given <a href=\"/entity-guide/multisource\">multisource</a> entity as the key's value.",
+      "zh": "Trigger_changelevel 支持 \"master\" 键（即使它未列在实体属性中）。你可以在禁用 SmartEdit 模式的情况下添加 \"master\" 键来设置它，并使用指定 <a href=\"/entity-guide/multisource\">multisource</a> 实体的 targetname 作为该键的值。"
+    },
+    {
+      "key": "3c636b4c3d",
+      "src": "Using the map cfg CVar \"nomaptrans\" followed by a map name will disable any trigger_changelevel entities with a matching map value, becoming solid walls that will block players.",
+      "zh": "使用地图 cfg CVar \"nomaptrans\" 后跟一个地图名称，将禁用所有地图值与之一致的 trigger_changelevel 实体，使它们变成阻挡玩家的固体墙壁。"
+    },
+    {
+      "key": "4fea554005",
+      "src": "Percentage of players needed feature only counts players currently touching the trigger_changelevel, i.e. players that have touched and no longer touching will not be counted.",
+      "zh": "“所需玩家百分比”功能只统计当前正在接触 trigger_changelevel 的玩家，也就是说，曾经接触过但已不再接触的玩家将不会被计入。"
+    }
+  ]
+}

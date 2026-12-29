@@ -1,0 +1,265 @@
+{
+  "page": "entity-guide/entity_rendering",
+  "units": [
+    {
+      "key": "86f28f5831",
+      "src": "Using the GoldSrc engine, visible entities will either be rendered as a whole or not at all. This applies to visible brush entities and any entity using a model file for visual appearance. Up to 256 can be rendered at the same time, which should be sufficient for most maps. Below is explained the different render-modes and how they work. These won't be listed on entities in this guide unless they supply special functionality on it.",
+      "zh": "使用 GoldSrc 引擎时，可见实体要么整体渲染，要么完全不渲染。这适用于可见的笔刷实体，以及任何使用模型文件作为视觉外观的实体。同一时间最多可渲染 256 个，这对大多数地图来说应当足够。下面将说明不同的渲染模式及其工作方式。除非这些模式为实体提供特殊功能，否则本指南不会在实体页中列出它们。"
+    },
+    {
+      "key": "d02355a98b",
+      "src": "Render Modes Preview",
+      "zh": "渲染模式预览"
+    },
+    {
+      "key": "9236294eac",
+      "src": "<b>Solid Entity Render Mode</b>",
+      "zh": "<b>固体实体渲染模式</b>"
+    },
+    {
+      "key": "45e118d056",
+      "src": "Normal",
+      "zh": "普通"
+    },
+    {
+      "key": "3996580f44",
+      "src": "Default render mode.",
+      "zh": "默认渲染模式。"
+    },
+    {
+      "key": "1d0c8304ba",
+      "src": "Color",
+      "zh": "颜色"
+    },
+    {
+      "key": "c3f17f5c84",
+      "src": "Replace texture with chosen color in FX Color.",
+      "zh": "用 FX 颜色中选定的颜色替换贴图。"
+    },
+    {
+      "key": "85b3fe8b3c",
+      "src": "Fx Amount",
+      "zh": "特效量"
+    },
+    {
+      "key": "7e9afd079f",
+      "src": "Texture",
+      "zh": "贴图"
+    },
+    {
+      "key": "527ecdcc8f",
+      "src": "Applies transparency to brush.",
+      "zh": "为笔刷应用透明度。"
+    },
+    {
+      "key": "d5545dea16",
+      "src": "Glow",
+      "zh": "辉光"
+    },
+    {
+      "key": "4e306859c2",
+      "src": "Does not work on solid entities",
+      "zh": "对固体实体无效"
+    },
+    {
+      "key": "d00635865c",
+      "src": "Solid",
+      "zh": "固体"
+    },
+    {
+      "key": "d6218e2936",
+      "src": "Removed blue color from textures tagged with '{' (render FX is 255).",
+      "zh": "从标记为 '{' 的贴图中移除蓝色（渲染 FX 为 255）。"
+    },
+    {
+      "key": "e66273b425",
+      "src": "Editor preview",
+      "zh": "编辑器预览"
+    },
+    {
+      "key": "c9230329ab",
+      "src": "Game preview",
+      "zh": "游戏内预览"
+    },
+    {
+      "key": "2aa983ad06",
+      "src": "Additive",
+      "zh": "叠加"
+    },
+    {
+      "key": "0c0b076710",
+      "src": "Adds the texture colors to background. Darker colors become less visible- black color is removed. Glowing in the darkness.",
+      "zh": "将贴图颜色叠加到背景上。颜色越暗越不明显——黑色会被去除。在黑暗中产生辉光。"
+    },
+    {
+      "key": "b192fc6052",
+      "src": "<b>Sprite Render Mode</b>",
+      "zh": "<b>精灵渲染模式</b>"
+    },
+    {
+      "key": "9241441df0",
+      "src": "Use other than normal render mode to remove sprite background.",
+      "zh": "使用普通以外的渲染模式来去除精灵背景。"
+    },
+    {
+      "key": "f56eaa949a",
+      "src": "Use \"Glow\" render mode instead to set color.",
+      "zh": "请改用“辉光”渲染模式来设置颜色。"
+    },
+    {
+      "key": "49db025832",
+      "src": "Use \"Glow\" or \"Additive\" render mode instead.",
+      "zh": "请改用“辉光”或“叠加”渲染模式。"
+    },
+    {
+      "key": "d612afea06",
+      "src": "Removes black background from sprites. Color can be applied. Resizes as the player approaches.",
+      "zh": "去除精灵的黑色背景。可以应用颜色。会随玩家靠近而改变大小。"
+    },
+    {
+      "key": "22b78f83cc",
+      "src": "Does not affect sprites.",
+      "zh": "不影响精灵。"
+    },
+    {
+      "key": "067f2239c6",
+      "src": "Add sprite colors to the background. Darker colors become less visible- black color is removed. Glowing in the darkness. No resizing.",
+      "zh": "将精灵颜色叠加到背景上。颜色越暗越不明显——黑色会被去除。在黑暗中产生辉光。不调整大小。"
+    },
+    {
+      "key": "adecfdb5a4",
+      "src": "<b>Model Render Mode</b>",
+      "zh": "<b>模型渲染模式</b>"
+    },
+    {
+      "key": "45d5fa85f2",
+      "src": "Does not affect models.",
+      "zh": "不影响模型。"
+    },
+    {
+      "key": "03a385cd17",
+      "src": "Applies a transparency to model.",
+      "zh": "为模型应用透明度。"
+    },
+    {
+      "key": "cbf8723a0c",
+      "src": "Add texture colors to the background. Darker colors become less visible- black color is removed. Glowing in the darkness.",
+      "zh": "将贴图颜色叠加到背景上。颜色越深越不明显——黑色会被去除。可在黑暗中发光。"
+    },
+    {
+      "key": "80a57f3ded",
+      "src": "Render Modes and Amounts",
+      "zh": "渲染模式与渲染量"
+    },
+    {
+      "key": "ea02d9ce76",
+      "src": "The following render-modes exist:",
+      "zh": "存在以下渲染模式："
+    },
+    {
+      "key": "63d6cd31a8",
+      "src": "<strong>Normal</strong>: Normal rendering. Entity will receive light, except if it is a sprite. Render-amount is redundant.",
+      "zh": "<strong>普通</strong>：普通渲染。实体会接收光照，但精灵除外。渲染量是多余的。"
+    },
+    {
+      "key": "bd73255482",
+      "src": "<strong>Color</strong>: Brush entities only: Instead of rendering the texture, the whole entity will appear in one color, set by render-color. Render-amount sets the transparency. 0 means invisible. 255 means fully opaque.",
+      "zh": "<strong>颜色</strong>：仅限笔刷实体：不渲染贴图，而是让整个实体以单一颜色显示，该颜色由渲染颜色设置。渲染量设置透明度。0 表示不可见，255 表示完全不透明。"
+    },
+    {
+      "key": "3266d4eec9",
+      "src": "<strong>Texture</strong>: Texture-only rendering. Entity will not receive light. Instead, only the texture will be rendered as is. Render-amount sets the transparency. 0 means invisible. 255 means fully opaque. This is used for transparent things such as windows. Tip: If you have a window separating a dark and a bright room using only one entity, you can apply a brighter glass texture to the side of the window seen from within the dark room than to the side seen from the bright room. That way, the window's brightness will look realistic from both sides, instead of from just one. Generally, darker rooms require the render amount to be lower, making the glass more transparent, or it would look illogically bright.",
+      "zh": "<strong>贴图</strong>：仅渲染贴图。实体不会接受光照，而是只按原样渲染贴图。渲染量设置透明度：0 表示不可见，255 表示完全不透明。这用于窗户等透明物体。提示：如果你有一扇窗户只用一个实体隔开暗室和亮室，你可以让从暗室一侧看到的窗户面使用比从亮室一侧看到的更亮的玻璃贴图。这样，从两侧看窗户的亮度都会显得真实，而不只是其中一侧。一般来说，较暗的房间需要较低的渲染量，使玻璃更透明，否则它会显得不合理的明亮。"
+    },
+    {
+      "key": "7ce420aca9",
+      "src": "<strong>Glow</strong>: Sprites only. The sprite will appear in the same size regardless of your distance to it. In addition to that, the further away you are from it, the less visible it will be. (It's only barely visible at about 500 units far away) Good for light coronas. This renders the sprite in additive mode. See the additive render-mode below for how to use render-amount.",
+      "zh": "<strong>辉光</strong>：仅限精灵。无论你与精灵的距离多远，它都会以相同的大小显示。除此之外，你离它越远，它就越不明显。（大约在 500 个单位远时几乎不可见）适合制作光晕。这会以叠加模式渲染精灵。如何使用渲染量，请参见下方的叠加渲染模式。"
+    },
+    {
+      "key": "472234ffb7",
+      "src": "<strong>Solid</strong>: Brush entities only. All textures of the brush entity starting with '{' will have the last color of their palette (usually blue, black or purple) be rendered fully transparent. This is used for textures with see-through parts, such as grates and railings. Requires render-amount to be set to a value greater than 0, commonly 255. Light is rendered as it normally would; for normal textures on an entity with this render-mode as well.",
+      "zh": "<strong>固体</strong>：仅限笔刷实体。笔刷实体中所有以 '{' 开头的贴图，其调色板的最后一种颜色（通常是蓝色、黑色或紫色）将被渲染为完全透明。这适用于带透明部分的贴图，例如格栅和栏杆。需要将渲染量设为大于 0 的值，通常为 255。光照仍会照常渲染；对于使用此渲染模式的实体上的普通贴图也是如此。"
+    },
+    {
+      "key": "485e322ba4",
+      "src": "<strong>Additive</strong>: Works just as the render-mode 'Texture', except that the entity's appearance will be added to the background instead of forming a mean. This means, black pixels of textures will be fully transparent, while full-bright pixels are added with a factor of render-amount divided by 255. This is often used for sprites indicating a glowing light, as well as for overlay func_illusionaries to give a computer texture the appearance of having many small, glowing lights, screens and whatever other elements. Render-amount of 255 makes it bright. 0 makes it invisible. <br>",
+      "zh": "<strong>叠加</strong>：工作方式与渲染模式 'Texture' 相同，只是实体的外观会叠加到背景上，而不是取平均值。这意味着贴图中的黑色像素将完全透明，而全亮像素则按“渲染量除以 255”的系数叠加。这常用于表示发光光源的精灵，也用于覆盖层 func_illusionaries，让计算机贴图看起来像是带有很多细小的发光灯、屏幕以及其他元素。渲染量为 255 时明亮，为 0 时不可见。<br>"
+    },
+    {
+      "key": "21682b9ea8",
+      "src": "Render FX",
+      "zh": "渲染特效"
+    },
+    {
+      "key": "3a5986406d",
+      "src": "Special effects can be added by specifying Render FX. Render FX works only when reder mode is different than Normal. The following render-fxes exist:",
+      "zh": "可以通过指定渲染FX来添加特殊效果。渲染FX仅在渲染模式不是普通模式时有效。存在以下渲染特效："
+    },
+    {
+      "key": "ef1baa204e",
+      "src": "<strong>Normal</strong>: Default render mode, no special effects.",
+      "zh": "<strong>普通</strong>：默认渲染模式，没有特殊效果。"
+    },
+    {
+      "key": "4560837b2e",
+      "src": "<strong>Pulse</strong>: Transparency fading in, fading out (looped). The range is small or wide and total range can be changed with render FX amount.",
+      "zh": "<strong>脉冲</strong>：透明度淡入、淡出（循环）。范围可小可宽，总范围可通过渲染 FX 量来改变。"
+    },
+    {
+      "key": "f5d2be68dd",
+      "src": "<strong>Strobe</strong>: Regular appearing and disappearing (looped).",
+      "zh": "<strong>频闪</strong>：规律地出现和消失（循环）。"
+    },
+    {
+      "key": "22b23b5710",
+      "src": "<strong>Flicker</strong>: Random appearing and disappearing (looped).",
+      "zh": "<strong>闪烁</strong>：随机出现和消失（循环）。"
+    },
+    {
+      "key": "f359674484",
+      "src": "<strong>Fade Away</strong>: Fades out until reaching invisibility. Works once when entity spawns or have changed it's Redner FX in real time (e.g. through env_render entity). Requires high FX Amount.",
+      "zh": "<strong>淡出消失</strong>：淡出直至完全不可见。在实体生成时，或其实时更改渲染 FX 时（例如通过 env_render 实体）生效一次。需要较高的 FX 量。"
+    },
+    {
+      "key": "8e60c78144",
+      "src": "<strong>Become Solid</strong>: Fades in from invisible to visible. Works once when entity spawns or have changed it's Redner FX in real time (e.g. through env_render entity). Requires low or zero FX Amount.",
+      "zh": "<strong>变为固体</strong>：从不可见淡入到可见。在实体生成时，或其实时更改渲染 FX 时（例如通过 env_render 实体）生效一次。需要较低或为零的 FX 量。"
+    },
+    {
+      "key": "22f9801bf3",
+      "src": "<strong>Constant Glow</strong>: Sprites with \"Glow\" render mode only. Disables sprite resizing by distance.",
+      "zh": "<strong>恒定辉光</strong>：仅对使用“辉光”渲染模式的精灵有效。禁用精灵随距离变化的缩放。"
+    },
+    {
+      "key": "37b4fbf192",
+      "src": "<strong>Distort</strong>: Random distortion (looped).",
+      "zh": "<strong>扭曲</strong>：随机扭曲（循环）。"
+    },
+    {
+      "key": "197c7a627b",
+      "src": "<strong>Hologram</strong>: Random distortion with Pulse applied (looped).",
+      "zh": "<strong>全息</strong>：应用了脉冲的随机扭曲（循环）。"
+    },
+    {
+      "key": "b0f7fa9d4b",
+      "src": "<strong>Dead Player</strong>: Should not be used.",
+      "zh": "<strong>死亡玩家</strong>：不应使用。"
+    },
+    {
+      "key": "1b86346d2a",
+      "src": "<strong>Explode</strong>: Affects only monsters and players. Works once, stretches model horizontally then makes it dissapear.",
+      "zh": "<strong>爆炸</strong>：仅影响怪物和玩家。只生效一次，将模型水平拉伸，然后使其消失。"
+    },
+    {
+      "key": "7f5f0f5c61",
+      "src": "<strong>Glow Shell</strong>: Applies nice animated glowing shell on model. Color can be applied. FX amount manipulates glow size.",
+      "zh": "<strong>辉光壳层</strong>：为模型添加漂亮的动画辉光壳层。可以应用颜色。FX 量控制辉光的大小。"
+    },
+    {
+      "key": "fa3aa09d7f",
+      "src": "<strong>Clamp Minimum Scale</strong>: Prevent sprites from getting too small.",
+      "zh": "<strong>限制最小缩放</strong>：防止精灵变得过小。"
+    }
+  ]
+}

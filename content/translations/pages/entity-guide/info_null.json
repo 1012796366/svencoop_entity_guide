@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/info_null",
+  "units": [
+    {
+      "key": "18a6325fe8",
+      "src": "The info_null entity is commonly used as a target for <a href=\"/entity-guide/light_spot\">light_spot</a> entities. The compile tools will make any light_spot entity with a target 'look at' their targets. This is useful if the hierarchical Euler angles principle is too much for your brain to grasp properly, which doesn't appear to be rare. All info_null entities are removed when the map is loaded.",
+      "zh": "info_null 实体通常用作 <a href=\"/entity-guide/light_spot\">light_spot</a> 实体的目标。编译工具会让任何带有目标的 light_spot 实体“看向”它们的目标。如果你觉得分层欧拉角原理对大脑来说太难理解，这会很有用——而这种情况似乎并不少见。所有 info_null 实体都会在地图加载时被移除。"
+    },
+    {
+      "key": "93b3462924",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set the name so other entity can point to this entity as a target, preferably <a href=\"/entity-guide/light_spot\">light_spot</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置名称，以便其他实体可以将此实体作为目标指向，最好是 <a href=\"/entity-guide/light_spot\">light_spot</a>。"
+    }
+  ]
+}

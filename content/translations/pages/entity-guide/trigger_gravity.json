@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/trigger_gravity",
+  "units": [
+    {
+      "key": "faf3edeb54",
+      "src": "An entity which modifies the gravity within it. The gravity is applied globally (it won't switch gravity back to normal after leaving it).",
+      "zh": "一种修改其内部重力的实体。重力会全局应用（离开后不会将重力切换回正常值）。"
+    },
+    {
+      "key": "6cbd8bb27e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in trigger_gravity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 trigger_gravity 中不起作用。"
+    },
+    {
+      "key": "24c049f6b6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in trigger_gravity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 trigger_gravity 中不起作用。"
+    },
+    {
+      "key": "03818c676e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_gravity. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_gravity 的名称。可被作为移除目标。"
+    },
+    {
+      "key": "e1ae45b6e1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this trigger_gravity. If master is specified the trigger_gravity will be disabled and will not work. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the trigger_gravity will work again. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : （临时）禁用此 trigger_gravity 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体名称。如果指定了主控，trigger_gravity 将被禁用且不会工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体被所有可能的输入 triggered/being 触发时，trigger_gravity 将再次工作。当 <a href=\"/entity-guide/multisource\">multisource</a> 至少丢失一个输入信号时，实体再次被禁用。"
+    },
+    {
+      "key": "d5dd13509f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Gravity (0-1)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">gravity</kbd> : Gravity factor, multiplied by the value of sv_gravity CVar.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>重力 (0-1)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">gravity</kbd> : 重力系数，与 sv_gravity CVar 的值相乘。"
+    },
+    {
+      "key": "4cc13890b8",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Fire On Enter</span> : Not applicable on trigger_gravity- it's already get triggered on enter!",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Fire On Enter</span> : 不适用于 trigger_gravity——它在进入时就已经会被触发！"
+    },
+    {
+      "key": "7ee78900bc",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : If set, trigger_gravity will trigger as soon as something that entered it left it, instead of the instant something enters it.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Fire On Exit</span> : 如果设置，trigger_gravity 会在进入它的物体离开后立即触发，而不是在物体进入的瞬间触发。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/weapon_9mmhandgun",
+  "units": [
+    {
+      "key": "9031d5bba4",
+      "src": "A Glock which can store 17 bullets. You can carry 250 bullets as backpack ammo. Uses <a href=\"/entity-guide/ammo_9mmar\">ammo_9mmAR</a>/<a href=\"/entity-guide/ammo_9mmbox\">ammo_9mmbox</a>/<a href=\"/entity-guide/ammo_9mmclip\">ammo_9mmclip</a>/<a href=\"/entity-guide/ammo_uziclip\">ammo_uziclip</a>. CVars:",
+      "zh": "格洛克手枪，弹匣可装 17 发弹药。你可以携带 250 发弹药作为背包储备。使用 <a href=\"/entity-guide/ammo_9mmar\">ammo_9mmAR</a>/<a href=\"/entity-guide/ammo_9mmbox\">ammo_9mmbox</a>/<a href=\"/entity-guide/ammo_9mmclip\">ammo_9mmclip</a>/<a href=\"/entity-guide/ammo_uziclip\">ammo_uziclip</a>。CVar："
+    },
+    {
+      "key": "27299cfb8c",
+      "src": "weaponmode_9mmhandgun 1/0 (Default: 0): If set to 1, secondary fire will attach/detach a silencer. This does require a compatible view model with body-groups and animations. Monsters will recognize silenced glock fire as just as much as a gunfire sound as if no silencer was attached, rendering this a visual/audible feature only.",
+      "zh": "weaponmode_9mmhandgun 1/0（默认：0）：如果设为 1，次要攻击会 attach/detach 消音器。这确实需要一个带有身体组和动画的兼容视图模型。怪物会将消音格洛克的开火音效识别为与未安装消音器时完全相同的枪声，因此这只是 visual/audible 渲染层面的特性。"
+    },
+    {
+      "key": "a000b716e5",
+      "src": "sk_plr_9mm_bullet# (Default: 12, 12, 19): Glock direct hit damage.",
+      "zh": "sk_plr_9mm_bullet#（默认：12, 12, 19）：格洛克手枪直接命中的伤害。"
+    },
+    {
+      "key": "75fff219f8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_9mmhandgun so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_9mmhandgun and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_9mmhandgun 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_9mmhandgun 并阻止其重生。"
+    }
+  ]
+}

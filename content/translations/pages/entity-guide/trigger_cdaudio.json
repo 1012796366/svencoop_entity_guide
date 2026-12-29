@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/trigger_cdaudio",
+  "units": [
+    {
+      "key": "6dc932caa8",
+      "src": "Entity that, when touched, play a music track chosen from predefined list of tracks.",
+      "zh": "实体，被触碰时会播放从预定义曲目列表中选择的音乐曲目。"
+    },
+    {
+      "key": "8c040fa16f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_cdaudio so other entities can trigger it to play audio track. Every trigger use-type works uniformly. Can be kill-targeted but audio track already played is not stopped.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_cdaudio 的名称，以便其他实体可以触发它来播放音轨。所有触发使用类型的作用方式都相同。可被作为移除目标，但已经播放的音轨不会被停止。"
+    }
+  ]
+}

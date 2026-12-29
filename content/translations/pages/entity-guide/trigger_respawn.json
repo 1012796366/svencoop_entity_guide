@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/trigger_respawn",
+  "units": [
+    {
+      "key": "f987a5dde9",
+      "src": "This entity, by default, respawns all players when triggered. Alive players will only be relocated to active spawnpoints and have their health restored to their maximum health, unless special flag selected. They keep their equipment. You can also specify that only dead players get respawned by this entity.",
+      "zh": "默认情况下，此实体在被触发时会重生所有玩家。除非选择了特殊标记，否则活着的玩家只会被重新安置到活动的生成点，生命值恢复到最大值。他们保留自己的装备。你也可以指定此实体只重生已死亡的玩家。"
+    },
+    {
+      "key": "2257b0cb72",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_respawn so other entities can trigger it to respawn playr(s). Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_respawn 的名称，以便其他实体触发它来重生玩家。所有触发使用类型的效果都相同。可被设为移除目标。"
+    },
+    {
+      "key": "d67b6070bb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Target player to respawn when \"Respawn target\" is set.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 设置了“重生目标”时，要重生的目标玩家。"
+    },
+    {
+      "key": "0178eceb0a",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Respawn Target</span> : If set, trigger_respawn will respawn only the player specified in \"Target\". If the target is not a player, the spawn-function of that entity will be called. This can sometimes help to process entity-specific keyvalues which are only read when the entity first spawns. However, it might cause unexpected entity behaviour or crashes in the worst case.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Respawn Target</span> : 如果设置，trigger_respawn 将只重生“目标”中指定的玩家。如果目标不是玩家，则会调用该实体的生成函数。有时这有助于处理仅在实体首次生成时才会读取的实体专属键值。不过在最坏情况下，它可能导致意外的实体行为甚至崩溃。"
+    },
+    {
+      "key": "f590d57eaf",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Respawn dead players</span> : If set, only players that are dead in a moment of triggering this entity are respawned.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Respawn dead players</span> : 如果设置，则只重生在触发此实体这一瞬间已经死亡的玩家。"
+    },
+    {
+      "key": "94bdb2f0ea",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Don't move living players</span> : If set, living players won't be relocated to spawn points.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Don't move living players</span> : 如果设置，活着的玩家不会被重新安置到生成点。"
+    }
+  ]
+}

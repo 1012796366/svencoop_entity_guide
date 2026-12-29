@@ -1,0 +1,70 @@
+{
+  "page": "entity-guide/zhlt_keyvalues",
+  "units": [
+    {
+      "key": "631512db8e",
+      "src": "Advanced Light, ZHLT and Vluzacn's keyvalues. Sven Co-op FGD includes those keys in entities that support ZHLT keyvalues. ZHLT keyvalues are resolved at compile time to alter light settings or add special effects to improve lightning on your map. More info about ZHLT/VHLT compile tools can be found <a href=\"http://zhlt.info\">here</a>.",
+      "zh": "高级光照、ZHLT 以及 Vluzacn 的键值。Sven Co-op 的 FGD 会在支持 ZHLT 键值的实体中包含这些键。ZHLT 键值会在编译时解析，用于更改光照设置或添加特殊效果，以改善地图中的光照效果。关于 ZHLT/VHLT 编译工具的更多信息可在 <a href=\"http://zhlt.info\">here</a> 找到。"
+    },
+    {
+      "key": "0750348bfa",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Minimum light level</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_minlight</kbd> : Brush entities only, supports value '0' for default, and '1' for full brightness on this entity. This is useful when you need textures of this entity be always visible by ignoring the light level e.g. computer screen in the darkness or hologram. Similar effect for models in point entities can be achieved by setting \"Render Mode\" to \"Additive\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最低光照等级</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_minlight</kbd> : 仅限笔刷实体，支持值 '0'（默认）和 '1'（使此实体达到全亮度）。当你需要此实体的贴图忽略光照等级、始终可见（例如黑暗中的计算机屏幕或全息影像）时，这会很有用。对于点实体中的模型，可以通过将“渲染模式”设为“叠加”来获得类似效果。"
+    },
+    {
+      "key": "fd5ac3d3ce",
+      "src": "<span style=\"color:#9fc5e8;\"><b>ZHLT Template Model Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">zhlt_usemodel</kbd> : <br>",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>ZHLT 模板模型目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">zhlt_usemodel</kbd> : <br>"
+    },
+    {
+      "key": "43eea0649a",
+      "src": "<strong>Brush entities</strong>: sets brush model template of this entity. Set it to the name of other brush entity (now called a template) and it's brush model will be used instead. Templates might save server resources by \"copying\" single brush entity (template identified by name) and using it in multiple places (can be used for entities like tables, columns, barrels, cars e.t.c.). Also one template occupies only one entity slot when compiling a map, no matter how many entities refers to it.",
+      "zh": "<strong>笔刷实体</strong>：设置此实体的笔刷模型模板。将其设为另一个笔刷实体（现称为模板）的名称，就会改用该实体的笔刷模型。模板可以通过“复制”单个笔刷实体（按名称标识的模板）并在多处使用来节省服务器资源（可用于桌子、柱子、桶、汽车等实体）。此外，编译地图时，无论有多少实体引用某个模板，该模板都只占用一个实体槽位。"
+    },
+    {
+      "key": "54a8c27f77",
+      "src": "<strong>Model-based point entities</strong>: copy display model of specified entity, to use it's model instead. Using \"Custom model\" is more appropriate in most cases, however, when it's not possible, use zhlt_copylight.",
+      "zh": "<strong>基于模型的点实体</strong>：复制指定实体的显示模型，以改用它的模型。在大多数情况下，使用“自定义模型”更为合适，但如果无法使用，请使用 zhlt_copylight。"
+    },
+    {
+      "key": "bff99de44b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>ZHLT Copy Lighting From Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">zhlt_copylight</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>ZHLT 从目标复制光照</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">zhlt_copylight</kbd> :"
+    },
+    {
+      "key": "e66272e951",
+      "src": "<strong>Brush entities</strong>: copies light info from specified entity. This can be useful when we want this entity to be light up in a similar way the other entity of the map is, e.g. we have few func_pushables on map, and they are lit differently, tough they can be moved (and lightning is not updated on dynamic entities), it may looks shabby. With this keyvalue we can prevent this making all func_pushables received light in a same way. Another example: we have few windows in corridor (e.g. func_breakables), all of them receive a light in acceptable way, but the last window receive part of the light from another room and breaking whole atmosphere. We can set this window \"Copy Lightning From Target\" to any other window to fix this. Note that this can be also used for completely different entities, so we copy lightning from func_door to func_breakable as well.",
+      "zh": "<strong>笔刷实体</strong>：从指定实体复制光照信息。当我们希望此实体以与地图中其他实体相似的方式被照亮时，这会很有用。例如，地图上有几个 func_pushables，它们的光照各不相同，但它们可以移动（而动态实体上的光照不会更新），看起来可能会很粗糙。借助此键值，我们可以避免这种情况，让所有 func_pushables 以相同的方式接收光照。另一个例子：走廊里有几扇窗户（例如 func_breakables），它们的光照都还可以接受，但最后一扇窗户从另一个房间接收到了一部分光线，破坏了整体氛围。我们可以把这扇窗户的“从目标复制光照”设为任意另一扇窗户来修复。请注意，这也可以用于完全不同的实体，因此我们也可以把光照从 func_door 复制到 func_breakable。"
+    },
+    {
+      "key": "8fc059849b",
+      "src": "<strong>Model-based point entities</strong>: if model lightning does not satisfy you (e.g. it's too dark) you can specify a name of entity here to copy it's lightning values- it can be other model-based entity or simply info_target.",
+      "zh": "<strong>基于模型的点实体</strong>：如果你对模型的光照不满意（例如太暗），可以在此指定一个实体的名称，以复制它的光照数值——它可以是另一个基于模型的实体，或者干脆是 info_target。"
+    },
+    {
+      "key": "aa57ba21d6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>ZHLT Disable Clipping</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">zhlt_noclip</kbd> : Enable or disable collision of entity. Use it in case when entity have no build-in collision disabling ability (e.g. by selecting \"Passable\" flag in func_door) and you much desire to disable collision for this entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>ZHLT 禁用裁剪</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">zhlt_noclip</kbd> : 启用或禁用实体的碰撞。当实体没有内置的禁用碰撞能力（例如在 func_door 中选择 \"Passable\" 标记），而你非常希望禁用此实体的碰撞时，可以使用它。"
+    },
+    {
+      "key": "9c7b7a77dd",
+      "src": "<b>2 </b> : Opaque (blocks light) : May be useful for func_door or func_illusionary to generate shadows.<br> <img alt=\"ZHLT1\" src=\"/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt2.jpg\"><br> Can also generate shadows on transparent '{' textures with 'Solid' Render Mode (amount: 255). Note that shadow sharpness depends on '-blur' compile value. The blur value of map above is 0.5 (it's 1.5 by default).<br> <img alt=\"ZHLT1\" src=\"/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt3.jpg\">",
+      "zh": "<b>2 </b> : 不透明（阻挡光线） : 对于 func_door 或 func_illusionary 生成阴影可能很有用。<br> <img alt=\"ZHLT1\" src=\"/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt2.jpg\"><br> 也可以在透明 '{' 贴图上以 'Solid' 渲染模式（量：255）生成阴影。请注意，阴影锐度取决于编译参数 '-blur' 的值。上方地图的模糊值为 0.5（默认为 1.5）。<br> <img alt=\"ZHLT1\" src=\"/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt3.jpg\">"
+    },
+    {
+      "key": "eb60fed8d1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>ZHLT Light Origin Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">light_origin</kbd> : Brush entities only. Set it to the name of info_target, this entity will receive lights from specified info_taget position instead of it's own position. As a lot of entites can moves and lightning is not updated dynamically you can choose how your entity will be lit in game (e.g. elevators, pushables e.t.c.). Now you don't need to put the whole entity in the well-lit room at map start to make them look desirable.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>ZHLT 光照原点目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">light_origin</kbd> : 仅限笔刷实体。将其设为 info_target 的名称，此实体将从指定的 info_taget 位置而非自身位置接收光照。由于许多实体可以移动，而光照不会动态更新，因此你可以选择实体在游戏中的受光方式（例如电梯、可推动物体等）。现在，你不必为了获得理想的外观而在地图起始时把整个实体放进光照充足的房间里了。"
+    },
+    {
+      "key": "5f08540bae",
+      "src": "<span style=\"color:#9fc5e8;\"><b>ZHLT Custom Shadow (when opaque)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">zhlt_customshadow</kbd> : Opaque brush entities only. If \"ZHLT Ligth Flags\" of this entity uses any of the option with \"Opaque\" word, this will allow to customize shadow dropped by this entity. Value format: [0 - 1.0] [0 - 1.0] [0 - 1.0], use three values for color or only one for transparency: <img alt=\"ZHLT1\" src=\"/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt4.jpg\">",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>ZHLT 自定义阴影（不透明时）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">zhlt_customshadow</kbd> : 仅限不透明笔刷实体。如果此实体的“ZHLT 光照标记”使用了任何含 \"Opaque\" 一词的选项，就可以自定义该实体投下的阴影。数值格式：[0 - 1.0] [0 - 1.0] [0 - 1.0]，三个值表示颜色，或只用一个值表示透明度：<img alt=\"ZHLT1\" src=\"/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt4.jpg\">"
+    },
+    {
+      "key": "df2d329df2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>ZHLT Embed Light Map (when translucent)</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">zhlt_embedlightmap</kbd> : Transparent brush entities only. Set it to 'Yes' and this transparent entity will take a light from environment making it looks much more natural. Use it when entities (e.g. glass represented by func_wall) omits lightning from surrounding. Note that this is expensive so shouldn't be used too often, but resolution of those lightmaps can be controlled by keyvalue explained below.<br> <img alt=\"ZHLT1\" src=\"/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt5.jpg\">",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>ZHLT 嵌入光照贴图（半透明时）</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">zhlt_embedlightmap</kbd> : 仅限透明笔刷实体。将其设为 'Yes'，这个透明实体会从周围环境获取光照，看起来会自然得多。当实体（例如由 func_wall 表示的玻璃）忽略周围的光照时，可以使用它。请注意，这开销很大，因此不应过于频繁地使用，但这些光照贴图的分辨率可以通过下方说明的键值来控制。<br> <img alt=\"ZHLT1\" src=\"/user/pages/03.entity-guide/10.zhlt_keyvalues/zhlt5.jpg\">"
+    }
+  ]
+}

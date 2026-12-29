@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/world_items",
+  "units": [
+    {
+      "key": "b4e72921ab",
+      "src": "Obsolete in Sven Co-op. The world_items entity is the old way of adding items to your map. It's development has been discontinued. Please add items to your map directly.",
+      "zh": "在 Sven Co-op 中已废弃。world_items 实体是向地图添加物品的旧方式，其开发已停止。请直接将物品添加到地图中。"
+    },
+    {
+      "key": "57780b13a2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of world_items so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 world_items 的名称，以便其他实体可以触发它。"
+    },
+    {
+      "key": "5d68b1e6a3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">type</kbd> : Which item to spawn here. Only four of listed items are available, you can't specify an item classname here.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">type</kbd> : 要在此处生成的物品。列出的物品中只有四种可用，此处不能指定物品的 classname。"
+    },
+    {
+      "key": "cda0b48b21",
+      "src": "<b>42 </b> : Antidote",
+      "zh": "<b>42 </b> : 解毒剂"
+    },
+    {
+      "key": "39ad6d7cfb",
+      "src": "<b>43 </b> : Security Card",
+      "zh": "<b>43 </b> : 安全卡"
+    },
+    {
+      "key": "35a2446f2b",
+      "src": "<b>44 </b> : Battery",
+      "zh": "<b>44 </b> : 电池"
+    },
+    {
+      "key": "20de4874d7",
+      "src": "<b>45 </b> : Suit",
+      "zh": "<b>45 </b> : 防护服"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/func_tankmortar",
+  "units": [
+    {
+      "key": "df6a8b9d66",
+      "src": "Same as <a href=\"/entity-guide/func_tank\">func_tank</a> but produces instant explosions. Func_tankmortar is used to represent a mounted cannon which can be controlled by players as well as monsters, if allowed. For either to be able to use this, it must be hooked up to a single func_tankcontrols entity. If you want func_tankmortar to be controllable by player, you need to specify a name of func_tankmortar and use func_tankcontrols entity in addition of this entity. Automatic turret needs \"Active\" flag enabled. Entity requires origin brush tied to barrel, so it can rotate around it.",
+      "zh": "与 <a href=\"/entity-guide/func_tank\">func_tank</a> 相同，但产生的是瞬间爆炸。func_tankmortar 用于表示一门固定炮，在允许的情况下，玩家和怪物都可以控制它。无论哪一方要使用它，都必须连接到单个 func_tankcontrols 实体。如果你希望 func_tankmortar 可由玩家控制，需要指定 func_tankmortar 的名称，并在本实体之外再使用 func_tankcontrols 实体。自动炮塔需要启用“激活”标记。实体需要一个与枪管绑定的 origin 笔刷，以便围绕它旋转。"
+    },
+    {
+      "key": "43779e27a8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_tankmortar so other entities can trigger it to take control, preferably <a href=\"/entity-guide/func_tankcontrols\">func_tankcontrols</a>. Some others entities like <a href=\"/entity-guide/func_button\">func_button</a> works as well. Does not accept 'Off' use-type. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_tankmortar 的名称，以便其他实体触发它来取得控制权，最好使用 <a href=\"/entity-guide/func_tankcontrols\">func_tankcontrols</a>。像 <a href=\"/entity-guide/func_button\">func_button</a> 这样的其他一些实体也可以。不接受 'Off' 使用类型。可被设为移除目标。"
+    },
+    {
+      "key": "22f9a31f74",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger whenever a controlled func_tankmortar shot. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 每当受控的 func_tankmortar 开火时要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "683b195eff",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Explosion Magnitude</b></span> <kbd class=\"tooltip\" data-tooltip=\"Integer\">iMagnitude</kbd> : The greater the magnitude, the more damage the explosion will cause. Note that explosion damage values above 200 are know to cause explosion damage to even go through walls.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>爆炸强度</b></span> <kbd class=\"tooltip\" data-tooltip=\"Integer\">iMagnitude</kbd> : 数值越大，爆炸造成的伤害越高。请注意，已知超过 200 的爆炸伤害值甚至会让爆炸伤害穿透墙壁。"
+    },
+    {
+      "key": "74ce63731e",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Active</span> : Makes this func_tankmortar active on start, which means it will try to kill every enemies in it's view distance.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Active</span> : 使此 func_tankmortar 在启动时即处于激活状态，这意味着它会试图杀死视野距离内的每一个敌人。"
+    },
+    {
+      "key": "9e6edd82c2",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Only Direct</span> : If selected, the automatic func_tankmortar will trigger it's target only when they are in it's line of sight.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Only Direct</span> : 如果选择，自动 func_tankmortar 只会在目标处于其视线内时触发其目标。"
+    }
+  ]
+}

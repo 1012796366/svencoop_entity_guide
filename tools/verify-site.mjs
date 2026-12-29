@@ -7,7 +7,8 @@ const ROOT = process.cwd();
 const SITE = join(ROOT, 'site');
 const ORIGIN_HOST = 'www.svenmanor.com';
 function walk(dir, out = []) { for (const n of readdirSync(dir)) { const p = join(dir, n); if (statSync(p).isDirectory()) walk(p, out); else if (p.endsWith('.html')) out.push(p); } return out; }
-const files = walk(SITE);
+// site/studio is the static translation workbench (generated separately), not a guide page
+const files = walk(SITE).filter(f => !relative(SITE, f).split('\\').join('/').startsWith('studio/'));
 const glossary = JSON.parse(readFileSync(join(ROOT, 'glossary', 'glossary.json'), 'utf8'));
 const enforced = glossary.entries.filter(e => e.enforce);
 const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -59,8 +60,8 @@ for (const file of files) {
   perPageCjk.push({ page: rel, cjk, letters, len: bodyText.length });
   if (cjk < 20 && !rel.startsWith('assets/')) lowCjk.push({ page: rel, cjk, letters });
   // NOTE: terminology/forbidden-variant rules are enforced per translation unit
-  // (tools/lib/check-batch-core.mjs) where the English source and its aligned
-  // Chinese translation are both available; a context-blind site scan would
+  // (studio/lib/unit-tools.mjs + tools/check-translations.mjs) where the English
+  // source and its aligned Chinese translation are both available; a context-blind site scan would
   // produce false positives (e.g. "子弹" for bullets on ammo pages).
   // english-only text nodes in main content
   const bw = $('#body-wrapper');
@@ -87,7 +88,6 @@ const searchMissing = searchItems.filter(it => !existsSync(join(SITE, decodeURIC
 const searchStatic = searchItems.filter(it => it.u !== 'index.html' && !files.some(f => relative(SITE, f).split('\\').join('/') === it.u));
 
 const report = {
-  verifiedAt: new Date().toISOString(),
   pages: files.length,
   hardFailures: {
     brokenLinks: broken.length,

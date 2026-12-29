@@ -1,0 +1,50 @@
+{
+  "page": "entity-guide/common_keyvalues",
+  "units": [
+    {
+      "key": "9cbe9daa20",
+      "src": "This guide will usually not explain the meaning of common keyvalues, such as - but not restricted to - \"targetname\", \"target\" and \"angles\". Henceforth, here is a short guide to the most basic of keyvalues, assuming you already have read about Entity rendering, so I need not explain any of the rendering-related keyvalues here anymore.",
+      "zh": "本指南通常不会解释常见键值的含义，例如（但不限于）\"targetname\"、\"target\" 和 \"angles\"。因此，下面给出最基本键值的简要指南；既然你已经读过实体渲染相关内容，我就不必在这里再解释任何与渲染有关的键值了。"
+    },
+    {
+      "key": "b776f435e9",
+      "src": "Explanation of Common Keyvalues",
+      "zh": "常见键值说明"
+    },
+    {
+      "key": "24993954ab",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : This always means an identifier for the entity in question. If you name a door \"douchebag\" and have a button targeting \"douchebag\", that door will move as you push said button. Of course, naming a door \"douchebag\" is ill-advised, as it would not help you keep track of what the entities in your map represent and do. Many entities need no name, or behave differently depending on whether they have one or not.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 这始终指代相关实体的标识符。如果你把一扇门命名为 \"douchebag\"，并让一个按钮指向 \"douchebag\"，那么按下该按钮时门就会移动。当然，把门命名为 \"douchebag\" 并不明智，因为那无助于你理清地图中各实体代表什么、有什么作用。许多实体不需要名称，或者其行为会因是否有名称而有所不同。"
+    },
+    {
+      "key": "9bf6362c01",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : This always is a field to put in the name of an entity. Which function relates to it depends on the respective entity. Most will just trigger their target, while others will perform actions on their target or use it as a reference for other activities. Often, multiple entities by the same name may be targeted. Most entities need no target, but having one is essential for most logic entities and basic trigger-systems.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 这始终是一个用来填写实体名称的字段。具体涉及哪个函数取决于相应的实体。大多数实体只会触发其目标，而其他实体会对目标执行操作，或将目标用作其他活动的参照。同一名称下的多个实体常常可以同时被指向。大多数实体不需要目标，但对多数逻辑实体和基本触发系统来说，设置目标是必不可少的。"
+    },
+    {
+      "key": "97f89d4581",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay Before Trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Non-functional in Common Keyvalues.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 在通用键值中不起作用。"
+    },
+    {
+      "key": "29a8ebbc69",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Same as target, except that this supposedly causes the specified entity/entities to be removed from the game. Not all entities which have a target to trigger will also handle killtarget. You may want to use a trigger_relay to make sure it is working.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 与目标相同，不同之处在于它应当会将指定的 entity/entities 从游戏中移除。并非所有带有要触发的目标的实体都会处理 killtarget。你可能需要使用 trigger_relay 来确保其生效。"
+    },
+    {
+      "key": "ee1d140147",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the multisource entity that (temporary) disables this entity from use. If master specified, the buttons, doors, triggers e.t.c. will be disabled (or locked- some of entities like func_button can be in 'locked' state, so they won't work until unlocking, also they will playing locked sounds and sentences). When multisource entity is triggered/beign triggering by all possible inputs, the entities which have this very multisource as a master will be unlocked. When multisource lost at least one input signal, the entities becomes locked again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : 暂时禁用此实体、使其无法使用的 multisource 实体名称。如果指定了主控，按钮、门、触发器等都将被禁用（或被锁定——某些实体（如 func_button）可能处于 'locked' 状态，因此在解锁前无法工作，并且会播放锁定音效和语句）。当 multisource 实体被所有可能的输入触发（triggered/beign）时，以此 multisource 作为主控的实体会被解锁。当 multisource 至少失去一个输入信号时，这些实体又会重新锁定。"
+    },
+    {
+      "key": "11c38374b0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Message</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Text to show on screen or name of entry located in titles.txt file to use as a on-screen title (mostly game chapters info or credits), e.g. 'C2A5TITLE' for \"Surface Tension\" chapter title. Note that this file is tuned for Sven Co-op, the various parameters can be edited, however they should not be changed in any way. There is no support for custom titles.txt files. Use prefabricated message, plain text or just use game_text entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>消息</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 要在屏幕上显示的文本，或 titles.txt 文件中用于屏幕标题（大多是游戏章节信息或制作人员名单）的条目名称，例如用 'C2A5TITLE' 表示“Surface Tension”章节的标题。请注意，此文件专为 Sven Co-op 调整过，其中各种参数可以编辑，但不应以任何方式更改。不支持自定义 titles.txt 文件。请使用预设消息、纯文本，或直接使用 game_text 实体。"
+    },
+    {
+      "key": "7313c6b95d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Show HUD Info</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">showhudinfo</kbd> : As for version 5.0, any entity supports this keyvalue. Set it to 'Yes' and entity information will be shown on-screen. Some entities support this as a spawnflag. Note that not EVERY entity can be navigate by player's view to show up info, or just that won't work at all. The detailed information which entities are supported, (and if itrequires flag or keyvalue?) are not provided.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>显示 HUD 信息</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">showhudinfo</kbd> : 自 5.0 版本起，任何实体都支持此键值。将其设为 'Yes'，实体信息便会显示在屏幕上。有些实体将此作为生成标记来支持。请注意，并非 EVERY 实体都能通过玩家视角对准来显示信息，或者根本无法工作。关于支持哪些实体的详细信息（以及是否需要标记或键值？）并未提供。"
+    }
+  ]
+}

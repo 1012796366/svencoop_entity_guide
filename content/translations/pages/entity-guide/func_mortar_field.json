@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/func_mortar_field",
+  "units": [
+    {
+      "key": "c8af8b9e72",
+      "src": "This entity serves as a spawnzone for mortars, which cause a sound effect, shortly followed by an explosion on the ground straight below where they were spawned. This entity can be hooked up to <a href=\"/entity-guide/momentary_rot_button\">momentary_rot_buttons</a> to do aimed mortar strikes.",
+      "zh": "此实体充当迫击炮的生成区域，迫击炮会发出音效，随后在生成位置正下方的地面上爆炸。此实体可以连接到 <a href=\"/entity-guide/momentary_rot_button\">momentary_rot_buttons</a> 以进行瞄准的迫击炮打击。"
+    },
+    {
+      "key": "e7f00363d1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_mortar_field so other entities can trigger it to call a mortar strike. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_mortar_field 的名称，以便其他实体可以触发它来呼叫迫击炮打击。所有触发使用类型的作用方式都相同。可被作为移除目标。"
+    },
+    {
+      "key": "0038101025",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Spread Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_flSpread</kbd> : Mortars spreading radius, bombs will spawn randomly within specified radius.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>散布半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_flSpread</kbd> : 迫击炮的散布半径，炸弹会在指定半径内随机生成。"
+    },
+    {
+      "key": "2e45e1974c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Repeat Count</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iCount</kbd> : Amount of mortars to spawn each airstrike call.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>重复次数</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">m_iCount</kbd> : 每次呼叫空袭时要生成的迫击炮数量。"
+    },
+    {
+      "key": "702fd03899",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Targeting</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">m_fControl</kbd> : Controls area of airstrike.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标定位</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">m_fControl</kbd> : 控制空袭区域。"
+    },
+    {
+      "key": "146d4c62cd",
+      "src": "<b>0 </b> : Random : Makes mortars spawn randomly within volume of func_mortar_field.",
+      "zh": "<b>0 </b> : 随机 : 使迫击炮在 func_mortar_field 的体积范围内随机生成。"
+    },
+    {
+      "key": "fd388f8fc2",
+      "src": "<b>1 </b> : Activator : Option simply force mortars to strike at '!activator' (activator of the script) e.g. when player pushed a button which fires func_mortar_field, and the 'Activator' option is selected, the mortars spawns above the player. Note that bombs will be called at '!activator' location in a moment of firing func_mortar_field, what means the '!activator' have a time to escape from within airstrike area. Another think about 'Activator' option is that '!activator' location is not important- the bombs will strike '!activator' even if it's out of volume of the func_mortar_field- the location, placement and size of this entity does not matter.",
+      "zh": "<b>1 </b> : 激活者 : 此选项仅强制迫击炮打击 '!activator'（脚本的激活者）。例如，当玩家按下一个触发 func_mortar_field 的按钮且选择了“激活者”选项时，迫击炮会在该玩家上方生成。请注意，炸弹将在触发 func_mortar_field 的那一刻被呼叫到 '!activator' 的位置，这意味着 '!activator' 有时间从空袭区域内逃出。关于“激活者”选项的另一点是，'!activator' 的位置并不重要——即使它位于 func_mortar_field 的体积（音量）之外，炸弹也会打击 '!activator'——此实体的位置、摆放和大小都无关紧要。"
+    },
+    {
+      "key": "6f5cf93a73",
+      "src": "<b>2 </b> : Table : This variant seen in Half Life single player campaign- Gordon controls the airstrike area by two momentary button, first button controls X position of mortarts, and the second button controls it's Y position. This option enables \"X Controller\" and \"Y Controller\" keyvalues. When func_mortar_field is triggered, the entity picks percentage of X and Y position (from left/top to right/bottom) of func_rot_buttons hooked to it, and converts those to X and Y sizes of this entity volume, e.g. when the left/right momentary button (X Controller) is in the far left side, and the top/bottom momentary button (Y Controlled) is in the center of the whole movement distance, the airstrike will be called at 0% X and 50% Y position of func_mortar_field.",
+      "zh": "<b>2 </b> : 表格 : 此变体见于 Half-Life 单人游戏战役——玩家戈登通过两个点动按钮控制空袭区域，第一个按钮控制迫击炮的 X 位置，第二个按钮控制其 Y 位置。此选项启用“X 控制器”和“Y 控制器”键值。当触发 func_mortar_field 时，实体会选取连接到它的 func_rot_buttons 的 X 和 Y 位置百分比（从 left/top 到 right/bottom），并将这些转换为该实体体积（音量）的 X 和 Y 尺寸。例如，当 left/right 点动按钮（X 控制器）位于最左侧，且 top/bottom 点动按钮（Y 控制器）位于整个移动距离的中央时，空袭将在 func_mortar_field 的 0% X 和 50% Y 位置处呼叫。"
+    },
+    {
+      "key": "bcb7a01c9b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>X Controller</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">m_iszXController</kbd> : The name of <a href=\"/entity-guide/momentary_rot_button\">momentary_rot_button</a> or <a href=\"/entity-guide/func_rot_button\">func_rot_button</a> to control X coordinates of mortar spawnpoint. Requires 'Table' value in \"Targeting\" key (see above).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>X 控制器</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">m_iszXController</kbd> : 用于控制迫击炮生成点 X 坐标的 <a href=\"/entity-guide/momentary_rot_button\">momentary_rot_button</a> 或 <a href=\"/entity-guide/func_rot_button\">func_rot_button</a> 的名称。需要在“目标定位”键中设为“表格”值（见上文）。"
+    },
+    {
+      "key": "ea5172f28d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Y Controller</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">m_iszYController</kbd> : The name of <a href=\"/entity-guide/momentary_rot_button\">momentary_rot_button</a> or <a href=\"/entity-guide/func_rot_button\">func_rot_button</a> to control Y coordinates of mortar spawnpoint. Requires 'Table' value in \"Targeting\" key (see above).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Y 控制器</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">m_iszYController</kbd> : 用于控制迫击炮生成点 Y 坐标的 <a href=\"/entity-guide/momentary_rot_button\">momentary_rot_button</a> 或 <a href=\"/entity-guide/func_rot_button\">func_rot_button</a> 的名称。需要在“目标定位”键中设为“表格”值（见上文）。"
+    }
+  ]
+}

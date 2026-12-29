@@ -1,0 +1,420 @@
+{
+  "page": "entity-guide/item_inventory",
+  "units": [
+    {
+      "key": "b86b8ed7d8",
+      "src": "Highly customizable item that can be stored in player inventory based on visual interface, and applies bunch of optional effects on players. Item_inventory contains a lot of trigger conditions. It's possible to make other entities require specific item, abort to have an item, force to drop item e.t.c. You can also make this item usable at player's will from inventory menu (self-activation). This is how you can implement gas masks, invincibility, speed boots, healing potions, keys to locked doors, remote controllers, capture the flag, air tanks and many more! Those entities are fully integrated with item_inventory, each including inventory related keyvalues:",
+      "zh": "高度可自定义的物品，可以存储在基于可视化界面的玩家物品栏中，并对玩家施加一系列可选效果。Item_inventory 包含大量触发条件。可以让其他实体要求特定物品、因拥有物品而中止、强制丢弃物品等等。你还可以让此物品在玩家意愿下从物品栏菜单中使用（自行激活）。这就是实现防毒面具、无敌、加速靴、治疗药水、上锁门的钥匙、遥控器、占领标记的夺旗模式、氧气瓶以及更多内容的方式！这些实体与 item_inventory 完全集成，每个都包含与物品栏相关的键值："
+    },
+    {
+      "key": "49c2c309c4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of item_inventory so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove item_inventory and stop it from respawning, also removing from inventory.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 item_inventory 的名称，以便其他实体可以触发它。只接受“开启”和“切换”触发使用类型，这会使物品被玩家 '!activator' 拾取。对此实体使用移除目标会移除 item_inventory 并阻止其重生，同时还会将其从物品栏中移除。"
+    },
+    {
+      "key": "d995dd4940",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Model</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model</kbd> : You need to specify model of item_inventory.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义模型</b></span> <kbd class=\"tooltip\" data-tooltip=\"studio\">model</kbd> : 你需要指定 item_inventory 的模型。"
+    },
+    {
+      "key": "422ce66046",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Item name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_name</kbd> : Name of the item to refer to. This is not a \"targetname\". You can trigger this item by a \"targetname\" and you can refer to this item by it's \"Item name\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>物品名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_name</kbd> : 要引用的物品名称。这不是 \"targetname\"。你可以通过 \"targetname\" 触发此物品，也可以通过其 \"物品名称\" 来引用此物品。"
+    },
+    {
+      "key": "d45d706c60",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Item group name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_group</kbd> : You can assign this item to group. You can refer to item group from other item-related keyvalues as well.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>物品组名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_group</kbd> : 你可以将此物品分配到组中。你也可以在其他与物品相关的键值中引用该物品组。"
+    },
+    {
+      "key": "2baec5a932",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Display name (HUD)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">display_name</kbd> : It's a display name of item that show up at the inventory menu window.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>显示名称 (HUD)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">display_name</kbd> : 物品的显示名称，会显示在物品栏菜单窗口中。"
+    },
+    {
+      "key": "8d3098b69f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Description (HUD)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">description</kbd> : It's a description of the item player can read at the the inventory menu window.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>描述 (HUD)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">description</kbd> : 玩家可以在物品栏菜单窗口中阅读的物品描述。"
+    },
+    {
+      "key": "88a2d92c9f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Item icon (HUD)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_icon</kbd> : Name of the sprite file to use as item hud icon. Provide the full file name and path relative to the 'sprites' directory.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>物品图标 (HUD)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_icon</kbd> : 用作物品 HUD 图标的精灵文件名。请提供完整文件名以及相对于 'sprites' 目录的路径。"
+    },
+    {
+      "key": "84dee247c4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Self-activation limit (0 = infinite)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">activate_limit</kbd> : If \"Holder:Allowed to self-activate\" is set to 'Yes', this is a number of times player can activate this item.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自行激活次数限制 (0 = 无限)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">activate_limit</kbd> : 如果“持有者：允许自行激活”设为“是”，此值表示玩家可以激活此物品的次数。"
+    },
+    {
+      "key": "f4fa1786ce",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collection limit (0 = infinite)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">collect_limit</kbd> : How many item duplicates player can hold in his inventory. '0' for no limit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>收集上限（0 = 无限）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">collect_limit</kbd> : 玩家在其物品栏中最多能持有多少个此物品的副本。“0”表示没有限制。"
+    },
+    {
+      "key": "278312f0bd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Item weight (0-100)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">weight</kbd> : Item weight. The limit for all items in inventory is '100', Over that value player cannot pick up more items.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>物品重量 (0-100)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">weight</kbd> : 物品重量。物品栏中所有物品的上限为 '100'，超过该值玩家就无法再拾取更多物品。"
+    },
+    {
+      "key": "802c134860",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: Entity target names</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">filter_targetnames</kbd> : Only enitites with given name(s) can pick up this item.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>收集：实体目标名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">filter_targetnames</kbd> : 只有具有指定名称的实体才能拾取此物品。"
+    },
+    {
+      "key": "b8b3258241",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: Entity class names</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">filter_classnames</kbd> : Optional filter. Only entities with given class(es) can pick up this item.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>收集：实体类名</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">filter_classnames</kbd> : 可选过滤。只有具有指定类名的实体才能拾取此物品。"
+    },
+    {
+      "key": "b05d235f9b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: Teams</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">filter_teams</kbd> : Optional filter. Only players that are part of given team(s) name can pick up this item.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>收集：队伍</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">filter_teams</kbd> : 可选过滤。只有属于指定队伍名称的玩家才能拾取此物品。"
+    },
+    {
+      "key": "990c10fd93",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: NPC classifications</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">filter_npc_classifications</kbd> : Optional filter. Only Monsters with given class(es) are able to pick up this item.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>收集：NPC 分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">filter_npc_classifications</kbd> : 可选过滤。只有具有指定类别的怪物才能拾取此物品。"
+    },
+    {
+      "key": "d173002bc9",
+      "src": "<b>0 </b> : No filter : Keep default.",
+      "zh": "<b>0 </b> : 无过滤 : 保持默认。"
+    },
+    {
+      "key": "cc3cee9185",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: Need item(s)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_name_required</kbd> : Name of required item(s) (held in inventory) to pick up this item.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>拾取：需要物品</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_name_required</kbd> : 拾取此物品所需的物品名称（需在物品栏中持有）。"
+    },
+    {
+      "key": "8cbd1838c8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: Need item(s) from group(s)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_group_required</kbd> : Name of group(s) (in which item(s) from player inventory belongs) required to pick up this item.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>收集：需要组内物品</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_group_required</kbd> : 拾取此物品所需的组名称（玩家物品栏中的物品所属的组）。"
+    },
+    {
+      "key": "72d8a2e39d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: Item count in group need have (0 = all)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">item_group_required_num</kbd> : Total number of items that are part of specified group(s) required to pick up this item. Specify a group names in keyvalue above.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>收集：组内需拥有的物品数量 (0 = 全部)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">item_group_required_num</kbd> : 拾取此物品所需属于指定组的物品总数。请在上方的键值中指定组名称。"
+    },
+    {
+      "key": "dfd3d03bb5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: Item(s) moved</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_name_moved</kbd> : Allow to pick up this item only when specified item_inventory wasn't relocated yet (and is not in someone's inventory).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>拾取：已移动的物品</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_name_moved</kbd> : 仅当指定的 item_inventory 尚未被重新放置时（并且不在任何人的物品栏中）才允许拾取此物品。"
+    },
+    {
+      "key": "f4135e2075",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: CAN'T have item</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_name_canthave</kbd> : Name of item(s) in player inventory that prevents from picking up this item off the ground.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>拾取：不能拥有物品</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_name_canthave</kbd> : 玩家物品栏中会阻止从地面拾取此物品的物品名称。"
+    },
+    {
+      "key": "5abdbe4c20",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: CAN'T have item from group</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_group_canthave</kbd> : Name of group(s) (in which item(s) from player inventory belongs) that prevents from picking up this item off the ground.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>收集：不能拥有组内物品</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_group_canthave</kbd> : 组名称（玩家物品栏中的物品所属的组），用于阻止从地面上拾取此物品。"
+    },
+    {
+      "key": "ca9753f984",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: Item count in group CAN'T have (0 = all)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">item_group_canthave_num</kbd> : Total number of items that are part of specified group(s) that prevents from picking up this item from a ground. Specify a group names in keyvalue above.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>拾取：组内不能拥有的物品数量 (0 = 全部)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">item_group_canthave_num</kbd> : 属于指定组、会阻止从地面拾取此物品的物品总数。请在上方键值中指定组名。"
+    },
+    {
+      "key": "30f476648e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Collect: Item(s) NOT moved</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_name_not_moved</kbd> : Allow to pick up this item only when specified entities (of item_inventory class) has been moved from it's starting position.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>收集：物品未移动（NOT）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">item_name_not_moved</kbd> : 仅当指定的实体（item_inventory 类）已从其起始位置移动时，才允许拾取此物品。"
+    },
+    {
+      "key": "86bab5d869",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Carried: Hide item (3rd person)</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">carried_hidden</kbd> : Hide item from 3rd person view. When 'No' is selected, the item model is floating above player head when equipped.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>携带时：隐藏物品（第三人称）</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">carried_hidden</kbd> : 在第三人称视角下隐藏物品。当选择“否”时，装备后物品模型会悬浮在玩家头顶上方。"
+    },
+    {
+      "key": "957e1c3c24",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Carried: Skin</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">carried_skin</kbd> : Change models' skin of carried item (only when it's not hidden).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>携带时：皮肤</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">carried_skin</kbd> : 更改携带物品的模型皮肤（仅在未隐藏时）。"
+    },
+    {
+      "key": "4449e8d31e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Carried: Body</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">carried_body</kbd> : Change models' body of carried item (only when it's not hidden).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>携带时：身体</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">carried_body</kbd> : 更改携带物品的模型身体（仅在未隐藏时）。"
+    },
+    {
+      "key": "b67264c34d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Carried: Sequence Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">carried_sequencename</kbd> : Change models' sequence of carried item (only when it's not hidden).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>携带时：序列名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">carried_sequencename</kbd> : 更改携带物品的模型序列（仅在未隐藏时）。"
+    },
+    {
+      "key": "172446e467",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Carried: Sequence Number (overrides name)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">carried_sequence</kbd> : Change models' sequence by specifying it's number.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>携带时：序列编号（覆盖名称）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">carried_sequence</kbd> : 通过指定编号来更改模型的序列。"
+    },
+    {
+      "key": "8351a77455",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Return: Wait (-1 = never)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">return_timelimit</kbd> : After this amount of time the item returns to it's starting position (when dropped somewhere else).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>归还：等待 (-1 = 永不)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">return_timelimit</kbd> : 经过这段时间后，物品会归还到其起始位置（当它被丢弃到别处时）。"
+    },
+    {
+      "key": "7248990c9b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Return: Delay respawn (materialisation)</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">return_delay_respawn</kbd> : Allows to specify if item_inventory will wait for respawn after returning to it's default position.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>归还：延迟重生（实体化）</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">return_delay_respawn</kbd> : 允许指定 item_inventory 在归还到其默认位置后是否等待重生。"
+    },
+    {
+      "key": "c79a69ead6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Holder: Hold time limit (0 = never)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">holder_timelimit</kbd> : Maximum time the item can be held on for, then it's returning if possible.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>持有者：持有时间上限（0 = 永不）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">holder_timelimit</kbd> : 物品可被持有的最长时间，之后若有可能就会归还。"
+    },
+    {
+      "key": "3813c697be",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Holder: Delay between self-activations (0 = none)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">holder_time_activate_wait</kbd> : If 'Holder:Allowed to self-activate' is set to 'Yes', this is a delay between which player can activate this item.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>持有者：自行激活之间的延迟 (0 = 无)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">holder_time_activate_wait</kbd> : 如果“持有者：允许自行激活”设为“是”，此值表示玩家两次激活此物品之间的延迟。"
+    },
+    {
+      "key": "e510549b83",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Holder: Wearing out trigger time (0 = none)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">holder_time_wearout</kbd> : Time before \"Holder: Hold time limit\" reach it's limit to trigger target specified in \"Target: On wearing out\" keyvalue. If you set it to e.g. 4, it will trigger a target 4 seconds before this item's \"Holder: Hold time limit\" ends. It's useful if you want to trigger a sound or a <a href=\"/entity-guide/game_text\">game_text</a> informing player that item will be worn out soon. Example: player picked up power-up which have \"Holder: Hold time limit\" set to 10, and \"Holder: Wearing out trigger time\" to 3, so 3 seconds before item is removed from player (in other words, before \"Holder: Hold time limit\" ends) game_text specified in \"Target: On wearing out\" is triggered with message \"Warning! 3 seconds for buff to end!\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>持有者：磨损触发时间（0 = 无）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">holder_time_wearout</kbd> : 在“持有者：持有时间上限”到达极限前多久触发“目标：磨损时”键值中指定的目标。例如，将其设为 4，它会在该物品的“持有者：持有时间上限”结束前 4 秒触发目标。如果你想触发音效或 <a href=\"/entity-guide/game_text\">game_text</a> 来通知玩家物品即将磨损，这会很有用。示例：玩家拾取了一个强化物品，其“持有者：持有时间上限”设为 10，“持有者：磨损触发时间”设为 3；那么在物品从玩家身上移除前 3 秒（换句话说，在“持有者：持有时间上限”结束前），“目标：磨损时”中指定的 game_text 会被触发，并显示消息“警告！增益效果还有 3 秒结束！”。"
+    },
+    {
+      "key": "f77b486e79",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Holder: Allowed to self-activate</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">holder_can_activate</kbd> : Set it to 'Yes' allows players to activate this item by themselves from inventory menu.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>持有者：允许自身激活</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">holder_can_activate</kbd> : 将其设为“是”后，玩家可以从物品栏菜单中自行激活此物品。"
+    },
+    {
+      "key": "33f4303c2c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Holder: Hold time limit doesn't start until item activated</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">holder_timelimit_wait_until_activated</kbd> : If set to 'Yes', hold time limit doesn't start until item is activated by player through inventory menu.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>持有者：持有时间限制直到物品被激活才开始</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">holder_timelimit_wait_until_activated</kbd> : 若设为“是”，则持有时间限制直到玩家通过物品栏菜单激活物品后才开始计时。"
+    },
+    {
+      "key": "9960e87df2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Holder: Allowed to drop</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">holder_can_drop</kbd> : Determines whenever item can be dropped manually by player from within inventory menu.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>持有者：允许丢弃</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">holder_can_drop</kbd> : 决定玩家是否可以在物品栏菜单中手动丢弃物品。"
+    },
+    {
+      "key": "6f097dd193",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Holder: Keep item on death</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">holder_keep_on_death</kbd> : Self-explanatory. Note that player will lost this item after respawn if keyvalue below isn't set to 'Yes'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>持有者：死亡时保留物品</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">holder_keep_on_death</kbd> : 不言自明。请注意，如果下方的键值未设为“是”，玩家将在重生后失去此物品。"
+    },
+    {
+      "key": "6ba450f888",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Holder: Keep item on respawn</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">holder_keep_on_respawn</kbd> : Self-explanatory. Remember that player can also lose his item on death, if \"Keep item on death\" is set to 'No', the player won't keep this item.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>持有者：重生时保留物品</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">holder_keep_on_respawn</kbd> : 不言自明。请记住，玩家也可能在死亡时失去其物品；如果“死亡时保留物品”设为“否”，玩家就不会保留此物品。"
+    },
+    {
+      "key": "d3a96e6f15",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On collect (self)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_collect</kbd> : Trigger specified target(s) when item is successfully collected (uses 'Toggle' trigger state). Player who collected it is passed as the '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：拾取时（自身）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_collect</kbd> : 当物品成功被拾取时触发指定目标（使用“切换”触发状态）。拾取了该物品的玩家会作为 '!activator' 传入。"
+    },
+    {
+      "key": "4e4bec2055",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On collect (team)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_collect_team</kbd> : Same as above, but passes whole team (in which player belongs, including this player) as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：收集时（队伍）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_collect_team</kbd> : 与上文相同，但传入整个队伍（玩家所属的队伍，包括该玩家）为 '!activator'。"
+    },
+    {
+      "key": "105740ca6a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On collect (others)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_collect_other</kbd> : Same as above, but passes everyone else but player as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：收集时（其他）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_collect_other</kbd> : 与上文相同，但传入除该玩家以外的所有人为 '!activator'。"
+    },
+    {
+      "key": "04eedf833a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On can't collect (self)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_collect</kbd> : Trigger specified target(s) when item collecting attempt failed (uses 'Toggle' trigger state). Player who failed to collect item is passed as the '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：无法收集时（自身）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_collect</kbd> : 当尝试收集物品失败时触发指定的目标（使用“切换”触发状态）。收集失败的玩家会作为 '!activator' 传入。"
+    },
+    {
+      "key": "ef7207aff9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On can't collect (team)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_collect_team</kbd> : Same as above, but passes whole team (in which player belongs, including this player) as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：无法拾取时（队伍）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_collect_team</kbd> : 与上文相同，但会将整个队伍（该玩家所属的队伍，包括该玩家本人）作为 '!activator' 传入。"
+    },
+    {
+      "key": "e15fe8617b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On can't collect (others)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_collect_other</kbd> : Same as above, but passes everyone else but player as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：无法拾取时（他人）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_collect_other</kbd> : 与上文相同，但会将除该玩家以外的所有其他对象作为 '!activator' 传入。"
+    },
+    {
+      "key": "34771fb98a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On drop (self)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_drop</kbd> : Trigger specified target(s) when item is dropped (uses 'Toggle' trigger state). Player who dropped it is passed as the '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：丢弃时（自身）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_drop</kbd> : 当物品被丢弃时触发指定的目标（使用“切换”触发状态）。丢弃它的玩家会作为 '!activator' 传入。"
+    },
+    {
+      "key": "26beabf1f5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On drop (team)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_drop_team</kbd> : Same as above, but passes whole team (in which player belongs, including this player) as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：丢弃时（队伍）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_drop_team</kbd> : 与上文相同，但传入整个队伍（玩家所属的队伍，包括该玩家）为 '!activator'。"
+    },
+    {
+      "key": "f37b1b24aa",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On drop (others)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_drop_other</kbd> : Same as above, but passes everyone else but player as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：丢弃时（他人）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_drop_other</kbd> : 与上文相同，但会将除该玩家以外的所有其他对象作为 '!activator' 传入。"
+    },
+    {
+      "key": "bc3841d81c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On can't drop (self)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_drop</kbd> : Trigger specified target(s) when item is drop failed (uses 'Toggle' trigger state). Player who failed dropping item it is passed as the '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：无法丢弃时（自身）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_drop</kbd> : 当物品丢弃失败时触发指定目标（使用“切换”触发状态）。丢弃物品失败的玩家会作为 '!activator' 传入。"
+    },
+    {
+      "key": "59786b2b1d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On can't drop (team)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_drop_team</kbd> : Same as above, but passes whole team (in which player belongs, including this player) as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：无法丢弃时（队伍）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_drop_team</kbd> : 与上文相同，但传入整个队伍（玩家所属的队伍，包括该玩家）为 '!activator'。"
+    },
+    {
+      "key": "46f09254d8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On can't drop (others)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_drop_other</kbd> : Same as above, but passes everyone else but player as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：无法丢弃时（其他）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_drop_other</kbd> : 与上文相同，但传入除该玩家以外的所有人为 '!activator'。"
+    },
+    {
+      "key": "5ab52edfec",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On self-activate (self)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_activate</kbd> : Trigger specified target(s) when player activate item from inventory menu, only if \"Allowed to self-activate\" is set to 'Yes' (uses 'Toggle' trigger state). Player who activated it is passed as the '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：自行激活时（自身）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_activate</kbd> : 当玩家从物品栏菜单激活物品时触发指定的目标，仅当“允许自行激活”设为“是”时生效（使用“切换”触发状态）。激活它的玩家会作为 '!activator' 传入。"
+    },
+    {
+      "key": "63ec50bc1c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On self-activate (team)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_activate_team</kbd> : Same as above, but passes whole team (in which player belongs, including this player) as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：自行激活时（队伍）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_activate_team</kbd> : 与上文相同，但传入整个队伍（玩家所属的队伍，包括该玩家）为 '!activator'。"
+    },
+    {
+      "key": "d29c972dd8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On self-activate (others)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_activate_other</kbd> : Same as above, but passes everyone else but player as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：自身激活时（他人）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_activate_other</kbd> : 与上文相同，但会将除该玩家以外的所有其他对象作为 '!activator' 传入。"
+    },
+    {
+      "key": "a74d2068b4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On can't self-activate (self)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_activate</kbd> : If \"Allowed to self-activate\" is set to 'Yes' and item activation limit hit 0, this is a target to trigger when player attempts to activate it again (uses 'Toggle' trigger state). Player who failed it is passed as the '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：无法自行激活时（自身）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_activate</kbd> : 如果“允许自行激活”设为“是”且物品激活次数限制已达到 0，则这是玩家再次尝试激活时触发的目标（使用“切换”触发状态）。尝试失败的玩家会作为 '!activator' 传入。"
+    },
+    {
+      "key": "302f9cfd6b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On can't self-activate (team)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_activate_team</kbd> : Same as above, but passes whole team (in which player belongs, including this player) as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：无法自行激活时（队伍）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_activate_team</kbd> : 与上文相同，但传入整个队伍（玩家所属的队伍，包括该玩家）为 '!activator'。"
+    },
+    {
+      "key": "b496bc6251",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On can't self-activate (others)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_activate_other</kbd> : Same as above, but passes everyone else but player as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：无法自行激活时（其他）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_cant_activate_other</kbd> : 与上文相同，但传入除该玩家以外的所有人为 '!activator'。"
+    },
+    {
+      "key": "3bd7288c8f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On use by trigger (self)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_use</kbd> : Trigger specified target(s) when item is used by trigger (uses 'Toggle' trigger state). Player is passed as the 'activator!'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：被触发使用时（自身）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_use</kbd> : 当物品被触发使用时触发指定的目标（使用“切换”触发状态）。玩家会作为 '!activator' 传入。"
+    },
+    {
+      "key": "8c00e679e5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On use by trigger (team)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_use_team</kbd> : Same as above, but passes whole team (in which player belongs, including this player) as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：被触发使用时（队伍）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_use_team</kbd> : 与上文相同，但传入整个队伍（玩家所属的队伍，包括该玩家）为 '!activator'。"
+    },
+    {
+      "key": "f53bd1be42",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On use by trigger (others)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_use_other</kbd> : Same as above, but passes everyone else but player as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：被触发使用时（他人）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_use_other</kbd> : 与上文相同，但会将除该玩家以外的所有其他对象作为 '!activator' 传入。"
+    },
+    {
+      "key": "bb3a34d12b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On wearing out (self)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_wearing_out</kbd> : Trigger specified target(s) when item's \"Wearing out trigger time\" ends (which must be greater than 0 but less than \"Holder: Hold time limit\" value), see \"Holder: Wearing out trigger time\" above for more info (uses 'Toggle' trigger state). Player who owns this item is passed as the '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：磨损耗尽时（自身）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_wearing_out</kbd> : 当物品的“磨损触发时间”结束时触发指定的目标（该时间必须大于 0 且小于“持有者：持有时间限制”的值），更多信息请参见上方的“持有者：磨损触发时间”（使用“切换”触发状态）。拥有此物品的玩家会作为 '!activator' 传入。"
+    },
+    {
+      "key": "8857d80c2c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On wearing out (team)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_wearing_out_team</kbd> : Same as above, but passes whole team (in which player belongs, including this player) as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：磨损耗尽时（队伍）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_wearing_out_team</kbd> : 与上文相同，但传入整个队伍（玩家所属的队伍，包括该玩家）为 '!activator'。"
+    },
+    {
+      "key": "23ef903105",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On wearing out (others)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_wearing_out_other</kbd> : Same as above, but passes everyone else but player as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：磨损耗尽时（其他）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_wearing_out_other</kbd> : 与上文相同，但传入除该玩家以外的所有人为 '!activator'。"
+    },
+    {
+      "key": "55d3b337c0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On return (self)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_return</kbd> : Trigger specified target(s) when item returns to it's starting position (uses 'Toggle' trigger state).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：归还时（自身）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_return</kbd> : 当物品归还到其起始位置时触发指定的目标（使用“切换”触发状态）。"
+    },
+    {
+      "key": "4f3960850c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On return (team)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_return_team</kbd> : Same as above, but passes whole team (in which player belongs, including this player) as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：归还时（队伍）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_return_team</kbd> : 与上文相同，但传入整个队伍（玩家所属的队伍，包括该玩家）为 '!activator'。"
+    },
+    {
+      "key": "b63e469351",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On return (other)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_return_other</kbd> : Same as above, but passes everyone else but player as '!activator'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：归还时（其他）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_return_other</kbd> : 与上文相同，但传入除该玩家以外的所有人为 '!activator'。"
+    },
+    {
+      "key": "e706a52200",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On materialise after return</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_materialise</kbd> : Trigger specified target when item gets materialised after a drop or return (uses 'Toggle' trigger state).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：归还后实体化时</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_materialise</kbd> : 当物品在丢弃或归还后实体化时触发指定目标（使用“切换”触发状态）。"
+    },
+    {
+      "key": "b08fd682d1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target: On destroy</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_destroy</kbd> : Trigger specified target when item gets destroyed by environment (uses 'Toggle' trigger state).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标：销毁时</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target_on_destroy</kbd> : 当物品被环境销毁时触发指定的目标（使用“切换”触发状态）。"
+    },
+    {
+      "key": "307ef96611",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Wait until item is self-activated?</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effects_wait_until_activated</kbd> : If \"Allowed to self-activate\" is set to 'Yes', this will determine if effects should be applied only when player activate an item from inventory menu.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：等待物品被自行激活？</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effects_wait_until_activated</kbd> : 如果“允许自行激活”设为“是”，此项将决定是否仅在玩家从物品栏菜单激活物品时才应用效果。"
+    },
+    {
+      "key": "2750cccece",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Permanent? (Until respawn)</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effects_permanent</kbd> : Specify if effects below effect applied on player are permanent ('Yes') or temporary ('No'). If option 'No' is chosen, the effects ends after \"Holder: Hold Time Limit\" is hit, and if 'Yes' is selected, effect ends after respawn.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：永久？（直到重生）</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effects_permanent</kbd> : 指定下方应用于玩家的效果是永久的（“是”）还是临时的（“否”）。如果选择“否”，效果会在达到“持有者：持有时间限制”后结束；如果选择“是”，效果会在重生后结束。"
+    },
+    {
+      "key": "84ee471cff",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Glow shell color (R G B)</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">effect_glow</kbd> : Color of glow shell effect to apply. '0 0 0' for none.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：辉光壳层颜色 (R G B)</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">effect_glow</kbd> : 要应用的辉光壳层效果颜色。'0 0 0' 表示无。"
+    },
+    {
+      "key": "47df3026b0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Block weapons</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_block_weapons</kbd> : Prevent player from using weapons ('Yes'/'No').",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：阻止使用武器</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_block_weapons</kbd> : 阻止玩家使用武器（“是”/“否”）。"
+    },
+    {
+      "key": "108ba08c7e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Invulnerable</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_invulnerable</kbd> : Makes player invulnerable ('Yes'/'No').",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：无敌</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_invulnerable</kbd> : 使玩家无敌（“是”/“否”）。"
+    },
+    {
+      "key": "6fd47290e1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Invisible</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_invisible</kbd> : Makes player invisible (for enemies) ('Yes'/'No').",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：不可见</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_invisible</kbd> : 使玩家不可见（对敌人而言）（“是”/“否”）。"
+    },
+    {
+      "key": "70ddac8ffe",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Non-solid</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_nonsolid</kbd> : Makes player not-solid for different dynamic objects ('Yes'/'No').",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：非固体</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">effect_nonsolid</kbd> : 使玩家对不同动态物体而言不具固体性（“是”/“否”）。"
+    },
+    {
+      "key": "51cc3c0db2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Time before drown (seconds)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_respiration</kbd> : Additional amount of time before drown (can be negative!).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：溺水前的时间（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_respiration</kbd> : 溺水前额外增加的时间（可以为负！）。"
+    },
+    {
+      "key": "011bffa178",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Friction modifier (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_friction</kbd> : Percent of friction to change on player.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：摩擦力修正 (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_friction</kbd> : 要改变玩家摩擦力的百分比。"
+    },
+    {
+      "key": "7ab4081571",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Gravity modifier (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_gravity</kbd> : Percent of gravity to change on player.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：重力修正 (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_gravity</kbd> : 要改变玩家重力的百分比。"
+    },
+    {
+      "key": "bcbfad4a0a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Speed modifier (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_speed</kbd> : Percent of speed to change on player. Weapon_minigun does not affect this value.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：速度修正 (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_speed</kbd> : 要更改的玩家速度百分比。Weapon_minigun 不影响此值。"
+    },
+    {
+      "key": "44376b5a3c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Effects: Damage modifier (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_damage</kbd> : Player damage modifier in percent.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>效果：伤害修正 (%)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">effect_damage</kbd> : 玩家伤害修正，以百分比表示。"
+    },
+    {
+      "key": "9fa4175be4",
+      "src": "Use semicolon ';' to separate multiple item/target/group names in filters and conditions.",
+      "zh": "使用分号 ';' 分隔过滤器和条件中的多个 item/target/group 名称。"
+    },
+    {
+      "key": "5eb15b4aff",
+      "src": "If both 'TOUCH only' and 'USE only' flags are selected, the item can only be collected by trigger, but only if player is the !activator.",
+      "zh": "如果“仅 TOUCH”和“仅 USE”标记都被选中，物品只能通过触发来收集，并且仅当玩家是激活者（!activator）时才可收集。"
+    },
+    {
+      "key": "e6d4cd9925",
+      "src": "You can specify a group of affected players in all trigger fields making it possible to have different action for different players.",
+      "zh": "你可以在所有触发字段中指定一组受影响的玩家，从而为不同玩家设置不同的动作。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/trigger_transition",
+  "units": [
+    {
+      "key": "7a3ddbb43d",
+      "src": "Obsolete in Sven Co-op. This entity controlled which entities move to the next map in a level transition in Half-Life.",
+      "zh": "在 Sven Co-op 中已废弃。在 Half-Life 中，此实体用于控制地图过渡时哪些实体会移动到下一张地图。"
+    },
+    {
+      "key": "b1ea6762dd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_transition so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_transition 的名称，以便其他实体触发它。"
+    }
+  ]
+}

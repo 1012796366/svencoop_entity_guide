@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/trigger_autosave",
+  "units": [
+    {
+      "key": "df23f7f0f3",
+      "src": "Obsolete in Sven Co-op. Used in Half-Life to create auto-save.",
+      "zh": "在 Sven Co-op 中已过时。在 Half-Life 中曾用于创建自动存档。"
+    },
+    {
+      "key": "c6e4dfb0d1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_autosave so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_autosave 的名称，使其他实体可以触发它。"
+    },
+    {
+      "key": "c50fc539d4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) locks this trigger_autosave. If master is specified the trigger_autosave will be disabled and it will not save the game. When <a href=\"/entity-guide/multisource\">multisource</a> entity is triggered/being triggering by all possible inputs, the trigger_autosave will be unlocked. When <a href=\"/entity-guide/multisource\">multisource</a> lost at least one input signal, the entities becomes locked again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : （暂时）锁定此 trigger_autosave 的 <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称。若指定了主控，则 trigger_autosave 将被禁用，不会保存游戏。当 <a href=\"/entity-guide/multisource\">multisource</a> 实体被所有可能的输入触发（triggered/being）时，trigger_autosave 将被解锁。当 <a href=\"/entity-guide/multisource\">multisource</a> 失去至少一个输入信号时，这些实体将再次被锁定。"
+    }
+  ]
+}

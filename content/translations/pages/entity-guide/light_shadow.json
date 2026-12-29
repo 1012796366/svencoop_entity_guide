@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/light_shadow",
+  "units": [
+    {
+      "key": "f7f79f94f9",
+      "src": "Allows mapper to toggle shadows among all toggleable/killable entities that cast shadows. Best effect when using among light_bounce. To use this entity place it anywhere on the map and set it's target to entity that will appear/disappear dynamically in-game. Targeting light_shadow will toggle the shadows. Note that entity need to have 'Opaque' selected in \"ZHLT Lightflags\" to cast a shadow. Does not support multiple or switchable light_environments.",
+      "zh": "允许地图制作者在所有会投射阴影的 toggleable/killable 实体之间切换阴影。与 light_bounce 搭配使用时效果最佳。要使用此实体，请将其放置在地图上的任意位置，并将其目标设为将在游戏内动态 appear/disappear 的实体。将目标设为 light_shadow 会切换阴影。请注意，实体需要在“ZHLT 光照标记”中选中“不透明”才能投射阴影。不支持多个或可切换的 light_environments。"
+    },
+    {
+      "key": "b71a36d788",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target solid entity</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Target solid entity that casted shadows will be toggled.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标固体实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 其投射的阴影将被切换的目标固体实体。"
+    },
+    {
+      "key": "93250e95c8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of light_shadow so other entities can trigger it to toggle shadows on \"Target solid entity\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 light_shadow 的名称，使其他实体可以触发它来切换“目标固体实体”上的阴影。"
+    },
+    {
+      "key": "26ab615d45",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Appearance (no name allowed)</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">style</kbd> : Not tested for light_shadow.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>外观（不允许名称）</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">style</kbd> : 未在 light_shadow 中测试。"
+    },
+    {
+      "key": "f94ba3f65d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Appearance</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pattern</kbd> : Not tested for light_shadow.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义外观</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pattern</kbd> : 未在 light_shadow 中测试。"
+    },
+    {
+      "key": "f74ec89df6",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Initially dark</span> : Shadows starts turned ON at start (should be reverted to light_shadow at start). Make sure this is selected when the brush is visible at start.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Initially dark</span> : 阴影在开始时处于 ON 状态（开始时应当恢复为 light_shadow）。当笔刷在开始时可见时，请确保选中此项。"
+    }
+  ]
+}

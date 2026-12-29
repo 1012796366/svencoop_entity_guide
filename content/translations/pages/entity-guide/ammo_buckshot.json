@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/ammo_buckshot",
+  "units": [
+    {
+      "key": "a00588a819",
+      "src": "Provides 12 buckshots for <a href=\"/entity-guide/weapon_shotgun\">weapon_shotgun</a> (Shotgun). Maximum in supply: 125",
+      "zh": "为 <a href=\"/entity-guide/weapon_shotgun\">weapon_shotgun</a>（霰弹枪）提供 12 发霰弹。补给上限：125"
+    },
+    {
+      "key": "82622b2909",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of ammo_buckshot so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ammo_buckshot and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 ammo_buckshot 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，触发时物品由玩家 '!activator' 拾取。使用 killtarget 移除此实体将移除 ammo_buckshot 并使其停止重生。"
+    },
+    {
+      "key": "845c30e504",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in ammo_buckshot.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 ammo_buckshot 中不起作用。"
+    },
+    {
+      "key": "db6e73b4a8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay Before Trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Non-functional in ammo_buckshot.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 在 ammo_buckshot 中不起作用。"
+    },
+    {
+      "key": "a8b92d1c00",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in ammo_buckshot.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 ammo_buckshot 中不起作用。"
+    }
+  ]
+}

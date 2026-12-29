@@ -1,0 +1,160 @@
+{
+  "page": "entity-guide/trigger_cameratarget",
+  "units": [
+    {
+      "key": "c62895f275",
+      "src": "A brush-based entity you can click on using the mouse cursor function of the <a href=\"/entity-guide/trigger_camera\">trigger_camera</a>.",
+      "zh": "一种基于笔刷的实体，你可以使用 <a href=\"/entity-guide/trigger_camera\">trigger_camera</a> 的鼠标光标功能单击它。"
+    },
+    {
+      "key": "669bbdb983",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_cameratarget so other entities can trigger it to enable or disable camera target. Depending on trigger use-type: 'On'- enable camera target, 'Toggle'- toggle camera target, 'Off'- disable camera target. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_cameratarget 的名称，以便其他实体可以触发它来启用或禁用摄像机目标。取决于触发使用类型：“开启”——启用摄像机目标，“切换”——切换摄像机目标，“关闭”——禁用摄像机目标。可被作为移除目标。"
+    },
+    {
+      "key": "51368d51a7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Left Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_0_0</kbd> : Perform selected action when this entity is clicked with left mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>左键单击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_0_0</kbd> : 用鼠标左键单击此实体时执行所选动作。"
+    },
+    {
+      "key": "08d0d0e958",
+      "src": "<b>1 </b> : Trigger Off : Triggers target specified in \"Click Target\" with 'Off' use-type.",
+      "zh": "<b>1 </b> : 以关闭触发 : 以“关闭”使用类型触发“单击目标”中指定的目标。"
+    },
+    {
+      "key": "33e807f158",
+      "src": "<b>2 </b> : Trigger On : Triggers target specified in \"Click Target\" with 'On' use-type.",
+      "zh": "<b>2 </b> : 以开启触发 : 以“开启”使用类型触发“单击目标”中指定的目标。"
+    },
+    {
+      "key": "150821ada9",
+      "src": "<b>3 </b> : Trigger Toggle : Triggers target specified in \"Click Target\" with 'Toggle' use-type.",
+      "zh": "<b>3 </b> : 以切换触发 : 以“切换”使用类型触发“单击目标”中指定的目标。"
+    },
+    {
+      "key": "2e0dd83276",
+      "src": "<b>4 </b> : Remove : Remove target specified in \"Click Target\".",
+      "zh": "<b>4 </b> : 移除 : 移除“单击目标”中指定的目标。"
+    },
+    {
+      "key": "bf4952adb9",
+      "src": "<b>5 </b> : Hurt : Deal a damage to target specified in \"Click Target\" by amount specified in \"Click Param\".",
+      "zh": "<b>5 </b> : 伤害 : 按“单击参数”中指定的数值对“单击目标”中指定的目标造成伤害。"
+    },
+    {
+      "key": "a0cf219332",
+      "src": "<b>6 </b> : Heal : Heal a target specified in \"Click Target\" by amount specified in \"Click Param\".",
+      "zh": "<b>6 </b> : 治疗 : 按“单击参数”中指定的量治疗“单击目标”中指定的目标。"
+    },
+    {
+      "key": "d4d20cf450",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Left Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_0_0</kbd> : Block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>左键单击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_0_0</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。"
+    },
+    {
+      "key": "dbec742829",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Left Click Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_0_0</kbd> : Entity to trigger with specified action and parameter.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>左键单击目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_0_0</kbd> : 要使用指定动作和参数触发的实体。"
+    },
+    {
+      "key": "524d50d993",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Right Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_1_0</kbd> : Perform selected action when this entity is clicked with right mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>右键单击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_1_0</kbd> : 用鼠标右键单击此实体时执行所选动作。"
+    },
+    {
+      "key": "2b15a0f100",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Right Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_1_0</kbd> : Block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>右键单击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_1_0</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。"
+    },
+    {
+      "key": "9655c7f5c3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Right Click Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_1_0</kbd> : Entity to trigger with specified action and parameter.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>右键单击目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_1_0</kbd> : 要使用指定动作和参数触发的实体。"
+    },
+    {
+      "key": "e69a3a0e42",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Third Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_2_0</kbd> : Perform selected action when this entity is clicked with middle mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>中键单击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_2_0</kbd> : 用鼠标中键单击此实体时执行所选动作。"
+    },
+    {
+      "key": "918918ad8f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Third Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_2_0</kbd> : Block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>中键单击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_2_0</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。"
+    },
+    {
+      "key": "56ca5e6586",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Third Click Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_2_0</kbd> : Entity to trigger with specified action and parameter.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>中键单击目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_2_0</kbd> : 要使用指定动作和参数触发的实体。"
+    },
+    {
+      "key": "01ee96f22f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Left Double Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_0_1</kbd> : Perform selected action when this entity is double-clicked with left mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>左键双击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_0_1</kbd> : 用鼠标左键双击此实体时执行所选动作。"
+    },
+    {
+      "key": "d899c8b051",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Left Double Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_0_1</kbd> : Block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>左键双击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_0_1</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。"
+    },
+    {
+      "key": "560ff959ea",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Left Double Click Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_0_1</kbd> : Entity to trigger with specified action and parameter.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>左键双击目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_0_1</kbd> : 要使用指定动作和参数触发的实体。"
+    },
+    {
+      "key": "e03c5e87e4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Right Double Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_1_1</kbd> : Perform selected action when this entity is double-clicked with right mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>右键双击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_1_1</kbd> : 用鼠标右键双击此实体时执行所选动作。"
+    },
+    {
+      "key": "1b179c23bd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Right Double Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_1_1</kbd> : Block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>右键双击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_1_1</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。"
+    },
+    {
+      "key": "ada13eab54",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Right Double Click Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_1_1</kbd> : Entity to trigger with specified action and parameter.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>右键双击目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_1_1</kbd> : 要使用指定动作和参数触发的实体。"
+    },
+    {
+      "key": "1da66c1cf3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Third Double Click Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_2_1</kbd> : Perform selected action when this entity is double-clicked with middle mouse button.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>中键双击动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_action_2_1</kbd> : 用鼠标中键双击此实体时执行所选动作。"
+    },
+    {
+      "key": "5a0e032b2e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Third Double Click Block Drag Repeating Action</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_2_1</kbd> : Block a repeating action from firing when a mouse button is held down then moved about whilst held, e.g. constantly triggering a door open/close just by holding a mouse button and jittering movement a bit.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>中键双击阻止拖拽重复动作</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">mouse_block_drag_2_1</kbd> : 当鼠标按键被按住并在此状态下移动时，阻止重复动作触发，例如仅仅按住鼠标按键并稍微晃动鼠标，就会不断触发一扇门的 open/close。"
+    },
+    {
+      "key": "85de3f5e48",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Third Double Click Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_2_1</kbd> : Entity to trigger with specified action and parameter.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>中键双击目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_target_2_1</kbd> : 要使用指定动作和参数触发的实体。"
+    },
+    {
+      "key": "a59d94be7e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Mouse Digital Action Reset Time</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_digital_action_reset</kbd> : Change the wait/reset time between each digital mouse action, though there is still a minimum of 0.01 (10ms). Digital mouse action including clicking, double-clicking and wheel up/down. This doesn't apply to analogue actions, being moving or dragging.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>鼠标数字动作重置时间</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mouse_digital_action_reset</kbd> : 更改每次数字鼠标动作之间的 wait/reset 时间，不过最小值仍为 0.01（10ms）。数字鼠标动作包括单击、双击和滚轮 up/down. 这不适用于移动或拖动等模拟动作。"
+    },
+    {
+      "key": "52fc43fcf8",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Invisible</span> : All brushes of this entity are invisible- can still be clicked, have collision, it's not visible, bullets can be shot through it (just like in the 'CLIP' brushes), but any other projectiles can't (like grenades, spore grenades, hornets e.t.c.).",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Invisible</span> : 此实体的所有笔刷都是不可见的——仍然可以被点击、具有碰撞，只是不可见；子弹可以穿过它（就像在 'CLIP' 笔刷中一样），但任何其他投射物都不能穿过（如手榴弹、孢子手榴弹、黄蜂等）。"
+    },
+    {
+      "key": "2e8ca9ff35",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Off</span> : Disable entity at map start so trigger_cameratarget} need to be triggered in order to be usable.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Start Off</span> : 在地图开始时禁用实体，因此需要触发 trigger_cameratarget 后才能使用。"
+    },
+    {
+      "key": "7341fa3400",
+      "src": "It's only trigger entity that can be visible in-game.",
+      "zh": "它是唯一可以在游戏内可见的触发实体。"
+    },
+    {
+      "key": "825be00500",
+      "src": "All double click actions doesn't work properly.",
+      "zh": "所有双击动作都无法正常工作。"
+    }
+  ]
+}

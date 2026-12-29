@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sven Co-op 实体指南 · 双语翻译工作台</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231b2a3a'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%239fc5e8' font-family='sans-serif'%3E%E8%AF%91%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./studio.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">译</div>
+      <div class="brand-text">
+        <h1>Sven Co-op 实体指南 · 双语翻译工作台</h1>
+        <p>对照原文校对译文 · 静态页面 + 本地目录读写，无需后端</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button id="btnSidebar" class="btn ghost mobile-only" type="button">页面</button>
+      <span class="stat" title="已翻译单元 / 总单元">已译 <b id="statTranslated">–</b>/<b id="statUnits">–</b></span>
+      <span class="stat warn" id="statDirtyWrap" title="本次尚未保存的修改">未保存 <b id="statDirty">0</b></span>
+      <button id="btnDiscard" class="btn ghost" type="button" disabled>丢弃修改</button>
+      <button id="btnConnect" class="btn primary" type="button">连接翻译目录</button>
+      <button id="btnSave" class="btn success" type="button" disabled>保存到磁盘</button>
+      <button id="btnExport" class="btn" type="button" disabled>导出更改 ZIP</button>
+      <button id="btnHelp" class="btn ghost" type="button">使用说明</button>
+    </div>
+  </header>
+
+  <div id="statusStrip" class="status-strip">
+    <span class="dot" id="connDot"></span>
+    <span id="connText">未连接翻译目录：修改会先暂存在浏览器本地草稿，连接后即可写回 <code>content/translations/</code></span>
+    <button id="btnReconnect" class="link-btn" type="button" hidden>重新授权</button>
+    <button id="btnReload" class="link-btn" type="button" style="margin-left:auto">刷新数据</button>
+  </div>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <input id="pageFilter" type="search" placeholder="筛选页面…" autocomplete="off" />
+        <div class="group-tabs" id="groupTabs">
+          <button type="button" data-group="all" class="active">全部</button>
+          <button type="button" data-group="site">站点</button>
+          <button type="button" data-group="guide">专题</button>
+          <button type="button" data-group="entity">实体</button>
+        </div>
+      </div>
+      <nav class="page-list" id="pageList" aria-label="页面列表"></nav>
+      <div class="sidebar-foot">
+        <button class="ui-link" id="openUiStrings" type="button">界面零散文本 <span id="uiCount">–</span></button>
+        <a class="guide-link" id="openGuideLink" href="#" target="_blank" rel="noopener">在指南中查看本页 ↗</a>
+      </div>
+    </aside>
+
+    <main class="main" id="main">
+      <div class="toolbar">
+        <div class="searchbox">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="globalSearch" type="search" placeholder="全文搜索：英文原文 / 中文译文 / 单元 key…" autocomplete="off" spellcheck="false" />
+          <button id="clearSearch" class="clear-btn" type="button" hidden aria-label="清空搜索">×</button>
+        </div>
+        <label class="check"><input type="checkbox" id="onlyDirty" /> 仅看本次修改</label>
+        <span id="resultInfo" class="result-info"></span>
+      </div>
+      <div id="pageEditorPanel" class="page-editor-panel" hidden></div>
+      <div id="pageHeader" class="page-header"></div>
+      <div id="unitList" class="unit-list"></div>
+      <div id="uiPanel" class="ui-panel" hidden></div>
+      <div id="loadMoreWrap" class="load-more" hidden>
+        <button id="btnLoadMore" class="btn" type="button">显示更多</button>
+        <span id="loadMoreInfo"></span>
+      </div>
+      <div id="emptyState" class="empty-state" hidden></div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <div id="helpModal" class="modal" hidden>
+    <div class="modal-backdrop" data-close="help"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+      <div class="modal-head">
+        <h2 id="helpTitle">使用说明</h2>
+        <button class="modal-close" type="button" data-close="help" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body">
+        <h3>1. 这里编辑的是什么？</h3>
+        <p>译文源数据位于仓库的 <code>content/translations/</code>：</p>
+        <ul>
+          <li><code>shared.json</code>：被多个页面复用的共享译文（例如通用键值、渲染选项），改一处全站生效。</li>
+          <li><code>pages/**/*.json</code>：只出现在某个页面的译文，文件路径与页面一一对应。</li>
+          <li><code>ui-strings.json</code>：左侧「界面零散文本」中的按钮/音效名等短文本。</li>
+        </ul>
+        <h3>2. 如何修改译文？</h3>
+        <ul>
+          <li><strong>两种编辑方式</strong>：每个页面右上角可切换<strong>「逐条翻译」</strong>与<strong>「页面编辑模式」</strong>。逐条翻译按译文单元校对（实时校验、共享单元一处改全站生效）；页面编辑模式则像在真实页面上直接改每一段。</li>
+          <li>每个单元左侧是<strong>英文原文</strong>，右侧上方是当前<strong>中文译文预览</strong>，下方是<strong>可编辑的分段文本</strong>。</li>
+          <li>直接点击可编辑文字即可修改；灰色小块（HTML 标签、<code>&lt;kbd&gt;</code> 键值名、实体类名、标记名等）不可编辑，会被原样保留。点击标签可查看原始 HTML。</li>
+          <li>需要整段修改 HTML 时，点单元右上角「高级 HTML」。标签必须与原文完全一致，否则校验会报错。</li>
+          <li>每个单元会实时运行与仓库相同的校验（标签/标识符/术语库/标签词典），下方显示问题与警告。</li>
+        </ul>
+        <h3>2b. 页面编辑模式（所见即所得，可增删段落和图片）</h3>
+        <ul>
+          <li>在页面标题行点「页面编辑模式」。页面会用真实站点样式加载，每一段文字都可以直接点击修改；<code>&lt;kbd&gt;</code> 键值名、链接等继续可见。</li>
+          <li>把鼠标移到任意段落/图片上（或聚焦后），右上角会出现工具条：<strong>＋段落</strong>（在该段后插入新段落）、<strong>＋图片</strong>（上传本地图片或填写图片地址/说明）、<strong>↑ / ↓</strong>（同层上下移动）、<strong>删除</strong>。</li>
+          <li>回车会插入换行 <code>&lt;br&gt;</code>，不会拆出奇怪标签；新增段落请用工具条「＋段落」。</li>
+          <li>本页的页面级修改保存在 <code>content/translations/page-overrides/</code> 下单独的文件里；未在页面模式改过的页面仍完全使用共享译文，共享修正继续自动生效。页面进入过页面编辑后，该页不再跟随之后对单条译文的共享修改，可在页面编辑工具条点「恢复自动译文」移除覆盖。</li>
+          <li>页面编辑工具条有「保存到磁盘」「还原本页（回到进入时的内容）」「恢复自动译文（移除覆盖）」「退出页面编辑」。右上角的「未保存」计数同样包含页面修改；草稿与 ZIP 导出也会包含 <code>page-overrides/</code> 文件。</li>
+          <li>上传的本地图片会以 data URL 形式嵌入页面 HTML（无需后端/额外文件），因此建议先压缩图片、控制体积；也可以直接填写已有图片路径或网络地址。</li>
+        </ul>
+        <h3>3. 没有后端，如何保存？</h3>
+        <ul>
+          <li><strong>推荐（Chrome / Edge 桌面版）</strong>：点顶部「连接翻译目录」，选择本仓库的 <code>content/translations</code> 目录（或仓库根目录）。之后点「保存到磁盘」，修改会直接写回对应的 JSON 文件。浏览器会记住授权，下次打开点「重新授权」即可。</li>
+          <li><strong>没有目录权限 / 其他浏览器</strong>：点「导出更改 ZIP」，解压覆盖到仓库的 <code>content/translations/</code> 目录。</li>
+          <li>所有修改还会实时保存在浏览器 localStorage 草稿中；刷新或误关页面后可以恢复，顶部「丢弃修改」可清空本次未保存内容。</li>
+        </ul>
+        <h3>4. 保存之后呢？</h3>
+        <p>在工作台保存/覆盖文件后，回到项目目录运行：</p>
+        <pre><code>node tools/check-translations.mjs
+node tools/build.mjs
+node tools/serve.mjs</code></pre>
+        <p>然后刷新本页面（或点状态栏的「刷新数据」），即可看到最新译文进入站点预览。工作台的页面数据在构建时生成，所以<strong>不能只保存不重建</strong>。页面编辑模式的覆盖文件同样需要重新构建后才进入 <code>site/</code>。</p>
+        <h3>5. 小贴士</h3>
+        <ul>
+          <li>快捷键：<kbd>Ctrl</kbd>+<kbd>S</kbd> 保存到磁盘；<kbd>/</kbd> 聚焦搜索框；<kbd>Esc</kbd> 关闭弹窗或清空搜索。</li>
+          <li>「共享 · 跨 N 页」的单元被多个页面复用，修改会同时影响它们，可在单元标题的悬浮提示中看到页面列表。</li>
+          <li>术语库与标签词典只读展示在单元下方提示里；如需增删术语，请编辑 <code>glossary/glossary.json</code>、<code>glossary/labels.zh.json</code> 后重新构建并刷新。</li>
+          <li>侧边栏的「在指南中查看本页」会打开当前页面的中文成品页（需要先构建）。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="imageModal" class="modal" hidden>
+    <div class="modal-backdrop" data-close="image"></div>
+    <div class="modal-dialog modal-small" role="dialog" aria-modal="true" aria-labelledby="imageTitle">
+      <div class="modal-head">
+        <h2 id="imageTitle">插入图片</h2>
+        <button class="modal-close" type="button" data-close="image" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-body">
+        <p class="form-row"><label for="imgFile">方式一：上传本地图片（嵌入为 data URL，注意文件大小）</label>
+          <input id="imgFile" type="file" accept="image/*" /></p>
+        <p class="form-row"><label for="imgUrl">方式二：图片地址（可填网络 URL 或相对当前页面的站内路径）</label>
+          <input id="imgUrl" type="text" placeholder="https://… 或 ../../assets/…" autocomplete="off" /></p>
+        <p class="form-row"><label for="imgAlt">替代文字 alt（可选，便于无障碍与加载失败时显示）</label>
+          <input id="imgAlt" type="text" placeholder="图片说明" autocomplete="off" /></p>
+        <p class="form-row"><label for="imgCaption">图片下方说明（可选）</label>
+          <input id="imgCaption" type="text" placeholder="图片标题 / 注释" autocomplete="off" /></p>
+        <div id="imgError" class="form-error" hidden></div>
+        <div class="modal-actions">
+          <button id="imgCancel" class="btn" type="button">取消</button>
+          <button id="imgInsert" class="btn primary" type="button">插入图片</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./studio.js"></script>
+</body>
+</html>

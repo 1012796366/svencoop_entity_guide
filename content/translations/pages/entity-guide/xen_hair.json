@@ -1,0 +1,20 @@
+{
+  "page": "entity-guide/xen_hair",
+  "units": [
+    {
+      "key": "4766df9372",
+      "src": "Waving black hair. Use \"Sync Movement\" flag to make it waving synchronously with other xen_hairs (with this flag also selected).",
+      "zh": "飘动的黑色毛发。使用“同步移动”标记，使其与其他同样选择了此标记的 xen_hairs 同步飘动。"
+    },
+    {
+      "key": "9858718083",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of xen_hair. Can't be triggered. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 xen_hair 的名称。无法被触发。可被设为移除目标。"
+    },
+    {
+      "key": "3349adf335",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Sync Movement</span> : Sync movement with others xen_hair entities that have this flag selected.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Sync Movement</span> : 与选择了此标记的其他 xen_hair 实体同步移动。"
+    }
+  ]
+}

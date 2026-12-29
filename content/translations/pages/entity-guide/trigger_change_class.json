@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/trigger_change_class",
+  "units": [
+    {
+      "key": "f72e5ca0a6",
+      "src": "Allows you to change the classification of an entity, e.g. a monster or a <a href=\"/entity-guide/func_breakable\">func_breakable</a>. The classification of an entity is used by monsters to determine whether it shall be considered as an enemy, an ally, as neutral or as something to fear. Most classifications will consider themselves as allies.",
+      "zh": "允许你更改实体的分类，例如怪物或 <a href=\"/entity-guide/func_breakable\">func_breakable</a>。怪物使用实体的分类来判断它应被视为敌人、盟友、中立还是令其恐惧的东西。大多数分类都会将自身视为盟友。"
+    },
+    {
+      "key": "5e072cad71",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_change_class so other entities can trigger it to change class of entity specified in \"Target\". Only 'On' and 'Toggle' trigger use-types are accepted. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_change_class 的名称，以便其他实体可以触发它来更改“目标”中指定的实体的类别。只接受“开启”和“切换”触发使用类型。可被作为移除目标。"
+    },
+    {
+      "key": "eed4cc3625",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to change class.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要更改类别的实体。"
+    },
+    {
+      "key": "0c574c179c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the classification of target entity. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置目标实体的分类。关于不同类别之间如何反应的完整表格，请参阅<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物类别关系表</a>。"
+    },
+    {
+      "key": "fa422b578f",
+      "src": "Using !activator as the target to change the classification of the activating entity does not work. <a href=\"/entity-guide/trigger_changevalue\">trigger_changevalue</a> can be used instead to get around this.",
+      "zh": "将激活者（!activator）作为目标来更改激活实体的分类是无效的。可以改用 <a href=\"/entity-guide/trigger_changevalue\">trigger_changevalue</a> 来绕过此问题。"
+    }
+  ]
+}

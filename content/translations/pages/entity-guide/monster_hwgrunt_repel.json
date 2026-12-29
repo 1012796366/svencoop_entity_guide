@@ -1,0 +1,35 @@
+{
+  "page": "entity-guide/monster_hwgrunt_repel",
+  "units": [
+    {
+      "key": "f191df5507",
+      "src": "Heavy weapon grunt that will appear rappelling down when triggered.<br>Class: Human Military.",
+      "zh": "重武器士兵，被触发时会绳降出现。<br>分类：人类军方。"
+    },
+    {
+      "key": "78b5ed3a96",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_hwgrunt_repel so other entities can trigger it to start rappelling. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_hwgrunt_repel 的名称，使其他实体可以触发它开始绳降。所有触发使用类型的作用方式都相同。可被指定为移除目标。"
+    },
+    {
+      "key": "123a387f66",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_hwgrunt_repel. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_hwgrunt_repel 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "bf0e71828e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Drop Minigun</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">weapons</kbd> : You can choose which weapon the monster uses.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>掉落转管机枪</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">weapons</kbd> : 你可以选择怪物使用哪种武器。"
+    },
+    {
+      "key": "c4454975fb",
+      "src": "<b>0 </b> : Yes (on death)",
+      "zh": "<b>0 </b> : 是（死亡时）"
+    },
+    {
+      "key": "40ec252d37",
+      "src": "<b>256 </b> : No",
+      "zh": "<b>256 </b> : 否"
+    }
+  ]
+}

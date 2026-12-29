@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/light_spot",
+  "units": [
+    {
+      "key": "72d36da14e",
+      "src": "This works as <a href=\"/entity-guide/light\">light</a> does, except that the emitted light will be limited to a cone. You can customize cone size and brightness. Perfect for searchlight, car lights, streetlights etc. It's more atmospheric than point light, however areas inside of the cone won't be illuminated enough (higher '-bounce' hlrad compile parameter values may increase brightness outside the light_spot a bit).",
+      "zh": "其工作方式与 <a href=\"/entity-guide/light\">light</a> 相同，只是发出的光会被限制在一个光锥内。你可以自定义光锥的大小和亮度。非常适合探照灯、车灯、路灯等。它比点光源更有氛围感，不过光锥内部的区域可能得不到足够的照明（提高 '-bounce' hlrad 编译参数的数值可能会略微增加 light_spot 外的亮度）。"
+    },
+    {
+      "key": "d3c0509168",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of light_spot so other entities can trigger it to turn light on and off. Depending on trigger use-type: 'On'- turn light on, 'Off'- turn light off, 'Toggle'- toggle light. Kill-targeting this entity will remove light_spot but won't remove lightstyles (you might want to just turn it off instead).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 light_spot 的名称，使其他实体可以触发它来开启和关闭光源。根据触发的使用类型：“开启”会打开光源，“关闭”会关闭光源，“切换”会切换光源。对此实体使用“移除目标”会移除 light_spot，但不会移除光照样式（你可能只想把它关掉）。"
+    },
+    {
+      "key": "7a176b553b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : The name of an entity in the map that the spotlight will point at (preferably <a href=\"/entity-guide/info_null\">info_null</a>). This will override the spotlight's angles.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 聚光灯将指向的地图中实体的名称（最好是 <a href=\"/entity-guide/info_null\">info_null</a>）。这会覆盖聚光灯的角度。"
+    },
+    {
+      "key": "17c2908e38",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Inner (bright) angle</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">_cone</kbd> : The angle, in inches, in which cone is full-lit. It works separately from outer angle, so you can use either both or one of those keyvalues.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>内（明亮）角度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">_cone</kbd> : 以英寸为单位的角度，在此角度内光锥被完全照亮。它独立于外角度工作，因此你可以同时使用这两个键值，也可以只使用其中一个。"
+    },
+    {
+      "key": "1e04e8ceb7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Outer (fading) angle</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">_cone2</kbd> : The angle, in inches, in which cone is fading out (outside of inner angle). It works separately from inner angle, so you can use either both or one of those keyvalues.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>外（渐隐）角度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">_cone2</kbd> : 以英寸为单位的角度，光锥在此范围内（内角度之外）逐渐淡出。它独立于内角度工作，因此你可以同时使用这两个键值，也可以只使用其中一个。"
+    },
+    {
+      "key": "67146a70eb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Pitch</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">pitch</kbd> : Pitch determines direction of the light, '0' is horizontal, '90' is vertical from top, '-90' is vertical from bottom. You can use info_target as a light target instead.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>俯仰</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">pitch</kbd> : 俯仰决定光照方向：“0”为水平，“90”为从顶部垂直向下，“-90”为从底部垂直向上。你也可以改用 info_target 作为光照目标。"
+    },
+    {
+      "key": "e47007a714",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Is Sky</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">_sky</kbd> : Makes light_spot simulates <a href=\"/entity-guide/light_environment\">light_environment</a>, it will emit light from all sky textures. It's useful for dark maps, models will be displayed correctly within light and light_spot entities, in normal light_environment all model lightning are generated from sky, and point/spot lights are ignored.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>是否为天空</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">_sky</kbd> : 使 light_spot 模拟 <a href=\"/entity-guide/light_environment\">light_environment</a>，它会从所有天空贴图发出光线。这对于黑暗的地图很有用，模型在光照和 light_spot 实体内会正确显示；而在普通的 light_environment 中，所有模型的光照都来自天空，point/spot 光源会被忽略。"
+    }
+  ]
+}

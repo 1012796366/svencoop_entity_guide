@@ -1,0 +1,55 @@
+{
+  "page": "entity-guide/trigger_script",
+  "units": [
+    {
+      "key": "0d8cef533d",
+      "src": "This powerful entity allows you to put scripts made with AngelScript language on your map. Before Sven Co-op 5.0 you already were able to create almost anything with existed entities- this entity pushes imagination barrier even further allowing you to open an existing script and use functions. For more information on how to build trigger_script functions, visit the <a href=\"https://github.com/baso88/SC_AngelScript/wiki/trigger_script\">SC AngelScript documentation</a>.",
+      "zh": "这个强大的实体允许你在自己的地图上放置用 AngelScript 语言编写的脚本。在 Sven Co-op 5.0 之前，你已经可以用现有的实体制作几乎任何东西——而这个实体进一步突破了想象的界限，让你可以打开现有脚本并使用其中的函数。有关如何编写 trigger_script 函数的更多信息，请访问 <a href=\"https://github.com/baso88/SC_AngelScript/wiki/trigger_script\">SC AngelScript 文档</a>。"
+    },
+    {
+      "key": "20bb8ed9c1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_script so other entities can trigger it to run script.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_script 的名称，以便其他实体触发它来运行脚本。"
+    },
+    {
+      "key": "c9a3c4adcb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Script to load</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszScriptFile</kbd> : The name of the script to load in \"scripts\\maps\" directory, e.g. \"mymap/my_script1\". This can be left empty if the function already exists from scripts specified via map_script in cfg.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要加载的脚本</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszScriptFile</kbd> : 要加载的脚本名称，位于 \"scripts\\maps\" 目录中，例如 \"mymap/my_script1\"。如果该函数已由通过 cfg 中的 map_script 指定的脚本提供，则可以留空。"
+    },
+    {
+      "key": "b2aefb19fb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Function to execute on trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszScriptFunctionName</kbd> : Function (declared in the opened script file) to call when trigger_script is triggered. If the function belongs to namespace, you must use prefix with the namespace name (e.g. mynamespace::MyFunction) for the keyvalue.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发时执行的函数</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszScriptFunctionName</kbd> : 当 trigger_script 被触发时要调用的函数（需在打开的脚本文件中声明）。如果该函数属于某个命名空间，则键值必须加上命名空间名称作为前缀（例如 mynamespace::MyFunction）。"
+    },
+    {
+      "key": "d85c59c2d1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Time between thinks</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flThinkDelta</kbd> : If \"Mode\" is set to 'Think', this is a time delay between script calls.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>思考间隔时间</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_flThinkDelta</kbd> : 如果“模式”设为 'Think'，则此项是脚本调用之间的时间延迟。"
+    },
+    {
+      "key": "00893acf3d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Mode</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iMode</kbd> : Script call mode.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>模式</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iMode</kbd> : 脚本调用模式。"
+    },
+    {
+      "key": "b495783150",
+      "src": "<b>1 </b> : Trigger : Allows to execute script once.",
+      "zh": "<b>1 </b> : 触发 : 允许执行一次脚本。"
+    },
+    {
+      "key": "4da0eccb79",
+      "src": "<b>2 </b> : Think : Executes script every X seconds (specified in \"Time between thinks\").",
+      "zh": "<b>2 </b> : 思考 : 每隔 X 秒执行一次脚本（在“思考间隔时间”中指定）。"
+    },
+    {
+      "key": "a1d791c804",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start on</span> : Script is activated on start.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start on</span> : 脚本在启动时激活。"
+    },
+    {
+      "key": "308117bfcf",
+      "src": "A think mode trigger_script obeys usetype: triggering with \"Off\" will stop the trigger_script entity running, similarly \"Toggle\" will allow to switch between running and not running.",
+      "zh": "思考模式的 trigger_script 会遵循使用类型：以 \"Off\" 触发会停止正在运行的 trigger_script 实体，同样，\"Toggle\" 可以在运行与不运行之间切换。"
+    }
+  ]
+}

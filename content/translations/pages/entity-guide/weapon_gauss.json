@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/weapon_gauss",
+  "units": [
+    {
+      "key": "fd44dac1c6",
+      "src": "A gauss gun with a single-fire primary and a chargeable secondary attack. Uses <a href=\"/entity-guide/ammo_gaussclip\">ammo_gaussclip</a>, of which you can carry 100 rounds at a time, directly. No clip ammo. No reload. Charged attack can fire through walls. Primary attack consumes 1, secondary attack up to 10 rounds. CVars:",
+      "zh": "高斯枪，具有单发主要攻击和可蓄力的次要攻击。直接使用 <a href=\"/entity-guide/ammo_gaussclip\">ammo_gaussclip</a>，你一次可以携带 100 发。没有弹匣弹药。无需装填。蓄力攻击可以穿墙射击。主要攻击消耗 1 发，次要攻击最多消耗 10 发。CVar："
+    },
+    {
+      "key": "dc2701516b",
+      "src": "mp_disablegaussjump 1/0 (Default: 0): If set to 1, the gauss gun's secondary fire will not affect the carrying player's vertical velocity.",
+      "zh": "mp_disablegaussjump 1/0（默认：0）：如果设为 1，高斯枪的次要攻击不会影响携带玩家的垂直速度。"
+    },
+    {
+      "key": "b6d4a32756",
+      "src": "sk_plr_gauss# (Default: 19, 19, 35): Gauss gun's primary attack damage.",
+      "zh": "sk_plr_gauss#（默认：19, 19, 35）：高斯枪主要攻击的伤害。"
+    },
+    {
+      "key": "13a2c9465a",
+      "src": "sk_plr_secondarygauss# (Default: 190, 190, 350): Gauss gun's full charge's damage.",
+      "zh": "sk_plr_secondarygauss#（默认：190, 190, 350）：高斯枪满蓄力的伤害。"
+    },
+    {
+      "key": "ef4351ec79",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_gauss so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_gauss and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_gauss 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，使武器被玩家 '!activator' 拾取。将其作为移除目标会移除 weapon_gauss 并阻止其重生。"
+    }
+  ]
+}

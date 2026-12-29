@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/weapon_uzi",
+  "units": [
+    {
+      "key": "3fb1c19b6b",
+      "src": "An uzi, which can store 32 bullets in its clip. You can carry 250 bullets as backpack ammo. Uses <a href=\"/entity-guide/ammo_9mmar\">ammo_9mmAR</a>/<a href=\"/entity-guide/ammo_9mmbox\">ammo_9mmbox</a>/<a href=\"/entity-guide/ammo_9mmclip\">ammo_9mmclip</a>/<a href=\"/entity-guide/ammo_uziclip\">ammo_uziclip</a>. Some donors and Sven Co-op staff members have the golden uzi in place of the normal uzi, which causes double damage but has less accuracy. Regardless of the CVar 'mp_weaponstay', you can pickup a second uzi from a weapon_uzi 15 seconds after picking up the first, unless someone else picks up from it in the meantime, resetting the delay. CVars:",
+      "zh": "一把 Uzi，弹匣可装 32 发弹药。背包中最多可携带 250 发弹药。使用 <a href=\"/entity-guide/ammo_9mmar\">ammo_9mmAR</a>/<a href=\"/entity-guide/ammo_9mmbox\">ammo_9mmbox</a>/<a href=\"/entity-guide/ammo_9mmclip\">ammo_9mmclip</a>/<a href=\"/entity-guide/ammo_uziclip\">ammo_uziclip</a>。部分捐赠者和 Sven Co-op 工作人员拥有金色的 Uzi 来替代普通 Uzi，它会造成双倍伤害，但精准度较低。无论 CVar 'mp_weaponstay' 如何设置，在拾取第一把 Uzi 15 秒后，你都可以从 weapon_uzi 处拾取第二把 Uzi，除非期间有其他人从中拾取了它，从而重置延迟。CVar："
+    },
+    {
+      "key": "727e2df643",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of weapon_uzi so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes weapon be picked up by player '!activator'. Kill-targeting this entity will remove weapon_uzi and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 weapon_uzi 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，触发时该武器由玩家 '!activator' 拾取。使用 killtarget 移除此实体将移除 weapon_uzi 并使其停止重生。"
+    }
+  ]
+}

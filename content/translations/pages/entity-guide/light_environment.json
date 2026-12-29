@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/light_environment",
+  "units": [
+    {
+      "key": "d53bf09cf0",
+      "src": "This entity will cause light to be emitted from all sky-textured surfaces in the map. Use this for sunlight, or pale blue moonlight, or whatever other light the environment in your map may have. The light and brightness emitted by this should fit your environment map to look right. Arrange target of light by using Pitch value and Yaw compass at object properties. Note that brushes using \"SKY\" texture cannot have mixed face content (whole sky brush need to be textured).",
+      "zh": "此实体会让光从地图中所有带天空贴图的表面发出。可以用它来表现阳光、淡蓝色的月光，或地图环境中可能有的任何其他光线。它发出的光线和亮度应与你的地图环境相匹配，才能看起来正确。在物体属性中使用俯仰值和偏航罗盘来设置光照的目标。请注意，使用“SKY”贴图的笔刷不能有混合的面内容（整个天空笔刷都必须使用该贴图）。"
+    },
+    {
+      "key": "ea9ef6052c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of light_environment so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 light_environment 的名称，使其他实体可以触发它。"
+    },
+    {
+      "key": "c67b979048",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Ambient Color</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">_diffuse_light</kbd> : Color and intensity of sky ambient color - light from sky itself, not directly from light source. E.g. ambient color for sunny cloudless day would be light blue. It will affect mostly shaded spots.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>环境光颜色</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">_diffuse_light</kbd> : 天空环境光的颜色和强度——来自天空本身的光，而非直接来自光源。例如，晴朗无云天气的环境光颜色会是浅蓝色。它主要影响处于阴影中的位置。"
+    },
+    {
+      "key": "9747ba15b2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sun Spread</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_spread</kbd> : You can control shadows of light_environment. It's useful when you want to add more realistic shadows depends on light type-for sunny day shadows will be sharper, when for cloudy or rainy weather more blurred: <img alt=\"\" src=\"/user/pages/03.entity-guide/light_environment/light_environment.jpg\">",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>阳光扩散</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_spread</kbd> : 你可以控制 light_environment 的阴影。当你想要根据光照类型添加更真实的阴影时，这会很有用——晴天时阴影更锐利，而多云或雨天时阴影更模糊：<img alt=\"\" src=\"/user/pages/03.entity-guide/light_environment/light_environment.jpg\">"
+    },
+    {
+      "key": "dd28016242",
+      "src": "Light and light_spot are ignored by models when light_environment is used, they will use lightning from sky only. Use light_spot with \"Is sky\" keyvalue set to \"Yes\" to fix this, but only if you need this (e.g. your map is dark and models not getting light from point lights).",
+      "zh": "当使用 light_environment 时，模型会忽略光源和 light_spot，只使用来自天空的光照。你可以使用将“是否为天空”键值设为“是”的 light_spot 来解决这个问题，但仅在你需要时（例如你的地图很暗，模型无法获得点光源的光照）。"
+    }
+  ]
+}

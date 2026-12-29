@@ -1,0 +1,10 @@
+{
+  "page": "entity-guide/info_texlights",
+  "units": [
+    {
+      "key": "e8eab19d1a",
+      "src": "This is a compiler-specific entity used to allow textures to emit light, which provides a more realistically looking effect than point light sources. To use this entity, simply place it anywhere in your map, open its properties, disable smart edit mode when using Valve Hammer Editor and add custom keyvalues, whereas the key's name be the name of the texture to emit light (case-insensitive) and the value be the amount of red, green and blue color from '0' (None) to '255' (Full) and the brightness, separated by spaces and in that order. A valid keyvalue-pair could look like so: \"+0~LIGHT6A\" \"255 0 0 2000\". Note that texture lights tend to be less bright than point light sources. As a rule of thumb, give ten times the brightness you would give a point light source. For every 16*16 pixels of the texture occurring in your map, one light will be rendered. As a result, faces which have been scaled down produce more light and faces which have been scaled up produce less light.",
+      "zh": "这是一个编译器专用的实体，用于让贴图发光，效果比点光源更逼真。要使用此实体，只需将它放在地图中的任意位置，打开其属性，在使用 Valve Hammer Editor 时禁用智能编辑模式，然后添加自定义键值：键的名称是要发光的贴图名称（不区分大小写），值依次为红、绿、蓝分量的数值（从 '0'（无）到 '255'（满））以及亮度，各项之间用空格分隔，并按照这个顺序排列。一个有效的键值对可以写成：\"+0~LIGHT6A\" \"255 0 0 2000\"。请注意，贴图灯光通常比点光源暗。根据经验，请给出比点光源强十倍的亮度。地图中每出现 16*16 像素的贴图，就会渲染一盏灯。因此，被缩小过的面会产生更多光线，而被放大过的面产生光线更少。"
+    }
+  ]
+}

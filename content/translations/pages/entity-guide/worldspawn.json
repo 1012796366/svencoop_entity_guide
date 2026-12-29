@@ -1,0 +1,305 @@
+{
+  "page": "entity-guide/worldspawn",
+  "units": [
+    {
+      "key": "3b3d1cd700",
+      "src": "Worldspawn is non-interactive entity, everything that builds a map except placed or spawned entities- brushes, sky, tool textures e.t.c. Map itself is an unique entity, which options you can access by going into 'Map'--&gt;'Map properties'. Environmental death are caused by World e.g. when player dies because of fall damage, the entity which killed player is \"worldspawn\". Whenever mapper is placing new brush into the map, it's becomes the part of the \"worldspawn\". You can change important settings of your map like sky texture to use, render distance, replacement files and even player models restrictions.",
+      "zh": "worldspawn 是非交互实体，构成了地图中除已放置或已生成的实体之外的一切——笔刷、天空、工具贴图等。地图本身是一个独特的实体，你可以通过 '地图'--&gt;'地图属性' 访问其选项。环境死亡由世界造成，例如当玩家因坠落伤害而死亡时，杀死玩家的实体就是 \"worldspawn\"。每当地图制作者将新笔刷放入地图时，它都会成为 \"worldspawn\" 的一部分。你可以更改地图的重要设置，例如要使用的天空贴图、渲染距离、替换文件，甚至玩家模型限制。"
+    },
+    {
+      "key": "213b797454",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Map description / title</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Title of the map. The usage is unknown- it won't show any kind of text.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>地图描述 / 标题</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 地图的标题。用途未知——它不会显示任何文本。"
+    },
+    {
+      "key": "24047ecdfd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Environment map (cl<em>skyname)</em></b></span><em> <kbd class=\"tooltip\" data-tooltip=\"string\">skyname</kbd> : Name of sky to use, e.g. 'cliff'. You can check all skies names by going into 'gfx'--&gt;'env' folder, or just choose you sky by going here: Sky List. Note that every sky is split into 6 different files, two last characters represent the direction. Remember to NOT include those characters (as well as '</em>' symbol in some of skies), if you do, the default sky will be used ('desert'). To determine where the sky will be seen, use 'sky' texture on surfaces where you want your sky.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>环境地图（cl<em>skyname）</em></b></span><em> <kbd class=\"tooltip\" data-tooltip=\"string\">skyname</kbd> : 要使用的天空名称，例如 'cliff'。你可以进入 'gfx'--&gt;'env' 文件夹查看所有天空名称，也可以在此处选择你的天空：天空列表。注意，每个天空都被拆分为 6 个不同的文件，最后两个字符表示方向。请记住NOT包含这些字符（以及某些天空名称中的 '</em>' 符号）；如果包含了，就会使用默认天空（'desert'）。要确定天空将出现在哪里，请在想显示天空的表面上使用 'sky' 贴图。"
+    },
+    {
+      "key": "21d40de83c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>CD track to play</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">sounds</kbd> : Doesn't work- it's an old method to play music from CD.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要播放的 CD 音轨</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">sounds</kbd> : 不起作用——这是从 CD 播放音乐的旧方法。"
+    },
+    {
+      "key": "ae99451f47",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Default light level</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">light</kbd> : Seems to not working.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>默认光照等级</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">light</kbd> : 似乎不起作用。"
+    },
+    {
+      "key": "dce2075224",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Default wave height</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">WaveHeight</kbd> : Wave height of <a href=\"/entity-guide/func_water\">func_water</a> entities. It is not overriding func_water \"Wave Height\" setting.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>默认波浪高度</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">WaveHeight</kbd> : <a href=\"/entity-guide/func_water\">func_water</a> 实体的波浪高度。它不会覆盖 func_water 的 \"Wave Height\" 设置。"
+    },
+    {
+      "key": "c1ff524507",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max viewable distance</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">MaxRange</kbd> : Render distance, higher values for farther distance but slower render. Decrease this value greatly improves performance but causes player to see end of the render plane what looks terrible.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最大可见距离</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">MaxRange</kbd> : 渲染距离。数值越高，距离越远，但渲染越慢。减小此值会大幅提升性能，但会让玩家看到渲染平面的尽头，看起来非常糟糕。"
+    },
+    {
+      "key": "b0d48da39a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Chapter title message</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">chaptertitle</kbd> : Simple method to show a text message on screen- it's a chapter-type string that appears on map start.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>章节标题消息</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">chaptertitle</kbd> : 在屏幕上显示文本消息的简单方法——它是一种章节类型的字符串，会在地图开始时出现。"
+    },
+    {
+      "key": "02ea3c193a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Level fade in</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">startdark</kbd> : If set to 'Yes', the fade in effect (from completely dark to fully transparent) will be applied as soon as map starts.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>地图淡入</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">startdark</kbd> : 如果设为 'Yes'，淡入效果（从完全漆黑到完全透明）将在地图开始时立即应用。"
+    },
+    {
+      "key": "81038d23d6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Display game title</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">gametitle</kbd> : If set to 'Yes', the Half Life logo title (as seen in the beginning of Half-Life campaign) will be displayed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>显示游戏标题</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">gametitle</kbd> : 如果设为 'Yes'，将显示 Half-Life 的标志标题（如 Half-Life 战役开头所见）。"
+    },
+    {
+      "key": "3ef9665645",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New level unit</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">newunit</kbd> : Removes data and global triggers from previous levels. Not applicable for Sven Co-op.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新地图单元</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">newunit</kbd> : 移除之前地图的数据和全局触发。不适用于 Sven Co-op。"
+    },
+    {
+      "key": "bbc9c830eb",
+      "src": "<b>0 </b> : No, keep current",
+      "zh": "<b>0 </b> : 否，保持当前"
+    },
+    {
+      "key": "10e1c4c46a",
+      "src": "<b>1 </b> : Yes, clear previous levels",
+      "zh": "<b>1 </b> : 是，清除之前的地图"
+    },
+    {
+      "key": "13f9e32df9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Map team List</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mapteams</kbd> : Not supported.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>地图队伍列表</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">mapteams</kbd> : 不支持。"
+    },
+    {
+      "key": "57644bec1a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Default team</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">defaultteam</kbd> : Not supported.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>默认队伍</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">defaultteam</kbd> : 不支持。"
+    },
+    {
+      "key": "4fde628050",
+      "src": "<b>0 </b> : Fewest Players",
+      "zh": "<b>0 </b> : 最少玩家"
+    },
+    {
+      "key": "9bf6b3656e",
+      "src": "<b>1 </b> : First Team",
+      "zh": "<b>1 </b> : 第一支队伍"
+    },
+    {
+      "key": "67b57412df",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Roaming monsters (node graph)</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">freeroam</kbd> : If set to 'Yes', monsters will use nodes (info_node entities) to roam (walk from one point to another freely) at map start. Note that each monster can override this behaviour by \"Monster Roaming (nodes)\" keyvalue.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>漫游怪物（节点图）</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">freeroam</kbd> : 如果设为 'Yes'，怪物将在地图开始时使用节点（info_node 实体）进行漫游（自由地从一点走到另一点）。注意，每个怪物都可以通过“怪物漫游（节点）”键值覆盖此行为。"
+    },
+    {
+      "key": "22aa6d1fda",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Sentences File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sentence_file</kbd> : You can specify your own \"senteces.txt\" file in a replacement of default sentences.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义语句文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">sentence_file</kbd> : 你可以指定自己的“senteces.txt”文件来替换默认语句。"
+    },
+    {
+      "key": "092074de4a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Materials File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">materials_file</kbd> : You can specify your own \"materials.txt\" file in a replacement of default material sounds. Example path string: \"sound/mapname/filename.txt\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义材质文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">materials_file</kbd> : 你可以指定自己的“materials.txt”文件来替换默认的材质音效。示例路径字符串：“sound/mapname/filename.txt”。"
+    },
+    {
+      "key": "7123e8652a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Global Sound Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">globalsoundlist</kbd> : Path to a sound replacement file to use.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>全局音效替换文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">globalsoundlist</kbd> : 要使用的音效替换文件的路径。"
+    },
+    {
+      "key": "003497a1c6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Global Model Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">globalmodellist</kbd> : Path to a model replacement file to use.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>全局模型替换文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">globalmodellist</kbd> : 要使用的模型替换文件的路径。"
+    },
+    {
+      "key": "4a69bb2c75",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Force Player Models a;b;c etc</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">forcepmodels</kbd> : List of models that can be used for this map, separated by comma \",\" symbol. Model names are the same as subfolders in \"models/player\" folder. Note that models not listed here cannot be used in this map.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>强制玩家模型 a;b;c 等</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">forcepmodels</kbd> : 可在此地图中使用的模型列表，以逗号 \",\" 分隔。模型名称与 \"models/player\" 文件夹中的子文件夹相同。注意，此处未列出的模型不能在此地图中使用。"
+    },
+    {
+      "key": "2fb85b1fd0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Minimum game version</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">scversion2</kbd> : Game version required for this map to run. Leave that as it is.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>最低游戏版本</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">scversion2</kbd> : 运行此地图所需的游戏版本。请保持原样。"
+    },
+    {
+      "key": "4445531fb2",
+      "src": "<b>525 </b> : 5.25 Patch",
+      "zh": "<b>525 </b> : 5.25 补丁"
+    },
+    {
+      "key": "34c2dc1a6f",
+      "src": "<b>524 </b> : 5.24 Patch",
+      "zh": "<b>524 </b> : 5.24 补丁"
+    },
+    {
+      "key": "d4cf08adf3",
+      "src": "<b>523 </b> : 5.23 Patch",
+      "zh": "<b>523 </b> : 5.23 补丁"
+    },
+    {
+      "key": "6fb4e869f4",
+      "src": "<b>522 </b> : 5.22 Patch",
+      "zh": "<b>522 </b> : 5.22 补丁"
+    },
+    {
+      "key": "a0cd0a2fb5",
+      "src": "<b>521 </b> : 5.21 Patch",
+      "zh": "<b>521 </b> : 5.21 补丁"
+    },
+    {
+      "key": "06a538ea6b",
+      "src": "<b>520 </b> : 5.20 Patch",
+      "zh": "<b>520 </b> : 5.20 补丁"
+    },
+    {
+      "key": "3062bfdea4",
+      "src": "<b>519 </b> : 5.19 Patch",
+      "zh": "<b>519 </b> : 5.19 补丁"
+    },
+    {
+      "key": "f2cadcaa31",
+      "src": "<b>518 </b> : 5.18 Patch",
+      "zh": "<b>518 </b> : 5.18 补丁"
+    },
+    {
+      "key": "393bd3a324",
+      "src": "<b>517 </b> : 5.17 Patch",
+      "zh": "<b>517 </b> : 5.17 补丁"
+    },
+    {
+      "key": "73fe3e0563",
+      "src": "<b>516 </b> : 5.16 Patch",
+      "zh": "<b>516 </b> : 5.16 补丁"
+    },
+    {
+      "key": "98f2b8c232",
+      "src": "<b>515 </b> : 5.15 Patch",
+      "zh": "<b>515 </b> : 5.15 补丁"
+    },
+    {
+      "key": "8e954566fd",
+      "src": "<b>514 </b> : 5.14 Patch",
+      "zh": "<b>514 </b> : 5.14 补丁"
+    },
+    {
+      "key": "6dc390b839",
+      "src": "<b>513 </b> : 5.13 Patch",
+      "zh": "<b>513 </b> : 5.13 补丁"
+    },
+    {
+      "key": "7adfa2bf0d",
+      "src": "<b>512 </b> : 5.12 Patch",
+      "zh": "<b>512 </b> : 5.12 补丁"
+    },
+    {
+      "key": "ce076b74a4",
+      "src": "<b>511 </b> : 5.11 Patch",
+      "zh": "<b>511 </b> : 5.11 补丁"
+    },
+    {
+      "key": "78391097c8",
+      "src": "<b>510 </b> : 5.10 Patch",
+      "zh": "<b>510 </b> : 5.10 补丁"
+    },
+    {
+      "key": "70c10e33f2",
+      "src": "<b>509 </b> : 5.09 Patch",
+      "zh": "<b>509 </b> : 5.09 补丁"
+    },
+    {
+      "key": "a8bb54aaee",
+      "src": "<b>508 </b> : 5.08 Patch",
+      "zh": "<b>508 </b> : 5.08 补丁"
+    },
+    {
+      "key": "c01474465e",
+      "src": "<b>507 </b> : 5.07 Patch",
+      "zh": "<b>507 </b> : 5.07 补丁"
+    },
+    {
+      "key": "c915588fdc",
+      "src": "<b>506 </b> : 5.06 Patch",
+      "zh": "<b>506 </b> : 5.06 补丁"
+    },
+    {
+      "key": "5c728fac2b",
+      "src": "<b>505 </b> : 5.05 Patch",
+      "zh": "<b>505 </b> : 5.05 补丁"
+    },
+    {
+      "key": "e5ab56c6aa",
+      "src": "<b>504 </b> : 5.04 Patch",
+      "zh": "<b>504 </b> : 5.04 补丁"
+    },
+    {
+      "key": "60606272b7",
+      "src": "<b>503 </b> : 5.03 Patch",
+      "zh": "<b>503 </b> : 5.03 补丁"
+    },
+    {
+      "key": "273892df59",
+      "src": "<b>502 </b> : 5.02 Patch",
+      "zh": "<b>502 </b> : 5.02 补丁"
+    },
+    {
+      "key": "3edc815ced",
+      "src": "<b>501 </b> : 5.01 Patch",
+      "zh": "<b>501 </b> : 5.01 补丁"
+    },
+    {
+      "key": "be54662d35",
+      "src": "<b>500 </b> : 5.0 Milestone",
+      "zh": "<b>500 </b> : 5.0 里程碑"
+    },
+    {
+      "key": "add938f2da",
+      "src": "<b>480 </b> : 4.8 Update",
+      "zh": "<b>480 </b> : 4.8 更新"
+    },
+    {
+      "key": "13ea5c75be",
+      "src": "<b>470 </b> : 4.7 Update",
+      "zh": "<b>470 </b> : 4.7 更新"
+    },
+    {
+      "key": "f998a5cb26",
+      "src": "<b>460 </b> : 4.6 Update",
+      "zh": "<b>460 </b> : 4.6 更新"
+    },
+    {
+      "key": "0ea0439b64",
+      "src": "<b>450 </b> : 4.5 Update",
+      "zh": "<b>450 </b> : 4.5 更新"
+    },
+    {
+      "key": "58bde6554f",
+      "src": "<b>407 </b> : 4.07 Hotfix",
+      "zh": "<b>407 </b> : 4.07 热修复"
+    },
+    {
+      "key": "c5467661d4",
+      "src": "<b>406 </b> : 4.06 Hotfix",
+      "zh": "<b>406 </b> : 4.06 热修复"
+    },
+    {
+      "key": "191ad54c19",
+      "src": "<b>405 </b> : 4.05 Hotfix",
+      "zh": "<b>405 </b> : 4.05 热修复"
+    },
+    {
+      "key": "5e7be25c9b",
+      "src": "<b>401 </b> : 4.0b1 Milestone",
+      "zh": "<b>401 </b> : 4.0b1 里程碑"
+    },
+    {
+      "key": "7c475b61b0",
+      "src": "<b>400 </b> : 4.0 Internal",
+      "zh": "<b>400 </b> : 4.0 内部版"
+    },
+    {
+      "key": "0e3fee70dc",
+      "src": "<b>300 </b> : 3.0 (or earlier)",
+      "zh": "<b>300 </b> : 3.0（或更早）"
+    }
+  ]
+}

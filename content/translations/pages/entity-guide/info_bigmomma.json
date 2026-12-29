@@ -1,0 +1,65 @@
+{
+  "page": "entity-guide/info_bigmomma",
+  "units": [
+    {
+      "key": "4313ced438",
+      "src": "Navigation points specially designed for <a href=\"/entity-guide/monster_bigmomma\">monster_bigmomma</a>. It will travel through navigation points playing animations and regaining health if specified. Monster_bigmomma won't continue travel to new point until it lose regained health. In original Half Life campaign monster_bigmomma travel further after running out of health, then regenerating at another info_bigmomma, repeating the process after reaching final navigation point where Gonarch breaks the web and player can process. Gonarch can't die while in info_bigmomma path.",
+      "zh": "专为 <a href=\"/entity-guide/monster_bigmomma\">monster_bigmomma</a> 设计的导航点。它会依次经过各个导航点，播放动画，并在指定时恢复生命值。Monster_bigmomma 在失去所恢复的生命值之前不会继续前往新的节点。在原版 Half-Life 战役中，monster_bigmomma 在耗尽生命值后会继续前进，然后在另一个 info_bigmomma 处重生，到达最后一个导航点后重复此过程，在那里 Gonarch 会冲破蛛网，玩家得以继续。Gonarch 在 info_bigmomma 路径上不会死亡。"
+    },
+    {
+      "key": "0988ba8a18",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of info_bigmomma so other nodes can link to this. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 info_bigmomma 的名称，使其他节点可以链接到此实体。可被指定为移除目标。"
+    },
+    {
+      "key": "47a5c4ce1e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Next node</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : The name of next node to go after loosing all additional health from \"health on approach\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>下一个节点</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在耗尽由 \"health on approach\" 提供的额外生命值后要前往的下一个节点的名称。"
+    },
+    {
+      "key": "ee7310ec66",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">radius</kbd> : Radius of where Gonarch can seek this node to go to it. Higher value increased chances of Gonarch to find this node. Player must goad the Gonarch to info_bigmomma if radius isn't high enough.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">radius</kbd> : Gonarch 能够寻找并前往此节点的半径。数值越高，Gonarch 找到此节点的几率越大。如果半径不够大，玩家必须将 Gonarch 引向 info_bigmomma。"
+    },
+    {
+      "key": "63738f394e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Wait after approach</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">reachdelay</kbd> : Number of seconds Gonarch will wait at this point before proceeding further.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>到达后等待</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">reachdelay</kbd> : Gonarch 在继续前进之前会在此点等待的秒数。"
+    },
+    {
+      "key": "c25bab32a0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>KillTarget</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity or entities to destroy when this node is reached.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>KillTarget</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 到达此节点时要摧毁的实体。"
+    },
+    {
+      "key": "68d4532729",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire on approach</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">reachtarget</kbd> : Entity to trigger when Gonarch reach this point. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>到达时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">reachtarget</kbd> : Gonarch 到达此点时要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "672f45026e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sequence on approach</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">reachsequence</kbd> : Name of monster_bigmomma sequence to play when it reaching this point.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>到达时序列</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">reachsequence</kbd> : 到达此点时播放的 monster_bigmomma 序列名称。"
+    },
+    {
+      "key": "8511b826c3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Health on approach</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">health</kbd> : Health to set for Gonarch when it reaching this point. Gonarch won't advance until loosing specified health. Set it to 0 to make Gonarch proceed to next node. Leave it empty for default.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>到达时生命值</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">health</kbd> : Gonarch 到达此点时要设置的生命值。Gonarch 在失去指定的生命值之前不会前进。将其设为 0 可使 Gonarch 继续前往下一个节点。留空则使用默认值。"
+    },
+    {
+      "key": "cda671ef3c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sequence before approach</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">presequence</kbd> : Name of monster_bigmomma sequence to play before it reaching this point.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>到达前序列</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">presequence</kbd> : 到达此点之前要播放的 monster_bigmomma 序列名称。"
+    },
+    {
+      "key": "d447173aa3",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Run To Node</span> : Run to this node instead of walking.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Run To Node</span> : 奔跑前往此节点，而不是行走。"
+    },
+    {
+      "key": "046636afde",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Wait Indefinitely</span> : Disable monster AI at this point. Useful when waiting for player to change level.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Wait Indefinitely</span> : 在此节点停用怪物 AI。在等待玩家切换地图时很有用。"
+    }
+  ]
+}

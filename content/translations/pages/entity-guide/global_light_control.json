@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/global_light_control",
+  "units": [
+    {
+      "key": "d4b3e122f9",
+      "src": "Allows mapper to change appearance of all unnamed lights without modified appearance keyvalue. Additionally toggles on and off all light specified in a target field, but only those without modified appearance. Usefulness of this entity is questionable.",
+      "zh": "允许地图制作者更改所有未命名且未修改外观键值的光照的外观。此外还会切换目标字段中指定的所有光照的开启和关闭，但仅限于那些未修改外观的光照。此实体的实用性存疑。"
+    },
+    {
+      "key": "1ce499f490",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of light entity or entities to turn on or off depending on received trigger type: 'Off'- turn light off, 'On'- turn light on, 'Toggle'- toggle light.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要根据所接收的触发类型开启或关闭的光实体名称：'Off'——关闭光照，'On'——开启光照，'Toggle'——切换光照。"
+    },
+    {
+      "key": "cc0d73e073",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of global_light_control so other entities can trigger it to do both: toggle lights specified in \"Target'\" field AND apply custom appearance to all lights on map with custom appearance set to 'Normal'. Every trigger use-type works uniformly. Signal type is interpreted by lights specified in \"Target\". Can be multiple triggered for \"Target\" lights but globally applied light styles will be applied once and cannot be reverted (you need another global_light_control with normal style to reset this). Can be kill-targeted but effects done by this entity are not reverted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 global_light_control 的名称，使其他实体可以触发它来做两件事：切换 \"Target'\" 字段中指定的光照，同时（AND）对地图上所有自定义外观设为 '普通' 的光照应用自定义外观。每个触发使用类型的作用方式都相同。信号类型由 \"Target\" 中指定的光照来解析。可以对 \"Target\" 光照多次触发，但全局应用的光照样式只会被应用一次且无法还原（你需要另一个样式为 normal 的 global_light_control 来重置）。可被指定为移除目标，但此实体产生的效果不会被还原。"
+    },
+    {
+      "key": "d60dcced68",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Appearance</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pattern</kbd> : Allows you to set up a custom appearance of all unnamed lights on the map with Normal appearance. To do this, you will have to enter 1 to 64 chars from the alphabet ('a' to 'z'), whereas 'a' stands for being dark and 'z' for very bright. Normal lights' appearances uses 'm'. The program <a href=\"http://goldsource.gamebanana.com/tools/5590\">Custom Lightstyle Generator</a> by Craig \"CRAZG\" McLaren might help you here. Whatever sequence you enter is stepped through at about 8 Hertz. This will only work when a targetname is set and you manually delete the 'style'-keyvalue from your light under disabled 'Smart edit'-mode right before closing the 'Properties'-window. Note that there can be at most 4 different light styles affecting a face in your map. Otherwise, light styles will be discarded from it, causing unrealistic lighting in extreme cases.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义外观</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">pattern</kbd> : 允许你为地图上所有未命名且外观为普通的光照设置自定义外观。为此，你必须输入 1 到 64 个字母表中的字符（'a' 到 'z'），其中 'a' 表示黑暗，'z' 表示非常明亮。普通光照的外观使用 'm'。由 Craig \"CRAZG\" McLaren 编写的程序 <a href=\"http://goldsource.gamebanana.com/tools/5590\">Custom Lightstyle Generator</a> 或许能帮到你。无论输入什么序列，它都会以约 8 赫兹的速率依次步进。此功能只有在设置了 targetname，并且在关闭 'Properties' 窗口前，于禁用的 'Smart edit' 模式下手动从光照中删除 'style' 键值时才有效。注意，地图中一个面最多只能受 4 种不同的光照样式影响。否则，光照样式会从该面被丢弃，在极端情况下会导致不真实的光照。"
+    },
+    {
+      "key": "1ea2463260",
+      "src": "Every light with \"Custom Appearance\" set to other than 'Normal' will be ignored (unless they are named, which makes custom appearance doesn't work\").",
+      "zh": "所有 \"自定义外观\" 设为 '普通' 以外值的光照都会被忽略（除非它们有名称，这会使自定义外观失效）。"
+    }
+  ]
+}

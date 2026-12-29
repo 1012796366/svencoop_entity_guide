@@ -1,0 +1,95 @@
+{
+  "page": "entity-guide/path_track",
+  "units": [
+    {
+      "key": "b4dc2e6841",
+      "src": "Entity used to define a path for <a href=\"/entity-guide/func_tracktrain\">func_tracktrain</a>. To make it works, create a set of a path_tracks entity, and in each path_track's \"Next Stop Target\" specify a name of next path_track to go to from this path_track. If last path_track targeting first path_track, the path movement is looped.",
+      "zh": "用于为 <a href=\"/entity-guide/func_tracktrain\">func_tracktrain</a> 定义路径的实体。要使其生效，请创建一组 path_tracks 实体，并在每个 path_track 的“下一个停靠目标”中指定从此 path_track 前往的下一个 path_track 的名称。如果最后一个 path_track 指向第一个 path_track，则路径移动会循环。"
+    },
+    {
+      "key": "fa4449a585",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of path_track so other entities can trigger it to enable or disable it or branch path. Depending on trigger use-type: 'On'- enable this path, 'Off'- disable this path, 'Toggle'- toggle this path. If \"Branch Path\" is specified: every time this path_track is disabled the one specified in branch path is used. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 path_track 的名称，以便其他实体触发它来启用或禁用它，或切换分支路径。具体取决于触发的使用类型：'On'——启用此路径，'Off'——禁用此路径，'Toggle'——切换此路径。如果指定了 \"Branch Path\"：每次此 path_track 被禁用时，都会使用分支路径中指定的那个。可设为 Kill 目标。"
+    },
+    {
+      "key": "8a830c4cd7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Next stop target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of the next path_track to go after entity reach this path_track. Can be kill-targeted, any object heading this path_track will move toward map center coordinates.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>下一个停靠目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 到达此 path_track 后，实体下一个要前往的 path_track 的名称。可设为 Kill 目标；任何朝此 path_track 前进的物体都会向地图中心坐标移动。"
+    },
+    {
+      "key": "45b7a6560e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire On Pass</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">message</kbd> : Entity to trigger when track train reach this path_track. It won't trigger when train just stops at this point. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>经过时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">message</kbd> : 当轨道列车到达此 path_track 时要触发的实体。列车仅停在此点时不会触发。触发使用类型为“切换”。"
+    },
+    {
+      "key": "395156fe3d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Branch Path</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">altpath</kbd> : The name of alternative path_track to go. If path_track is triggered, it's change it's next stop target to the name of \"Branch Path\" path_track. If no \"Branch Path\" specified, and this path_track is triggered, the train stops at this point instead of going further, and vice-versa- if \"Next stop Target\" isn't specified, but the \"Branch Path\" is, the train will treat this point as a dead end, but after triggering this path_track the train will take path_track name specified in a \"Branch Path\" as a new target.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分支路径</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">altpath</kbd> : 要前往的备用 path_track 的名称。如果触发了 path_track，它会将下一个停靠目标改为“Branch Path”中 path_track 的名称。如果未指定“Branch Path”，且触发了此 path_track，列车会停在此点而不再前进；反之，如果未指定“下一个停靠目标”，但指定了“Branch Path”，列车会将此点视为死胡同，但在触发此 path_track 后，列车会将“Branch Path”中指定的 path_track 名称作为新目标。"
+    },
+    {
+      "key": "bf6d54405a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Fire on dead end</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">netname</kbd> : Entity to trigger when func_tracktrain reaches this path_track as a last path_track in a chain. This may happen in few cases:",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>死胡同时触发</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">netname</kbd> : 当 func_tracktrain 作为链中的最后一个 path_track 到达此 path_track 时要触发的实体。这可能出现在少数情况下："
+    },
+    {
+      "key": "d9c1aeb248",
+      "src": "There is no next stop target specified.",
+      "zh": "未指定下一个停靠目标。"
+    },
+    {
+      "key": "cef799e1ea",
+      "src": "Next stop target has been disabled and train reaches this point.",
+      "zh": "下一个停靠目标已被禁用，且列车到达此点。"
+    },
+    {
+      "key": "b05439f1db",
+      "src": "Train is travelling from point \"A\" (this path_track) to point \"B\" (next path_track), and path_track \"B\" has been disabled when train was on it's way to point \"B\" (between \"A\" and \"B\"). The train won't reach point \"B\", and this path_track (point \"A\") is considered as a dead end, so the trigger is fired.",
+      "zh": "列车正从点 \"A\"（此 path_track）驶向点 \"B\"（下一个 path_track），而在列车前往点 \"B\" 的途中（\"A\" 与 \"B\" 之间）时，path_track \"B\" 被禁用了。列车将无法到达点 \"B\"，并且此 path_track（点 \"A\"）会被视为死胡同，因此该触发会生效。"
+    },
+    {
+      "key": "c2ca6e163e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New Train Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">newspeed</kbd> : Overrides train speed after reaching this point. Affects both controllable and non-controllable trains.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新列车速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">newspeed</kbd> : 到达此点后覆盖列车速度。对可控制和不可控制的列车均有效。"
+    },
+    {
+      "key": "35144d39ae",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New Maximum Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxspeed</kbd> : Sets train speed once to this value if it's moving faster than that.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新最大速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">maxspeed</kbd> : 如果列车当前的速度快于此值，则将其速度设为该值一次。"
+    },
+    {
+      "key": "f253d33405",
+      "src": "<span style=\"color:#9fc5e8;\"><b>New Train Speed (Legacy)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Overrides train speed after reaching this point. Legacy, works only for non-controllable trains.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>新列车速度（旧版）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : 到达此点后覆盖列车速度。旧版，仅对不可控制的列车有效。"
+    },
+    {
+      "key": "0809256f97",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Disabled</span> : Start disabled. Trigger path to enable it. Branch Path cannot be used with this flag, even with selected Branch Reverse.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Disabled</span> : 初始为禁用状态。触发路径以启用它。此标记不能与 Branch Path 一起使用，即使选中了 Branch Reverse 也不行。"
+    },
+    {
+      "key": "9898c2f193",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Fire once</span> : Entity triggers it's \"Fire on Pass\" target once.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Fire once</span> : 实体将触发一次其“经过时触发”目标。"
+    },
+    {
+      "key": "0f7cc1184f",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">Branch Reverse</span> : Swap the branch path and next target on start.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">Branch Reverse</span> : 启动时交换分支路径和下一个目标。"
+    },
+    {
+      "key": "c8bbaf51f0",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">Disable train</span> : When selected, disables func_tracktrain controlling when reaching this point.",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">Disable train</span> : 选中后，到达此点时禁用 func_tracktrain 控制。"
+    },
+    {
+      "key": "774a22fbff",
+      "src": "If branch path is not defined, and the track was triggered (with Disabled flag not selected) the train won't reach this point- it will stop at the last enabled path_track.",
+      "zh": "如果未定义分支路径，并且轨道被触发（未选择 Disabled 标记），列车将无法到达此点——它会停在最后一个启用的 path_track。"
+    },
+    {
+      "key": "0bdc566a71",
+      "src": "When deactivating path (by killing it, disabling or branch switching with missing Branch Path) the train won't travel to that point, so it will end it's route at previous path_track (which is now considered dead end)",
+      "zh": "停用路径时（通过将其移除、禁用它，或在缺少 Branch Path 的情况下切换分支），列车不会前往该点，因此它会在前一个 path_track 处结束路线（该点现在被视为死胡同）"
+    }
+  ]
+}

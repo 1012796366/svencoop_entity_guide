@@ -1,0 +1,68 @@
+{
+  "htmlLang": "zh-CN",
+  "canonicalOrigin": "https://www.svenmanor.com",
+  "siteName": "Sven Co-op Manor 中文",
+  "logoAlt": "Sven Coop Manor",
+  "logoPath": "user/themes/darkquark/images/logo/customLogoprojektrebirth.png",
+  "faviconPath": "user/themes/darkquark/images/favicon.png",
+  "searchPlaceholder": "搜索实体 / 键值 / 内容…",
+  "searchAriaLabel": "搜索实体指南",
+  "nav": {
+    "home": "首页",
+    "guide": "实体指南",
+    "about": "关于"
+  },
+  "guides": [
+    { "slug": "triggering_system", "title": "触发系统" },
+    { "slug": "trigger_filtering", "title": "触发过滤" },
+    { "slug": "entity_rendering", "title": "实体渲染" },
+    { "slug": "entity_keyvalues", "title": "实体键值" },
+    { "slug": "common_keyvalues", "title": "通用键值" },
+    { "slug": "custom_keyvalues", "title": "自定义键值" },
+    { "slug": "entity_cvars", "title": "实体 CVAR" },
+    { "slug": "triggering_reference", "title": "I/O 触发参考" },
+    { "slug": "zhlt_keyvalues", "title": "ZHLT 键值" },
+    { "slug": "material_sounds", "title": "材质音效" },
+    { "slug": "entity_sounds", "title": "实体音效" }
+  ],
+  "titles": {
+    "home": "首页 · Sven Co-op Manor 中文实体指南",
+    "about": "关于 · Sven Co-op Manor 中文实体指南",
+    "index": "实体指南 · Sven Co-op Manor 中文",
+    "guide": "{guide} · 实体指南 · Sven Co-op Manor 中文",
+    "entity": "{slug} · Sven Co-op 实体指南（中文）"
+  },
+  "descriptions": {
+    "home": "Sven Co-op Manor 实体指南中文离线版：Sven Co-op（GoldSrc 引擎）地图实体文档、触发系统与键值参考。",
+    "about": "关于 Sven Co-op Manor 站点与实体指南中文离线版。",
+    "index": "Sven Co-op 实体指南索引：点实体、固体实体、触发系统、实体渲染、键值与 I/O 触发参考。",
+    "guide": "{guide}：Sven Co-op 实体指南中文翻译。",
+    "entity": "{slug} 实体的中文参考文档。"
+  },
+  "searchKeywords": {
+    "entity": "实体 点实体 固体实体 entity guide {slug}",
+    "guide": "指南 教程 专题 guide {slug}",
+    "other": "实体指南 首页 关于 {slug}"
+  },
+  "footerNote": "中文离线汉化版 · 内容译自 <a href=\"https://www.svenmanor.com/entity-guide\">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href=\"{originalUrl}\" target=\"_blank\" rel=\"noopener\">查看本页英文原文</a>",
+  "stylesheets": [
+    "user/themes/darkquark/css/all.min.css",
+    "user/themes/darkquark/css/line-awesome.min.css",
+    "user/plugins/markdown-notices/assets/notices.css",
+    "user/plugins/form/assets/form-styles.css",
+    "user/plugins/simplesearch/css/simplesearch.css",
+    "user/plugins/login/css/login.css",
+    "user/themes/darkquark/css-compiled/spectre.min.css",
+    "user/themes/darkquark/css-compiled/spectre-exp.min.css",
+    "user/themes/darkquark/css-compiled/spectre-icons.min.css",
+    "user/themes/darkquark/css-compiled/theme.min.css",
+    "user/themes/darkquark/css/custom.css",
+    "site/zh.css"
+  ],
+  "scripts": [
+    "system/assets/jquery/jquery-3.x.min.js",
+    "user/themes/darkquark/js/jquery.treemenu.js",
+    "user/themes/darkquark/js/site.js",
+    "user/themes/darkquark/js/checkboxCommon.js"
+  ]
+}

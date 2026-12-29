@@ -9,6 +9,7 @@ function walk(d, o = []) { for (const n of readdirSync(d)) { const p = join(d, n
 const m = new Map();
 for (const file of walk(SITE)) {
   const rel = relative(SITE, file).split('\\').join('/');
+  if (rel.startsWith('studio/')) continue; // translation workbench UI, not guide content
   const $ = cheerio.load(readFileSync(file, 'utf8'));
   const bw = $('#body-wrapper');
   bw.find('script,style,kbd,code,pre').remove();

@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/env_spark",
+  "units": [
+    {
+      "key": "8efe9f6b0b",
+      "src": "The env_spark entity is used for emitting the visuals and sounds of a spark, often used for implying cut electric cables, broken buttons and malfunctioning machinery.",
+      "zh": "env_spark 实体用于发出火花的视觉效果和音效，常用来表现断裂的电缆、损坏的按钮和故障的机械。"
+    },
+    {
+      "key": "4c165c249d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_spark so other entities can trigger it to make a spark or toggle sparks if 'Toggle' flag is used. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_spark 的名称，使其他实体可以触发它，以产生火花；若使用了 'Toggle' 标记，则切换火花。所有触发使用类型的作用方式都相同。可被指定为移除目标。"
+    },
+    {
+      "key": "a6768cecd1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Max Delay</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">MaxDelay</kbd> : Set the maximum delay, in seconds, between sparks, when the 'Toggle'-flag is set. Otherwise, this is redundant.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Max Delay</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">MaxDelay</kbd> : 设置启用 'Toggle' 标记时火花之间的最大延迟（以秒为单位）。否则此项多余。"
+    },
+    {
+      "key": "822a5ec1cc",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Toggle</span> : Instead of emitting one spark whenever it is fired, the env_spark will automatically emit multiple sparks consecutively, with a delay between them, while activated.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Toggle</span> : 启用后，env_spark 不再在每次触发时只发出一个火花，而是在激活期间自动连续发出多个火花，且各火花之间有一段延迟。"
+    },
+    {
+      "key": "1240e11eea",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Start ON</span> : If set, the env_spark entity will start enabled. Makes sense only in combination with the 'Toggle'-flag above.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Start ON</span> : 若设置，env_spark 实体将在开始时处于启用状态。仅与上方的 'Toggle' 标记配合使用时才有意义。"
+    }
+  ]
+}

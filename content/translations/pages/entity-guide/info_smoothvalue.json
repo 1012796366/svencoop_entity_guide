@@ -1,0 +1,10 @@
+{
+  "page": "entity-guide/info_smoothvalue",
+  "units": [
+    {
+      "key": "f31e52dec0",
+      "src": "Allows to customize smoothing lightning on specific textures. It overrides 'smooth' command parameter of hlrad compiler. To use this entity, simply place it anywhere in your map, open its properties, disable smart edit mode when using Valve Hammer Editor and add custom keyvalues, whereas the key's name be the name of the texture to change smoothing and the value is smooth amount. This works in the same way as compile command '-smooth': <img alt=\"\" src=\"/user/pages/03.entity-guide/info_smoothvalue/smoothvalue.jpg\">",
+      "zh": "允许自定义特定贴图上的光照平滑程度。它会覆盖 hlrad 编译器的 'smooth' 命令参数。要使用此实体，只需将它放在地图中的任意位置，打开其属性，在使用 Valve Hammer Editor 时禁用智能编辑模式，然后添加自定义键值：键的名称是要更改平滑程度的贴图名称，值是平滑量。其工作方式与编译命令 '-smooth' 相同：<img alt=\"\" src=\"/user/pages/03.entity-guide/info_smoothvalue/smoothvalue.jpg\">"
+    }
+  ]
+}

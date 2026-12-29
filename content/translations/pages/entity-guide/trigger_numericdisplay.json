@@ -1,0 +1,65 @@
+{
+  "page": "entity-guide/trigger_numericdisplay",
+  "units": [
+    {
+      "key": "75045c1dac",
+      "src": "Display a number on set of brush entities covered, for best results, with '+0~HEX_00' texture. The number is picked from keyvalue of chosen entity e.g. \"health\" from \"monster_scientist\". You can pick any accessible value from any entity, supports <a href=\"/entity-guide/entitykeyvalues\">Private Entity Variables</a>. The number is displayed on brushes specified in \"Base digit name\" keyvalue of this entity. Each brush covered with '+0~HEX_00' (or any other animated texture) represent single digit. Example: if you want to display three digit number, and \"Base digit name\" is set to \"num_brush\", the brush entities must be named \"num_brush1\", \"num_brush2\" and \"num_brush3\". Those brushes should be placed in reversed order, from right to left (\"num_brush1\" represents far right digit, \"num_brush2\" represents center digit, and \"num_brush3\" represents far left digit).",
+      "zh": "在一组笔刷实体上显示数字，为了获得最佳效果，这些笔刷实体应覆盖 '+0~HEX_00' 贴图。数字取自所选实体的键值，例如 \"monster_scientist\" 的 \"health\"。你可以从任意实体提取任何可访问的值，支持<a href=\"/entity-guide/entitykeyvalues\">私有实体变量</a>。数字显示在此实体的 \"Base digit name\" 键值所指定的笔刷上。每个覆盖了 '+0~HEX_00'（或任何其他动画贴图）的笔刷代表一位数字。例如：如果你想显示三位数，并将 \"Base digit name\" 设为 \"num_brush\"，则笔刷实体必须命名为 \"num_brush1\"、\"num_brush2\" 和 \"num_brush3\"。这些笔刷应按相反顺序从右到左放置（\"num_brush1\" 代表最右边的数字，\"num_brush2\" 代表中间的数字，\"num_brush3\" 代表最左边的数字）。"
+    },
+    {
+      "key": "3c1e87206e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_numericdisplay so other entities can trigger it to start updating displayed value (or update value once when \"Cyclic\" flag is checked). With \"Cyclic\" flag disabled the behaviour is based on trigger use-type: 'On'- turn displayed value update on, 'Off'- turn displayed value update off, 'Toggle'- toggle displayed value update. With \"Cyclic\" flag enabled all trigger use-types are accepted to update displayed number once. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_numericdisplay 的名称，以便其他实体触发它开始更新显示的值（或在勾选 \"Cyclic\" 标记时更新一次值）。未启用 \"Cyclic\" 标记时，行为取决于触发使用类型：'On'——开启显示值更新，'Off'——关闭显示值更新，'Toggle'——切换显示值更新。启用 \"Cyclic\" 标记时，接受所有触发使用类型以更新一次显示的数字。可设为 Kill 目标。"
+    },
+    {
+      "key": "c522fd5187",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Entity to track</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : The entity from which the value is picked. This value will be displayed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要跟踪的实体（轨道）</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 从中提取值的实体。该值将被显示。"
+    },
+    {
+      "key": "2b959667c2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Key to read</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : Keyvalue to pick a number from e.g. \"health\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要读取的键</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : 用于提取数字的键值，例如 \"health\"。"
+    },
+    {
+      "key": "421f01316f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Base digit name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Name of brush entities on which the number will be displayed. Animated texture of those entities will be manipulated to fit accessed value. Brushes need to be named with following pattern: 'basename%d', where basename must be the same in every affected brush, and %d is a number increased for each brush (starting at 1) e.g. \"brushdigit1\", \"brushdigit2\", \"brushdigit3\" e.t.c. The iteration starts from right to left- number 573 will be spliced into parts as follow: \"brushdigit1\" = 3, \"brushdigit2\" = 7, \"brushdigit3\" = 5.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>基础数字名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 将显示数字的笔刷实体的名称。这些实体的动画贴图会被调整以匹配读取到的值。笔刷需要按以下模式命名：'basename%d'，其中 basename 在每个受影响的笔刷中必须相同，%d 是每个笔刷递增的数字（从 1 开始），例如 \"brushdigit1\"、\"brushdigit2\"、\"brushdigit3\" 等等。迭代从右向左开始——数字 573 会被拆分为以下部分：\"brushdigit1\" = 3，\"brushdigit2\" = 7，\"brushdigit3\" = 5。"
+    },
+    {
+      "key": "81eb8989be",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Update delay</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">frags</kbd> : Time interval between value updates. The smaller the value is, the more frequently number is updated.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>更新延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">frags</kbd> : 值更新之间的时间间隔。数值越小，数字更新越频繁。"
+    },
+    {
+      "key": "628ea401fa",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : Entity is activated on start.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span> : 实体在开始时即被激活。"
+    },
+    {
+      "key": "8bbdf6e89e",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Cyclic</span> : Changes the trigger_numericdisplay's behaviour to a single-fire-behaviour. With this flag set, the number will be updated once, and then idle until triggered again.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Cyclic</span> : 将 trigger_numericdisplay 的行为改为单次触发行为。设置此标记后，数字会更新一次，然后进入空闲状态，直到再次被触发。"
+    },
+    {
+      "key": "0530a941fe",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Ignore leading zeroes</span> : All leading zeroes will be displayed as an 'a' letter ('+A~HEX_00'), so \"0345\" is converted to \"a345\". This is useful because 'a' texture may represents empty space so values like 00045 will be shown as 45.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Ignore leading zeroes</span> : 所有前导零都将显示为字母 'a'（'+A~HEX_00'），因此 \"0345\" 会转换为 \"a345\"。这很有用，因为 'a' 贴图可能代表空白，所以像 00045 这样的值会显示为 45。"
+    },
+    {
+      "key": "aa281e1c08",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Zero as leading</span> : Zero number is treated as a leading zero.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Zero as leading</span> : 数字零会被视为前导零。"
+    },
+    {
+      "key": "4d4176439c",
+      "src": "If other texture in '~texturename' sequence is used, (e.g. '+3~HEX_00' instead of '+0~HEX_00'), then displayed digit value is increased by three, for '+7~HEX_00' value is increased by seven e.t.c.",
+      "zh": "如果使用 '~texturename' 序列中的其他贴图（例如用 '+3~HEX_00' 代替 '+0~HEX_00'），则显示的数字值会增加三；对于 '+7~HEX_00'，值会增加七，依此类推。"
+    },
+    {
+      "key": "5f72f2b62c",
+      "src": "Entity supports any texture that is animated, even if there are missing animation frames. If no '+a' texture provided, the texture will animate itself normally.",
+      "zh": "此实体支持任何带动画的贴图，即使缺少某些动画帧。如果未提供 '+a' 贴图，贴图会正常自行播放动画。"
+    }
+  ]
+}

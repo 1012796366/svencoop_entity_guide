@@ -1,0 +1,100 @@
+{
+  "page": "entity-guide/env_weather",
+  "units": [
+    {
+      "key": "98e78a7d73",
+      "src": "Doesn't work. The idea was to create entity that have weather effects but that was too unoptimised to be added to game.",
+      "zh": "不起作用。最初的想法是创建一个带有天气效果的实体，但它的优化程度太低，因此未能加入游戏。"
+    },
+    {
+      "key": "8cd9d56e46",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_weather so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_weather 的名称，以便其他实体可以触发它。"
+    },
+    {
+      "key": "65e69979d1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite (or Model) name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">drop_model</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵（或模型）名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">drop_model</kbd> :"
+    },
+    {
+      "key": "860c675be0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite Scale</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">drop_scale</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵缩放</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">drop_scale</kbd> :"
+    },
+    {
+      "key": "d61ce5bed0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite Draw Type / Orientation</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">drop_vp_type</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵绘制类型 / 朝向</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">drop_vp_type</kbd> :"
+    },
+    {
+      "key": "46aad64a2e",
+      "src": "<b>0</b> : Default",
+      "zh": "<b>0</b> : 默认"
+    },
+    {
+      "key": "37982294c0",
+      "src": "<b>3</b> : Parallel",
+      "zh": "<b>3</b> : 平行"
+    },
+    {
+      "key": "eb86a95f06",
+      "src": "<b>1</b> : Parallel Upright",
+      "zh": "<b>1</b> : 平行直立"
+    },
+    {
+      "key": "0b6c81a19e",
+      "src": "<b>5</b> : Parallel Orientated",
+      "zh": "<b>5</b> : 平行定向"
+    },
+    {
+      "key": "4143d9e74a",
+      "src": "<b>2</b> : Facing Upright",
+      "zh": "<b>2</b> : 朝向直立"
+    },
+    {
+      "key": "249b220565",
+      "src": "<b>4</b> : Orientated",
+      "zh": "<b>4</b> : 定向"
+    },
+    {
+      "key": "9f44e6fa26",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Splash Sprite (or Model) name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">splash_model</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>飞溅精灵（或模型）名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">splash_model</kbd> :"
+    },
+    {
+      "key": "77f3421ecc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Splash Sprite Scale</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">splash_scale</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>飞溅精灵缩放</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">splash_scale</kbd> :"
+    },
+    {
+      "key": "0e5eacb286",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Splash Sprite Draw Type / Orientation</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">splash_vp_type</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>飞溅精灵绘制类型 / 朝向</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">splash_vp_type</kbd> :"
+    },
+    {
+      "key": "f240b5608d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> :"
+    },
+    {
+      "key": "eef1683272",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Density</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">density</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>密度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">density</kbd> :"
+    },
+    {
+      "key": "f3a80fb965",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Angle Variance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">angle_variance</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>角度偏差</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">angle_variance</kbd> :"
+    },
+    {
+      "key": "f3c2e7550f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed Variance</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed_variance</kbd> :",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>速度偏差</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed_variance</kbd> :"
+    },
+    {
+      "key": "a983f6322c",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span>",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start On</span>"
+    }
+  ]
+}

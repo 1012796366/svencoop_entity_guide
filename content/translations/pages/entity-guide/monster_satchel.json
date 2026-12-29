@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/monster_satchel",
+  "units": [
+    {
+      "key": "5eac54b7dd",
+      "src": "Pushable Satchel that explodes after triggered.",
+      "zh": "可推动的炸药包，被触发后会爆炸。"
+    },
+    {
+      "key": "6e2224ecfe",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_satchel so other entities can trigger it to detonate. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_satchel 的名称，以便其他实体可以触发它引爆。所有触发使用类型的作用都相同。可被作为移除目标。"
+    }
+  ]
+}

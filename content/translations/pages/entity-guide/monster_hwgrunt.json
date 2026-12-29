@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/monster_hwgrunt",
+  "units": [
+    {
+      "key": "4e9b1b3d4b",
+      "src": "Extremely durable grunt that wield Minigun. Large amount of damage and deadly accuracy.<br>Class: Human Military.",
+      "zh": "极其耐打的士兵，手持转管机枪。伤害极高，精度致命。<br>分类：人类军方。"
+    },
+    {
+      "key": "03a17d281a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of monster_hwgrunt so other entities can trigger it to activate or deactivate it. Works only with \"Start Inactive\" flag. Depending on trigger use-type: 'On'- enable monster, 'Off'- disable monster, 'Toggle'- toggles monster. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 monster_hwgrunt 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。"
+    },
+    {
+      "key": "b3cfc74631",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned monster_hwgrunt. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 monster_hwgrunt 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "202d631084",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Secondary Weapon</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">weapons</kbd> : You can choose which weapon the monster uses.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>次要武器</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">weapons</kbd> : 你可以选择怪物使用哪种武器。"
+    },
+    {
+      "key": "5e191fcf14",
+      "src": "<b>0 </b> : Random Pistol",
+      "zh": "<b>0 </b> : 随机手枪"
+    },
+    {
+      "key": "30674444d0",
+      "src": "<b>1 </b> : Glock",
+      "zh": "<b>1 </b> : 格洛克"
+    },
+    {
+      "key": "1c8c5ff038",
+      "src": "<b>3 </b> : 357 Python",
+      "zh": "<b>3 </b> : 357 蟒蛇"
+    },
+    {
+      "key": "e93909a6fd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Disable Minigun Drop</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">disable_minigun_drop</kbd> : If set to 'Yes' the minigun won't be dropped so players can't use it after grunt death.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>禁用转管机枪掉落</b></span> <kbd class=\"tooltip\" data-tooltip=\"Choices\">disable_minigun_drop</kbd> : 如果设为“是”，转管机枪将不会被掉落，因此玩家无法在士兵死亡后使用它。"
+    }
+  ]
+}

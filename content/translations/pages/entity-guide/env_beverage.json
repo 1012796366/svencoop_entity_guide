@@ -1,0 +1,80 @@
+{
+  "page": "entity-guide/env_beverage",
+  "units": [
+    {
+      "key": "09f11d72a8",
+      "src": "Spawns you a delicious Coca-Cola when triggered. No, I am not shitting you there.",
+      "zh": "被触发时会为你生成一瓶美味的可口可乐。不，我没在跟你开玩笑。"
+    },
+    {
+      "key": "f3ec5862a7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_beverage so other entities can trigger it to spawn beverage (if no other is spawned at the moment). Every trigger use-type works uniformly. Can be kill-targeted, already spawned models are not removed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_beverage 的名称，以便其他实体触发它生成饮料（前提是当前没有其他饮料已生成）。所有触发使用类型的效果都相同。可被设为移除目标，已经生成的模型不会被移除。"
+    },
+    {
+      "key": "a865fa4dff",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Capacity</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : Set how many beverages can be spawned here. You cannot set this to be infinite, though you can set this to a large value.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>容量</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : 设置此处可以生成多少瓶饮料。无法将其设为无限，但可以设成一个很大的值。"
+    },
+    {
+      "key": "db26876faa",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Beverage Type</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">skin</kbd> : Choose from one of six delicious flavours, or get a random one! This sets which submodel to use and may only affect the appearance of the beverage.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>饮料类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">skin</kbd> : 从六种美味口味中选择一种，或者随机来一个！这决定了使用哪个子模型，可能只会影响饮料的外观。"
+    },
+    {
+      "key": "379814bb03",
+      "src": "<b>0 </b> : Coca-Cola",
+      "zh": "<b>0 </b> : 可口可乐"
+    },
+    {
+      "key": "5b2c7e0298",
+      "src": "<b>1 </b> : Sprite",
+      "zh": "<b>1 </b> : 雪碧（Sprite）"
+    },
+    {
+      "key": "d4161a6043",
+      "src": "<b>2 </b> : Diet Coke",
+      "zh": "<b>2 </b> : 健怡可乐"
+    },
+    {
+      "key": "c972836470",
+      "src": "<b>3 </b> : Orange",
+      "zh": "<b>3 </b> : 橙味"
+    },
+    {
+      "key": "24865d366e",
+      "src": "<b>4 </b> : Surge",
+      "zh": "<b>4 </b> : Surge"
+    },
+    {
+      "key": "8db904293f",
+      "src": "<b>5 </b> : Moxie",
+      "zh": "<b>5 </b> : Moxie"
+    },
+    {
+      "key": "8baa6adf25",
+      "src": "<b>6 </b> : Random",
+      "zh": "<b>6 </b> : 随机"
+    },
+    {
+      "key": "0b405dfc2d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Custom Model</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">model</kbd> : Allows you to provide your own beverage model, though, technically you may provide anything here. You can access the various submodels through beverage type.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自定义模型</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">model</kbd> : 允许你提供自己的饮料模型，不过从技术上讲，你在这里可以提供任何东西。你可以通过饮料类型访问各个子模型。"
+    },
+    {
+      "key": "98dc589994",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Health for Pickup</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">weapons</kbd> : Set how many health points will be recovered when using the beverage.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>拾取时恢复的生命值</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">weapons</kbd> : 设置使用饮料时会恢复多少点生命值。"
+    },
+    {
+      "key": "2c3b886c93",
+      "src": "This entity was used to create the usable vending machines in the Half-Life single player.",
+      "zh": "此实体曾用于制作 Half-Life 单人游戏中的自动售货机。"
+    },
+    {
+      "key": "e38af79cd9",
+      "src": "Triggering this while a beverage is still in the env_beverage's location causes nothing to happen. Spawn must be clear of beverages.",
+      "zh": "如果在 env_beverage 的位置仍有饮料时触发它，则不会发生任何事。生成处必须没有饮料。"
+    }
+  ]
+}

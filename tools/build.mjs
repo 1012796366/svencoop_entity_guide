@@ -1,35 +1,28 @@
-// Build the localized static site into ./site
+// Build the Chinese offline static site into ./site
+//   content = raw/pages (source snapshot) + content/translations (translations)
+//   theme   = theme/layout.html + theme/partials/* + theme/assets/* + theme/site.config.json
 // usage: node tools/build.mjs [--partial]
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync, statSync, cpSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { createHash } from 'node:crypto';
 import * as cheerio from 'cheerio';
+import { renderTemplate, renderFile, loadPartials } from './lib/template.mjs';
+import { loadTranslations, loadPageOverrides } from './lib/translations.mjs';
+import { generateStudioData } from './make-studio-data.mjs';
 
 const ROOT = process.cwd();
 const RAW_PAGES = join(ROOT, 'raw', 'pages');
 const RAW_ASSETS = join(ROOT, 'raw', 'assets');
 const SITE = join(ROOT, 'site');
+const THEME = join(ROOT, 'theme');
 const ORIGIN = 'https://www.svenmanor.com';
 const PARTIAL = process.argv.includes('--partial');
-const strictValidation = !PARTIAL;
 
-const NAV_GUIDES = [
-  ['triggering_system', '触发系统'],
-  ['trigger_filtering', '触发过滤'],
-  ['entity_rendering', '实体渲染'],
-  ['entity_keyvalues', '实体键值'],
-  ['common_keyvalues', '通用键值'],
-  ['custom_keyvalues', '自定义键值'],
-  ['entity_cvars', '实体 CVAR'],
-  ['triggering_reference', 'I/O 触发参考'],
-  ['zhlt_keyvalues', 'ZHLT 键值'],
-  ['material_sounds', '材质音效'],
-  ['entity_sounds', '实体音效'],
-];
+const config = JSON.parse(readFileSync(join(THEME, 'site.config.json'), 'utf8'));
+const partials = loadPartials(join(THEME, 'partials'));
+const NAV_GUIDES = config.guides.map(g => [g.slug, g.title]);
 const GUIDE_ZH = Object.fromEntries(NAV_GUIDES);
-GUIDE_ZH['home'] = '首页';
-GUIDE_ZH['about'] = '关于';
-GUIDE_ZH['entity-guide'] = '实体指南';
+const ORIGIN_HOST = config.canonicalOrigin || ORIGIN;
 
 const BLOCK = 'p,li,h1,h2,h3,h4,h5,h6,td,th,dt,dd,blockquote,figcaption,caption,summary';
 const BLOCK_SET = new Set(BLOCK.split(','));
@@ -37,19 +30,16 @@ const SKIP_CLASSES = new Set(['entityname', 'entitylastmodified', 'search-wrappe
 
 // ---------- helpers ----------
 const sha1 = (s) => createHash('sha1').update(s).digest('hex');
-const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 function walkFiles(dir, out = [], ext = '.html') {
-  for (const name of readdirSync(dir)) {
+  for (const name of readdirSync(dir).sort()) {
     const p = join(dir, name);
     if (statSync(p).isDirectory()) walkFiles(p, out, ext);
     else if (p.endsWith(ext)) out.push(p);
   }
   return out;
 }
-function escHtml(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-function stripTags(s) { return String(s).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&#0?39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim(); }
-function restoreTokens(s, tokens) { return s.replace(/⟦(\d+)⟧/g, (m, n) => tokens[Number(n) - 1] !== undefined ? tokens[Number(n) - 1] : m); }
-function tagMultiset(html) { const m = new Map(); for (const t of (html.match(/<[^>]+>/g) || [])) { const k = t.replace(/\s+/g, ' ').replace(/\s*\/>/g, '>').trim(); m.set(k, (m.get(k) || 0) + 1); } return m; }
+const escHtml = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+function fill(tpl, vars) { return String(tpl).replace(/\{(\w+)\}/g, (m, k) => vars[k] !== undefined ? vars[k] : m); }
 
 // ---------- page registry ----------
 function routeOf(file) {
@@ -65,184 +55,75 @@ function routeOf(file) {
   }
   throw new Error('unknown page ' + rel);
 }
-const ROUTES = new Map();
-for (const f of walkFiles(RAW_PAGES)) { const r = routeOf(f); ROUTES.set(r.route, r); }
 const pageFiles = walkFiles(RAW_PAGES).map(f => ({ file: f, ...routeOf(f) }));
+const ROUTES = new Map();
+for (const p of pageFiles) ROUTES.set(p.route, p);
 
-// ---------- translation registry ----------
-const registry = JSON.parse(readFileSync(join(ROOT, 'i18n', 'work', 'units.json'), 'utf8'));
-const zhMap = new Map(); // unit id -> protected zh
-const batchFiles = existsSync(join(ROOT, 'i18n', 'zh')) ? readdirSync(join(ROOT, 'i18n', 'zh')).filter(f => /^batch-\d+\.tsv$/.test(f)) : [];
-for (const bf of batchFiles) {
-  const raw = readFileSync(join(ROOT, 'i18n', 'zh', bf), 'utf8').replace(/^\uFEFF/, '');
-  for (const line of raw.split(/\r?\n/)) {
-    if (!line.trim()) continue;
-    const i = line.indexOf('\t'); if (i < 0) continue;
-    zhMap.set(line.slice(0, i).trim(), line.slice(i + 1));
-  }
+// ---------- translations ----------
+const tr = loadTranslations(ROOT);
+const pageOverrides = loadPageOverrides(ROOT);
+const inventory = JSON.parse(readFileSync(join(ROOT, 'raw', 'units.json'), 'utf8'));
+const inventoryByKey = new Map(inventory.map(u => [u.key, u]));
+const missingKeys = inventory.filter(u => u.translatable && !(tr.units.get(u.key)?.zh));
+console.log(`Translations: units=${tr.units.size} ui=${tr.ui.size} missing=${missingKeys.length}`);
+console.log(`Page overrides: ${pageOverrides.size}`);
+if (missingKeys.length && !PARTIAL) {
+  console.error('Missing translations for:', missingKeys.slice(0, 20).map(u => `${u.key} (${u.text.slice(0, 50)})`).join('; '));
+  console.error('Finish the translations (see docs/TRANSLATION.md) or run with --partial for a preview build.');
+  process.exit(1);
 }
-const byHash = new Map();
-let missing = 0; const missingIds = [];
-for (const u of registry) {
-  let zhHtml = null;
-  if (u.auto) zhHtml = u.zh;
-  else if (u.skip) zhHtml = null;
-  else {
-    const z = zhMap.get(u.id);
-    if (z === undefined) { missing++; if (missingIds.length < 20) missingIds.push(u.id); }
-    else {
-      const restored = restoreTokens(z, u.tokens || []);
-      // safety: only use if tags match source
-      const a = tagMultiset(u.html), b = tagMultiset(restored);
-      let same = a.size === b.size; if (same) for (const [k, v] of a) if (b.get(k) !== v) { same = false; break; }
-      if (same) zhHtml = restored; else { missing++; if (missingIds.length < 20) missingIds.push(u.id + '(tags)'); }
-    }
-  }
-  byHash.set(u.hash, zhHtml);
-}
-console.log(`Translations: registry=${registry.length} batches=${batchFiles.length} missing=${missing}`);
-if (missing && !PARTIAL) { console.error('Missing translations for ids:', missingIds); console.error('Re-run with --partial to preview with English fallback, or finish batches first.'); process.exit(1); }
-if (missing) console.warn('PARTIAL build: missing translations fall back to English:', missingIds);
-console.log('missing ids sample:', missingIds.join(','));
 
-// leftovers dictionary
-const leftovers = JSON.parse(readFileSync(join(ROOT, 'glossary', 'leftovers.zh.json'), 'utf8'));
-const labels = JSON.parse(readFileSync(join(ROOT, 'glossary', 'labels.zh.json'), 'utf8'));
-
-// ---------- shell template ----------
-function navLists(activeKind, activeSlug, prefix) {
+// ---------- theme template helpers ----------
+function navItems(prefix, activeKind, activeSlug) {
   const isHome = activeKind === 'home', isAbout = activeKind === 'about', inGuide = ['index', 'guide', 'entity'].includes(activeKind);
-  const guides = NAV_GUIDES.map(([slug, zh]) => `<li><a href="${prefix}entity-guide/${slug}/index.html" class="${activeSlug === slug ? 'active' : ''}">${zh}</a></li>`).join('\n');
-  return `
-<ul>
-  <li><a href="${prefix}index.html" class="${isHome ? 'active' : ''}">首页</a></li>
-  <li><a href="${prefix}entity-guide/index.html" class="${inGuide ? 'active' : ''}">实体指南</a>
-    <ul>
-${guides}
-    </ul>
-  </li>
-  <li><a href="${prefix}about/index.html" class="${isAbout ? 'active' : ''}">关于</a></li>
-</ul>`;
+  const guides = NAV_GUIDES.map(([slug, title]) => ({ href: `${prefix}entity-guide/${slug}/index.html`, class: activeSlug === slug ? 'active' : '', label: title }));
+  return [
+    { href: `${prefix}index.html`, class: isHome ? 'active' : '', label: config.nav.home },
+    { href: `${prefix}entity-guide/index.html`, class: inGuide ? 'active' : '', label: config.nav.guide, children: guides },
+    { href: `${prefix}about/index.html`, class: isAbout ? 'active' : '', label: config.nav.about },
+  ];
 }
-
-function searchBoxHtml() {
-  return `<div class="search-wrapper local-search-box">
-  <form class="search" data-local-search-form role="search">
-    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
-  </form>
-  <div class="local-search-results" hidden></div>
-</div>`;
+function renderSearchBoxHtml() {
+  return renderTemplate(partials['search-box'], { searchPlaceholder: config.searchPlaceholder, searchAriaLabel: config.searchAriaLabel }, partials);
 }
-
-function shell(meta, bodyHtml) {
-  const { title, desc, prefix, activeKind, activeSlug, canonical, pageTitle } = meta;
-  const logo = `${prefix}assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png`;
-  const desktopNav = navLists(activeKind, activeSlug, prefix);
-  const cssLinks = [
-    'user/themes/darkquark/css/all.min.css', 'user/themes/darkquark/css/line-awesome.min.css',
-    'user/plugins/markdown-notices/assets/notices.css', 'user/plugins/form/assets/form-styles.css',
-    'user/plugins/simplesearch/css/simplesearch.css', 'user/plugins/login/css/login.css',
-    'user/themes/darkquark/css-compiled/spectre.min.css', 'user/themes/darkquark/css-compiled/spectre-exp.min.css',
-    'user/themes/darkquark/css-compiled/spectre-icons.min.css', 'user/themes/darkquark/css-compiled/theme.min.css',
-    'user/themes/darkquark/css/custom.css',
-  ].map(p => `<link href="${prefix}assets/${p}" type="text/css" rel="stylesheet">`).join('\n    ');
-  return `<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-    <meta charset="utf-8" />
-    <title>${escHtml(title)}</title>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="${escHtml(desc)}">
-    <link rel="icon" type="image/png" href="${prefix}assets/user/themes/darkquark/images/favicon.png" />
-    <link rel="canonical" href="${canonical || ORIGIN + meta.route}">
-    ${cssLinks}
-    <link href="${prefix}assets/site/zh.css" type="text/css" rel="stylesheet">
-</head>
-<body id="top" class=" header-fixed header-animated sticky-footer">
-    <div id="page-wrapper">
-        <section id="header" class="section">
-            <section class="container grid-lg">
-                <nav class="navbar">
-                    <section class="navbar-section logo">
-                        <a href="${prefix}index.html" class="navbar-brand mr-10">
-                            <img src="${logo}" alt="Sven Coop Manor" />
-                        </a>
-                    </section>
-                    <section class="navbar-section desktop-menu">
-                        <nav class="dropmenu animated">
-${desktopNav}
-                        </nav>
-                    </section>
-                </nav>
-            </section>
-        </section>
-        <div class="mobile-menu">
-            <div class="button_container" id="toggle">
-                <span class="top"></span>
-                <span class="middle"></span>
-                <span class="bottom"></span>
-            </div>
-        </div>
-        <section id="start">
-            <section id="body-wrapper" class="section">
-                <section class="container grid-lg">
-${bodyHtml}
-                </section>
-            </section>
-        </section>
-    </div>
-    <section id="footer" class="section bg-gray">
-        <section class="container grid-lg">
-            <div class="theme-switch">
-                <div class="switch"></div>
-            </div>
-            <p class="footer-badges">
-                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="${prefix}assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
-                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="${prefix}assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
-                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="${prefix}assets/user/pages/images/scpedia.png" /></a>
-            </p>
-            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="${canonical || ORIGIN + meta.route}" target="_blank" rel="noopener">查看本页英文原文</a></p>
-        </section>
-    </section>
-    <div class="mobile-container">
-        <div class="overlay" id="overlay">
-            <div class="mobile-logo">
-                <a href="${prefix}index.html" class="navbar-brand mr-10">
-                    <img src="${logo}" alt="Sven Coop Manor" />
-                </a>
-            </div>
-            <nav class="overlay-menu">
-${desktopNav.replace('<ul>', '<ul class="tree">')}
-            </nav>
-        </div>
-    </div>
-    <script>window.__SC_SEARCH_ROOT__ = ${JSON.stringify(prefix)};</script>
-    <script src="${prefix}assets/system/assets/jquery/jquery-3.x.min.js"></script>
-    <script src="${prefix}assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
-    <script src="${prefix}assets/user/themes/darkquark/js/site.js"></script>
-    <script src="${prefix}assets/user/themes/darkquark/js/checkboxCommon.js"></script>
-    <script src="${prefix}assets/site/search-index.js"></script>
-    <script src="${prefix}assets/site/search-local.js"></script>
-</body>
-</html>
-`;
+function renderShell(meta, bodyHtml) {
+  const prefix = meta.prefix;
+  const data = {
+    htmlLang: config.htmlLang || 'zh-CN',
+    bodyClass: ' header-fixed header-animated sticky-footer',
+    title: meta.title,
+    description: meta.desc,
+    canonical: ORIGIN_HOST + meta.route,
+    prefix,
+    faviconUrl: `${prefix}assets/${config.faviconPath}`,
+    logoUrl: `${prefix}assets/${config.logoPath}`,
+    logoAlt: config.logoAlt,
+    stylesheets: config.stylesheets.map(p => ({ href: `${prefix}assets/${p}` })),
+    scripts: config.scripts.map(p => ({ src: `${prefix}assets/${p}` })),
+    footerNote: String(config.footerNote).replace(/\{originalUrl\}/g, ORIGIN_HOST + meta.route),
+    searchRootJson: JSON.stringify(prefix),
+    searchPlaceholder: config.searchPlaceholder,
+    searchAriaLabel: config.searchAriaLabel,
+    content: bodyHtml,
+    desktopNav: renderTemplate(partials['nav'], { nav: navItems(prefix, meta.activeKind, meta.activeSlug), navUlClass: '' }, partials),
+    mobileNav: renderTemplate(partials['nav'], { nav: navItems(prefix, meta.activeKind, meta.activeSlug), navUlClass: 'tree' }, partials),
+  };
+  return renderFile(join(THEME, 'layout.html'), data, partials);
 }
 
 // ---------- URL rewriter ----------
 function rewriteUrl(href, prefix, pageRoute, log) {
   if (href === undefined || href === null) return href;
-  let h = String(href).trim();
+  const h = String(href).trim();
   if (!h || h.startsWith('#') || h.startsWith('data:') || h.startsWith('mailto:') || h.startsWith('javascript:')) return href;
   let u;
-  try { u = new URL(h, ORIGIN + pageRoute); } catch { return href; }
-  if (u.origin !== ORIGIN) return href;
+  try { u = new URL(h, ORIGIN_HOST + pageRoute); } catch { return href; }
+  if (u.origin !== ORIGIN_HOST && u.origin !== ORIGIN) return href;
   let p = decodeURIComponent(u.pathname);
   if (p.length > 1) p = p.replace(/\/+$/, '');
   // known broken links on the source site → nearest valid page
   if (p === '/entity-guide/light_spotlight') p = '/entity-guide/light_spot';
   if (p === '/entity-guide/entitykeyvalues') p = '/entity-guide/entity_keyvalues';
-  // source-site typo: "/entity-guide/func_tracktrain/..path_track"
   const dotdot = p.match(/^\/entity-guide\/[^/]+\/\.\.([a-z0-9_]+)$/i);
   if (dotdot) p = '/entity-guide/' + dotdot[1];
   let target;
@@ -252,8 +133,6 @@ function rewriteUrl(href, prefix, pageRoute, log) {
   } else {
     const r = ROUTES.get(p);
     if (!r) {
-      // The source site itself is broken for many entity preview images
-      // (/entity-guide/<slug>/preview.png returns 404 there): use a local placeholder.
       if (/^\/entity-guide\/[^/]+\/preview\.png$/i.test(p)) return prefix + 'assets/site/no-preview.svg';
       log?.unknownLinks?.add(p);
       return href;
@@ -284,7 +163,6 @@ function translateBody($, page, stats) {
   body.find('script,style,noscript,textarea,svg').remove();
 
   // 1) block units
-  let applied = 0;
   body.find(BLOCK).each((i, el) => {
     const $el = $(el);
     if (insideSkipped(el)) return;
@@ -295,22 +173,23 @@ function translateBody($, page, stats) {
     if (!/[A-Za-z]/.test(text)) return;
     const normHtml = ($el.html() || '').replace(/\s+/g, ' ').trim();
     if (!normHtml) return;
-    const hash = sha1(normHtml).slice(0, 10);
-    if (byHash.has(hash)) {
-      const zh = byHash.get(hash);
-      if (zh !== null && zh !== undefined && zh !== normHtml) { $el.html(zh); applied++; stats.unitsApplied++; }
+    const key = sha1(normHtml).slice(0, 10);
+    const entry = tr.units.get(key);
+    if (entry) {
+      if (entry.zh && entry.zh !== normHtml) { $el.html(entry.zh); stats.unitsApplied++; }
     } else {
-      stats.unmatchedUnits.push({ page: page.key, html: normHtml.slice(0, 120) });
+      const invUnit = inventoryByKey.get(key);
+      if (!invUnit || invUnit.translatable) stats.unmatchedUnits.push({ page: page.key, html: normHtml.slice(0, 120) });
     }
   });
 
-  // 2) leftovers (text nodes not inside block units)
+  // 2) loose UI strings (text nodes not covered by block units)
   const replaceTextNodes = (node) => {
     if (node.type === 'text') {
       const data = node.data;
       const trimmed = data.replace(/\s+/g, ' ').trim();
       if (!trimmed) return;
-      let zh = leftovers[trimmed];
+      let zh = tr.ui.get(trimmed);
       if (zh === undefined && trimmed === 'Modified') zh = '最后修改';
       if (zh !== undefined) {
         const lead = (data.match(/^\s*/) || [''])[0];
@@ -326,7 +205,7 @@ function translateBody($, page, stats) {
   };
   replaceTextNodes(body[0]);
 
-  // 3) index page extras (inside <pre> lists)
+  // 3) search box injection + index page extras
   if (page.kind === 'index') {
     body.find('.columnrefs h3.entitygroup').each((i, el) => {
       const t = $(el).text().trim();
@@ -336,17 +215,15 @@ function translateBody($, page, stats) {
     body.find('.columnrefs a').each((i, el) => {
       if ($(el).text().trim() === 'worldspawn (Map Settings)') $(el).text('worldspawn（地图设置）');
     });
-    // replace search wrapper (original AJAX search is not available offline)
     const sw = body.find('.search-wrapper');
     if (sw.length) {
       const p = sw.closest('p');
-      if (p.length && p.text().trim() === '') p.replaceWith(searchBoxHtml());
-      else sw.replaceWith(searchBoxHtml());
+      if (p.length && p.text().trim() === '') p.replaceWith(renderSearchBoxHtml());
+      else sw.replaceWith(renderSearchBoxHtml());
     }
   } else {
-    // inject a compact search box at top of content for every other page
     const container = body.find('.container').first();
-    if (container.length && !container.find('[data-local-search-form]').length) container.prepend(searchBoxHtml());
+    if (container.length && !container.find('[data-local-search-form]').length) container.prepend(renderSearchBoxHtml());
   }
 
   // 4) rewrite URLs in body
@@ -373,57 +250,73 @@ function translateBody($, page, stats) {
     if (n !== h) $(el).attr('src', n);
   });
   body.find('img[srcset]').each((i, el) => { $(el).removeAttr('srcset'); });
-  // any inline style url(/user/...) or poster
   body.find('[poster]').each((i, el) => { const h = $(el).attr('poster'); const n = rewriteUrl(h, prefix, pageRoute, stats); if (n !== h) $(el).attr('poster', n); });
 }
 
-// ---------- fallback mapdb badge: create a tiny SVG if gif unavailable ----------
+// ---------- fallback mapdb badge ----------
 function ensureBadge() {
   const dir = join(RAW_ASSETS, 'site');
   mkdirSync(dir, { recursive: true });
-  if (!existsSync(join(dir, 'scmapdb.gif'))) {
+  if (!existsSync(join(dir, 'scmapdb.gif')) && !existsSync(join(dir, 'scmapdb.svg'))) {
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="88" height="31" viewBox="0 0 88 31"><rect width="88" height="31" rx="3" fill="#1b2a3a" stroke="#5e87ad"/><text x="44" y="13" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="bold" fill="#e6eef7" text-anchor="middle">SCMapDB</text><text x="44" y="23" font-family="Arial,Helvetica,sans-serif" font-size="6.5" fill="#9fc5e8" text-anchor="middle">Sven Co-op Map Database</text></svg>`;
     writeFileSync(join(dir, 'scmapdb.svg'), svg);
-  } else {
-    cpSync(join(dir, 'scmapdb.gif'), join(dir, 'scmapdb.gif'));
   }
 }
 
-// ---------- build pages ----------
+// ---------- build ----------
 ensureBadge();
 rmSync(SITE, { recursive: true, force: true });
 mkdirSync(SITE, { recursive: true });
 cpSync(RAW_ASSETS, join(SITE, 'assets'), { recursive: true });
-// make sure generated svg is in site assets
-if (existsSync(join(RAW_ASSETS, 'site', 'scmapdb.svg'))) cpSync(join(RAW_ASSETS, 'site', 'scmapdb.svg'), join(SITE, 'assets', 'site', 'scmapdb.svg'));
+cpSync(join(THEME, 'assets'), join(SITE, 'assets', 'site'), { recursive: true });
 
-const stats = { unitsApplied: 0, leftoversApplied: 0, unmatchedUnits: [], missingAssets: new Set(), unknownLinks: new Set(), untranslated: [] };
+const stats = { unitsApplied: 0, overridesApplied: 0, leftoversApplied: 0, unmatchedUnits: [], missingAssets: new Set(), unknownLinks: new Set(), untranslated: [] };
 const searchItems = [];
 const builtPages = [];
+function pageKeyFromRoute(route) {
+  if (route === '/') return 'home';
+  if (route === '/about') return 'about';
+  if (route === '/entity-guide') return 'entity-guide';
+  return route.replace(/^\//, '');
+}
 
 for (const page of pageFiles) {
   page.prefix = '../'.repeat(page.depth);
-  const rawHtml = readFileSync(page.file, 'utf8');
-  const $ = cheerio.load(rawHtml);
-  // remove original scripts safely; we build our own shell
-  $('script').remove();
-  translateBody($, page, stats);
-  const bodyInner = $('body') ? '' : '';
-  // get inner HTML of #body-wrapper
-  let bodyHtml = $('#body-wrapper').html() || '';
-  // resolve any remaining absolute /user/ or /system/ refs in inline styles or data attributes (rare)
-  bodyHtml = bodyHtml.replace(/(["'(])\/(user|system)\//g, (m, q, p) => q + page.prefix + 'assets/' + p + '/');
+  page.pageKey = pageKeyFromRoute(page.route);
+  const overrideHtml = pageOverrides.get(page.pageKey);
+  let bodyHtml;
+  if (overrideHtml !== undefined) {
+    // WYSIWYG page override (content/translations/page-overrides/**.json):
+    // the HTML is already translated and uses page-relative URLs, so we only
+    // strip any stale search box and inject the fresh one.
+    const $ov = cheerio.load('<div id="__sc_override_root__">' + overrideHtml + '</div>');
+    $ov('.local-search-box').each((i, el) => {
+      const $el = $ov(el); const $p = $el.closest('p');
+      if ($p.length && $p.children().length === 1 && !$p.text().trim()) $p.remove(); else $el.remove();
+    });
+    const $root = $ov('#__sc_override_root__');
+    const $container = $root.find('.container').first();
+    if ($container.length) $container.prepend(renderSearchBoxHtml());
+    else $root.prepend(renderSearchBoxHtml());
+    bodyHtml = $root.html() || '';
+    stats.overridesApplied++;
+  } else {
+    const rawHtml = readFileSync(page.file, 'utf8');
+    const $ = cheerio.load(rawHtml);
+    $('script').remove();
+    translateBody($, page, stats);
+    bodyHtml = $('#body-wrapper').html() || '';
+    bodyHtml = bodyHtml.replace(/(["'(])\/(user|system)\//g, (m, q, p) => q + page.prefix + 'assets/' + p + '/');
+  }
 
-  // final untranslated English scan
+  // final untranslated-English scan (identifiers/proper nouns stay English on purpose)
   const $c = cheerio.load(bodyHtml);
-  const skipCls = new Set(['entityname', 'entitylastmodified', 'search-wrapper']);
   const scan = (node, skipped) => {
     if (node.type === 'text') {
       if (skipped) return;
       const t = node.data.replace(/\s+/g, ' ').trim();
-      // flag only text that is (almost) entirely English and contains at least one real word
       if (t && /[A-Za-z]{3,}/.test(t) && !/[\u4e00-\u9fff]/.test(t)) {
-        if (/^[A-Za-z0-9_.\/#:&;'"()\-+]+$/.test(t) && !/\s/.test(t)) return;
+        if (/^[A-Za-z0-9_./#:&;'"()\-+]+$/.test(t) && !/\s/.test(t)) return;
         stats.untranslated.push({ page: page.key, text: t.slice(0, 200) });
       }
       return;
@@ -434,58 +327,61 @@ for (const page of pageFiles) {
       const tag = (node.tagName || '').toLowerCase();
       if (['script', 'style', 'kbd', 'code', 'pre', 'noscript', 'textarea', 'svg'].includes(tag)) sk = true;
       const cls = (node.attribs?.class || '').split(/\s+/);
-      if (cls.some(c => skipCls.has(c))) sk = true;
+      if (cls.some(c => (c === 'entityname' || c === 'entitylastmodified' || c === 'search-wrapper'))) sk = true;
     }
     for (const c of (node.children || [])) scan(c, sk);
   };
   scan($c.root()[0], false);
 
-  // meta
+  // meta data (templates live in theme/site.config.json)
+  const guideTitle = GUIDE_ZH[page.slug] || page.slug;
   let title, desc;
-  if (page.kind === 'home') { title = '首页 · Sven Co-op Manor 中文实体指南'; desc = 'Sven Co-op Manor 实体指南中文离线版：Sven Co-op（GoldSrc 引擎）地图实体文档、触发系统与键值参考。'; }
-  else if (page.kind === 'about') { title = '关于 · Sven Co-op Manor 中文实体指南'; desc = '关于 Sven Co-op Manor 站点与实体指南中文离线版。'; }
-  else if (page.kind === 'index') { title = '实体指南 · Sven Co-op Manor 中文'; desc = 'Sven Co-op 实体指南索引：点实体、固体实体、触发系统、实体渲染、键值与 I/O 触发参考。'; }
-  else if (page.kind === 'guide') { title = `${GUIDE_ZH[page.slug]} · 实体指南 · Sven Co-op Manor 中文`; desc = `${GUIDE_ZH[page.slug]}：Sven Co-op 实体指南中文翻译。`; }
-  else { title = `${page.slug} · Sven Co-op 实体指南（中文）`; desc = `${page.slug} 实体的中文参考文档。`; }
-  // extract translated description for entity pages / guides
+  if (page.kind === 'home') { title = config.titles.home; desc = config.descriptions.home; }
+  else if (page.kind === 'about') { title = config.titles.about; desc = config.descriptions.about; }
+  else if (page.kind === 'index') { title = config.titles.index; desc = config.descriptions.index; }
+  else if (page.kind === 'guide') { title = fill(config.titles.guide, { guide: guideTitle }); desc = fill(config.descriptions.guide, { guide: guideTitle }); }
+  else { title = fill(config.titles.entity, { slug: page.slug }); desc = fill(config.descriptions.entity, { slug: page.slug }); }
+
   const $t = cheerio.load(bodyHtml);
   const previewText = $t('.previewimg .entityentry').first().text().replace(/\s+/g, ' ').trim();
   if (page.kind === 'entity' && previewText) desc = previewText.slice(0, 160);
   else if (page.kind === 'guide') {
     const firstP = $t('#body-wrapper p, .container p').first().text().replace(/\s+/g, ' ').trim();
-    if (firstP) desc = (GUIDE_ZH[page.slug] + '：' + firstP).slice(0, 160);
+    if (firstP) desc = (guideTitle + '：' + firstP).slice(0, 160);
   } else if (page.kind === 'home' || page.kind === 'about' || page.kind === 'index') {
     const firstP = $t('.container p').first().text().replace(/\s+/g, ' ').trim();
     if (firstP) desc = firstP.slice(0, 160);
   }
 
-  const html = shell({ title, desc, prefix: page.prefix, activeKind: page.kind, activeSlug: page.slug, route: page.route, canonical: ORIGIN + page.route }, bodyHtml);
+  const html = renderShell({ title, desc, prefix: page.prefix, activeKind: page.kind, activeSlug: page.slug, route: page.route }, bodyHtml);
   const outFile = join(SITE, page.out);
   mkdirSync(dirname(outFile), { recursive: true });
   writeFileSync(outFile, html);
-  builtPages.push({ ...page, title, desc, out: page.out });
+  page.hasOverride = overrideHtml !== undefined;
+  builtPages.push({ ...page, title, desc });
 
-  // search index item
-  let k = '';
-  if (page.kind === 'entity') k = '实体 点实体 固体实体 entity guide ' + page.slug;
-  else if (page.kind === 'guide') k = '指南 教程 专题 guide ' + page.slug;
-  else k = '实体指南 首页 关于 ' + page.slug;
-  searchItems.push({ t: page.kind === 'entity' ? `${page.slug} 实体` : (page.kind === 'guide' ? GUIDE_ZH[page.slug] : (page.kind === 'index' ? '实体指南' : (page.kind === 'home' ? '首页' : '关于'))), e: page.slug === 'home' ? '' : page.slug, d: desc, k, u: page.out });
+  // search index
+  const kTemplate = page.kind === 'entity' ? config.searchKeywords.entity : page.kind === 'guide' ? config.searchKeywords.guide : config.searchKeywords.other;
+  const k = fill(kTemplate, { slug: page.slug });
+  const searchTitle = page.kind === 'entity' ? `${page.slug} 实体`
+    : page.kind === 'guide' ? guideTitle
+    : page.kind === 'index' ? (config.nav.guide || '实体指南')
+    : page.kind === 'home' ? (config.nav.home || '首页') : (config.nav.about || '关于');
+  searchItems.push({ t: searchTitle, e: page.slug === 'home' ? '' : page.slug, d: desc, k, u: page.out });
 }
 
-// ---------- static assets written by build (css/js/search index) ----------
-const assetsSrc = join(ROOT, 'assets-src');
-for (const f of readdirSync(assetsSrc)) cpSync(join(assetsSrc, f), join(SITE, 'assets', 'site', f));
-
 // search index data
-const searchJs = 'window.__SC_SEARCH__ = ' + JSON.stringify(searchItems) + ';\n';
-writeFileSync(join(SITE, 'assets', 'site', 'search-index.js'), searchJs);
+writeFileSync(join(SITE, 'assets', 'site', 'search-index.js'), 'window.__SC_SEARCH__ = ' + JSON.stringify(searchItems) + ';\n');
+
+// studio (static bilingual translation workbench) + its generated data bundle
+cpSync(join(ROOT, 'studio'), join(SITE, 'studio'), { recursive: true });
+generateStudioData({ root: ROOT, outDir: join(SITE, 'studio', 'data'), pages: builtPages, config, overrides: pageOverrides });
 
 // ---------- report ----------
 const report = {
-  builtAt: new Date().toISOString(),
   pages: builtPages.length,
   unitsApplied: stats.unitsApplied,
+  overridesApplied: stats.overridesApplied,
   leftoversApplied: stats.leftoversApplied,
   unmatchedUnits: stats.unmatchedUnits.length,
   missingAssets: [...stats.missingAssets].sort(),

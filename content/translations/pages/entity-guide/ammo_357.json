@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/ammo_357",
+  "units": [
+    {
+      "key": "fedc85cd1b",
+      "src": "Provides 6 bullets for <a href=\"/entity-guide/weapon_357\">weapon_357</a> (Revolver 357) and <a href=\"/entity-guide/weapon_eagle\">weapon_eagle</a> (Desert eagle). Maximum in supply: 36",
+      "zh": "为 <a href=\"/entity-guide/weapon_357\">weapon_357</a>（357 左轮手枪）和 <a href=\"/entity-guide/weapon_eagle\">weapon_eagle</a>（沙漠之鹰）提供 6 发子弹。补给上限：36"
+    },
+    {
+      "key": "11f23784da",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of ammo_357 so other entities can trigger it. Only 'On' and 'Toggle' trigger use-types are accepted which makes item be picked up by player '!activator'. Kill-targeting this entity will remove ammo_357 and stop it from respawning.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 ammo_357 的名称，以便其他实体可以触发它。仅接受 'On' 和 'Toggle' 触发使用类型，触发时物品由玩家 '!activator' 拾取。使用 killtarget 移除此实体将移除 ammo_357 并使其停止重生。"
+    },
+    {
+      "key": "2bfcdc8ff7",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Non-functional in ammo_357.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 ammo_357 中不起作用。"
+    },
+    {
+      "key": "5c2569c4b1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Delay Before Trigger</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : Non-functional in ammo_357.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>触发前延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">delay</kbd> : 在 ammo_357 中不起作用。"
+    },
+    {
+      "key": "f0157620d9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Non-functional in ammo_357.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 在 ammo_357 中不起作用。"
+    }
+  ]
+}

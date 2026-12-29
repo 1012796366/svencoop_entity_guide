@@ -1,0 +1,30 @@
+{
+  "page": "entity-guide/info_teleport_destination",
+  "units": [
+    {
+      "key": "67e2593858",
+      "src": "This is the correct entity to use as the teleport destination entity of a <a href=\"/entity-guide/trigger_teleport\">trigger_teleport</a> or <a href=\"/entity-guide/weapon_displacer\">weapon_displacer</a>. Although other entities such as <a href=\"/entity-guide/info_target\">info_target</a> can be used as a target as well, only info_teleport_destination allows features such as triggering something on teleport.",
+      "zh": "这是用作 <a href=\"/entity-guide/trigger_teleport\">trigger_teleport</a> 或 <a href=\"/entity-guide/weapon_displacer\">weapon_displacer</a> 的传送目的地实体的正确选择。虽然像 <a href=\"/entity-guide/info_target\">info_target</a> 这样的其他实体也可以用作目标，但只有 info_teleport_destination 支持诸如在传送时触发某些内容之类的功能。"
+    },
+    {
+      "key": "78fb229fde",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of info_teleport_destination so <a href=\"/entity-guide/trigger_teleport\">trigger_teleport</a> or <a href=\"/entity-guide/weapon_displacer\">weapon_displacer</a> can set it as it's teleport target. Setting the targetname to \"displacer_global_target\" allows for <a href=\"/entity-guide/weapon_displacer\">weapon_displacer</a> secondary fire to have players teleport to this info_teleport_destination, if the displacer does not have \"m_iszTeleportDestination\" key set.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 info_teleport_destination 的名称，以便 <a href=\"/entity-guide/trigger_teleport\">trigger_teleport</a> 或 <a href=\"/entity-guide/weapon_displacer\">weapon_displacer</a> 能将其设为传送目标。将 targetname 设为 \"displacer_global_target\"，即可让 <a href=\"/entity-guide/weapon_displacer\">weapon_displacer</a> 的副射击模式把玩家传送到此 info_teleport_destination，前提是该 displacer 没有设置 \"m_iszTeleportDestination\" 键。"
+    },
+    {
+      "key": "c821bcac84",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when player is teleported to this point, requires \"Trigger on Arrival\" flag enabled. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 当玩家被传送到此点时要触发的实体，需要启用“到达时触发”标记。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "e4f92d95b0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Teleport Cooldown Delay</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">teleport_cooldown</kbd> : Delay before this destination can be used again after someone landed here.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>传送冷却延迟</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">teleport_cooldown</kbd> : 有人抵达此处后，此目的地再次可用之前的延迟。"
+    },
+    {
+      "key": "6b59dda452",
+      "src": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Trigger on arrival</span> : If ticked, info_teleport_destination will trigger it's target whenever an entity is teleported here. The entity is passed as !activator to the info_teleport_destination's target.",
+      "zh": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Trigger on arrival</span> : 如果勾选，每当有实体被传送到此处时，info_teleport_destination 都会触发其目标。该实体会作为 !activator 传递给 info_teleport_destination 的目标。"
+    }
+  ]
+}

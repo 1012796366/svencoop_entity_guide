@@ -1,0 +1,105 @@
+{
+  "page": "entity-guide/func_breakable",
+  "units": [
+    {
+      "key": "f39d7a8393",
+      "src": "A brush entity, which receives damage from all normal damage sources, such as weapon fire, and can, eventually, break from it, spilling some debris/gibs in its place.",
+      "zh": "笔刷实体，会承受所有常规伤害来源（如武器开火）的伤害，并最终可能因此破坏，在原地洒出一些 debris/gibs。"
+    },
+    {
+      "key": "5be83a868c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_breakable so other entities can trigger it to break it. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_breakable 的名称，以便其他实体触发它将其破坏。所有触发使用类型的效果相同。也可以被“移除目标”指定。"
+    },
+    {
+      "key": "f75ba3b897",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when func_breakable breaks. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 当 func_breakable 破坏时要触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "236bf9e79a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when func_breakable breaks.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 当 func_breakable 破坏时要移除的实体。"
+    },
+    {
+      "key": "c37e2cb669",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned func_breakable. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 func_breakable 的分类。可以想想：僵尸和人类士兵默认都是玩家的敌人，但它们彼此也会厌恶并相互攻击。这种关系是由两种实体的各自分类决定的。关于不同分类之间如何反应的完整表格，请参阅<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "a6820e9293",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Strength</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : Set how many hit points the func_breakable has.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>强度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : 设置 func_breakable 具有多少生命值。"
+    },
+    {
+      "key": "815ae1eb8c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Material type</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">material</kbd> : Choose the material which matches what your func_breakable is supposed to be the most. The material type affects the func_breakable's sounds emitted when it takes damage, as well as which gibs are created when it is destroyed. If the material is set to 'Unbreakable glass', the func_breakable is, regardless of how funny that is, in fact, unbreakable.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>材质类型</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">material</kbd> : 选择最符合 func_breakable 所应有质感的材质。材质类型会影响 func_breakable 受到伤害时发出的音效，以及它被摧毁时产生的碎块。如果材质设为 'Unbreakable glass'，那么不管这有多好笑，func_breakable 实际上真的无法破坏。"
+    },
+    {
+      "key": "96b4514150",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Gibs' direction and velocity</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">explosion</kbd> : Set whether the gibs fly relative to where the attack came from, damage received and material (e.g. concrete gibs fly with less velocity) or randomly. This has no effect on the func_breakable destroyed via a trigger. Note: Blowing up stuff is much more fun when shit goes flying instead of just falling to the ground as if nothing happened.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>碎块的方向与速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">explosion</kbd> : 设置碎块是相对于攻击来源、所受伤害和材质飞散（例如混凝土碎块飞散的速度较慢），还是随机飞散。这对通过触发摧毁的 func_breakable 没有效果。注意：把东西炸得满天飞，可比像什么都没发生一样只是掉在地上好玩多了。"
+    },
+    {
+      "key": "ad58e8411c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Spawn On Break</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">spawnobject</kbd> : If the func_breakable is broken, the specified item will drop. It does respawn as standard item.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>破坏时生成</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">spawnobject</kbd> : 如果 func_breakable 被破坏，会掉落指定的物品。它会像标准物品一样重生。"
+    },
+    {
+      "key": "a4dde20b3e",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Explode Magnitude (0=none)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">explodemagnitude</kbd> : If greater than zero, the func_breakable will cause an explosion at its position when it breaks. The greater the magnitude, the more damage the explosion will cause. Note that explosion damage values above 200 are know to cause explosion damage to even go through walls.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>爆炸强度 (0=无)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">explodemagnitude</kbd> : 如果大于零，func_breakable 在破坏时会于其位置引发爆炸。强度越大，爆炸造成的伤害越高。请注意，已知爆炸伤害值超过 200 时，伤害甚至能穿透墙壁。"
+    },
+    {
+      "key": "cde83c16a5",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sound Replacement File</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : Allows you to setup a sound replacement file for the func_breakable sounds. The path begins in 'svencoop/sound/mapname', whereas 'mapname' would be your map's name. You can go to the parent directory using '../'. A valid sound replacement file contains one or more lines with two sound-paths, which are separated by a space and wrapped into quotes. The first sound is the sound to be replaced. The second sound is the new sound. Sound-paths start in the sound directory. You cannot go to the parent directory using '../' in that case. These sounds do not need to be precached using a <a href=\"/entity-guide/custom_precache\">custom_precache</a> point entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>音效替换文件</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">soundlist</kbd> : 允许为 func_breakable 的音效设置音效替换文件。路径以 'svencoop/sound/mapname' 开头，其中 'mapname' 为你的地图名称。你可以使用 '../' 返回父目录。有效的音效替换文件包含一行或多行，每行有两个音效路径，以空格分隔并用引号括起。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始，此时不能使用 '../' 返回父目录。这些音效无需使用 <a href=\"/entity-guide/custom_precache\">custom_precache</a> 点实体进行预缓存。"
+    },
+    {
+      "key": "7babe778d0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>HUD Info name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">displayname</kbd> : Name to display when player is looking at this func_breakable. Requires \"Show HUD Info\" flag selected",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>HUD 信息名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">displayname</kbd> : 当玩家看向此 func_breakable 时要显示的名称。需要选中“显示 HUD 信息”标记"
+    },
+    {
+      "key": "09ebdfaf31",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Only Trigger</span> : If set, this func_breakable will only break when triggered, even if its health value is set to '1'.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Only Trigger</span> : 设置后，该 func_breakable 只有在被触发时才会破坏，即使其生命值设为 '1'。"
+    },
+    {
+      "key": "65c1251fc3",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Touch</span> : If set, this func_breakable will break as soon as a player touches it. If a delay before fire is set, the func_breakable will wait for that to run out before breaking after a touch.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Touch</span> : 设置后，只要有玩家碰到它，该 func_breakable 就会立刻破坏。如果设置了触发前延迟，则 func_breakable 在接触后会等待该延迟结束才破坏。"
+    },
+    {
+      "key": "1134d97ce0",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Pressure</span> : If set, the func_breakable can be destroyed from pressure, as is e.g. inflicted by a func_train, regardless of the train's damage.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Pressure</span> : 设置后，无论列车的伤害是多少，func_breakable 都可能因压力而被摧毁，例如由 func_train 施加的压力。"
+    },
+    {
+      "key": "d6055e515b",
+      "src": "<b>8</b> : <span style=\"color:#9fc5e8;\">Repairable</span> : If set, this func_breakable can be repaired, as in, have its health restored, by a player 'attacking' it with <a href=\"/entity-guide/weapon_pipewrench\">weapon_pipewrenches'</a> primary attack, for the amount of that weapon's primary damage value.",
+      "zh": "<b>8</b> : <span style=\"color:#9fc5e8;\">Repairable</span> : 设置后，玩家可以用 <a href=\"/entity-guide/weapon_pipewrench\">weapon_pipewrenches'</a> 的主要攻击“攻击”func_breakable 来修复它，即恢复其生命值，恢复量为该武器的主要伤害值。"
+    },
+    {
+      "key": "f04aeb260b",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Show HUD Info</span> : If set, the func_breakable will show HUD info for players looking at it. This is not affected by CVar 'mp_allowmonsterinfo'.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Show HUD Info</span> : 设置后，func_breakable 会对看向它的玩家显示 HUD 信息。这不受 CVar 'mp_allowmonsterinfo' 的影响。"
+    },
+    {
+      "key": "d9a7b0be92",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Immune To Clients</span> : If set, the func_breakable will be immune to player attacks.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Immune To Clients</span> : 设置后，func_breakable 将免疫玩家的攻击。"
+    },
+    {
+      "key": "ffb8817c22",
+      "src": "<b>256</b> : <span style=\"color:#9fc5e8;\">Instant Break</span> : If set, this func_breakable will break instantly if hit with a crowbar.",
+      "zh": "<b>256</b> : <span style=\"color:#9fc5e8;\">Instant Break</span> : 设置后，此 func_breakable 被撬棍击中时会立即破坏。"
+    },
+    {
+      "key": "a1741519fb",
+      "src": "<b>512</b> : <span style=\"color:#9fc5e8;\">Explosives Only</span> : If set, this func_breakable can be damaged by explosives only.",
+      "zh": "<b>512</b> : <span style=\"color:#9fc5e8;\">Explosives Only</span> : 设置后，该 func_breakable 只会受到爆炸物的伤害。"
+    }
+  ]
+}

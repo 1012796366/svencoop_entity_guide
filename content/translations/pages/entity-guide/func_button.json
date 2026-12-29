@@ -1,0 +1,175 @@
+{
+  "page": "entity-guide/func_button",
+  "units": [
+    {
+      "key": "e36e24f718",
+      "src": "A brush entity, which can be triggered by the player by issuing his 'Use'-command on it while standing next to it and looking at it. The func_button then triggers its target. This is the most common entity for players interacting with other map entities or entity systems.",
+      "zh": "笔刷实体，玩家站在它旁边并看着它时，对其发出“使用”命令即可触发它。随后 func_button 会触发其目标。这是玩家与地图中其他实体或实体系统交互时最常用的实体。"
+    },
+    {
+      "key": "f2ed6e1dc8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of func_button so other entities can trigger it to press/toggle it. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 func_button 的名称，使其他实体可以触发它来 press/toggle 它。所有触发使用类型的效果都相同。可通过“移除目标”移除。"
+    },
+    {
+      "key": "2c0a8599c4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when func_button gets pressed. Trigger use-type is defined in \"Use Type\" keyvalue.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 当 func_button 被按下时要触发的实体。触发使用类型在“使用类型”键值中定义。"
+    },
+    {
+      "key": "e1adb6c0c8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when func_button gets pressed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 当 func_button 被按下时要移除的实体。"
+    },
+    {
+      "key": "b5220f3bc9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Classification</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : Set the class of the spawned func_button. Think of how even though zombies and human grunts, by default, both are the players' enemies, yet have a dislike for and attack each other as well. This relation is created through the respective classes of the two entity types. For a complete table of how different classes react to each other, see <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">monster class relation table</a>.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>分类</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">classify</kbd> : 设置生成的 func_button 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物分类关系表</a>。"
+    },
+    {
+      "key": "6d1dbcefbe",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sound</kbd> : Sound to play when a player tries to use the func_button but it's locked because it has a targetname or uses a <a href=\"/entity-guide/multisource\">multisource</a> entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sound</kbd> : 当玩家尝试使用 func_button 但它因带有 targetname 或使用了 <a href=\"/entity-guide/multisource\">multisource</a> 实体而被锁定时要播放的音效。"
+    },
+    {
+      "key": "47c21f6fff",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Unlocked Sound</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">unlocked_sound</kbd> : Sound to play if func_button is pressed/touched while not locked.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>解锁音效</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">unlocked_sound</kbd> : 在未锁定时，若 func_button 处于 pressed/touched 状态，则播放此音效。"
+    },
+    {
+      "key": "195537fdd4",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sentence</kbd> : Sentence to play when a player tries to use func_button but it's locked because it has a targetname or uses a <a href=\"/entity-guide/multisource\">multisource</a> entity. Sentences are picked from sound/default_sentences.txt file.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">locked_sentence</kbd> : 玩家尝试使用 func_button 但它因具有 targetname 或使用 <a href=\"/entity-guide/multisource\">multisource</a> 实体而被锁定时要播放的语句。语句从 sound/default_sentences.txt 文件中选取。"
+    },
+    {
+      "key": "189de1962d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">locked_sound_override</kbd> : Sound file to use when attempting to open locked func_button. Useful when you don't want to use sound from default sound list. This overrides default \"Locked Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">locked_sound_override</kbd> : 尝试打开锁定的 func_button 时使用的音效文件。当不想使用默认音效列表中的音效时很有用。它会覆盖默认的“锁定音效”音效。请注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。"
+    },
+    {
+      "key": "6e36caf468",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Unlocked Sound Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">unlocked_sound_override</kbd> : Sound file to use when func_button opens. Useful when you don't want to use sound from default sound list. This overrides default \"Unlocked Sound\" sound. Note that other sounds format (AIFF, ASF, DLS, FLAC, IT, M3U, MID, MOD, MP2, MP3, OGG, S3M, VAG, WMA, XM) can be used, even if editor sound browser allows to pick only WAV files.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>解锁音效覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"sound\">unlocked_sound_override</kbd> : 当 func_button 打开时要使用的音效文件。当你不想使用默认音效列表中的音效时很有用。此设置会覆盖默认的“解锁音效”。请注意，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM），即使编辑器的音效浏览器只允许选择 WAV 文件。"
+    },
+    {
+      "key": "245b0a0dce",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Locked Sentence Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">locked_sentence_override</kbd> : Sentence from \"default_sentences.txt\" or custom sentences file (which can be added in map properties) to use when attempting to open locked func_button. Useful when you want to override locked sentence with your own sentence.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>锁定语句覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">locked_sentence_override</kbd> : 尝试打开锁定的 func_button 时使用的语句，来自 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）。当你想用自己的语句覆盖锁定语句时很有用。"
+    },
+    {
+      "key": "07adff247d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Unlocked Sentence Override</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">unlocked_sentence_override</kbd> : Sentence from \"default_sentences.txt\" or custom sentences file (which can be added in map properties) to use when func_button opens. Useful when you want to override locked sentence with your own sentence.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>解锁语句覆盖</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">unlocked_sentence_override</kbd> : 当 func_button 打开时使用的语句，来自 \"default_sentences.txt\" 或自定义语句文件（可在地图属性中添加）。当你想用自己的语句覆盖锁定语句时很有用。"
+    },
+    {
+      "key": "e5b2cd5165",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Speed at which the button moves when pressed, unless \"Don't move\" keyvalue is set. The button moves for its width in the move direction, specified by \"Pitch Yaw Roll\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : 按钮被按下时的移动速度，除非设置了“Don't move”键值。按钮会沿“俯仰 偏航 翻滚”指定的移动方向移动其自身宽度。"
+    },
+    {
+      "key": "99fee12348",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Health (shootable if &gt; 0)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : If you enter here value higher than 0 the button becomes shootable only and can be activated when it's out of health.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>生命值（&gt; 0 时可射击）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : 如果在此输入大于 0 的值，按钮将变得只能被射击，并可在其生命值耗尽时被激活。"
+    },
+    {
+      "key": "d6f7ce0417",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Lip</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">lip</kbd> : This value will be deducted from the buttons move distance. Negative values are allowed.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>门缝</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">lip</kbd> : 此值将从按钮的移动距离中扣除。允许使用负值。"
+    },
+    {
+      "key": "2f5e7a87fd",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this func_button. If master is specified the func_button won't work. When multisource entity is triggered/being triggering by all possible inputs, the func_button will be enabled and ready to be pressed. When multisource lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称，该实体会（暂时）禁用此 func_button。如果指定了主控，func_button 将无法工作。当 multisource 实体处于 triggered/being 状态、被所有可能的输入触发时，func_button 将被启用并可以按下。当 multisource 失去至少一个输入信号时，这些实体将再次被禁用。"
+    },
+    {
+      "key": "765c001268",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"None\"><source src=\"/user/pages/03.entity-guide/audio/button1.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"None\"><source src=\"/user/pages/03.entity-guide/audio/button1.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "325aa91ee8",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Big zap &amp;amp; Warmup\"><source src=\"/user/pages/03.entity-guide/audio/button2.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Big zap &amp;amp; Warmup\"><source src=\"/user/pages/03.entity-guide/audio/button2.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "680996c681",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Access Denied\"><source src=\"/user/pages/03.entity-guide/audio/button3.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Access Denied\"><source src=\"/user/pages/03.entity-guide/audio/button3.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "246cb0b592",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Access Granted\"><source src=\"/user/pages/03.entity-guide/audio/button4.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Access Granted\"><source src=\"/user/pages/03.entity-guide/audio/button4.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "097e298b13",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Quick Combolock\"><source src=\"/user/pages/03.entity-guide/audio/button5.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Quick Combolock\"><source src=\"/user/pages/03.entity-guide/audio/button5.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "5204b3dcbe",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Power Deadbolt 1\"><source src=\"/user/pages/03.entity-guide/audio/button6.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Power Deadbolt 1\"><source src=\"/user/pages/03.entity-guide/audio/button6.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "aa5b155d07",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Power Deadbolt 2\"><source src=\"/user/pages/03.entity-guide/audio/button7.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Power Deadbolt 2\"><source src=\"/user/pages/03.entity-guide/audio/button7.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "96123e1ca3",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Plunger\"><source src=\"/user/pages/03.entity-guide/audio/button8.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Plunger\"><source src=\"/user/pages/03.entity-guide/audio/button8.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "c2e6ff9a73",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Small zap\"><source src=\"/user/pages/03.entity-guide/audio/button9.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Small zap\"><source src=\"/user/pages/03.entity-guide/audio/button9.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "e596f73c87",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Keycard Sound\"><source src=\"/user/pages/03.entity-guide/audio/button10.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Keycard Sound\"><source src=\"/user/pages/03.entity-guide/audio/button10.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "3672d5dd3f",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Buzz\"><source src=\"/user/pages/03.entity-guide/audio/button11.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Buzz\"><source src=\"/user/pages/03.entity-guide/audio/button11.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "2bb3fa0fc1",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Buzz Off\"><source src=\"/user/pages/03.entity-guide/audio/button1.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Buzz Off\"><source src=\"/user/pages/03.entity-guide/audio/button1.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "7d208a5069",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Lightswitch\"><source src=\"/user/pages/03.entity-guide/audio/lightswitch2.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Lightswitch\"><source src=\"/user/pages/03.entity-guide/audio/lightswitch2.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "3aa46a2b27",
+      "src": "<span style=\"color:#9fc5e8;\"><b>delay before reset (-1 stay)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait</kbd> : When the button is pressed, it will remain in its pressed state for this amount of time. This also affects any toggleable textures on it. If set to '-1', the button can be pressed only once, and will then remain in its pressed state forever. If a multisource entity is among the func_button's targets, that multisource entity will recognize the button's input to be active only for this amount of time.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>重置前延迟（-1 保持）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">wait</kbd> : 按钮被按下后，将在该时长内保持按下状态。这也会影响其上的可切换贴图。如果设为“-1”，按钮只能被按下一次，之后将永远保持按下状态。如果 func_button 的目标中包含 multisource 实体，该 multisource 实体将只会在这段时间内认为按钮的输入处于激活状态。"
+    },
+    {
+      "key": "0c60dd8160",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Don't move</span> : If set, this func_button won't move when pressed and be activated instantly instead.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Don't move</span> : 设置后，按下时此 func_button 不会移动，而是立即激活。"
+    },
+    {
+      "key": "89e198cf81",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Toggle</span> : If set, this func_button will ignore its delay before reset and be toggleable instead, switching between the texture states whenever pressed, if such a texture is assigned on one of its faces. The delay before reset still needs to be greater than zero in order for this to work, though.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Toggle</span> : 如果设置，此 func_button 将忽略其重置前延迟，转而变为可切换的：每当被按下时，如果其某个面上指定了此类贴图，它会在这些贴图状态之间切换。不过，要让此功能生效，重置前延迟仍需大于零。"
+    },
+    {
+      "key": "46a64cb47f",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Sparks</span> : If set, the func_breakable occasionally emits sparks. You can use this for easily creating buttons which appear to be broken.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Sparks</span> : 如果设置，func_breakable 偶尔会冒出火花。你可以用它轻松地创建看起来像是损坏了的按钮。"
+    },
+    {
+      "key": "6e7643aa0f",
+      "src": "<b>256</b> : <span style=\"color:#9fc5e8;\">Touch Activates</span> : If set, this func_button can be activated by touching it. This disables activating per use-key.",
+      "zh": "<b>256</b> : <span style=\"color:#9fc5e8;\">Touch Activates</span> : 如果设置，此 func_button 可以通过触碰来激活。这会禁用通过使用键进行的激活。"
+    }
+  ]
+}

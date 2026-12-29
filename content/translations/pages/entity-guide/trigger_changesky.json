@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/trigger_changesky",
+  "units": [
+    {
+      "key": "5ff8c1c5f3",
+      "src": "Allows to change map sky and sky color at runtime.",
+      "zh": "允许在运行时更改地图天空和天空颜色。"
+    },
+    {
+      "key": "75075b27f9",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_changesky so other entities can trigger it to change sky. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_changesky 的名称，使其他实体可以触发它来更改天空。所有触发使用类型的效果都相同。可通过“移除目标”移除。"
+    },
+    {
+      "key": "4a873d107f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sky Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">skyname</kbd> : Name of the sky to set when this entity is triggered.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>天空名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">skyname</kbd> : 此实体被触发时要设置的天空名称。"
+    },
+    {
+      "key": "175ca139c1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Color</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">color</kbd> : Sky color to set.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>颜色</b></span> <kbd class=\"tooltip\" data-tooltip=\"color255\">color</kbd> : 要设置的天空颜色。"
+    },
+    {
+      "key": "0baba03e65",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">All players</span> : Make map sky change visible to all players on server.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">All players</span> : 使地图天空的更改对服务器上的所有玩家可见。"
+    },
+    {
+      "key": "0e80d3a3e5",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">No clients</span> : Do not affect clients.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">No clients</span> : 不影响客户端。"
+    },
+    {
+      "key": "0a9d847c74",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Update server</span> : Affect server.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Update server</span> : 影响服务器。"
+    }
+  ]
+}

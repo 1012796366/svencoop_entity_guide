@@ -1,0 +1,60 @@
+{
+  "page": "entity-guide/trigger_vote",
+  "units": [
+    {
+      "key": "732ca339e4",
+      "src": "The trigger_vote entity, when triggered, throws a vote window at the players where they can select either 'Yes' or 'No'. The question of the vote and the time till it will be evaluated can be customized.",
+      "zh": "trigger_vote 实体在被触发时，会向玩家弹出一个投票窗口，玩家可以在其中选择 'Yes' 或 'No'。投票的问题以及等待结果评估的时间都可以自定义。"
+    },
+    {
+      "key": "7d0430dc35",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_vote so other entities can trigger it to start vote. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_vote 的名称，以便其他实体触发它来开始投票。所有触发使用类型的效果相同。可以被“移除目标”指定。"
+    },
+    {
+      "key": "ea64c4badc",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Vote Message</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">message</kbd> : Specify the question/message to vote on. You have to do line breaks ('\\n') manually!",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>投票消息</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">message</kbd> : 指定要投票表决的 question/message。你必须手动换行（'\\n'）！"
+    },
+    {
+      "key": "54924383ae",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Time To Vote (Seconds)</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frags</kbd> : Time, in seconds, till the vote result will be evaluated and the result's according target is triggered. This time is not skipped if the result is already certain for the amount of players currently on the server.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>投票时间（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">frags</kbd> : 等待投票结果被评估并触发相应目标的时间（秒）。即使根据当前服务器上的玩家数量，结果已经确定，这段时间也不会被跳过。"
+    },
+    {
+      "key": "9e0a2ea529",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Percentage needed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : Specify the percentage of players who have to vote 'Yes' in order for its according target to be fired. Players who do not vote are ignored, meaning their voice counts as neither a 'No' nor a 'Yes' vote.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>所需的百分比</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">health</kbd> : 指定必须投 'Yes' 的玩家百分比，其相应目标才会被触发。不投票的玩家会被忽略，也就是说他们的投票既不会计为 'No' 也不会计为 'Yes'。"
+    },
+    {
+      "key": "7319426743",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Yes Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">target</kbd> : Entity to trigger when the vote's result is 'Yes'. Trigger use-type is 'On'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>“是”目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">target</kbd> : 投票结果为 'Yes' 时要触发的实体。触发使用类型为 'On'。"
+    },
+    {
+      "key": "49b99551ae",
+      "src": "<span style=\"color:#9fc5e8;\"><b>No Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">netname</kbd> : Entity to trigger when the vote's result is 'No'. Trigger use-type is 'On'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>“否”目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">netname</kbd> : 投票结果为 'No' 时要触发的实体。触发使用类型为 'On'。"
+    },
+    {
+      "key": "7fd7ac0dfa",
+      "src": "<span style=\"color:#9fc5e8;\"><b>No Vote Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">noise</kbd> : Entity to trigger when nobody voted on anything. Trigger use-type is 'On'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>无人投票目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"String\">noise</kbd> : 没有任何人投票时要触发的实体。触发使用类型为 'On'。"
+    },
+    {
+      "key": "d50c8395c6",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Yes string (optional)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszYesString</kbd> : If specified, overrides default 'Yes' button text to the one typed here.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>“是”字符串（可选）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszYesString</kbd> : 如果指定，会将默认的 'Yes' 按钮文本覆盖为在此输入的内容。"
+    },
+    {
+      "key": "1094e3f3bf",
+      "src": "<span style=\"color:#9fc5e8;\"><b>No string (optional)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszNoString</kbd> : If specified, overrides default 'No' button text to the one typed here.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>“否”字符串（可选）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszNoString</kbd> : 如果指定，会将默认的 'No' 按钮文本覆盖为在此输入的内容。"
+    },
+    {
+      "key": "6debb5eac5",
+      "src": "Unlike other entities, trigger_vote sends 'On' output instead of 'Toggle'.",
+      "zh": "与其他实体不同，trigger_vote 发送的是 'On' 输出而不是 'Toggle' 输出。"
+    }
+  ]
+}

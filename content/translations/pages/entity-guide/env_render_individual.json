@@ -1,0 +1,60 @@
+{
+  "page": "entity-guide/env_render_individual",
+  "units": [
+    {
+      "key": "31626f1f14",
+      "src": "Entity that acts like <a href=\"/entity-guide/env_render\">env_render</a> but applied render settings will be seen only by certain players. This allows you to make entities be seen by players differently (e.g. visible only for some players).",
+      "zh": "行为类似 <a href=\"/entity-guide/env_render\">env_render</a> 的实体，但应用的渲染设置只会被特定玩家看到。这使你可以让不同玩家看到不同的实体（例如只对部分玩家可见）。"
+    },
+    {
+      "key": "fb54e6ac1d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_render_individual so other entities can trigger it to apply render mode. Depending on trigger use-type: 'On' or 'Toggle'- apply render settings, 'Off'- revert render settings. Can be kill-targeted and already applied render settings are reverted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_render_individual 的名称，以便其他实体可以触发它来应用渲染模式。根据触发使用类型的不同：'On' 或 'Toggle' 应用渲染设置，'Off' 恢复渲染设置。可被作为移除目标，且已应用的渲染设置会被恢复。"
+    },
+    {
+      "key": "4171f0f390",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Entity to affect</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target</kbd> : Entity to change appearance of.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要影响的实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">target</kbd> : 要更改外观的实体。"
+    },
+    {
+      "key": "723f074bd3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Player to affect</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : Player's targetname that will see the effect of this entity.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要影响的玩家</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : 将看到此实体效果的玩家的 targetname。"
+    },
+    {
+      "key": "71120650c3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Entity to copy from</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Entity to copy render values which will be applied to target entity. 'Use Entity to copy from' flag must be selected for this to take effect.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要复制的实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 要从中复制渲染值的实体，这些值将应用到目标实体。必须选中“使用要复制的实体”标记才会生效。"
+    },
+    {
+      "key": "d187293667",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Auto Apply</span> : Does not work.",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Auto Apply</span> : 不起作用。"
+    },
+    {
+      "key": "9045ac2a28",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">Start On</span> : Apply settings at the map start.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">Start On</span> : 在地图开始时应用设置。"
+    },
+    {
+      "key": "dab95ca189",
+      "src": "<b>64 </b> : <span style=\"color:#9fc5e8;\">Affect Activator (ignore netname)</span> : Instead of affecting players with targetnames specified in 'target' field, affect the player who activated the script (e.g. through button or trigger).",
+      "zh": "<b>64 </b> : <span style=\"color:#9fc5e8;\">Affect Activator (ignore netname)</span> : 不作用于“target”字段中指定 targetname 的玩家，而是作用于激活脚本的玩家（例如通过按钮或触发）。"
+    },
+    {
+      "key": "1e40e6139e",
+      "src": "<b>128 </b> : <span style=\"color:#9fc5e8;\">Use Entity to copy from</span> : Make use of 'Entity to copy from' keyvalue, ignoring manually typed render values.",
+      "zh": "<b>128 </b> : <span style=\"color:#9fc5e8;\">Use Entity to copy from</span> : 使用“要复制的实体”键值，忽略手动输入的渲染值。"
+    },
+    {
+      "key": "227beccc1f",
+      "src": "Once applied, entity appearance for affected players won't change even if players gets respawned with new targetname.",
+      "zh": "一旦应用，受影响玩家的实体外观不会改变，即使玩家以新的 targetname 重生。"
+    },
+    {
+      "key": "a02f8b44d0",
+      "src": "Entities that have their appearance changed will revert back to the original render settings if the env_render_individual that applied the rendering is removed from the game, e.g. via killtarget.",
+      "zh": "如果应用渲染的 env_render_individual 从游戏中移除（例如通过 killtarget），外观被更改的实体将恢复为原始渲染设置。"
+    }
+  ]
+}

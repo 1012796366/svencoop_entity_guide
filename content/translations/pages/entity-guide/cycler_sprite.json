@@ -1,0 +1,25 @@
+{
+  "page": "entity-guide/cycler_sprite",
+  "units": [
+    {
+      "key": "5af0cb559a",
+      "src": "The cycler_sprite entity is used to display sprites in your map. When hit it will skip to next animation frame (if animated). It's solid so it will block bullets and entities like player. It is often erroneously being used to display models. For a better supported entity to display sprites, use <a href=\"/entity-guide/env_sprite\">env_sprite</a>.",
+      "zh": "cycler_sprite 实体用于在地图中显示精灵。被击中时，它会跳到下一个动画帧（如果带动画）。它是固体的，因此会阻挡子弹和玩家之类的实体。人们常常错误地用它来显示模型。要显示精灵，建议使用受支持更好的实体 <a href=\"/entity-guide/env_sprite\">env_sprite</a>。"
+    },
+    {
+      "key": "56a284d3eb",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of cycler_sprite so other entities can trigger it to pause sprite animations. Every trigger use-type works uniformly.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 cycler_sprite 的名称，以便其他实体触发它暂停精灵动画。所有触发使用类型的效果都相同。"
+    },
+    {
+      "key": "0067b6c025",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sprite</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">model</kbd> : Specify a valid sprite-file to display here. Path starts from within modification's folder e.g. 'sprites/moths.spr'",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>精灵</b></span> <kbd class=\"tooltip\" data-tooltip=\"sprite\">model</kbd> : 指定要在此处显示的有效精灵文件。路径从模组文件夹内开始，例如 'sprites/moths.spr'"
+    },
+    {
+      "key": "4facf4355d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Frames per second</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">framerate</kbd> : Sprite framerate.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>每秒帧数</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">framerate</kbd> : 精灵的帧率。"
+    }
+  ]
+}

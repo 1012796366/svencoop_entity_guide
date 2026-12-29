@@ -1,0 +1,15 @@
+{
+  "page": "entity-guide/info_player_start",
+  "units": [
+    {
+      "key": "44e7a84d3e",
+      "src": "Original Half-Life entity that is used to determine a spawnpoint for players. You might want to use <a href=\"/entity-guide/info_player_deathmatch\">info_player_deathmatch</a> entity for this. This entity is still functional though, it's used when there is no info_player_start nor info_player_dm on map, along with info_player_coop. Note that temporary disabled spawnpoint are counted as disabled- so if all info_player_deathmatch are disabled, and info_player_start available, the players will be spawned on that info_player_start entity. When there is no active or not obstructed spawnpoints, the players are forced to wait until at least one of the spawnpoint become available again.",
+      "zh": "最初用于为玩家确定生成点的 Half-Life 实体。你可能想为此使用 <a href=\"/entity-guide/info_player_deathmatch\">info_player_deathmatch</a> 实体。不过此实体仍然有效：当地图中既没有 info_player_start 也没有 info_player_dm 时，会连同 info_player_coop 一起使用它。请注意，被临时禁用的生成点也视为已禁用——因此如果所有 info_player_deathmatch 都被禁用，而有 info_player_start 可用，玩家就会在该 info_player_start 实体上生成。当没有处于活动状态且未被阻挡的生成点时，玩家只能等待，直到至少有一个生成点再次可用。"
+    },
+    {
+      "key": "a9d931d6d0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of info_player_start so other entities can trigger it.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 info_player_start 的名称，以便其他实体可以触发它。"
+    }
+  ]
+}

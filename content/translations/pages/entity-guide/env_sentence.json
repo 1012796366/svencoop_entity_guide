@@ -1,0 +1,45 @@
+{
+  "page": "entity-guide/env_sentence",
+  "units": [
+    {
+      "key": "ad98687cbc",
+      "src": "The env_sentence entity allows you to make announcements. Tthink of the announcer in Black Mesa from Half-Life's single player mode.",
+      "zh": "env_sentence 实体让你可以发布公告。可以把它想象成 Half-Life 单人游戏模式中 Black Mesa 的播音员在向玩家播报。"
+    },
+    {
+      "key": "4da38ad51a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger on sentence start. Trigger use-type is the same as received.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 语句开始时触发的实体。触发使用类型与收到的类型相同。"
+    },
+    {
+      "key": "9eaeca354b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_sentence so other entities can trigger it to play a sentence. Every trigger use-type works uniformly. Multiple triggering will overlap sentences. Can be kill-targeted but sentence won't stop playing until finished.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_sentence 的名称，以便其他实体可以触发它来播放语句。所有触发使用类型的作用都相同。多次触发会使语句重叠播放。可被作为移除目标，但在播放完毕之前语句不会停止。"
+    },
+    {
+      "key": "e4d5177c92",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Sentence</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_text</kbd> : Put a space-separated list of WAV-file names from the 'sounds/vox' -folder here, without the '.wav'-extension. Put a period for a pause, e.g. when at the end of a sentence. E.g. \"unlocked maximum power.get out of hazard zone immediately\".",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>语句</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">_text</kbd> : 在这里填入以空格分隔的 WAV 文件名列表，这些文件来自 'sounds/vox' 文件夹，不要带 '.wav' 扩展名。填入句点表示停顿，例如在句子末尾。例如 \"unlocked maximum power.get out of hazard zone immediately\"。"
+    },
+    {
+      "key": "3666bcc978",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Activator Only</span> : Announcement will be heard only by player who is an activator of script (e.g. he pressed a button that triggers this entity).",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Activator Only</span> : 公告只会被作为脚本激活者的玩家听到（例如他按下了触发此实体的按钮）。"
+    },
+    {
+      "key": "fb04acd775",
+      "src": "The announcer is audible over the whole map, in full volume, with no stereo or 3D-audio effect in relation to the env_sentence's position.",
+      "zh": "播音员在整个地图范围内都能被听到，音量为满，且相对于 env_sentence 的位置没有立体声或 3D 音效效果。"
+    },
+    {
+      "key": "9c8306f7a7",
+      "src": "This can be triggered repeatedly and cause the same sentence to be read out multiple times in one moment.",
+      "zh": "此实体可以被反复触发，导致同一语句在同一时刻被朗读多次。"
+    },
+    {
+      "key": "aa79658c9d",
+      "src": "Unlike other entities, env_sentence sends the same output type as received, instead of 'Toggle'.",
+      "zh": "与其他实体不同，env_sentence 发送与收到的相同的输出类型，而不是 'Toggle'。"
+    }
+  ]
+}

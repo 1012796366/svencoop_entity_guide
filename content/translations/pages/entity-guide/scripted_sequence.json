@@ -1,0 +1,110 @@
+{
+  "page": "entity-guide/scripted_sequence",
+  "units": [
+    {
+      "key": "e6c3320870",
+      "src": "A point entity, which allows you to order a monster to walk or run to a specific location and, if wanted, play an animation. Furthermore, you may set up an idle animation which will play for the targeted monster till the scripted_sequence entity is triggered or have a specific monster or monster class use the scripted_sequence when entering its radius.",
+      "zh": "点实体，可让你命令怪物步行或奔跑前往指定位置，并可按需播放动画。此外，你还可以设置待机动画，让目标怪物持续播放，直到 scripted_sequence 实体被触发；也可以让特定怪物或怪物分类在进入其半径范围时使用 scripted_sequence。"
+    },
+    {
+      "key": "4eee798767",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of scripted_sequence so other entities can trigger it to play sequence. This will also toggle idle animation if specified. Every trigger use-type works uniformly. Can be kill-targeted which also stops action and idle animations.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 scripted_sequence 的名称，以便其他实体可以触发它来播放序列。如果指定了空闲动画，这也会切换空闲动画。所有触发使用类型的作用都相同。可被 killtarget 移除，这同时会停止动作动画和空闲动画。"
+    },
+    {
+      "key": "87d09f6113",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger when sequence ends. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 序列结束时触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "76732fa95c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Kill Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : Entity to remove when sequence ends.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移除目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">killtarget</kbd> : 序列结束时移除的实体。"
+    },
+    {
+      "key": "e10753e4a3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Action Animation</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszPlay</kbd> : Name of the animation to play when the monster arrives at the scripted_sequence's location. Animation names and animations vary between monsters. A model viewer like Jed's Half-Life Model Viewer allows you to look at the animations of a Half-Life model file. The action animation is optional.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>动作动画</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszPlay</kbd> : 当怪物到达 scripted_sequence 的位置时要播放的动画名称。动画名称和动画内容因怪物而异。诸如 Jed's Half-Life Model Viewer 之类的模型查看器可以让你查看 Half-Life 模型文件的动画。动作动画是可选的。"
+    },
+    {
+      "key": "741be132c2",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Idle Animation</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszIdle</kbd> : If set, this animation will play for the target monster till the scripted_sequence is triggered. The animation should be an idle animation and the scripted_sequence requires a targetname for this to work.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>空闲动画</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszIdle</kbd> : 如果设置，此动画会为目标怪物播放，直到 scripted_sequence 被触发。该动画应为空闲动画，且 scripted_sequence 需要设置 targetname 才能生效。"
+    },
+    {
+      "key": "fe275f70b0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move to Position</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_fMoveTo</kbd> : Here, you can set in which manner the monster will move to the scripted_sequence, or to not have it move there at all. 'Turn to face', as all other options besides 'No', means that the monster will end the sequence with looking in the same direction as the scripted_sequence, followed by the action animation (You may change the scripted_sequence's yaw).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动到位置</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_fMoveTo</kbd> : 在这里，你可以设置怪物移动至 scripted_sequence 的方式，或完全不移动过去。“转向面对”与除“否”之外的所有其他选项一样，都表示怪物会在序列结束时面向与 scripted_sequence 相同的方向，随后播放动作动画（你可以更改 scripted_sequence 的偏航角）。"
+    },
+    {
+      "key": "001184ba98",
+      "src": "<b>0 </b> : No : Default and only bug-free setting. Idle animation is looped until triggered to play action animation.",
+      "zh": "<b>0 </b> : 否 : 默认且唯一无 bug 的设置。空闲动画会循环播放，直到被触发播放动作动画。"
+    },
+    {
+      "key": "5146d56432",
+      "src": "<b>1 </b> : Walk : Monster walks to this entity position, idle animation won't play, action animation plays automatically.",
+      "zh": "<b>1 </b> : 行走 : 怪物会走到此实体的位置，不播放空闲动画，自动播放动作动画。"
+    },
+    {
+      "key": "1a19a8a4e2",
+      "src": "<b>2 </b> : Run : Monster runs to this entity position, idle animation won't play, action animation plays automatically.",
+      "zh": "<b>2 </b> : 奔跑 : 怪物会跑到此实体的位置，不播放空闲动画，自动播放动作动画。"
+    },
+    {
+      "key": "3a25b1396d",
+      "src": "<b>4 </b> : Instantaneous : Teleports to this entity then playing idle animation until triggered.",
+      "zh": "<b>4 </b> : 瞬移 : 传送到此实体，然后播放空闲动画，直到被触发。"
+    },
+    {
+      "key": "cf2a90275b",
+      "src": "<b>5 </b> : No - Turn to Face : Idle animation playing infinitely, blocks action animation so entity cannot be triggered.",
+      "zh": "<b>5 </b> : 否 - 转向面对 : 空闲动画无限循环播放，会阻止动作动画，因此无法触发此实体。"
+    },
+    {
+      "key": "e874fb511f",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Move to Radius</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">moveto_radius</kbd> : When the monster hits the supplied radius around the script, it'll stop moving and start its sequence. Useful when the area around the scripted_sequence is hard to navigate or you want your monster to stop in a distance from the scripted_sequence no matter from which direction the monster comes.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>移动到半径</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">moveto_radius</kbd> : 当怪物到达脚本周围指定半径内时，它会停止移动并开始其序列。当 scripted_sequence 周围的区域难以通行，或你希望无论怪物从哪个方向过来都停在距 scripted_sequence 一定距离处时，这会很有用。"
+    },
+    {
+      "key": "9f0701cebd",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Repeatable</span> : The scripted_sequence won't be removed after finishing, allowing to use it again.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Repeatable</span> : scripted_sequence 完成后不会被移除，从而可以再次使用。"
+    },
+    {
+      "key": "55588cda19",
+      "src": "<b>32</b> : <span style=\"color:#9fc5e8;\">No Interruptions</span> : The sequence will not end unless the monster finishes it. The monster can take damage, but won't die.",
+      "zh": "<b>32</b> : <span style=\"color:#9fc5e8;\">No Interruptions</span> : 除非怪物完成它，否则序列不会结束。怪物可以受到伤害，但不会死亡。"
+    },
+    {
+      "key": "fe0759e85b",
+      "src": "<b>64</b> : <span style=\"color:#9fc5e8;\">Override AI</span> : Forces the monster to start the sequence regardless of its state. With this set, the sequence will start even when the monster is under attack by something.",
+      "zh": "<b>64</b> : <span style=\"color:#9fc5e8;\">Override AI</span> : 强制怪物无论处于何种状态都开始该序列。设置此项后，即使怪物正受到某物攻击，序列也会开始。"
+    },
+    {
+      "key": "eb3ac1bbce",
+      "src": "<b>128</b> : <span style=\"color:#9fc5e8;\">No Script Movement</span> : Certain target animations cause the monster to change its position. (E.g., an animation of the monster jumping ahead a few meters) This flag prevents the animation from causing the monster to get moved.",
+      "zh": "<b>128</b> : <span style=\"color:#9fc5e8;\">No Script Movement</span> : 某些目标动画会使怪物改变位置（例如怪物向前跳跃几米的动画）。此标记会阻止动画移动怪物。"
+    },
+    {
+      "key": "ea371a4b22",
+      "src": "<b>256</b> : <span style=\"color:#9fc5e8;\">No Reset Entity</span> : y default, the monster is 'reset' after the sequence ends. This means, that its recent activity will be stopped and no animation interpolation will be done. The monster will appear to suddenly start its next action/animation of its own common AI behaviour, depending on the circumstances. Activity means the very action the monster is doing in a moment. These can be different attacks, movements into different directions, the monster flinching from the impact of an attack, dying or doing anything it can do. (E.g.: Barney has two activity states for drawing/holstering his gun.) Checking this flag disables this behaviour, causing a smoother transition from the end of the sequence to the monster picking up its AI again, in the sense of visual appearance and monster action. This comes at the risk of unwanted effects. You may experiment with this.",
+      "zh": "<b>256</b> : <span style=\"color:#9fc5e8;\">No Reset Entity</span> : 默认情况下，怪物在序列结束后会被“重置”。这意味着它当前的活动会停止，并且不会进行动画插值。怪物看起来会突然开始其常规 AI 行为中的下一个 action/animation，具体取决于当时的情况。活动是指怪物此刻正在执行的具体动作。这些动作可以是不同的攻击、朝不同方向移动、因受到攻击冲击而畏缩、死亡或任何它能做的事情。（例如：Barney 在 drawing/holstering 枪时有两种活动状态。）选中此标记会禁用这种行为，使序列结束到怪物重新继续其 AI 之间的过渡在视觉外观和怪物动作上都更加平滑。但这可能会带来不希望的副作用。你可以自行试验。"
+    },
+    {
+      "key": "47749d59f4",
+      "src": "If 'Move to position' is set to 'No- Turn To Face' the idle animation won't stop playing when this entity is triggered.",
+      "zh": "如果将“移动到位置”设为“否 - 转向面对”，则触发此实体时空闲动画不会停止播放。"
+    },
+    {
+      "key": "b8a2708b51",
+      "src": "If 'Move to position' is set to 'Run' or 'Walk' the idle animation won't play, and the whole animation is not played smoothly.",
+      "zh": "如果将“移动到位置”设为“奔跑”或“行走”，则不会播放空闲动画，且整个动画的播放不够平滑。"
+    },
+    {
+      "key": "d54fe0fe6f",
+      "src": "Kill-targeting this entity crashes the game when action animation ends or idle animation is being played.",
+      "zh": "当动作动画结束或正在播放待机动画时，将此实体作为移除目标会导致游戏崩溃。"
+    }
+  ]
+}

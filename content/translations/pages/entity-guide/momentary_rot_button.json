@@ -1,0 +1,95 @@
+{
+  "page": "entity-guide/momentary_rot_button",
+  "units": [
+    {
+      "key": "0344b41ba5",
+      "src": "Similar to <a href=\"/entity-guide/func_rot_button\">func_rot_button</a> except that this is a special button-type entity which will only turn while you use it. It is applicable on entities which change states gradually, as a <a href=\"/entity-guide/momentary_door\">momentary_door</a> does. The origin brush is required for this entity, around which this entity rotates.",
+      "zh": "与 <a href=\"/entity-guide/func_rot_button\">func_rot_button</a> 类似，只不过这是一种特殊的按钮类实体，只有在你使用它时才会转动。它适用于会逐渐改变状态的实体，就像 <a href=\"/entity-guide/momentary_door\">momentary_door</a> 那样。此实体需要一个 origin 笔刷，它围绕该笔刷旋转。"
+    },
+    {
+      "key": "a998bb19f1",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of momentary_rot_button so other entities can trigger it to press it. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 momentary_rot_button 的名称，使其他实体可以触发它来按下它。所有触发使用类型的效果都相同。可通过“移除目标”移除。"
+    },
+    {
+      "key": "d25ccdc61b",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of <a href=\"/entity-guide/momentary_door\">momentary_door</a> to bind to this button. It's not intended to use it for triggering, however, triggers target repeatedly on turning. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要绑定到此按钮的 <a href=\"/entity-guide/momentary_door\">momentary_door</a> 的名称。它并非用于触发，不过，在转动时会重复触发其目标。触发使用类型为“切换”。"
+    },
+    {
+      "key": "c0de10ce75",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : Speed at which the button rotates (around z axis by default) when pressed. The button rotates counter-clockwise.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">speed</kbd> : 按钮被按下时旋转的速度（默认绕 z 轴）。按钮逆时针旋转。"
+    },
+    {
+      "key": "1a6c6c1cae",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : Name of the <a href=\"/entity-guide/multisource\">multisource</a> entity that (temporary) disables this momentary_rot_button. If master is specified the momentary_rot_button won't work. When multisource entity is triggered/being triggering by all possible inputs, the momentary_rot_button will be enabled and ready to be pressed. When multisource lost at least one input signal, the entities becomes disabled again.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">master</kbd> : <a href=\"/entity-guide/multisource\">multisource</a> 实体的名称，该实体会（暂时）禁用此 momentary_rot_button。如果指定了主控，momentary_rot_button 将无法工作。当 multisource 实体处于 triggered/being 状态、被所有可能的输入触发时，momentary_rot_button 将被启用并可以按下。当 multisource 失去至少一个输入信号时，这些实体将再次被禁用。"
+    },
+    {
+      "key": "2c1ff69763",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Big zap &amp;amp; Warmup\"><source src=\"/user/pages/03.entity-guide/audio/button1.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Big zap &amp;amp; Warmup\"><source src=\"/user/pages/03.entity-guide/audio/button1.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "f7f53d4abf",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Access Denied\"><source src=\"/user/pages/03.entity-guide/audio/button2.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Access Denied\"><source src=\"/user/pages/03.entity-guide/audio/button2.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "4992bb4413",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Access Granted\"><source src=\"/user/pages/03.entity-guide/audio/button3.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Access Granted\"><source src=\"/user/pages/03.entity-guide/audio/button3.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "b223e5cdc6",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Quick Combolock\"><source src=\"/user/pages/03.entity-guide/audio/button4.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Quick Combolock\"><source src=\"/user/pages/03.entity-guide/audio/button4.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "17c0d051ee",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Power Deadbolt 1\"><source src=\"/user/pages/03.entity-guide/audio/button5.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Power Deadbolt 1\"><source src=\"/user/pages/03.entity-guide/audio/button5.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "e97fd8da02",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Power Deadbolt 2\"><source src=\"/user/pages/03.entity-guide/audio/button6.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Power Deadbolt 2\"><source src=\"/user/pages/03.entity-guide/audio/button6.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "a7c503c870",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Plunger\"><source src=\"/user/pages/03.entity-guide/audio/button7.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Plunger\"><source src=\"/user/pages/03.entity-guide/audio/button7.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "c13d500b27",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Small zap\"><source src=\"/user/pages/03.entity-guide/audio/button8.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Small zap\"><source src=\"/user/pages/03.entity-guide/audio/button8.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "1f36384050",
+      "src": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Keycard Sound\"><source src=\"/user/pages/03.entity-guide/audio/button9.wav?loading=auto\">Your browser does not support the audio tag.</audio>",
+      "zh": "<audio controls=\"1\" controlslist=\"nodownload nofullscreen noremoteplayback\" alt=\"Keycard Sound\"><source src=\"/user/pages/03.entity-guide/audio/button9.wav?loading=auto\">你的浏览器不支持音频标签。</audio>"
+    },
+    {
+      "key": "64a8924e53",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Auto-return speed</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">returnspeed</kbd> : If \"Auto Return\" flag is enabled, this is the speed in which button turns back into it's starting position. Can be set to 0, so the button won't close itself (it's equally to disabling \"Auto Return\" flag though).",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>自动返回速度</b></span> <kbd class=\"tooltip\" data-tooltip=\"integer\">returnspeed</kbd> : 如果启用“自动返回”标记，此值为按钮转回其起始位置的速度。可以设为 0，这样按钮就不会自行关闭（不过，这等同于禁用“自动返回”标记）。"
+    },
+    {
+      "key": "d16867b2a3",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Door Hack</span> : If selected along other momentary_rot_buttons, this will move all buttons with the same target value synchronously- when one of the buttons with the same target as another button moves (is being used/auto returning), the another button moves as well.",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Door Hack</span> : 如果与其他 momentary_rot_buttons 一同选中，这会使所有具有相同目标值的按钮同步移动——当某个按钮（与另一个按钮具有相同的目标）移动（正在 used/auto 返回）时，另一个按钮也会随之移动。"
+    },
+    {
+      "key": "187c64472c",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Not useable</span> : Button need to be triggered to move- it's unusable.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Not useable</span> : 按钮需要被触发才能移动——无法直接使用。"
+    },
+    {
+      "key": "b84c995e04",
+      "src": "<b>16</b> : <span style=\"color:#9fc5e8;\">Auto Return</span> : Button turns back to it's starting position automatically after player stop using it. Enables \"Auto-return speed\".",
+      "zh": "<b>16</b> : <span style=\"color:#9fc5e8;\">Auto Return</span> : 玩家停止使用它后，按钮会自动转回其起始位置。启用“自动返回速度”。"
+    }
+  ]
+}

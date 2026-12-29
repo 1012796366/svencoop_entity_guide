@@ -1,0 +1,40 @@
+{
+  "page": "entity-guide/player_weaponstrip",
+  "units": [
+    {
+      "key": "fc19a2f31f",
+      "src": "Removes all weapons and ammo from player. It's possible to also remove HEV suit.",
+      "zh": "移除玩家的所有武器和弹药。也可以移除 HEV 防护服。"
+    },
+    {
+      "key": "a3667c0bfa",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of player_weaponstrip so other entities can trigger it to remove player's weapons. Every trigger use-type works uniformly. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 player_weaponstrip 的名称，以便其他实体可以触发它来移除玩家的武器。所有触发使用类型的作用都相同。可被 killtarget 移除。"
+    },
+    {
+      "key": "8b04d01aff",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Players to strip</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iAffected</kbd> : Allows to change which players will be affected by player_weaponstrip.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>要移除装备的玩家</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iAffected</kbd> : 允许更改哪些玩家会受到 player_weaponstrip 的影响。"
+    },
+    {
+      "key": "296dc6cd4b",
+      "src": "<b>0 </b> : Activator only (default) : Strip only !activator of the script e.g. player who pressed a button that targeted this entity.",
+      "zh": "<b>0 </b> : 仅激活者（默认） : 仅移除脚本的 !activator，例如按下指向此实体的按钮的玩家。"
+    },
+    {
+      "key": "0deb988e1a",
+      "src": "<b>1 </b> : All players : Strip everyone on map.",
+      "zh": "<b>1 </b> : 所有玩家 : 移除地图上所有人的装备。"
+    },
+    {
+      "key": "0e9f991b9b",
+      "src": "<b>2 </b> : All players except activator : Strip everyone except the !activator of the script- e.g. strip everyone except player who pressed a button that targeted this entity.",
+      "zh": "<b>2 </b> : 除激活者外的所有玩家 : 移除除脚本的 !activator 之外的所有人的装备——例如移除除按下指向此实体的按钮的玩家之外所有人的装备。"
+    },
+    {
+      "key": "3bfd8a15c1",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Strip suit, too</span> : (Also) remove HEV suit.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Strip suit, too</span> : （也）移除 HEV 防护服。"
+    }
+  ]
+}

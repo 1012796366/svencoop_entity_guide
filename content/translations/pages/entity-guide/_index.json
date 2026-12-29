@@ -1,0 +1,70 @@
+{
+  "page": "entity-guide",
+  "units": [
+    {
+      "key": "79fd55fd68",
+      "src": "Entity Guide",
+      "zh": "实体指南"
+    },
+    {
+      "key": "5d91237ebe",
+      "src": "<a href=\"/entity-guide/triggering_system\"><img alt=\"Triggering System\" src=\"/user/pages/03.entity-guide/triggersystem.png\"></a> <a href=\"/entity-guide/triggering_system\">Triggering System</a>",
+      "zh": "<a href=\"/entity-guide/triggering_system\"><img alt=\"Triggering System\" src=\"/user/pages/03.entity-guide/triggersystem.png\"></a> <a href=\"/entity-guide/triggering_system\">触发系统</a>"
+    },
+    {
+      "key": "751d1a53a3",
+      "src": "<a href=\"/entity-guide/trigger_filtering\"><img alt=\"Trigger Filtering\" src=\"/user/pages/03.entity-guide/filtering.png\"></a> <a href=\"/entity-guide/trigger_filtering\">Trigger Filtering</a>",
+      "zh": "<a href=\"/entity-guide/trigger_filtering\"><img alt=\"Trigger Filtering\" src=\"/user/pages/03.entity-guide/filtering.png\"></a> <a href=\"/entity-guide/trigger_filtering\">触发过滤</a>"
+    },
+    {
+      "key": "9a3821b41a",
+      "src": "<a href=\"/entity-guide/entity_rendering\"><img alt=\"Entity Rendering\" src=\"/user/pages/03.entity-guide/rendering.png\"></a> <a href=\"/entity-guide/entity_rendering\">Entity Rendering</a>",
+      "zh": "<a href=\"/entity-guide/entity_rendering\"><img alt=\"Entity Rendering\" src=\"/user/pages/03.entity-guide/rendering.png\"></a> <a href=\"/entity-guide/entity_rendering\">实体渲染</a>"
+    },
+    {
+      "key": "b64e420559",
+      "src": "<a href=\"/entity-guide/entity_keyvalues\"><img alt=\"Entity Keyvalues\" src=\"/user/pages/03.entity-guide/flags.png\"></a> <a href=\"/entity-guide/entity_keyvalues\">Entity Keyvalues</a>",
+      "zh": "<a href=\"/entity-guide/entity_keyvalues\"><img alt=\"Entity Keyvalues\" src=\"/user/pages/03.entity-guide/flags.png\"></a> <a href=\"/entity-guide/entity_keyvalues\">实体键值</a>"
+    },
+    {
+      "key": "04bdda2399",
+      "src": "<a href=\"/entity-guide/common_keyvalues\"><img alt=\"Common Keyvalues\" src=\"/user/pages/03.entity-guide/keyvalues.png\"></a> <a href=\"/entity-guide/common_keyvalues\">Common Keyvalues</a>",
+      "zh": "<a href=\"/entity-guide/common_keyvalues\"><img alt=\"Common Keyvalues\" src=\"/user/pages/03.entity-guide/keyvalues.png\"></a> <a href=\"/entity-guide/common_keyvalues\">通用键值</a>"
+    },
+    {
+      "key": "c49e259a21",
+      "src": "<a href=\"/entity-guide/custom_keyvalues\"><img alt=\"Custom Keyvalues\" src=\"/user/pages/03.entity-guide/customkey.png\"></a> <a href=\"/entity-guide/custom_keyvalues\">Custom Keyvalues</a>",
+      "zh": "<a href=\"/entity-guide/custom_keyvalues\"><img alt=\"Custom Keyvalues\" src=\"/user/pages/03.entity-guide/customkey.png\"></a> <a href=\"/entity-guide/custom_keyvalues\">自定义键值</a>"
+    },
+    {
+      "key": "66879a9cba",
+      "src": "<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\"><img alt=\"Monster Relations\" src=\"/user/pages/03.entity-guide/monsters.png\"></a> <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">Monster Relations</a>",
+      "zh": "<a href=\"https://wiki.svencoop.com/Class_Relationship_Table\"><img alt=\"Monster Relations\" src=\"/user/pages/03.entity-guide/monsters.png\"></a> <a href=\"https://wiki.svencoop.com/Class_Relationship_Table\">怪物关系</a>"
+    },
+    {
+      "key": "7e370cbac5",
+      "src": "<a href=\"/entity-guide/entity_cvars\"><img alt=\"Entity CVARs\" src=\"/user/pages/03.entity-guide/cvars.png\"></a> <a href=\"/entity-guide/entity_cvars\">Entity CVARs</a>",
+      "zh": "<a href=\"/entity-guide/entity_cvars\"><img alt=\"Entity CVARs\" src=\"/user/pages/03.entity-guide/cvars.png\"></a> <a href=\"/entity-guide/entity_cvars\">实体 CVAR</a>"
+    },
+    {
+      "key": "83227d081d",
+      "src": "<a href=\"/entity-guide/triggering_reference\"><img alt=\"I/O Reference\" src=\"/user/pages/03.entity-guide/inputoutput.png\"></a> <a href=\"/entity-guide/triggering_reference\">I/O Reference</a>",
+      "zh": "<a href=\"/entity-guide/triggering_reference\"><img alt=\"I/O Reference\" src=\"/user/pages/03.entity-guide/inputoutput.png\"></a> <a href=\"/entity-guide/triggering_reference\">I/O 参考</a>"
+    },
+    {
+      "key": "3984f1c613",
+      "src": "<a href=\"/entity-guide/zhlt_keyvalues\"><img alt=\"ZHLT Keyvalues\" src=\"/user/pages/03.entity-guide/zhltbulb.png\"></a> <a href=\"/entity-guide/zhlt_keyvalues\">ZHLT Keyvalues</a>",
+      "zh": "<a href=\"/entity-guide/zhlt_keyvalues\"><img alt=\"ZHLT Keyvalues\" src=\"/user/pages/03.entity-guide/zhltbulb.png\"></a> <a href=\"/entity-guide/zhlt_keyvalues\">ZHLT 键值</a>"
+    },
+    {
+      "key": "113b276e07",
+      "src": "<a href=\"/entity-guide/material_sounds\"><img alt=\"Material Sounds\" src=\"/user/pages/03.entity-guide/temp-guide.png\"></a> <a href=\"/entity-guide/material_sounds\">Material Sounds</a>",
+      "zh": "<a href=\"/entity-guide/material_sounds\"><img alt=\"Material Sounds\" src=\"/user/pages/03.entity-guide/temp-guide.png\"></a> <a href=\"/entity-guide/material_sounds\">材质音效</a>"
+    },
+    {
+      "key": "80ceb8096a",
+      "src": "<a href=\"/entity-guide/entity_sounds\"><img alt=\"Entity Sounds\" src=\"/user/pages/03.entity-guide/temp-guide.png\"></a> <a href=\"/entity-guide/entity_sounds\">Entity Sounds</a>",
+      "zh": "<a href=\"/entity-guide/entity_sounds\"><img alt=\"Entity Sounds\" src=\"/user/pages/03.entity-guide/temp-guide.png\"></a> <a href=\"/entity-guide/entity_sounds\">实体音效</a>"
+    }
+  ]
+}

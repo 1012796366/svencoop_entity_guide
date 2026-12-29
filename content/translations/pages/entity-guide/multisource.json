@@ -1,0 +1,80 @@
+{
+  "page": "entity-guide/multisource",
+  "units": [
+    {
+      "key": "f3d38c2733",
+      "src": "The multisource entity is an only master-entity which starts disabled/locked and sets its state to be enabled/unlocked when all entities having the multisource entity as their target (or killtarget) gets triggered. It is hence also referred to as an 'AND-Gate'. The multisource can be used in multiple ways:",
+      "zh": "multisource 实体是唯一的主控实体，它会在所有以该 multisource 实体为目标（或移除目标）的实体都被触发后启动 disabled/locked，并将其状态设为 enabled/unlocked。因此它也被称为 'AND-Gate'。multisource 有多种使用方式："
+    },
+    {
+      "key": "4f2ff4a762",
+      "src": "info_player_deathmatch, info_player_dm2 -&gt; disable (re)spawning here until unlocked.",
+      "zh": "info_player_deathmatch、info_player_dm2 -&gt; 在此禁用（重新）生成，直到解锁。"
+    },
+    {
+      "key": "fa8d8ca378",
+      "src": "func_door, func_door_rotating, func_water, momentary_door -&gt; disable opening until unlocked.",
+      "zh": "func_door、func_door_rotating、func_water、momentary_door -&gt; 禁用打开直到解锁。"
+    },
+    {
+      "key": "872632ff67",
+      "src": "trigger_once, trigger_multiple, trigger_monsterjump, trigger_teleport, trigger_hurt, trigger_changelevel -&gt; disable triggering until unlocked.",
+      "zh": "trigger_once、trigger_multiple、trigger_monsterjump、trigger_teleport、trigger_hurt、trigger_changelevel -&gt; 禁用触发直到解锁。"
+    },
+    {
+      "key": "770bb5de8a",
+      "src": "game_counter, game_counter_set, game_end, game_player_hurt, game_score, game_player_team, game_team_master, game_team_set, game_text, game_zone_player -&gt; disable until unlocked.",
+      "zh": "game_counter、game_counter_set、game_end、game_player_hurt、game_score、game_player_team、game_team_master、game_team_set、game_text、game_zone_player -&gt; 禁用直到解锁。"
+    },
+    {
+      "key": "09fd83f41f",
+      "src": "button_target, func_button, func_rot_button, momentary_rot_button -&gt; disable button pressing until unlocked.",
+      "zh": "button_target、func_button、func_rot_button、momentary_rot_button -&gt; 禁用按钮按下，直到解锁。"
+    },
+    {
+      "key": "94f7f8aca1",
+      "src": "As a multiple-triggering entity: multisource will trigger it's target whenever it's triggered by all possible triggers (when all entities having this multisource as a target has triggered it). Func_button has special ability to revert it's trigger when button resets (it's not pressed anymore, see \"Delay Before Reset\" keyvalue in func_button), that means the multisource can be triggered again by pressing that button(s) and this very multisource can trigger it's target again, even when passing signal through mutli_manager! With this feature you can create well-known \"twin buttons\" that must be pressed by two players simultaneously in order to open the door.",
+      "zh": "作为多重触发实体：当 multisource 被所有可能的触发者触发时（即所有以该 multisource 为目标的实体都已触发它），它会触发其目标。Func_button 具有一种特殊能力：当按钮重置时（即不再被按下，参见 func_button 中的“重置前延迟”键值），它会撤回其触发，这意味着再次按下该按钮即可再次触发 multisource，而这个 multisource 也可以再次触发其目标，即使信号要经过 mutli_manager！借助这一特性，你可以制作出众所周知的“双按钮”——必须由两名玩家同时按下才能打开门。"
+    },
+    {
+      "key": "ebad300d93",
+      "src": "As a single-triggering entity: but what if we need single-triggering entity instead of multiple triggering, even if multisource can be enabled/disabled repeatedly because of buttons? The solution for this is triggering trigger_relay entity before triggering goal entity, e.g. when mutlisource is targeting door to be opened or multi_manager or anything else, we should add trigger_relay between multisource and goal door/multi_manager/any other entity, like: 'multisource' --&gt; 'trigger_relay' --&gt; 'some entity' instead of directly 'multisource' --&gt; 'some entity' triggering. The state of trigger_relay should be set to \"On\" to enable triggered entity (or entities) forever, or to \"Off\" to turn those entities off. You can create two buttons that need to be pressed simultaneously by two players in order to open the door. When the door opens, button can be still pressed but the door won't be triggered again.",
+      "zh": "作为单次触发实体：但如果我们需要的不是多重触发而是单次触发，即使 multisource 可能因为按钮而被反复 enabled/disabled，那该怎么办？解决方案是在触发目标实体之前先触发 trigger_relay 实体，例如，当 multisource 的目标是要打开的门、multi_manager 或其他任何东西时，我们应该在 multisource 与目标门/multi_manager/其他任何实体之间加入 trigger_relay，即：'multisource' --&gt; 'trigger_relay' --&gt; 'some entity'，而不是直接让 'multisource' --&gt; 'some entity' 触发。trigger_relay 的状态应设为 \"On\" 以永久启用被触发的实体，或设为 \"Off\" 以关闭这些实体。你可以创建两个需要由两名玩家同时按下的按钮来开门。门打开后，按钮仍可能处于按下状态，但门不会再次被触发。"
+    },
+    {
+      "key": "2d792b245d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of multisource so other entities can refer to it as their master or trigger it as one of required inputs to enable it. Every trigger use-type works uniformly. Should not be kill-targeted because it breaks it's functionality. When using a multisource as a master to lock another entity, this multisource's targetname value must be put in the master value for entity-to-be-locked in order for the multisource to lock it, ensuring that some other entity is set to target this multisource.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 multisource 的名称，以便其他实体可以把它作为主控来引用，或触发它作为启用它所需的输入之一。所有触发使用类型的作用都相同。不应将其作为移除目标，因为这会破坏其功能。当使用 multisource 作为主控来锁定另一个实体时，必须将此 multisource 的 targetname 值填入待锁定实体的 master 值中，multisource 才能锁定它，同时要确保有某个其他实体被设置为以该 multisource 为目标。"
+    },
+    {
+      "key": "b9def7d660",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Entity to trigger in every instant after multisource has changed its state to be enabled. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 在 multisource 将其状态变为启用后，每次都会触发的实体。触发使用类型为 'Toggle'。"
+    },
+    {
+      "key": "e69abccbf8",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Global State Master</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">globalstate</kbd> : If set, the multisource entity will read its initial state from the global state variable specified here on map load. See <a href=\"/entity-guide/env_global\">env_global</a> for more information about this. You should not have any entities targeting this multisource entity when using this.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>全局状态主控</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">globalstate</kbd> : 如果设置，multisource 实体将在地图加载时从此处指定的全局状态变量读取其初始状态。有关更多信息，请参见 <a href=\"/entity-guide/env_global\">env_global</a>。使用此项时，你不应有任何实体以该 multisource 实体为目标。"
+    },
+    {
+      "key": "b15a76ca24",
+      "src": "If a valid entity does not target a multisource that is being used as a master, or the targetting entity no longer exists, the multisource will not lock entities until something is able to target it.",
+      "zh": "如果某个有效实体没有以被用作主控的 multisource 为目标，或者该目标实体已不存在，那么在有任何东西能够以它为目标之前，multisource 不会锁定实体。"
+    },
+    {
+      "key": "469e0c5ad5",
+      "src": "If you change the target of an entity targeting a multisource entity, the multisource entity will automatically no longer expect input from it.",
+      "zh": "如果你更改了某个以 multisource 实体为目标的实体的目标，该 multisource 实体将自动不再期望收到它的输入。"
+    },
+    {
+      "key": "1b0639d45e",
+      "src": "Note that entity takes only \"targets\" and \"killtargets\" keys into account, so other triggering inputs like \"TriggerTarget\" won't work. In that case use <a href=\"/entity-guide/trigger_relay\">trigger_relay</a> like a bridge between entity with atypical-triggering output and multisource.",
+      "zh": "请注意，此实体只考虑 \"targets\" 和 \"killtargets\" 键，因此其他触发输入（如 \"TriggerTarget\"）不会生效。在这种情况下，请将 <a href=\"/entity-guide/trigger_relay\">trigger_relay</a> 用作具有非典型触发输出的实体与 multisource 之间的桥梁。"
+    },
+    {
+      "key": "625f67fc0f",
+      "src": "Kill Target is count as a normal targetting in multisource, do not \"kill target\" this entity or it won't work expecting a kill input.",
+      "zh": "在 multisource 中，“移除目标”也算作正常的目标触发，不要对此实体使用“移除目标”，否则它会因等待一次移除输入而无法工作。"
+    }
+  ]
+}

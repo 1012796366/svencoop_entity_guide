@@ -1,0 +1,180 @@
+{
+  "page": "entity-guide/trigger_condition",
+  "units": [
+    {
+      "key": "89794f31dd",
+      "src": "A, by default, toggleable entity, which, while activated, will compare any value of any entity's key with either a specified value or the keyvalue of another entity, using a specified comparator and fire its target for the according result- true or false- whenever the result of the condition changes (by default) or at the instant the trigger_condition entity is activated manually. While activated, the trigger_condition checks its condition every 0.1 seconds, by default. Supports <a href=\"/entity-guide/custom_keyvalues\">custom keyvalues</a>.",
+      "zh": "这是一种默认可切换的实体，激活后会使用指定的比较器，将任意实体的任意键值与指定的值或另一个实体的键值进行比较，并在条件结果发生变化时（默认）或手动激活 trigger_condition 实体的瞬间，根据结果（真或假）触发其对应目标。激活期间，trigger_condition 默认每 0.1 秒检查一次其条件。支持<a href=\"/entity-guide/custom_keyvalues\">自定义键值</a>。"
+    },
+    {
+      "key": "00ec65c658",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of trigger_condition so other entities can trigger it to start monitoring keyvalue (or compare once when \"Cyclic\" flag is checked). With \"Cyclic\" flag disabled the behaviour is based on trigger use-type: 'On'- turn comparator on, 'Off'- turn comparator off, 'Toggle'- toggle comparator. With \"Cyclic\" flag enabled only \"On\" and \"Toggle\" trigger use-types are accepted to compare once. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>名称</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 trigger_condition 的名称，使其他实体可以触发它来开始监视键值（或在勾选“循环”标记时比较一次）。禁用“循环”标记时，其行为取决于触发的使用类型：“开启”会打开比较器，“关闭”会关闭比较器，“切换”会切换比较器。启用“循环”标记时，只接受“开启”和“切换”触发使用类型来比较一次。可通过“移除目标”移除。"
+    },
+    {
+      "key": "fee2940f6d",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Monitored entity</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : Name of the entity of which a keyvalue is to be monitored. The target entity may be removed in the process. Only one entity by this name should exist.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>受监控的实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">target</kbd> : 要监控其某个键值的实体的名称。目标实体可能会在过程中被移除。同名的实体应当只存在一个。"
+    },
+    {
+      "key": "4ea25d44ab",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Monitored key</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszValueName</kbd> : Name of the key which value is to be compared to the value of the compare-key.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>受监控的键</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszValueName</kbd> : 其值要与比较键的值进行比较的键的名称。"
+    },
+    {
+      "key": "1aa7611a3c",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Compare-entity</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">m_iszSourceName</kbd> : Name of the entity of which a keyvalue shall serve as a compare-value. Only one entity by this name should exist.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>比较实体</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_destination\">m_iszSourceName</kbd> : 其某个键值将作为比较值的实体名称。此名称对应的实体应当只有一个。"
+    },
+    {
+      "key": "7e6e916b46",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Compare-key</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszSourceKey</kbd> : Name of the key which value is to be compared to the monitored key.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>比较键</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszSourceKey</kbd> : 要与受监控键的值进行比较的键的名称。"
+    },
+    {
+      "key": "65c9a07879",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Compare-value (alternative)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszCheckValue</kbd> : If you do not want to compare the monitored keyvalue to the keyvalue of another entity, you can directly specify a value here. Leave \"Compare-entity\" empty in that case.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>比较值（备选）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_iszCheckValue</kbd> : 如果你不想将受监控键值与另一个实体的键值进行比较，可以直接在此处指定一个值。这种情况下请将 \"Compare-entity\" 留空。"
+    },
+    {
+      "key": "611d594ff0",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Comparator; mon. val. -&gt; comp.-val.</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iCheckType</kbd> : Set the comparison type between monitored keyvalue and the other compare value.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>比较器；监控值 -&gt; 比较值</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iCheckType</kbd> : 设置受监控键值与其他比较值之间的比较类型。"
+    },
+    {
+      "key": "9a09b265f3",
+      "src": "<b>0 </b> : == (Equal)",
+      "zh": "<b>0 </b> : ==（等于）"
+    },
+    {
+      "key": "9ccc770055",
+      "src": "<b>1 </b> : != (Not equal)",
+      "zh": "<b>1 </b> : !=（不等于）"
+    },
+    {
+      "key": "73dfd84934",
+      "src": "<b>2 </b> : &lt; (Less)",
+      "zh": "<b>2 </b> : &lt;（小于）"
+    },
+    {
+      "key": "5f061221ce",
+      "src": "<b>3 </b> : &gt; (Greater)",
+      "zh": "<b>3 </b> : &gt;（大于）"
+    },
+    {
+      "key": "8a55750411",
+      "src": "<b>4 </b> : &lt;= (Less or equal)",
+      "zh": "<b>4 </b> : &lt;=（小于或等于）"
+    },
+    {
+      "key": "d3b7083559",
+      "src": "<b>5 </b> : &gt;= (Greater or equal)",
+      "zh": "<b>5 </b> : &gt;=（大于或等于）"
+    },
+    {
+      "key": "dc5d360364",
+      "src": "<b>6 </b> : &amp; (Logical AND)",
+      "zh": "<b>6 </b> : &amp;（逻辑 AND）"
+    },
+    {
+      "key": "9864b9f104",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target for 'true'-case</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : Target to trigger in case the condition is true. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>'true' 情况的目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">netname</kbd> : 当条件为真时要触发的目标。触发使用类型为“切换”。"
+    },
+    {
+      "key": "457c1372ac",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Target for 'false'-case</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : Target to trigger in case the condition is false. Trigger use-type is 'Toggle'.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>'false' 情况的目标</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">message</kbd> : 当条件为假时要触发的目标。触发使用类型为“切换”。"
+    },
+    {
+      "key": "6faa87da24",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Constant mode trigger behaviour</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iCheckBehaviour</kbd> : If the trigger_condition uses constant/non-cyclic/toggle-mode, this specifies how it will fire its true- and false- target.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>常量模式触发行为</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">m_iCheckBehaviour</kbd> : 如果 trigger_condition 使用 constant/non-cyclic/toggle-mode，此选项指定它如何触发其真目标和假目标。"
+    },
+    {
+      "key": "22a9517b80",
+      "src": "<b>0 </b> : Fire true/false alternatingly : Default. Wait for the condition to change in order to trigger a target.",
+      "zh": "<b>0 </b> : 交替触发 true/false : 默认。等待条件发生变化，以触发目标。"
+    },
+    {
+      "key": "5fab38d0cd",
+      "src": "<b>1 </b> : Only wait after false : Only wait for true-case after a false-case.",
+      "zh": "<b>1 </b> : 仅在结果为假后等待 : 只在结果为假后才等待结果为真的情况。"
+    },
+    {
+      "key": "7049adaec5",
+      "src": "<b>2 </b> : Only wait after true : Only wait for false-case after a true-case.",
+      "zh": "<b>2 </b> : 仅在结果为真后等待 : 只在结果为真后才等待结果为假的情况。"
+    },
+    {
+      "key": "4b796435ea",
+      "src": "<b>3 </b> : Always fire for both : Trigger regardless of the previous result on every interval.",
+      "zh": "<b>3 </b> : 两者都始终触发 : 无论上一次结果如何，每个间隔都会触发。"
+    },
+    {
+      "key": "d297b8da9a",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Check-interval (seconds)</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_fCheckInterval</kbd> : If the trigger_condition is toggleable/constant, this specifies the delay between check-intervals, in seconds. Set to 0.0 to check every server-frame. Default is 0.1 seconds.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>检查间隔（秒）</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">m_fCheckInterval</kbd> : 如果 trigger_condition 是 toggleable/constant，此选项指定检查间隔之间的延迟，以秒计。设为 0.0 表示每个服务器帧都检查。默认值为 0.1 秒。"
+    },
+    {
+      "key": "5327e8edf5",
+      "src": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : The trigger_condition starts off and has to be triggered on manually in order to work. This is automatically the case when \"Cyclic\" flag is selected.",
+      "zh": "<b>1 </b> : <span style=\"color:#9fc5e8;\">Start Off</span> : trigger_condition 初始为关闭状态，必须手动触发开启才能工作。当选中 \"Cyclic\" 标记时会自动如此。"
+    },
+    {
+      "key": "ec029ea806",
+      "src": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Don't use X (R)</span> : When using vectors/arrays, this will ignore the first array.",
+      "zh": "<b>2 </b> : <span style=\"color:#9fc5e8;\">Don't use X (R)</span> : 使用 vectors/arrays 时，将忽略第一个数组。"
+    },
+    {
+      "key": "17ca0000c9",
+      "src": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Don't use Y (G)</span> : When using vectors/arrays, this will ignore the second array.",
+      "zh": "<b>4 </b> : <span style=\"color:#9fc5e8;\">Don't use Y (G)</span> : 使用 vectors/arrays 时，此选项会忽略第二个数组。"
+    },
+    {
+      "key": "8035030f8f",
+      "src": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Don't use Z (B)</span> : When using vectors/arrays, this will ignore the third array.",
+      "zh": "<b>8 </b> : <span style=\"color:#9fc5e8;\">Don't use Z (B)</span> : 使用 vectors/arrays 时，将忽略第三个数组。"
+    },
+    {
+      "key": "60e6f63532",
+      "src": "<b>16 </b> : <span style=\"color:#9fc5e8;\">Don't use W (A)</span> : When using vectors/arrays, this will ignore the fourth array.",
+      "zh": "<b>16 </b> : <span style=\"color:#9fc5e8;\">Don't use W (A)</span> : 使用 vectors/arrays 时，将忽略第四个数组。"
+    },
+    {
+      "key": "a124093e14",
+      "src": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Cyclic; no toggle</span> : Changes the trigger_condition's behaviour to a single-fire-behaviour. With this flag set, the entity will fire a target according to its condition's result once, and then idle until triggered again.",
+      "zh": "<b>32 </b> : <span style=\"color:#9fc5e8;\">Cyclic; no toggle</span> : 将 trigger_condition 的行为改为单次触发行为。设置此标记后，实体将根据其条件结果触发一次目标，然后进入空闲状态，直到再次被触发。"
+    },
+    {
+      "key": "b09fab7a57",
+      "src": "<b>64 </b> : <span style=\"color:#9fc5e8;\">Keep '!activator'</span> : Because of trigger_condition's default behavior, the reference to the original activator is overwritten with the trigger_condition itself, because of an expected delay between activating the trigger_condition and a change in its condition's result; within this delay the original activator could have been removed already and thus cause unwanted behaviour when used. Because of that, you have to explicitly enable this flag for the activator to be forwarded normally. This is only dangerous to use if an entity triggered by trigger_condition will expect the activator to refer to a valid entity.",
+      "zh": "<b>64 </b> : <span style=\"color:#9fc5e8;\">Keep '!activator'</span> : 由于 trigger_condition 的默认行为，考虑到激活 trigger_condition 与其条件结果发生变化之间预期会有延迟，对原始激活者的引用会被 trigger_condition 本身覆盖；在此延迟期间，原始激活者可能已被移除，从而在使用时造成意外行为。因此，你必须显式启用此标记，激活者才能被正常传递。仅当由 trigger_condition 触发的实体会期望该激活者指向一个有效实体时，这样使用才有危险。"
+    },
+    {
+      "key": "3d36f4a472",
+      "src": "<b>128 </b> : <span style=\"color:#9fc5e8;\">Ignore initial result</span> : If this is set and \"Cyclic\" flag is not selected, every time you activate it, the very first result it produces will be ignored and nothing will be triggered, and it will proceed normal according to the specified trigger-behaviour.",
+      "zh": "<b>128 </b> : <span style=\"color:#9fc5e8;\">Ignore initial result</span> : 如果设置此项且未选中“循环”标记，则每次激活它时，它产生的第一个结果都会被忽略，不会触发任何东西，之后会按照指定的触发行为正常运行。"
+    },
+    {
+      "key": "7d10e9b836",
+      "src": "Trigger_condition supports the use of \"!activator\" and \"!caller\" in the \"Monitored entity\"- and \"Compare-entity\"-fields.",
+      "zh": "Trigger_condition 支持在“受监控的实体”和“比较实体”字段中使用 \"!activator\" 与 \"!caller\"。"
+    },
+    {
+      "key": "910c69c29f",
+      "src": "The type of comparison can depend on the types of the monitored keyvalue and comparison keyvalue. E.g. comparing a string \"0 0 0\" from monitored keyvalue to a vector { 0.0 0.0 0.0 } will cause the vector to be transformed into the string \"0.000000 0.000000 0.000000\". The string \"0 0 0\" is not equal to the string \"0.000000 0.000000 0.000000\". However, comparing a vector { 0.0 0.0 0.0 } from monitored keyvalue to a string \"0 0 0\" will cause the string to be parsed into another vector { 0.0 0.0 0.0 } which then is equal to the vector in the monitored keyvalue.",
+      "zh": "比较的类型可能取决于受监控键值和比较键值的类型。例如，将受监控键值中的字符串 \"0 0 0\" 与向量 { 0.0 0.0 0.0 } 进行比较时，向量会被转换为字符串 \"0.000000 0.000000 0.000000\"。\"0 0 0\" 与 \"0.000000 0.000000 0.000000\" 并不相等。然而，将受监控键值中的向量 { 0.0 0.0 0.0 } 与字符串 \"0 0 0\" 进行比较时，字符串会被解析为另一个向量 { 0.0 0.0 0.0 }，随后便与受监控键值中的向量相等。"
+    },
+    {
+      "key": "1f16913153",
+      "src": "Comparing a vector to an integer or float will cause the length of that vector to be compared. (This works either way round) This happens in regards to the vector-dimension-exclusion keyvalues. Exception: If you exclude exactly two of the three vector-dimensions, you will get the extents of the vector in the one non-excluded dimension. That means if that extent is negative, you will also get it as negative.",
+      "zh": "将向量与整数或浮点数比较时，会比较该向量的长度。（两种顺序都可以。）这同样会考虑向量维度排除键值。例外：如果你恰好排除三个向量维度中的两个，你会得到该向量在未排除的那个维度上的范围值。也就是说，如果该范围值为负，你得到的也会是负值。"
+    },
+    {
+      "key": "40077cbc45",
+      "src": "Comparing vectors with each other will cause their lengths to be compared, unless comparison-type is \"Equal\" or \"Unequal\". Should that not be what you want, you'd have to parse the single extents into floats and compare them one by one for the time being.",
+      "zh": "将向量相互比较时，会比较它们的长度，除非比较类型为“相等”或“不等”。如果这不是你想要的结果，目前你只能将各维度范围解析为浮点数并逐一比较。"
+    }
+  ]
+}

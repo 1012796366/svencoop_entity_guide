@@ -1,0 +1,95 @@
+{
+  "page": "entity-guide/env_sprite",
+  "units": [
+    {
+      "key": "ee70bdd34a",
+      "src": "The env_sprite entity allows you to render sprites, which are common 2D-graphics which will appear aligned to face you at all times, unless specified otherwise.",
+      "zh": "env_sprite 实体允许你渲染精灵，它们是常见的 2D 图形，除非另有指定，否则会始终保持对齐并面向你。"
+    },
+    {
+      "key": "bd1b8ee599",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : Set name of env_sprite so other entities can trigger it to enable or disable sprite. Depending on trigger use-type: 'On'- show sprite, 'Off'- hide sprite, 'Toggle'- toggle sprite. Can be kill-targeted.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Name</b></span> <kbd class=\"tooltip\" data-tooltip=\"target_source\">targetname</kbd> : 设置 env_sprite 的名称，使其他实体可以触发它以启用或禁用精灵。根据触发使用类型：'On'——显示精灵，'Off'——隐藏精灵，'Toggle'——切换精灵。可被指定为移除目标。"
+    },
+    {
+      "key": "90f0984384",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Framerate</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">framerate</kbd> : Sprite framerate.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Framerate</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">framerate</kbd> : 精灵帧率。"
+    },
+    {
+      "key": "5b2a8d41c3",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Scale</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">scale</kbd> : Set the scale of the sprite effect. This defaults to 0.25 if not set.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Scale</b></span> <kbd class=\"tooltip\" data-tooltip=\"string\">scale</kbd> : 设置精灵效果的缩放。未设置时默认为 0.25。"
+    },
+    {
+      "key": "466e33d571",
+      "src": "<span style=\"color:#9fc5e8;\"><b>Draw Type / Orientation</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">vp_type</kbd> : Feature that allows to override view port of the sprite.",
+      "zh": "<span style=\"color:#9fc5e8;\"><b>Draw Type / Orientation</b></span> <kbd class=\"tooltip\" data-tooltip=\"choices\">vp_type</kbd> : 允许覆盖精灵视口显示方式的功能。"
+    },
+    {
+      "key": "1cc74a0bad",
+      "src": "<b>0</b> : Default : Default setting.",
+      "zh": "<b>0</b> : 默认 : 默认设置。"
+    },
+    {
+      "key": "ae99f6537d",
+      "src": "<b>3</b> : Parallel : Parallel: Always face the player.",
+      "zh": "<b>3</b> : 平行 : 平行：始终面向玩家。"
+    },
+    {
+      "key": "e75cc5ba5d",
+      "src": "<b>1</b> : Parallel Upright : Parallel Upright: Sprites rotates around vertical axis to always face player, but it's fixed to this axis.",
+      "zh": "<b>1</b> : 平行直立 : 平行直立：精灵围绕垂直轴旋转以始终面向玩家，但固定在该轴上。"
+    },
+    {
+      "key": "a7bc4785da",
+      "src": "<b>5</b> : Parallel Orientated : Parallel Orientated: Rotate sprite to env_sprite angles.",
+      "zh": "<b>5</b> : 平行定向 : 平行定向：将精灵旋转至 env_sprite 的角度。"
+    },
+    {
+      "key": "def81b803b",
+      "src": "<b>2</b> : Facing Upright : Facing Upright: Not supported/unused.",
+      "zh": "<b>2</b> : 朝向直立 : 朝向直立：supported/unused.。"
+    },
+    {
+      "key": "3fa5b0fefe",
+      "src": "<b>4</b> : Orientated : Orientated: Sprite is oriented to the worlds, uses it's angles and it's not rotating.",
+      "zh": "<b>4</b> : 定向 : 定向：精灵朝向世界，使用其自身角度，且不会旋转。"
+    },
+    {
+      "key": "88c5cd0ee2",
+      "src": "<b>1</b> : <span style=\"color:#9fc5e8;\">Start on</span> : Causes the env_sprite effect to be visible from map-load onwards. Useful when the env_sprite has a targetname. Makes little to no sense in combination with \"Play Once\".",
+      "zh": "<b>1</b> : <span style=\"color:#9fc5e8;\">Start on</span> : 使 env_sprite 效果从地图加载起就可见。当 env_sprite 带有 targetname 时很有用。与 \"Play Once\" 组合使用时几乎没有意义。"
+    },
+    {
+      "key": "819112fe39",
+      "src": "<b>2</b> : <span style=\"color:#9fc5e8;\">Play Once</span> : If set, the sprite animation won't loop and end after cycling through all of its frames once. If the sprite is not animated, only the first frame will show for a moment.",
+      "zh": "<b>2</b> : <span style=\"color:#9fc5e8;\">Play Once</span> : 若设置，精灵动画不会循环，而是在播放完所有帧一次后结束。如果精灵没有动画，则只会短暂显示第一帧。"
+    },
+    {
+      "key": "950bcb0c5e",
+      "src": "<b>4</b> : <span style=\"color:#9fc5e8;\">Once + Remove</span> : If set along with \"Play once\", causes the env_sprite entity to be removed from the game after having played. Useful for saving some entities.",
+      "zh": "<b>4</b> : <span style=\"color:#9fc5e8;\">Once + Remove</span> : 与 \"Play once\" 一同设置时，会使 env_sprite 实体在播放完毕后从游戏中移除。有助于节省一些实体。"
+    },
+    {
+      "key": "a86826743d",
+      "src": "To make sprite work properly use \"Render Mode\" with optional \"FX Amount\". Most sprites can make use of 'Glow' or 'Additive' render modes (most sprites are in 'additive' format), however sprites with 'alphatest' works best with 'Texture' mode (background gets removed, image is opaque), while 'indexalpha' sprites are rendered properly only in 'Solid' and 'Texture', in any other mode they appearance is invalid. You can use third party tools like Sprite Explorer to check format of sprite if you are not sure, or check this Sprite List to check format type each sprite.",
+      "zh": "为使精灵正常工作，请使用 \"Render Mode\" 以及可选的 \"FX Amount\"。大多数精灵可以使用 'Glow' 或 'Additive' 渲染模式（大多数精灵采用 'additive' 格式），但 'alphatest' 精灵在 'Texture' 模式下效果最佳（背景被移除，图像不透明），而 'indexalpha' 精灵只有在 'Solid' 和 'Texture' 模式下才能正确渲染，在其他任何模式下外观都不正确。如果不确定，可以使用 Sprite Explorer 等第三方工具检查精灵格式，或查阅此精灵列表来检查每个精灵的格式类型。"
+    },
+    {
+      "key": "75d5856947",
+      "src": "Sprite alignment can also be set through the sprite itself. To do this, edit byte at offset 8 (meaning the 9th byte) in the sprite file using a HEX editor: 00: Sprite fixed on vertical axis- SPR_VP_PARALLEL_UPRIGHT; 01: Not supported- SPR_FACING_UPRIGHT; 02: Normal behaviour, sprite always faces you- SPR_VP_PARALLEL; 03: Sprite is fixed in space and can be rotated using angles- SPR_ORIENTED; 04: As SPR_VP_PARALLEL, but sprite can be rotated relatively to perspective using angles- SPR_VP_PARALLEL_ORIENTED.",
+      "zh": "精灵的对齐方式也可以通过精灵本身来设置。为此，请使用 HEX 编辑器修改精灵文件中偏移量 8 处的字节（即第 9 个字节）：00：精灵固定在垂直轴上——SPR_VP_PARALLEL_UPRIGHT；01：不支持——SPR_FACING_UPRIGHT；02：正常行为，精灵始终面向你——SPR_VP_PARALLEL；03：精灵固定在空间中，可以使用角度将其旋转——SPR_ORIENTED；04：与 SPR_VP_PARALLEL 相同，但精灵可以使用角度相对于视角进行旋转——SPR_VP_PARALLEL_ORIENTED。"
+    },
+    {
+      "key": "e4e7bc0cd4",
+      "src": "Oriented mode sprites tend to have problems with angle co-ordinates in hammer so its best to set them manually starting from [180,180,180] instead of [0,0,0]. In addition don't use negative numbers; instead subtract from 360. Also use 360 instead of 0 and carefully watch the use of hammer transforms as it will likely give you numbers that might look fine in hammer but will not work in-game. If you are still having troubles with angles not appearing in map I have an example RMF included in the example file download at the bottom (called \"oriented_angles.rmf\"). Taken from: <a href=\"http://www.the303.org/tutorials/gold_sprite.htm\">http://www.the303.org/tutorials/gold_sprite.htm</a>.",
+      "zh": "定向模式精灵在 Hammer 中处理角度坐标时常常出问题，因此最好手动设置角度，从 [180,180,180] 而不是 [0,0,0] 开始。此外不要使用负数，而应从 360 中减去；也要用 360 代替 0，并注意 Hammer 变换的使用，因为它可能给出在 Hammer 中看起来正常、但在游戏内无效的数值。如果你仍然遇到角度无法在地图中显示的问题，我在页面底部的示例文件下载中附带了一个示例 RMF（名为 \"oriented_angles.rmf\"）。摘自：<a href=\"http://www.the303.org/tutorials/gold_sprite.htm\">http://www.the303.org/tutorials/gold_sprite.htm</a>。"
+    },
+    {
+      "key": "2587978a9f",
+      "src": "There is no key as of yet to set the initial frame of the env_sprite for it to draw. This must be done manually by changing the env_sprite's \"frame\" key via <a href=\"/entity-guide/trigger_changevalue\">trigger_changevalue</a>.",
+      "zh": "目前尚无键值可用于设置 env_sprite 绘制时的初始帧。必须通过 <a href=\"/entity-guide/trigger_changevalue\">trigger_changevalue</a> 手动更改 env_sprite 的 \"frame\" 键。"
+    }
+  ]
+}
