@@ -69,6 +69,210 @@ const ROUTES = new Map();
 for (const f of walkFiles(RAW_PAGES)) { const r = routeOf(f); ROUTES.set(r.route, r); }
 const pageFiles = walkFiles(RAW_PAGES).map(f => ({ file: f, ...routeOf(f) }));
 
+// ---------- directory catalog (point / solid / guide groups & prev/next) ----------
+function buildCatalog() {
+  const indexFile = join(RAW_PAGES, 'entity-guide.html');
+  const $idx = cheerio.load(readFileSync(indexFile, 'utf8'));
+  const groups = {
+    point: { id: 'point', name: '点实体', anchor: '#point-entities', items: [] },
+    solid: { id: 'solid', name: '固体实体', anchor: '#solid-entities', items: [] },
+    guide: { id: 'guide', name: '专题指南', anchor: '#guide-topics', items: NAV_GUIDES.map(([slug, label]) => ({ slug, label })) },
+    other: { id: 'other', name: '实体词条', anchor: '', items: [] },
+  };
+  const seen = new Set();
+
+  $idx('.columnrefs').each((i, pre) => {
+    const heading = $idx(pre).find('h3.entitygroup').first().text().trim();
+    const key = heading === 'Point Entities' ? 'point' : (heading === 'Solid Entities' ? 'solid' : null);
+    if (!key) return;
+    $idx(pre).find('a[href]').each((j, a) => {
+      const href = ($idx(a).attr('href') || '').trim();
+      const m = href.match(/^\/entity-guide\/([^/?#]+)/);
+      if (!m) return;
+      const slug = m[1];
+      if (!ROUTES.has('/entity-guide/' + slug) || seen.has(slug)) return;
+      seen.add(slug);
+      let label = $idx(a).text().trim() || slug;
+      if (label === 'worldspawn (Map Settings)') label = 'worldspawn（地图设置）';
+      groups[key].items.push({ slug, label });
+    });
+  });
+
+  // Any entity page not listed on entity-guide.html falls back to "other"
+  for (const p of pageFiles) {
+    if (p.kind === 'entity' && !seen.has(p.slug)) {
+      seen.add(p.slug);
+      groups.other.items.push({ slug: p.slug, label: p.slug });
+    }
+  }
+  groups.other.items.sort((a, b) => a.slug.localeCompare(b.slug));
+
+  const bySlug = new Map();
+  for (const g of Object.values(groups)) {
+    for (let i = 0; i < g.items.length; i++) {
+      const item = g.items[i];
+      bySlug.set(item.slug, {
+        ...item,
+        group: g,
+        index: i,
+        prev: i > 0 ? g.items[i - 1] : null,
+        next: i + 1 < g.items.length ? g.items[i + 1] : null,
+      });
+    }
+  }
+
+  // Group entities by underscore prefix (e.g. ambient_*, func_*, trigger_*)
+  const allEntities = [...groups.point.items, ...groups.solid.items, ...groups.other.items];
+  const byPrefix = new Map();
+  for (const item of allEntities) {
+    const idx = item.slug.indexOf('_');
+    if (idx <= 0) continue;
+    const pref = item.slug.slice(0, idx);
+    if (!byPrefix.has(pref)) byPrefix.set(pref, []);
+    byPrefix.get(pref).push(item);
+  }
+  for (const arr of byPrefix.values()) arr.sort((a, b) => a.slug.localeCompare(b.slug));
+
+  return { groups, bySlug, byPrefix };
+}
+
+const CATALOG = buildCatalog();
+
+function extractMentionedEntries(bodyHtml, selfSlug) {
+  const $b = cheerio.load(bodyHtml);
+  const found = [];
+  const seen = new Set([selfSlug]);
+  $b('a[href]').each((i, el) => {
+    const href = ($b(el).attr('href') || '').trim();
+    const m = href.match(/entity-guide\/([^/?#]+)\/index\.html/);
+    if (!m) return;
+    const slug = m[1];
+    if (seen.has(slug)) return;
+    const entry = CATALOG.bySlug.get(slug);
+    if (!entry) return;
+    seen.add(slug);
+    found.push({ slug, label: entry.label, isGuide: entry.group.id === 'guide' });
+  });
+  return found;
+}
+
+function renderEntityNav(page, bodyHtml) {
+  const entry = CATALOG.bySlug.get(page.slug);
+  if (!entry) return { hasSidebar: false, html: bodyHtml };
+
+  const prefix = page.prefix;
+  const dirHref = `${prefix}entity-guide/index.html`;
+  const groupHref = `${dirHref}${entry.group.anchor}`;
+  const entryHref = (slug) => `${prefix}entity-guide/${slug}/index.html`;
+
+  // Unwrap duplicate inner <section class="container grid-lg"> from raw page so the right column keeps full width
+  const $b = cheerio.load(bodyHtml);
+  const innerContainer = $b('section.container.grid-lg').first();
+  const mainInnerHtml = innerContainer.length ? (innerContainer.html() || '') : bodyHtml;
+
+  // 1) Breadcrumb + quick return bar
+  const breadcrumbHtml = `<nav class="sc-breadcrumb" aria-label="页面路径">
+  <a class="sc-bc-back" href="${dirHref}"><span aria-hidden="true">←</span> 返回目录</a>
+  <span class="sc-bc-trail">
+    <a href="${dirHref}">实体指南</a>
+    <span class="sc-bc-sep" aria-hidden="true">/</span>
+    <a href="${groupHref}">${escHtml(entry.group.name)}</a>
+    <span class="sc-bc-sep" aria-hidden="true">/</span>
+    <span class="sc-bc-current">${escHtml(entry.label)}</span>
+  </span>
+</nav>`;
+
+  // 2) Sidebar prev/next card
+  const prevSide = entry.prev
+    ? `<a class="sc-pager-link" href="${entryHref(entry.prev.slug)}" title="${escHtml(entry.prev.label)}"><span class="sc-pager-dir">← 上一条</span><span class="sc-pager-name">${escHtml(entry.prev.label)}</span></a>`
+    : `<span class="sc-pager-link is-disabled"><span class="sc-pager-dir">← 上一条</span><span class="sc-pager-name">已是第一条</span></span>`;
+  const nextSide = entry.next
+    ? `<a class="sc-pager-link" href="${entryHref(entry.next.slug)}" title="${escHtml(entry.next.label)}"><span class="sc-pager-dir">下一条 →</span><span class="sc-pager-name">${escHtml(entry.next.label)}</span></a>`
+    : `<span class="sc-pager-link is-disabled"><span class="sc-pager-dir">下一条 →</span><span class="sc-pager-name">已是最后一条</span></span>`;
+
+  // 3) Related entries mentioned in body text
+  const mentioned = extractMentionedEntries(mainInnerHtml, page.slug).slice(0, 16);
+  const mentionedCard = mentioned.length
+    ? `<div class="sc-side-card">
+    <div class="sc-side-head"><span>关联词条</span><span class="sc-side-badge">${mentioned.length}</span></div>
+    <ul class="sc-side-list">
+      ${mentioned.map(it => `<li><a href="${entryHref(it.slug)}">${escHtml(it.label)}${it.isGuide ? '<span class="sc-side-tag">专题</span>' : ''}</a></li>`).join('\n      ')}
+    </ul>
+  </div>`
+    : '';
+
+  // 4) Same-series / Guide list / Nearby entries card
+  let groupCardTitle = '';
+  let groupList = [];
+  if (page.kind === 'guide') {
+    groupCardTitle = '专题指南';
+    groupList = CATALOG.groups.guide.items;
+  } else {
+    const uIdx = page.slug.indexOf('_');
+    const pref = uIdx > 0 ? page.slug.slice(0, uIdx) : '';
+    const samePrefix = pref ? (CATALOG.byPrefix.get(pref) || []) : [];
+    if (samePrefix.length >= 2) {
+      groupCardTitle = `同系列 · ${pref}_*`;
+      groupList = samePrefix;
+    } else {
+      groupCardTitle = `${entry.group.name} · 邻近词条`;
+      const items = entry.group.items;
+      const start = Math.max(0, entry.index - 5);
+      const end = Math.min(items.length, entry.index + 6);
+      groupList = items.slice(start, end);
+    }
+  }
+  const scrollCls = groupList.length > 10 ? ' sc-side-scroll' : '';
+  const groupCard = groupList.length
+    ? `<div class="sc-side-card">
+    <div class="sc-side-head"><span>${escHtml(groupCardTitle)}</span><span class="sc-side-badge">${groupList.length}</span></div>
+    <ul class="sc-side-list${scrollCls}">
+      ${groupList.map(it => {
+        const cur = it.slug === page.slug;
+        return `<li><a href="${entryHref(it.slug)}"${cur ? ' class="is-current" aria-current="page"' : ''}>${escHtml(it.label)}</a></li>`;
+      }).join('\n      ')}
+    </ul>
+  </div>`
+    : '';
+
+  // 5) Bottom prev/next bar
+  const bottomPrev = entry.prev
+    ? `<a class="sc-bp-card sc-bp-prev" href="${entryHref(entry.prev.slug)}"><span class="sc-bp-label">← 上一个词条</span><span class="sc-bp-title">${escHtml(entry.prev.label)}</span></a>`
+    : `<span class="sc-bp-card sc-bp-prev is-disabled"><span class="sc-bp-label">← 上一个词条</span><span class="sc-bp-title">已是第一条</span></span>`;
+  const bottomNext = entry.next
+    ? `<a class="sc-bp-card sc-bp-next" href="${entryHref(entry.next.slug)}"><span class="sc-bp-label">下一个词条 →</span><span class="sc-bp-title">${escHtml(entry.next.label)}</span></a>`
+    : `<span class="sc-bp-card sc-bp-next is-disabled"><span class="sc-bp-label">下一个词条 →</span><span class="sc-bp-title">已是最后一条</span></span>`;
+  const bottomPagerHtml = `<nav class="sc-bottom-pager" aria-label="上下词条翻页">
+  ${bottomPrev}
+  <a class="sc-bp-index" href="${dirHref}" title="返回实体目录">返回目录</a>
+  ${bottomNext}
+</nav>`;
+
+  const sidebarHtml = `<aside class="sc-sidebar" aria-label="词条导航">
+  <a class="sc-back-btn" href="${dirHref}"><span aria-hidden="true">←</span> 返回实体目录</a>
+  <div class="sc-side-card sc-side-pager">
+    <div class="sc-side-head"><span>上下词条</span><span class="sc-side-badge">${escHtml(entry.group.name)}</span></div>
+    <div class="sc-pager-links">
+      ${prevSide}
+      ${nextSide}
+    </div>
+  </div>
+  ${mentionedCard}
+  ${groupCard}
+</aside>`;
+
+  const layoutHtml = `<div class="sc-doc-layout">
+${sidebarHtml}
+<div class="sc-doc-main">
+${breadcrumbHtml}
+${mainInnerHtml}
+${bottomPagerHtml}
+</div>
+</div>`;
+
+  return { hasSidebar: true, html: layoutHtml };
+}
+
 // ---------- translation registry ----------
 const registry = JSON.parse(readFileSync(join(ROOT, 'i18n', 'work', 'units.json'), 'utf8'));
 const zhMap = new Map(); // unit id -> protected zh
@@ -135,9 +339,10 @@ function searchBoxHtml() {
 }
 
 function shell(meta, bodyHtml) {
-  const { title, desc, prefix, activeKind, activeSlug, canonical, pageTitle } = meta;
+  const { title, desc, prefix, activeKind, activeSlug, canonical, hasSidebar } = meta;
   const logo = `${prefix}assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png`;
   const desktopNav = navLists(activeKind, activeSlug, prefix);
+  const bodyCls = hasSidebar ? ' header-fixed header-animated sticky-footer sc-has-sidebar' : ' header-fixed header-animated sticky-footer';
   const cssLinks = [
     'user/themes/darkquark/css/all.min.css', 'user/themes/darkquark/css/line-awesome.min.css',
     'user/plugins/markdown-notices/assets/notices.css', 'user/plugins/form/assets/form-styles.css',
@@ -159,7 +364,7 @@ function shell(meta, bodyHtml) {
     ${cssLinks}
     <link href="${prefix}assets/site/zh.css" type="text/css" rel="stylesheet">
 </head>
-<body id="top" class=" header-fixed header-animated sticky-footer">
+<body id="top" class="${bodyCls}">
     <div id="page-wrapper">
         <section id="header" class="section">
             <section class="container grid-lg">
@@ -328,10 +533,11 @@ function translateBody($, page, stats) {
 
   // 3) index page extras (inside <pre> lists)
   if (page.kind === 'index') {
+    body.find('.rowsubpages').first().attr('id', 'guide-topics');
     body.find('.columnrefs h3.entitygroup').each((i, el) => {
       const t = $(el).text().trim();
-      if (t === 'Point Entities') $(el).text('点实体');
-      else if (t === 'Solid Entities') $(el).text('固体实体');
+      if (t === 'Point Entities') $(el).text('点实体').attr('id', 'point-entities');
+      else if (t === 'Solid Entities') $(el).text('固体实体').attr('id', 'solid-entities');
     });
     body.find('.columnrefs a').each((i, el) => {
       if ($(el).text().trim() === 'worldspawn (Map Settings)') $(el).text('worldspawn（地图设置）');
@@ -459,7 +665,15 @@ for (const page of pageFiles) {
     if (firstP) desc = firstP.slice(0, 160);
   }
 
-  const html = shell({ title, desc, prefix: page.prefix, activeKind: page.kind, activeSlug: page.slug, route: page.route, canonical: ORIGIN + page.route }, bodyHtml);
+  let finalBodyHtml = bodyHtml;
+  let hasSidebar = false;
+  if (page.kind === 'entity' || page.kind === 'guide') {
+    const navRes = renderEntityNav(page, bodyHtml);
+    finalBodyHtml = navRes.html;
+    hasSidebar = navRes.hasSidebar;
+  }
+
+  const html = shell({ title, desc, prefix: page.prefix, activeKind: page.kind, activeSlug: page.slug, route: page.route, canonical: ORIGIN + page.route, hasSidebar }, finalBodyHtml);
   const outFile = join(SITE, page.out);
   mkdirSync(dirname(outFile), { recursive: true });
   writeFileSync(outFile, html);
@@ -467,8 +681,10 @@ for (const page of pageFiles) {
 
   // search index item
   let k = '';
-  if (page.kind === 'entity') k = '实体 点实体 固体实体 entity guide ' + page.slug;
-  else if (page.kind === 'guide') k = '指南 教程 专题 guide ' + page.slug;
+  if (page.kind === 'entity') {
+    const cat = CATALOG.bySlug.get(page.slug)?.group?.name || '点实体 固体实体';
+    k = `实体 ${cat} entity guide ` + page.slug;
+  } else if (page.kind === 'guide') k = '指南 教程 专题 guide ' + page.slug;
   else k = '实体指南 首页 关于 ' + page.slug;
   searchItems.push({ t: page.kind === 'entity' ? `${page.slug} 实体` : (page.kind === 'guide' ? GUIDE_ZH[page.slug] : (page.kind === 'index' ? '实体指南' : (page.kind === 'home' ? '首页' : '关于'))), e: page.slug === 'home' ? '' : page.slug, d: desc, k, u: page.out });
 }

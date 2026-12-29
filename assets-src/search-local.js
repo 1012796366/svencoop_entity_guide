@@ -131,4 +131,14 @@
   }
 
   for (var i = 0; i < inputs.length; i++) setup(inputs[i]);
+
+  // 左侧同系列滚动列表自动定位到当前词条（仅滚动列表容器本身，不影响页面滚动）
+  var scrollLists = document.querySelectorAll('.sc-side-scroll');
+  for (var j = 0; j < scrollLists.length; j++) {
+    var list = scrollLists[j];
+    var cur = list.querySelector('.is-current');
+    if (cur) {
+      list.scrollTop = Math.max(0, cur.offsetTop - list.clientHeight / 2 + cur.clientHeight / 2);
+    }
+  }
 })();
