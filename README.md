@@ -8,7 +8,7 @@
 
 # 访问在线指南
 
-现在可以访问[在线指南](svenmanor.b1u3.net)了。
+现在可以访问[在线指南](https://svenmanor.b1u3.net)了。
 
 # 访问本地部署
 
