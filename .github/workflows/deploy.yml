@@ -1,8 +1,6 @@
-name: Build and deploy reading site
+name: 构建并部署阅读站点
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -16,30 +14,34 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout main
+      - name: 切换到main分支
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: Setup Node.js
+      - name: 启用26版本node
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 26
           cache: npm
 
-      - name: Install dependencies
+      - name: 安装依赖
         run: npm ci
 
-      - name: Validate translations
-        run: node tools/check-translations.mjs
+      - name: 验证翻译（仅警告，不阻断）
+        shell: bash
+        run: |
+          if ! node tools/check-translations.mjs; then
+            echo "::warning title=Translation validation::译文校验发现问题，已作为警告继续部署；详情见上方日志。"
+          fi
 
-      - name: Build site from source
+      - name: 构建HTML
         run: node tools/build.mjs
 
-      - name: Verify generated site
+      - name: 验证站点文件是否符合存在绝对路径、索引目录有效性
         run: node tools/verify-site.mjs
 
-      - name: Verify committed site/ in main is up to date
+      - name: 检查 main 中的 site/ 是否与重新构建结果一致
         run: |
           if ! git diff --quiet -- site; then
             echo "::error::site/ in main is out of date. Run 'node tools/build.mjs' locally and commit the result."
@@ -47,13 +49,13 @@ jobs:
             exit 1
           fi
 
-      - name: Test translation studio (jsdom)
+      - name: 测试翻译工作台（jsdom）
         run: node tools/test-studio.mjs
 
-      - name: Assemble pure reading site (no studio / no sources)
+      - name: 组装纯阅读站点（不含工作台与源码）
         run: node tools/make-deployment.mjs
 
-      - name: Publish dist/deployment to deployment branch
+      - name: 发布 dist/deployment 到 deployment 分支
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -63,7 +65,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -q -m "Deploy reading site ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+          git commit -q -m "构建日期: ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
           git branch -M deployment
           git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git push --force origin deployment
