@@ -24,4 +24,8 @@ node tools/serve.mjs
 
 在完成上一步后，访问：http://127.0.0.1:8080/studio
 
-即可参与翻译的改进工作
+在网站里面，选择右上角的链接翻译目录，将路径选择为本仓库的根目录即可，也可选择本仓库下的content/translations文件夹，链接时，浏览器会请求修改文件夹内容的权限，请予以同意，即可进行修改。
+
+如果拒绝了修改权限，并且希望重新启用，请参考以下图片进行重新开启。
+
+<img width="740" height="622" alt="QQ_2026-12-30_13-31-31" src="https://github.com/user-attachments/assets/bd1ca93b-8f4c-44ea-b05e-659d0a78fb71" />
