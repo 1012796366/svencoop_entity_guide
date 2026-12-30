@@ -29,3 +29,7 @@ node tools/serve.mjs
 如果拒绝了修改权限，并且希望重新启用，请参考以下图片进行重新开启。
 
 <img width="740" height="622" alt="QQ_2026-12-30_13-31-31" src="https://github.com/user-attachments/assets/bd1ca93b-8f4c-44ea-b05e-659d0a78fb71" />
+
+每次完成汉化改进后，请务必预览效果，确认展现无误后再执行推送并发起PR。
+
+每次发起PR的时候，请避免一次性推送大量提交，也不要将大量不同内容的提交堆叠在一个PR里面一同推送，以便加快review速度。
