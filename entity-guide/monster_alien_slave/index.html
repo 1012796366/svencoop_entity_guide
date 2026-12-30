@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>monster_alien_slave · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="被奴役的 Vortigaunt，在战斗中为军方外星人效力。使用电光束伤害对手，并使其他倒下的 Vortigaunt 复活。分类：外星怪物。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/monster_alien_slave" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>monster_alien_slave</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img alt="" src="../../assets/user/pages/03.entity-guide/monster_alien_slave/preview.png"></p>
+</div>
+<div class="column entityentry">
+<p>被奴役的 Vortigaunt，在战斗中为军方外星人效力。使用电光束伤害对手，并使其他倒下的 Vortigaunt 复活。<br>分类：外星怪物。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 monster_alien_slave 的名称，使其他实体可以触发它来激活或停用它。仅与“初始停用”标记配合时有效。根据触发的使用类型：“开启”会启用怪物，“关闭”会停用怪物，“切换”会切换怪物。可通过“移除目标”移除。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 有些怪物可以将 <a href="../../entity-guide/path_corner/index.html">path_corner</a> 指定为目标。在地图开始时，它们会尝试以行走动画到达 path_corner。</p>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<span style="color:#cae4fc;"><b>渲染键值</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染特效</b></span> <kbd class="tooltip" data-tooltip="choices">renderfx</kbd> : 设置自定义渲染 FX 特效。仅当“渲染模式”设置为 'Normal' 以外的值时有效</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 默认渲染。</li>
+<li><b>1</b> : 慢速脉冲 : 透明度在循环中缓慢地淡入淡出。</li>
+<li><b>2</b> : 快速脉冲 : 透明度在循环中快速地淡入淡出。</li>
+<li><b>3</b> : 慢速宽脉冲 : 透明度在循环中缓慢地大幅度淡入淡出。</li>
+<li><b>4</b> : 快速宽脉冲 : 透明度在循环中快速地大幅度淡入淡出。</li>
+<li><b>9</b> : 慢速频闪 : 规则地慢速 appearing/dissapearing.</li>
+<li><b>10</b> : 快速频闪 : 规则地快速 appearing/dissapearing.</li>
+<li><b>11</b> : 更快频闪 : 规则地极快 appearing/dissapearing.</li>
+<li><b>12</b> : 慢速闪烁 : 随机慢速 appearing/dissapearing.</li>
+<li><b>13</b> : 快速闪烁 : 随机快速 appearing/dissapearing.</li>
+<li><b>5</b> : 慢速淡出消失 : 不起作用。缓慢淡出直至完全隐形。仅在实体生成时，或在运行时更改了它的“渲染 FX”（例如通过 env_render）时生效一次。需要较高的“FX 特效量”</li>
+<li><b>6</b> : 快速淡出消失 : 不起作用。快速淡出直至完全不可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较高的“FX 量”</li>
+<li><b>7</b> : 慢速变为固体 : 不起作用。从不可见缓慢淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>8</b> : 快速变为固体 : 不起作用。从不可见快速淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>14</b> : 恒定辉光 : 仅适用于 'Glow' 渲染模式的精灵。禁用精灵缩放。</li>
+<li><b>15</b> : 扭曲 : 随机扭曲，循环。</li>
+<li><b>16</b> : 全息（扭曲 + 淡出） : 应用“随机扭曲”+“脉冲”，循环播放。</li>
+<li><b>17</b> : 死亡玩家（DONT USE！）</li>
+<li><b>18</b> : 爆炸（类似 Garg）</li>
+<li><b>19</b> : 辉光壳层 : 为模型添加漂亮的动态辉光壳层。可以应用颜色。“FX 特效量”控制辉光壳层的大小。</li>
+<li><b>20</b> : ClampMinScale（精灵）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染模式</b></span> <kbd class="tooltip" data-tooltip="choices">rendermode</kbd> : 渲染模式决定此实体的渲染方式。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 普通渲染。实体将接受光照，但精灵除外。使用此项时“FX 特效量”不再适用。</li>
+<li><b>1</b> : 颜色 : 仅限笔刷实体：此实体不会渲染贴图，而是整体显示为一种颜色，由“FX 特效颜色”设置。“FX 特效量”设置透明度。0 表示不可见，255 表示完全不透明。</li>
+<li><b>2</b> : 贴图 : 仅渲染贴图。实体不会接受光照，而是按贴图原样渲染。“FX 特效量”用于设置透明度。0 表示不可见，255 表示完全不透明。这用于窗户等透明物体。提示：如果只用单个实体制作一扇隔开暗室与亮室的窗户，可以给从暗室看到的一侧应用比从亮室看到的一侧更亮的玻璃贴图。这样，从两侧看窗户的亮度都会显得真实，而不只是其中一侧。通常，越暗的房间需要越低的渲染量，让玻璃更加透明，否则窗户会亮得不合常理。</li>
+<li><b>3</b> : 辉光 : 仅限精灵。无论你与它的距离如何，精灵看起来大小都相同。此外，你离它越远，它就越不明显（在约 500 个单位远时已几乎不可见）。适合用于灯光光晕。此模式以叠加模式渲染精灵。</li>
+<li><b>4</b> : 固体 : 仅笔刷实体。笔刷实体中所有以 '{' 开头的贴图，其调色板的最后一种颜色（通常为蓝色、黑色或紫色）会被渲染为完全透明。这用于带镂空部分的贴图，例如格栅和栏杆。需要将“FX 特效量”设置为大于 0 的值，通常为 255。</li>
+<li><b>5</b> : 叠加 : 与“渲染模式”的“贴图”作用相同，只不过实体的外观会叠加到背景上，而不是取平均值。这意味着贴图中的黑色像素会完全透明，而全亮像素则以“FX 特效量”除以 255 的系数叠加。这常用于表示发光亮点的精灵，以及用覆盖层 func_illusionaries 让计算机贴图呈现出许多细小的发光灯、屏幕及其他元素的外观。渲染量为 255 时很明亮，0 时不可见。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>FX 特效量 (1 - 255)</b></span> <kbd class="tooltip" data-tooltip="integer">renderamt</kbd> : 当使用的“渲染模式”不是“普通”时采用的渲染量。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>FX 特效颜色 (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">rendercolor</kbd> : 与“渲染模式”的“颜色”和“辉光”配合使用，用于设置颜色。也会设置“辉光壳层”渲染模式下的颜色。</p>
+</div>
+</div>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>俯仰 偏航 翻滚 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">angles</kbd> : 这里的 Z 表示 Y，Y 表示 Z，也就是说，要按 Hammer 网格的思维方式来理解。（Hammer 用 Z 表示高度，用 Y 表示深度，而其他所有正常的三维应用程序恰好相反；尽管如此，此键值描述中的字母仍按惯例顺序排列）从技术上讲，这是一个包含欧拉角的三维向量，用于描述实体的旋转或效果方向。例如，func_door_rotating 会将其用作初始旋转，而 trigger_push 则会保持其原始朝向，并将其用于推动效果的方向。欧拉角是一个层级系统，用于确定物体在三维空间中的朝向。偏航值为 0 表示实体面向东方。（在俯视图中朝右）90 表示面向北方。（在俯视图中朝上）偏航之后应用俯仰。想象在第一人称视角下用你的角色瞄准 up/down。最后应用翻滚值。想象你的角色在第一人称视角下向侧面倒下。有些实体（大多是点实体）不会将 angles 键值用于任何用途。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">classify</kbd> : 设置生成的 monster_alien_slave 的分类。想想看，僵尸和人类士兵默认都是玩家的敌人，但它们彼此之间也会厌恶并互相攻击。这种关系是通过这两种实体类型各自的分类建立的。有关不同分类之间如何相互反应的完整表格，请参见 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物分类关系表</a>。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-1 </b> : 无</li>
+<li><b>0 </b> : 物体默认 : 保留默认分类。</li>
+<li><b>1 </b> : 机械</li>
+<li><b>2 </b> : 玩家</li>
+<li><b>3 </b> : 人类被动</li>
+<li><b>4 </b> : 人类军方</li>
+<li><b>5 </b> : 外星军方</li>
+<li><b>6 </b> : 外星被动</li>
+<li><b>7 </b> : 外星怪物</li>
+<li><b>8 </b> : 外星猎物</li>
+<li><b>9 </b> : 外星掠食者</li>
+<li><b>10 </b> : 昆虫</li>
+<li><b>11 </b> : 玩家盟友</li>
+<li><b>12 </b> : 玩家Hornet/Snark</li>
+<li><b>13 </b> : 外星Hornet/Snark</li>
+<li><b>14 </b> : X 种族</li>
+<li><b>15 </b> : X 种族：Shocktrooper/Voltigore</li>
+<li><b>16 </b> : 队伍 1 : 用它来分类到自定义队伍。</li>
+<li><b>17 </b> : 队伍 2 : 用它来分类到自定义队伍。</li>
+<li><b>18 </b> : 队伍 3 : 用它来分类到自定义队伍。</li>
+<li><b>19 </b> : 队伍 4 : 用它来分类到自定义队伍。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不可复活</b></span> <kbd class="tooltip" data-tooltip="choices">is_not_revivable</kbd> : 如果设为 'Yes'，怪物无法被玩家的 weapon_medkit 或其他盟友怪物复活。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>触发条件</b></span> <kbd class="tooltip" data-tooltip="Choices">TriggerCondition</kbd> : 为此怪物选择触发条件。当条件满足时，将触发“触发条件目标”中指定的实体。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-6" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-6">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 不触发</li>
+<li><b>1 </b> : 看到玩家，对玩家愤怒 : 当怪物看到敌方玩家，或玩家成为此怪物的敌人时。</li>
+<li><b>2 </b> : 受到伤害 : 当受到伤害时，无论来自盟友、敌人还是触发。</li>
+<li><b>3 </b> : 剩余 50% 生命值 : 当怪物生命值降至 50% 或以下时。</li>
+<li><b>4 </b> : 死亡 : 当怪物死亡时。</li>
+<li><b>7 </b> : 听到世界声响 : 当怪物听到门opening/closing或玻璃破碎之类的环境音效时。</li>
+<li><b>8 </b> : 听到玩家 : 当怪物首次听到玩家时，例如其脚步声或武器声。请注意，蹲伏会使玩家更难被听到，就像某些较安静的武器也更难被怪物听到一样。盟友在怪物背后移动时可能不会触发听到玩家的效果，但当怪物看到玩家时，此触发仍会生效。</li>
+<li><b>9 </b> : 听到战斗 : 当怪物听到诸如武器射击或爆炸之类的战斗音效时。</li>
+<li><b>10</b> : 无条件看到玩家 : 当怪物首次看到玩家时。</li>
+<li><b>11</b> : 看到玩家，未处于战斗 : 当怪物首次看到玩家，但并未处于任何形式的战斗中时。如果玩家在怪物还没看到自己时就攻击了怪物，此触发也会生效。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>触发条件目标</b></span> <kbd class="tooltip" data-tooltip="String">TriggerTarget</kbd> : 当“触发条件目标”中的条件满足时要触发的实体。触发使用类型为 'Toggle'。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>身体</b></span> <kbd class="tooltip" data-tooltip="choices">body</kbd> : 设置要使用的身体。在模型文件中，不同的身体对应不同的 submodels/appearances。可以想想不同的科学家。并非所有模型都有多个身体。'-1' 表示随机。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-7" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-7">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 0 : 默认身体。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>皮肤</b></span> <kbd class="tooltip" data-tooltip="choices">skin</kbd> : 怪物要使用的模型皮肤（如果模型有多个皮肤）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-8" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-8">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 0 : 默认皮肤。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>是玩家盟友？</b></span> <kbd class="tooltip" data-tooltip="Choices">is_player_ally</kbd> : 设置生成的怪物是玩家的盟友还是敌人。注意该键值名称具有误导性。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-9" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-9">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否（默认） : 保留游戏默认设置。</li>
+<li><b>1 </b> : 是 : 反转关系，例如 monster_barney 默认是友方，因此会变成敌人；monster_zombie 默认是敌人，因此会变成友方，等等。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>游戏内名称</b></span> <kbd class="tooltip" data-tooltip="string">displayname</kbd> : 如果设置，将覆盖怪物的默认游戏内名称；该名称显示在 HUD 怪物信息中，可通过 CVar 'mp_allowmonsterinfo' 来enabled/disabled。你可以在此处使用 '\n' 换行。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>血液颜色</b></span> <kbd class="tooltip" data-tooltip="choices">bloodcolor</kbd> : 允许你自定义怪物的血液颜色（或禁用它）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-10" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-10">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 怪物默认</li>
+<li><b>-1 </b> : 无血液</li>
+<li><b>1 </b> : 红色</li>
+<li><b>2 </b> : 黄色</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自定义生命值</b></span> <kbd class="tooltip" data-tooltip="integer">health</kbd> : 如果设置，将覆盖由技能配置管理的怪物默认生命值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自定义模型</b></span> <kbd class="tooltip" data-tooltip="studio">model</kbd> : 如果设置，将覆盖怪物的默认模型。这需要使用 <a href="../../entity-guide/custom_precache/index.html">custom_precache</a> 实体来预缓存。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自定义最小碰撞体尺寸 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">minhullsize</kbd> : 如果设置，将覆盖怪物的默认最小碰撞体尺寸。最小和最大碰撞体尺寸构成一个实心长方体，用以定义怪物的碰撞体。可以把它们看作从怪物原点出发的两个跨度向量。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自定义最大碰撞体尺寸 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">maxhullsize</kbd> : 如果设置，将覆盖怪物的默认最大碰撞体尺寸。最小和最大碰撞体尺寸构成一个实心长方体，用以定义怪物的碰撞体。可以把它们看作从怪物原点出发的两个跨度向量。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>音效替换文件</b></span> <kbd class="tooltip" data-tooltip="string">soundlist</kbd> : 设置生成的怪物所用的音效替换文件路径。路径从 'svencoop/sound/mapname' 开始，其中 'mapname' 指你的地图名称。你可以使用 '../' 返回上级目录。有效的音效替换文件包含一行或多行，每行有两个音效路径，二者以空格分隔并用引号括起。第一个音效是要被替换的音效，第二个音效是新音效。音效路径从 sound 目录开始。在这种情况下，不能使用 '../' 前往上级目录。这些音效不需要使用 <a href="../../entity-guide/custom_precache/index.html">custom_precache</a> 点实体来预缓存。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>怪物漫游（节点）</b></span> <kbd class="tooltip" data-tooltip="Choices">freeroam</kbd> : 设置此 squadmaker 生成的怪物是使用节点自由漫游并寻找路径，还是完全不使用节点。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-11" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-11">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 地图默认 : 保留游戏默认值。</li>
+<li><b>1 </b> : 从不 : 禁用节点漫游。</li>
+<li><b>2 </b> : 始终 : 启用节点漫游。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>路径名称</b></span> <kbd class="tooltip" data-tooltip="string">path_name</kbd> : 要前往的第一个 <a href="../../entity-guide/path_waypoint/index.html">path_waypoint</a> 的名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>守护的实体</b></span> <kbd class="tooltip" data-tooltip="string">guard_ent</kbd> : 如果设置，怪物将尝试跟随并保护（攻击其攻击者）指定的实体。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>小队名称</b></span> <kbd class="tooltip" data-tooltip="string">netname</kbd> : 此怪物所属小队的名称。共享相同小队名称的怪物属于同一小队，它们会尝试待在一起并跟随其小队领袖（带有“SquadLeader”标记的怪物）。</p>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1 </b> : <span style="color:#9fc5e8;">WaitTillSeen</span> : 怪物的 AI 会被禁用，直到它看到玩家（即使有东西开始攻击怪物）。</p>
+</li>
+<li class="imagepadding">
+<p><b>2 </b> : <span style="color:#9fc5e8;">Gag</span> : 地图开始时（被唤醒前）怪物的闲置音效会被静音。</p>
+</li>
+<li class="imagepadding">
+<p><b>4 </b> : <span style="color:#9fc5e8;">MonsterClip</span> : 怪物受 <a href="../../entity-guide/func_monsterclip/index.html">func_monsterclip</a> 影响。</p>
+</li>
+<li class="imagepadding">
+<p><b>16</b> : <span style="color:#9fc5e8;">Prisoner</span> : 使生成的怪物无论盟友设置如何都会成为敌人，但它不会以任何方式攻击或伤害你。</p>
+</li>
+<li class="imagepadding">
+<p><b>32 </b> : <span style="color:#9fc5e8;">SquadLeader</span> : 如果你想让此怪物成为“小队名称”中所输入小队的领袖，请选择此标记。</p>
+</li>
+<li class="imagepadding">
+<p><b>64 </b> : <span style="color:#9fc5e8;">IgnorePlayer</span> : 忽略玩家的存在。</p>
+</li>
+<li class="imagepadding">
+<p><b>128</b> : <span style="color:#9fc5e8;">WaitForScript</span> : 若设置，怪物在生成后不会对任何事物作出反应，直到进入脚本化序列。</p>
+</li>
+<li class="imagepadding">
+<p><b>256</b> : <span style="color:#9fc5e8;">Pre-Disaster</span> : 用于 monster_scientist、monster_barneys 等。防止玩家将该怪物用作其跟随者。</p>
+</li>
+<li class="imagepadding">
+<p><b>512</b> : <span style="color:#9fc5e8;">Don't Fade Corpse</span> : 防止尸体消失。当我们有不可或缺的（大多为友方的）NPC 时很有用，因为其死亡会导致地图无法完成。如果尸体永不淡出，玩家就可以救活死去的怪物。</p>
+</li>
+<li class="imagepadding">
+<p><b>2048 </b> : <span style="color:#9fc5e8;">Not in Deathmatch</span> : 在 Sven Co-op 中已废弃。使该实体不出现在多人游戏中。</p>
+</li>
+<li class="imagepadding">
+<p><b>16384</b> : <span style="color:#9fc5e8;">No Dyn Collision</span> : 设置生成的怪物彼此之间以及与玩家之间是否表现为固体。</p>
+</li>
+</ul>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/monster_alien_slave" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

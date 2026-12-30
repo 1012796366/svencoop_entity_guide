@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>实体键值 · 实体指南 · Sven Co-op Manor 中文</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="实体键值：09-Jul-2023">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/entity_keyvalues" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="active">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>Entity Keyvalues</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>09-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<h3>简介</h3>
+<hr>
+<p>在 Valve Hammer Editor 的 .rmf 和 .map 文件格式中，所有键值都以两个字符串成对保存——键的名称和值——即使值本身是数字也是如此。字符串是一串字符（row/chain），或者说得更简单些，如果你更容易理解的话，就是一“段文本”，其结尾由一个所有位都置零的字节界定，该字节称为空终止符。然而，在游戏中情况并非始终如此。当地图加载时，已知键值会被解析为实体不同类型的内部数据结构。如果键值未知，它会被丢弃，并且在地图加载后便再也无法读取。</p>
+<h3>实体专属键值</h3>
+<hr>
+<p>实体专属键值是指仅对特定实体类存在的键值。它们是相应实体的直接属性，从外部随意改动很容易导致未定义行为。实体可能依赖某个实体专属键值来管理其内部状态，或者它只在生成时解析一次，此后便不再关心。改动它也可能完全安全，不会出现任何问题。简而言之：视情况而定。如果你想修改某个实体专属键值，请在 SC 论坛上询问你的想法是否安全。有些实体专属键值可以通过 trigger_changevalue、trigger_copyvalue 和 trigger_condition 读写；例如，trigger_entity_iterator 的所有键值都受支持。大多数实体专属键值目前尚不受支持，只能直接替换。我就不赘述技术细节了，只需告诉你：受支持的实体专属键值范围正在不断扩展。通常（但并非总是）可以依据其读取方式来识别实体专属键值，例如 "m_isz<em>"（通常是字符串）、"m_i</em>"（整数）、"m_f*"（浮点数）等。不过，下划线可能缺失，或者键值可能根本没有这类提示！有一种绝对可靠的方法可以判断 FGD 中的键值是否为实体专属键值：只要它不是基础键值。</p>
+<h3>基础 Keyvalues/Private 实体变量</h3>
+<hr>
+<p>我所说的基础键值，指的是私有实体变量（“PEV”），所有实体都从实体基类继承了这些变量。这意味着，无论处理哪种实体，它都能存储这些基础键值。私有实体变量总共有整整 123 个（真是个好数字）。这些值通常会在服务器与客户端之间保持同步，旨在涵盖各种通用信息，例如在地图中的位置、速度、外观、生命值与护甲。因此，并非所有实体都需要全部基础键值；完全不是这样，其中很多变量对特定实体并无用处。于是，尽管此前一直显得毫无意义，许多基础键值还是出于编程便利被滥用来存储与其名称无关的信息。这对我们来说很方便，因为基础键值可以从外部读写，而实体专用的键值只能被覆盖；我们只需关闭 VHE 中的 Smart-Edit 模式，或者直接查看 FGD，就能很容易地判断哪些基础键值分别对应哪些数据。其中许多可以毫不犹豫地改动，但有些如果你动了，就会对你施加报复。</p>
+<p>以下是所有基础键值的列表。所有实体都拥有这些键值，即使它们不会显示在 Valve Hammer Editor 中。它们大多具有符合预期的 functionality/original 用途。然而，各个实体具体如何使用它们，完全取决于游戏引擎。</p>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell"><b>键名称</b></th>
+    <th class="rndt-cell10"><b>值类型</b></th>
+    <th class="rndt-cell"><b>描述</b></th>
+    <th class="rndt-cell"><b>示例值</b></th>
+  </tr>
+</thead>
+<tbody class="keyst">
+    <tr><td class="rndt-cell">classname</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">该实体的类名。</td>
+    <td class="rndt-cell">"func_train"</td>
+  
+  </tr><tr>
+    <td class="rndt-cell">globalname</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">用于地图切换的全局名称。</td>
+    <td class="rndt-cell">"map02_scientist_003"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">origin</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">实体在世界坐标系中的位置。</td>
+    <td class="rndt-cell">30 60 90</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">oldorigin</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">旧位置。在引擎中始终为 0 0 0。</td>
+    <td class="rndt-cell">0 0 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">velocity</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">实体的方向与速度。</td>
+    <td class="rndt-cell">100 20 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">basevelocity</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">实体的基础方向与速度。（例如站在列车上时）</td>
+    <td class="rndt-cell">100 20 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">clbasevelocity</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">由客户端使用。</td>
+    <td class="rndt-cell">100 20 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">movedir</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">trigger_push 或 func_rotating 所使用的移动方向。</td>
+    <td class="rndt-cell">0.5 1 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">angles</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">实体的角度。（俯仰、偏航、翻滚）</td>
+    <td class="rndt-cell">0 90 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">avelocity</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">角速度。（旋转速度，单位为度每秒）</td>
+    <td class="rndt-cell">0 25 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">punchangle</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">自动衰减的视点角度调整。（例如，当异形士兵拳击你时）</td>
+    <td class="rndt-cell">0 25 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">v_angle</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">视角。（仅限玩家）</td>
+    <td class="rndt-cell">0 25 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">endpos</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">终点位置；供部分移动实体使用。</td>
+    <td class="rndt-cell">500 100 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">startpos</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">起始位置，供某些移动实体使用</td>
+    <td class="rndt-cell">100 0 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">impacttime</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">starttime</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">fixangle</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">告知引擎如何处理实体角度的值。0：不处理；1：强制视点角度；2：加上 avelocity。</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">idealpitch</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">pitch_speed</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">ideal_yaw</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">yaw_speed</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">modelindex</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">实体模型的索引。</td>
+    <td class="rndt-cell">23</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">model</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">实体模型的名称。</td>
+    <td class="rndt-cell">"models/scientist.mdl"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">viewmodel</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">玩家的视图模型。（你在第一人称视角下看到的内容）</td>
+    <td class="rndt-cell">23</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">weaponmodel</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">玩家的武器模型。（其他玩家看着你时看到的内容）</td>
+    <td class="rndt-cell">23</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">absmin</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">绝对最小坐标；世界空间中该实体碰撞体左下后角的坐标。</td>
+    <td class="rndt-cell">100 100 0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">absmax</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">绝对 maxs；实体碰撞体在世界空间中右上前角的坐标。</td>
+    <td class="rndt-cell">132 132 32</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">mins</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">实体碰撞体 mins；实体碰撞体左后下角的坐标。</td>
+    <td class="rndt-cell">-16 -16 -16</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">maxs</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">实体碰撞体 maxs；实体碰撞体右前上角的坐标。</td>
+    <td class="rndt-cell">16 16 16</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">size</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">实体碰撞体尺寸。</td>
+    <td class="rndt-cell">32 32 32</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">ltime</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">nextthink</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">实体的时间值，告知引擎下次何时调用该实体的“think”函数；该函数可能会计算并执行若干实体功能。（例如列车移动）</td>
+    <td class="rndt-cell">（取决于服务器时间值）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">movetype</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">移动类型值，告知引擎该实体应如何表现物理行为。（参见下方的移动类型值列表）</td>
+    <td class="rndt-cell">1</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">solid</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">固体值，告诉引擎 OTHER 实体在接触此实体时应当如何表现物理行为。（见下方固体值列表）</td>
+    <td class="rndt-cell">1</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">skin</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">此实体的皮肤。（用于 studiomodel 的贴图选择）</td>
+    <td class="rndt-cell">1</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">body</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">此实体的身体。（用于 studiomodels 的子模型选择）</td>
+    <td class="rndt-cell">1</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">effects</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">效果标记，告知引擎如何渲染该实体。（参见下方的效果值列表）</td>
+    <td class="rndt-cell">1</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">gravity</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">“正常”重力的百分比。</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">friction</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">当 movetype 为 MOVETYPE_BOUNCE（反向弹性）时由引擎使用；若干实体用它来处理摩擦力。（例如 func_pushable）</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">light_level</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">sequence</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">当前动画序列。</td>
+    <td class="rndt-cell">3</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">gaitsequence</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">玩家的移动动画序列。（0 表示无）</td>
+    <td class="rndt-cell">2</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">frame</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">动画序列中播放位置的百分比。（0 - 255）</td>
+    <td class="rndt-cell">102</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">animtime</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">设置该帧时的世界时间。</td>
+    <td class="rndt-cell">（取决于服务器时间值）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">framerate</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">动画播放速率。（-8x 到 8x）</td>
+    <td class="rndt-cell">3</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">controller</td>
+    <td class="rndt-cell">byte[4]</td>
+    <td class="rndt-cell">骨骼控制器设置。(0 - 255)</td>
+    <td class="rndt-cell">110 20 0 80</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">blending</td>
+    <td class="rndt-cell">byte[2]</td>
+    <td class="rndt-cell">子序列之间的混合量。(0 - 255)</td>
+    <td class="rndt-cell">200 120</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">scale</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">精灵渲染缩放。(0 - 255)</td>
+    <td class="rndt-cell">0.25</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">rendermode</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">渲染模式。</td>
+    <td class="rndt-cell">（见下方的 rendermode 模式列表）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">renderamt</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">渲染量。</td>
+    <td class="rndt-cell">255</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">rendercolor</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">用于颜色渲染模式的渲染颜色。</td>
+    <td class="rndt-cell">255 128 32</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">renderfx</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">渲染特效。</td>
+    <td class="rndt-cell">（见下方的 renderfx 模式列表）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">health</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">实体的生命值。可在 trigger_camera 中使用它来检查该镜头是否正在被使用（1 表示镜头正在被使用，0 表示未被使用）。</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">frags</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">此实体的击杀数。</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">weapons</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">可用武器的位掩码。</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">takedamage</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">Takedamage 值，告知引擎该实体能否以及如何承受伤害。（参见下方的 takedamage 值列表）</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">deadflag</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">死亡状态值（deadflag），告诉引擎该实体的 life/death 状态是什么。（见下方 deadflag 值列表）</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">view_ofs</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">视点偏移向量。</td>
+    <td class="rndt-cell">8 0 32</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">button</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">按钮标记，由客户端发送给服务器，用于说明按下了哪些按钮。（见下方的按钮值列表）</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">impulse</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">chain</td>
+    <td class="rndt-cell">实体</td>
+    <td class="rndt-cell">被链接到链表时的实体指针。</td>
+    <td class="rndt-cell">实体指针或 NULL。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">dmg_inflictor</td>
+    <td class="rndt-cell">实体</td>
+    <td class="rndt-cell">指向对本实体造成伤害的实体的实体指针。</td>
+    <td class="rndt-cell">实体指针或 NULL。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">enemy</td>
+    <td class="rndt-cell">实体</td>
+    <td class="rndt-cell">指向此实体当前正关注的敌人的实体指针。</td>
+    <td class="rndt-cell">实体指针或 NULL。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">aiment</td>
+    <td class="rndt-cell">实体</td>
+    <td class="rndt-cell">移动类型为 MOVETYPE_FOLLOW 时的实体指针。</td>
+    <td class="rndt-cell">实体指针或 NULL。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">owner</td>
+    <td class="rndt-cell">实体</td>
+    <td class="rndt-cell">当本实体归另一个实体所有时的实体指针。例如：当玩家正在使用 func_tank 时，炮塔的所有者就是该玩家。由玩家发射的 RPG 归该玩家所有。实体与其所有者之间不会发生碰撞，反之亦然。</td>
+    <td class="rndt-cell">实体指针或 NULL。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">groundentity</td>
+    <td class="rndt-cell">实体</td>
+    <td class="rndt-cell">指向此实体所站立其上的实体的实体指针。（在地图中包含 "worldspawn"）</td>
+    <td class="rndt-cell">实体指针或 NULL。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">spawnflags</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">生成标记，由地图制作者设置。</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">flags</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">标记，由引擎设置。（见下方标记列表）</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">colormap</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">低字节为 topcolor；高字节为 bottomcolor。这指定了模型的自定义颜色，玩家模型上使用的正是这种颜色。</td>
+    <td class="rndt-cell">57020</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">topcolor</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">玩家模型的顶部颜色。</td>
+    <td class="rndt-cell">225</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">bottomcolor</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">玩家模型的底部颜色。</td>
+    <td class="rndt-cell">225</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">team</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">classify</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">此实体的分类，用于怪物关系判定。可用于怪物、可破坏物（包括门）以及任何其他可作为攻击目标的实体。</td>
+    <td class="rndt-cell">（参见下方的分类值列表）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">max_health</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">此实体可拥有的最大生命值。</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">teleport_time</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">armortype</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">此实体可拥有的最大护甲。</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">armorvalue</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">此实体的护甲值。</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">waterlevel</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">告知服务器该实体是在游泳、处于干燥地面还是在涉水的值。</td>
+    <td class="rndt-cell">（见下方的 waterlevel 值列表）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">watertype</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">水体类型。（黏液、熔岩、水）</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">target</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">此实体的目标的名称。</td>
+    <td class="rndt-cell">"top_sprite"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">targetname</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">此实体的名称。</td>
+    <td class="rndt-cell">"trigger_top_sprite_on"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">netname</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">有多种用途，请参见 FGD 或询问他人。对于玩家，此项包含其昵称。</td>
+    <td class="rndt-cell">"lalala"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">message</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">有多种用途，请参见 FGD 或询问他人。</td>
+    <td class="rndt-cell">"lalala"</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">dmg_take</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">dmg_save</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">dmg</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">此实体造成伤害时对他人施加的伤害量。</td>
+    <td class="rndt-cell">10</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">dmgtime</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">noise</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">noise1</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">noise2</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">noise3</td>
+    <td class="rndt-cell">字符串</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">speed</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">此实体的速度（不是当前速度；当前速度是 velocity 所表示的内容！）</td>
+    <td class="rndt-cell">100</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">air_finished</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">pain_finished</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">radsuit_finished</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">pContainingEntity</td>
+    <td class="rndt-cell">实体</td>
+    <td class="rndt-cell">实体指针。（？）</td>
+    <td class="rndt-cell">实体指针或 NULL</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">playerclass</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">maxspeed</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">此实体的最大速度。</td>
+    <td class="rndt-cell">200</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">fov</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">视野范围</td>
+    <td class="rndt-cell">90</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">weaponanim</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">pushmsec</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">bInDuck</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">蹲下时为 1，否则为 0。</td>
+    <td class="rndt-cell">0</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">flTimeStepSound</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">脚步声音效的时间延迟。（？）</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">flSwimTime</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">flDuckTime</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">iStepLeft</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">flFallVelocity</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">gamestate</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">oldbuttons</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">groupinfo</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">-</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">iuser1 - iuser4</td>
+    <td class="rndt-cell">整数</td>
+    <td class="rndt-cell">用户定义的整数值，Sven Co-op 在多个实体上以不同方式使用它们。</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">fuser1 - fuser4</td>
+    <td class="rndt-cell">浮点数</td>
+    <td class="rndt-cell">用户定义的浮点值，Sven Co-op 会以不同方式将其用于多个实体。</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">vuser1 - vuser4</td>
+    <td class="rndt-cell">三维向量</td>
+    <td class="rndt-cell">用户定义向量，Sven Co-op 在多个实体上以不同方式使用它们。</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">euser1 - euser4</td>
+    <td class="rndt-cell">实体</td>
+    <td class="rndt-cell">用户定义的实体指针，Sven Co-op 在多个实体上以不同方式使用它们。</td>
+    <td class="rndt-cell">-</td>
+  </tr>
+</tbody>
+</table>
+<p><br> 接下来是几张表格，解释各种基础键值不同数值的含义。自 SC 4.6 起，只要符合目标键值的类型，你也可以直接写值名称而不用写数值。此外，你还可以在开头加上波浪号（'~'）来执行按位取反，这对标记很有用。</p>
+<h3>"flags" 标记值列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">标记值</th>
+    <th class="rndt-cell">标记名称</th>
+    <th class="rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">FL_FLY</td>
+    <td class="rndt-cell">实体可以飞行。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">FL_SWIM</td>
+    <td class="rndt-cell">实体可以游泳。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">FL_CONVEYOR</td>
+    <td class="rndt-cell">实体是传送带。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">FL_CLIENT</td>
+    <td class="rndt-cell">该实体是 client/player.</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16</td>
+    <td class="rndt-cell">FL_INWATER</td>
+    <td class="rndt-cell">实体在水中。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32</td>
+    <td class="rndt-cell">FL_MONSTER</td>
+    <td class="rndt-cell">实体是怪物。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">64</td>
+    <td class="rndt-cell">FL_GODMODE</td>
+    <td class="rndt-cell">实体无敌。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">128</td>
+    <td class="rndt-cell">FL_NOTARGET</td>
+    <td class="rndt-cell">实体不会被敌人攻击。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">256</td>
+    <td class="rndt-cell">FL_SKIPLOCALHOST</td>
+    <td class="rndt-cell">不要向客户端告知此实体；客户端会自行预测此实体。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">512</td>
+    <td class="rndt-cell">FL_ONGROUND</td>
+    <td class="rndt-cell">实体位于地面上。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1024</td>
+    <td class="rndt-cell">FL_PARTIALGROUND</td>
+    <td class="rndt-cell">此实体碰撞体的 4 个角中至少有一个未接触地面。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2048</td>
+    <td class="rndt-cell">FL_WATERJUMP</td>
+    <td class="rndt-cell">玩家从水中跃出。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4096</td>
+    <td class="rndt-cell">FL_FROZEN</td>
+    <td class="rndt-cell">玩家被冻结。（在 trigger_camera 序列期间）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8192</td>
+    <td class="rndt-cell">FL_FAKECLIENT</td>
+    <td class="rndt-cell">伪客户端，在服务器端模拟；不要向它们发送网络消息。（用于机器人）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16384</td>
+    <td class="rndt-cell">FL_DUCKING</td>
+    <td class="rndt-cell">玩家完全蹲下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32768</td>
+    <td class="rndt-cell">FL_FLOAT</td>
+    <td class="rndt-cell">实体可以漂浮在水面上。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">65536</td>
+    <td class="rndt-cell">FL_NOWEAPONS</td>
+    <td class="rndt-cell">禁止使用玩家武器。</td>
+  </tr>
+</tbody>
+</table>
+<h3>“button”标记列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">标记值</th>
+    <th class="rndt-cell">标记名称</th>
+    <th class="rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">IN_ATTACK</td>
+    <td class="rndt-cell">主攻击按钮已按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">IN_JUMP</td>
+    <td class="rndt-cell">跳跃按钮已按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">IN_DUCK</td>
+    <td class="rndt-cell">下蹲按钮已按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">IN_FORWARD</td>
+    <td class="rndt-cell">前进按钮已按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16</td>
+    <td class="rndt-cell">IN_BACK</td>
+    <td class="rndt-cell">后退按钮被按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32</td>
+    <td class="rndt-cell">IN_USE</td>
+    <td class="rndt-cell">使用按钮已按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">64</td>
+    <td class="rndt-cell">IN_CANCEL</td>
+    <td class="rndt-cell">&lt;未知&gt;</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">128</td>
+    <td class="rndt-cell">IN_LEFT</td>
+    <td class="rndt-cell">左转按钮已按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">256</td>
+    <td class="rndt-cell">IN_RIGHT</td>
+    <td class="rndt-cell">右转按钮已按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">512</td>
+    <td class="rndt-cell">IN_MOVELEFT</td>
+    <td class="rndt-cell">左平移按钮已按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1024</td>
+    <td class="rndt-cell">IN_MOVERIGHT</td>
+    <td class="rndt-cell">向右平移按钮已按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2048</td>
+    <td class="rndt-cell">IN_ATTACK2</td>
+    <td class="rndt-cell">次要攻击按钮被按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4096</td>
+    <td class="rndt-cell">IN_RUN</td>
+    <td class="rndt-cell">行走按钮被按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8192</td>
+    <td class="rndt-cell">IN_RELOAD</td>
+    <td class="rndt-cell">装弹按钮已按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16384</td>
+    <td class="rndt-cell">IN_ALT1</td>
+    <td class="rndt-cell">左“Alt”按钮被按下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32768</td>
+    <td class="rndt-cell">IN_SCORE</td>
+    <td class="rndt-cell">计分板按钮已按下。</td>
+  </tr>
+</tbody>
+</table>
+<h3>“CommonEntityFlags”标记列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+    <tr><th class="rndt-cell">标记值</th>
+    <th class="rndt-cell">标记名称</th>
+    <th class="rndt-cell">描述</th>
+  
+</tr></thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">1024</td>
+    <td class="rndt-cell">SF_NORESPAWN</td>
+    <td class="rndt-cell">为绝不应重生的枪械等物品设置此位。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2048</td>
+    <td class="rndt-cell">SF_DELAYREMOVE</td>
+    <td class="rndt-cell">武器会在 60 秒后从地图中移除。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4096</td>
+    <td class="rndt-cell">SF_CREATEDWEAPON</td>
+    <td class="rndt-cell">此标记表示该实体是为玩家创建的武器，而非由地图制作者放置创建。</td>
+  </tr>
+    <tr>
+    <td class="rndt-cell">8192</td>
+    <td class="rndt-cell">SF_DODAMAGE</td>
+    <td class="rndt-cell">此标记表示玩家投掷的武器应对其击中的事物造成伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16384</td>
+    <td class="rndt-cell">SF_GIVENITEM</td>
+    <td class="rndt-cell">此物品正被交给玩家——不会掉出地图。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32768</td>
+    <td class="rndt-cell">SF_NODEFAULTAMMO</td>
+    <td class="rndt-cell">不允许设置默认弹药。防止玩家通过跨地图物品栏获得过多弹药。</td>
+  </tr>
+</tbody>
+</table>
+<h3>“deadflags”状态列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">状态值</th>
+    <th class="rndt-cell">状态名称</th>
+    <th class="rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">DEAD_NO</td>
+    <td class="rndt-cell">存活。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">DEAD_DYING</td>
+    <td class="rndt-cell">正在播放死亡动画，或尸体仍在从边缘坠落、等待落地。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">DEAD_DEAD</td>
+    <td class="rndt-cell">已死亡；静止平躺。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">DEAD_RESPAWNABLE</td>
+    <td class="rndt-cell">&lt;未知&gt;</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">DEAD_DISCARDBODY</td>
+    <td class="rndt-cell">&lt;未知&gt;</td>
+  </tr>
+</tbody>
+</table>
+<h3>“takedamage”状态列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">状态值</th>
+    <th class="rndt-cell">状态名称</th>
+    <th class="rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">DAMAGE_NO</td>
+    <td class="rndt-cell">不承受伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">DAMAGE_YES</td>
+    <td class="rndt-cell">会受到伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">DAMAGE_AIM</td>
+    <td class="rndt-cell">只会受到瞄准类武器的伤害。</td>
+  </tr>
+</tbody>
+</table>
+<h3>“solid”状态列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">状态值</th>
+    <th class="rndt-cell">状态名称</th>
+    <th class="rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">SOLID_NOT</td>
+    <td class="rndt-cell">不与其他对象交互。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">SOLID_TRIGGER</td>
+    <td class="rndt-cell">注意触碰，但不阻挡。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">SOLID_BBOX</td>
+    <td class="rndt-cell">接触边缘时阻挡。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">SOLID_SLIDEBOX</td>
+    <td class="rndt-cell">接触边缘时触发，但若对方位于地面则不触发。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">SOLID_BSP</td>
+    <td class="rndt-cell">BSP 裁剪、接触边缘、阻挡。</td>
+  </tr>
+</tbody>
+</table>
+<h3>“waterlevel”状态列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">状态值</th>
+    <th class="rndt-cell">状态名称</th>
+    <th class="rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">WATERLEVEL_DRY</td>
+    <td class="rndt-cell">不在水中。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">WATERLEVEL_FEET</td>
+    <td class="rndt-cell">双脚在水下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">WATERLEVEL_WAIST</td>
+    <td class="rndt-cell">腰部在水下。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">WATERLEVEL_HEAD</td>
+    <td class="rndt-cell">头部浸入水中。</td>
+  </tr>
+</tbody>
+</table>
+<h3>“movetype”状态列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell">状态值</th>
+    <th class="rndt-cell">状态名称</th>
+    <th class="rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">MOVETYPE_NONE</td>
+    <td class="rndt-cell">从不移动。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">MOVETYPE_WALK</td>
+    <td class="rndt-cell">仅限玩家；在地面上移动。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">MOVETYPE_STEP</td>
+    <td class="rndt-cell">重力，特殊的边缘处理；怪物使用此项。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">5</td>
+    <td class="rndt-cell">MOVETYPE_FLY</td>
+    <td class="rndt-cell">不受重力影响，但仍会与其他物体碰撞。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">6</td>
+    <td class="rndt-cell">MOVETYPE_TOSS</td>
+    <td class="rndt-cell">受重力影响，并会发生碰撞。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">7</td>
+    <td class="rndt-cell">MOVETYPE_PUSH</td>
+    <td class="rndt-cell">不与世界发生裁剪；可推动并碾压。（例如 func_train）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">MOVETYPE_NOCLIP</td>
+    <td class="rndt-cell">无重力；无碰撞；仍处理速度和角速度。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">9</td>
+    <td class="rndt-cell">MOVETYPE_FLYMISSILE</td>
+    <td class="rndt-cell">对怪物而言，处理时视作体型更大。（更容易发生碰撞）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">10</td>
+    <td class="rndt-cell">MOVETYPE_BOUNCE</td>
+    <td class="rndt-cell">与“Toss”类似，但接触表面时会反射速度。（例如掉落 weapons/ammo 时）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">11</td>
+    <td class="rndt-cell">MOVETYPE_ BOUNCEMISSILE</td>
+    <td class="rndt-cell">类似“Bounce”，但不受重力影响。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">12</td>
+    <td class="rndt-cell">MOVETYPE_FOLLOW</td>
+    <td class="rndt-cell">跟踪瞄准实体的移动。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">13</td>
+    <td class="rndt-cell">MOVETYPE_PUSHSTEP</td>
+    <td class="rndt-cell">需要重力与世界碰撞的 BSP 模型；使用最近的碰撞体进行世界碰撞。（例如 func_pushable）</td>
+  </tr>
+</tbody>
+</table>
+<h3>"effects" 状态列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell10">标记值</th>
+    <th class="rndt-cell">标记名称</th>
+    <th class="rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">EF_BRIGHTFIELD</td>
+    <td class="rndt-cell">旋转的黄色粒子云。（当怪物卡在墙里时用于引起地图设计者的注意）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">EF_MUZZLEFLASH</td>
+    <td class="rndt-cell">在实体附加点 0 上显示单帧 ELIGHT。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">EF_BRIGHTLIGHT</td>
+    <td class="rndt-cell">以实体原点为中心的 DLIGHT。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">EF_DIMLIGHT</td>
+    <td class="rndt-cell">玩家手电筒。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16</td>
+    <td class="rndt-cell">EF_INVLIGHT</td>
+    <td class="rndt-cell">从天花板获取模型光照。（Barnacle 具有此行为）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">32</td>
+    <td class="rndt-cell">EF_NOINTERP</td>
+    <td class="rndt-cell">不对下一帧进行插值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">64</td>
+    <td class="rndt-cell">EF_LIGHT</td>
+    <td class="rndt-cell">火箭照明弹脉冲辉光精灵。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">128</td>
+    <td class="rndt-cell">EF_NODRAW</td>
+    <td class="rndt-cell">不绘制实体。（基于笔刷的触发器具有此项）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">256</td>
+    <td class="rndt-cell">EF_NOANIMTEXTURES</td>
+    <td class="rndt-cell">永不对给定笔刷上的贴图播放动画。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">512</td>
+    <td class="rndt-cell">EF_FRAMEANIMTEXTURES</td>
+    <td class="rndt-cell">永不在给定笔刷上播放贴图动画。但如果该笔刷有“frame”值，则使用对应的动画贴图。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1024</td>
+    <td class="rndt-cell">EF_SPRITE_CUSTOM_VP</td>
+    <td class="rndt-cell">用键 "sequence" 中指定的类型覆盖精灵的视口绘制模式。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2048</td>
+    <td class="rndt-cell">EF_NODECALS</td>
+    <td class="rndt-cell">不会在此实体上绘制任何贴花。</td>
+  </tr>
+</tbody>
+</table>
+<h3>"renderfx" 状态列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class=".rndt-cell">值</th>
+    <th class=".rndt-cell">状态名称</th>
+    <th class=".rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">kRenderFxNone</td>
+    <td class="rndt-cell">普通渲染模式。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">kRenderFxPulseSlow</td>
+    <td class="rndt-cell">慢速脉冲。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">kRenderFxPulseFast</td>
+    <td class="rndt-cell">快速脉冲。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">kRenderFxPulseSlowWide</td>
+    <td class="rndt-cell">慢速宽脉冲。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">kRenderFxPulseFastWide</td>
+    <td class="rndt-cell">快速宽脉冲。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">5</td>
+    <td class="rndt-cell">kRenderFxFadeSlow</td>
+    <td class="rndt-cell">慢速淡出消失。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">6</td>
+    <td class="rndt-cell">kRenderFxFadeFast</td>
+    <td class="rndt-cell">快速淡出消失。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">7</td>
+    <td class="rndt-cell">kRenderFxSolidSlow</td>
+    <td class="rndt-cell">慢速变为固体。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">kRenderFxSolidFast</td>
+    <td class="rndt-cell">快速变为固体。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">9</td>
+    <td class="rndt-cell">kRenderFxStrobeSlow</td>
+    <td class="rndt-cell">慢速频闪。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">10</td>
+    <td class="rndt-cell">kRenderFxStrobeFast</td>
+    <td class="rndt-cell">快速频闪。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">11</td>
+    <td class="rndt-cell">kRenderFxStrobeFaster</td>
+    <td class="rndt-cell">更快的频闪。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">12</td>
+    <td class="rndt-cell">kRenderFxFlickerSlow</td>
+    <td class="rndt-cell">慢速闪烁。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">13</td>
+    <td class="rndt-cell">kRenderFxFlickerFast</td>
+    <td class="rndt-cell">快速闪烁。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">14</td>
+    <td class="rndt-cell">kRenderFxNoDissipation</td>
+    <td class="rndt-cell">恒定辉光。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">15</td>
+    <td class="rndt-cell">kRenderFxDistort</td>
+    <td class="rndt-cell">Distort/scale/translate 闪烁。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16</td>
+    <td class="rndt-cell">kRenderFxHologram</td>
+    <td class="rndt-cell">kRenderFxDistort + 距离淡出</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">17</td>
+    <td class="rndt-cell">kRenderFxDeadPlayer</td>
+    <td class="rndt-cell">kRenderAmt 即玩家索引</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">18</td>
+    <td class="rndt-cell">kRenderFxExplode</td>
+    <td class="rndt-cell">放大得非常大！</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">19</td>
+    <td class="rndt-cell">kRenderFxGlowShell</td>
+    <td class="rndt-cell">辉光壳层</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">20</td>
+    <td class="rndt-cell">kRenderFxClampMinScale</td>
+    <td class="rndt-cell">防止此精灵变得过小。（仅适用于精灵！）</td>
+  </tr>
+</tbody>
+</table>
+<h3>"rendermode" 状态列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class=".rndt-cell">状态值</th>
+    <th class=".rndt-cell">状态名称</th>
+    <th class=".rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class=".rndt-cell">0</td>
+    <td class=".rndt-cell">kRenderNormal</td>
+    <td class=".rndt-cell">普通渲染模式。</td>
+  </tr>
+  <tr>
+    <td class=".rndt-cell">1</td>
+    <td class=".rndt-cell">kRenderTransColor</td>
+    <td class=".rndt-cell">透明度渲染模式下的颜色。</td>
+  </tr>
+  <tr>
+    <td class=".rndt-cell">2</td>
+    <td class=".rndt-cell">kRenderTransTexture</td>
+    <td class=".rndt-cell">带透明度的贴图渲染模式。</td>
+  </tr>
+  <tr>
+    <td class=".rndt-cell">3</td>
+    <td class=".rndt-cell">kRenderGlow</td>
+    <td class=".rndt-cell">辉光渲染模式。</td>
+  </tr>
+  <tr>
+    <td class=".rndt-cell">4</td>
+    <td class=".rndt-cell">kRenderTransAlpha</td>
+    <td class=".rndt-cell">带透明度和 alpha 的贴图渲染模式。<br></td>
+  </tr>
+  <tr>
+    <td class=".rndt-cell">5</td>
+    <td class=".rndt-cell">kRenderTransAdd</td>
+    <td class=".rndt-cell">叠加渲染模式。</td>
+  </tr>
+</tbody>
+</table>
+<h3>“classify”状态列表</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class=".rndt-cell">值</th>
+    <th class=".rndt-cell">状态名称</th>
+    <th class=".rndt-cell">描述</th>
+  </tr>
+</thead>
+<tbody class="flagt">
+  <tr>
+    <td class="rndt-cell">-1</td>
+    <td class="rndt-cell">CLASS_FORCE_NONE</td>
+    <td class="rndt-cell">强制将分类覆盖设为无。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">0</td>
+    <td class="rndt-cell">CLASS_NONE</td>
+    <td class="rndt-cell">无分类。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">1</td>
+    <td class="rndt-cell">CLASS_MACHINE</td>
+    <td class="rndt-cell">是否为机械。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">2</td>
+    <td class="rndt-cell">CLASS_PLAYER</td>
+    <td class="rndt-cell">是否为玩家。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">3</td>
+    <td class="rndt-cell">CLASS_HUMAN_PASSIVE</td>
+    <td class="rndt-cell">是否为人类被动。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">4</td>
+    <td class="rndt-cell">CLASS_HUMAN_MILITARY</td>
+    <td class="rndt-cell">是否为人类军方。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">5</td>
+    <td class="rndt-cell">CLASS_ALIEN_MILITARY</td>
+    <td class="rndt-cell">是否为外星军方。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">6</td>
+    <td class="rndt-cell">CLASS_ALIEN_PASSIVE</td>
+    <td class="rndt-cell">是否为外星被动。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">7</td>
+    <td class="rndt-cell">CLASS_ALIEN_MONSTER</td>
+    <td class="rndt-cell">是否为外星怪物。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">8</td>
+    <td class="rndt-cell">CLASS_ALIEN_PREY</td>
+    <td class="rndt-cell">是否为外星猎物。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">9</td>
+    <td class="rndt-cell">CLASS_ALIEN_PREDATOR</td>
+    <td class="rndt-cell">是外星掠食者。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">10</td>
+    <td class="rndt-cell">CLASS_INSECT</td>
+    <td class="rndt-cell">是否为昆虫。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">11</td>
+    <td class="rndt-cell">CLASS_PLAYER_ALLY</td>
+    <td class="rndt-cell">是玩家盟友。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">12</td>
+    <td class="rndt-cell">CLASS_PLAYER_BIOWEAPON</td>
+    <td class="rndt-cell">是否为玩家生化武器。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">13</td>
+    <td class="rndt-cell">CLASS_ALIEN_BIOWEAPON</td>
+    <td class="rndt-cell">是外星生化武器。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">14</td>
+    <td class="rndt-cell">CLASS_XRACE_PITDRONE</td>
+    <td class="rndt-cell">是否为 X 种族 Pitdrone</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">15</td>
+    <td class="rndt-cell">CLASS_XRACE_SHOCK</td>
+    <td class="rndt-cell">是否为 X 种族 Shocktrooper（也包括 Voltigore）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">16</td>
+    <td class="rndt-cell">CLASS_TEAM1</td>
+    <td class="rndt-cell">位于队伍 1（用于将玩家分配到队伍，以启用特殊功能）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">17</td>
+    <td class="rndt-cell">CLASS_TEAM2</td>
+    <td class="rndt-cell">位于队伍 2（用于将玩家分配到队伍，以启用特殊功能）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">18</td>
+    <td class="rndt-cell">CLASS_TEAM3</td>
+    <td class="rndt-cell">位于队伍 3（用于将玩家分配到队伍，以启用特殊功能）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">19</td>
+    <td class="rndt-cell">CLASS_TEAM4</td>
+    <td class="rndt-cell">属于队伍 4（用于将玩家分入队伍以启用特殊功能）</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell">99</td>
+    <td class="rndt-cell">CLASS_BARNACLE</td>
+    <td class="rndt-cell">是否为 Barnacle（由 Xen 的 trees/spores 使用，Barnacle 属于外星掠食者）</td>
+  </tr>
+</tbody>
+</table>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/entity_keyvalues" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="active">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

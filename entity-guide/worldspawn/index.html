@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>worldspawn · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="worldspawn 是非交互实体，构成了地图中除已放置或已生成的实体之外的一切——笔刷、天空、工具贴图等。地图本身是一个独特的实体，你可以通过 &#39;地图&#39;--&gt;&#39;地图属性&#39; 访问其选项。环境死亡由世界造成，例如当玩家因坠落伤害而死亡时，杀死玩家的实体就是 &quot;worldspawn&quot;。每当地图制作者将新笔刷放入地图时，它都">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/worldspawn" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>worldspawn</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>worldspawn 是非交互实体，构成了地图中除已放置或已生成的实体之外的一切——笔刷、天空、工具贴图等。地图本身是一个独特的实体，你可以通过 '地图'--&gt;'地图属性' 访问其选项。环境死亡由世界造成，例如当玩家因坠落伤害而死亡时，杀死玩家的实体就是 "worldspawn"。每当地图制作者将新笔刷放入地图时，它都会成为 "worldspawn" 的一部分。你可以更改地图的重要设置，例如要使用的天空贴图、渲染距离、替换文件，甚至玩家模型限制。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>地图描述 / 标题</b></span> <kbd class="tooltip" data-tooltip="string">message</kbd> : 地图的标题。用途未知——它不会显示任何文本。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>环境地图（cl<em>skyname）</em></b></span><em> <kbd class="tooltip" data-tooltip="string">skyname</kbd> : 要使用的天空名称，例如 'cliff'。你可以进入 'gfx'--&gt;'env' 文件夹查看所有天空名称，也可以在此处选择你的天空：天空列表。注意，每个天空都被拆分为 6 个不同的文件，最后两个字符表示方向。请记住NOT包含这些字符（以及某些天空名称中的 '</em>' 符号）；如果包含了，就会使用默认天空（'desert'）。要确定天空将出现在哪里，请在想显示天空的表面上使用 'sky' 贴图。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>要播放的 CD 音轨</b></span> <kbd class="tooltip" data-tooltip="integer">sounds</kbd> : 不起作用——这是从 CD 播放音乐的旧方法。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>默认光照等级</b></span> <kbd class="tooltip" data-tooltip="integer">light</kbd> : 似乎不起作用。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>默认波浪高度</b></span> <kbd class="tooltip" data-tooltip="string">WaveHeight</kbd> : <a href="../../entity-guide/func_water/index.html">func_water</a> 实体的波浪高度。它不会覆盖 func_water 的 "Wave Height" 设置。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最大可见距离</b></span> <kbd class="tooltip" data-tooltip="string">MaxRange</kbd> : 渲染距离。数值越高，距离越远，但渲染越慢。减小此值会大幅提升性能，但会让玩家看到渲染平面的尽头，看起来非常糟糕。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>章节标题消息</b></span> <kbd class="tooltip" data-tooltip="string">chaptertitle</kbd> : 在屏幕上显示文本消息的简单方法——它是一种章节类型的字符串，会在地图开始时出现。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>地图淡入</b></span> <kbd class="tooltip" data-tooltip="choices">startdark</kbd> : 如果设为 'Yes'，淡入效果（从完全漆黑到完全透明）将在地图开始时立即应用。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>显示游戏标题</b></span> <kbd class="tooltip" data-tooltip="choices">gametitle</kbd> : 如果设为 'Yes'，将显示 Half-Life 的标志标题（如 Half-Life 战役开头所见）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>新地图单元</b></span> <kbd class="tooltip" data-tooltip="choices">newunit</kbd> : 移除之前地图的数据和全局触发。不适用于 Sven Co-op。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否，保持当前</li>
+<li><b>1 </b> : 是，清除之前的地图</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>地图队伍列表</b></span> <kbd class="tooltip" data-tooltip="string">mapteams</kbd> : 不支持。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>默认队伍</b></span> <kbd class="tooltip" data-tooltip="choices">defaultteam</kbd> : 不支持。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 最少玩家</li>
+<li><b>1 </b> : 第一支队伍</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>漫游怪物（节点图）</b></span> <kbd class="tooltip" data-tooltip="choices">freeroam</kbd> : 如果设为 'Yes'，怪物将在地图开始时使用节点（info_node 实体）进行漫游（自由地从一点走到另一点）。注意，每个怪物都可以通过“怪物漫游（节点）”键值覆盖此行为。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自定义语句文件</b></span> <kbd class="tooltip" data-tooltip="string">sentence_file</kbd> : 你可以指定自己的“senteces.txt”文件来替换默认语句。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>自定义材质文件</b></span> <kbd class="tooltip" data-tooltip="string">materials_file</kbd> : 你可以指定自己的“materials.txt”文件来替换默认的材质音效。示例路径字符串：“sound/mapname/filename.txt”。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>全局音效替换文件</b></span> <kbd class="tooltip" data-tooltip="string">globalsoundlist</kbd> : 要使用的音效替换文件的路径。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>全局模型替换文件</b></span> <kbd class="tooltip" data-tooltip="string">globalmodellist</kbd> : 要使用的模型替换文件的路径。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>强制玩家模型 a;b;c 等</b></span> <kbd class="tooltip" data-tooltip="string">forcepmodels</kbd> : 可在此地图中使用的模型列表，以逗号 "," 分隔。模型名称与 "models/player" 文件夹中的子文件夹相同。注意，此处未列出的模型不能在此地图中使用。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最低游戏版本</b></span> <kbd class="tooltip" data-tooltip="choices">scversion2</kbd> : 运行此地图所需的游戏版本。请保持原样。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-6" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-6">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>525 </b> : 5.25 补丁</li>
+<li><b>524 </b> : 5.24 补丁</li>
+<li><b>523 </b> : 5.23 补丁</li>
+<li><b>522 </b> : 5.22 补丁</li>
+<li><b>521 </b> : 5.21 补丁</li>
+<li><b>520 </b> : 5.20 补丁</li>
+<li><b>519 </b> : 5.19 补丁</li>
+<li><b>518 </b> : 5.18 补丁</li>
+<li><b>517 </b> : 5.17 补丁</li>
+<li><b>516 </b> : 5.16 补丁</li>
+<li><b>515 </b> : 5.15 补丁</li>
+<li><b>514 </b> : 5.14 补丁</li>
+<li><b>513 </b> : 5.13 补丁</li>
+<li><b>512 </b> : 5.12 补丁</li>
+<li><b>511 </b> : 5.11 补丁</li>
+<li><b>510 </b> : 5.10 补丁</li>
+<li><b>509 </b> : 5.09 补丁</li>
+<li><b>508 </b> : 5.08 补丁</li>
+<li><b>507 </b> : 5.07 补丁</li>
+<li><b>506 </b> : 5.06 补丁</li>
+<li><b>505 </b> : 5.05 补丁</li>
+<li><b>504 </b> : 5.04 补丁</li>
+<li><b>503 </b> : 5.03 补丁</li>
+<li><b>502 </b> : 5.02 补丁</li>
+<li><b>501 </b> : 5.01 补丁</li>
+<li><b>500 </b> : 5.0 里程碑</li>
+<li><b>480 </b> : 4.8 更新</li>
+<li><b>470 </b> : 4.7 更新</li>
+<li><b>460 </b> : 4.6 更新</li>
+<li><b>450 </b> : 4.5 更新</li>
+<li><b>407 </b> : 4.07 热修复</li>
+<li><b>406 </b> : 4.06 热修复</li>
+<li><b>405 </b> : 4.05 热修复</li>
+<li><b>401 </b> : 4.0b1 里程碑</li>
+<li><b>400 </b> : 4.0 内部版</li>
+<li><b>300 </b> : 3.0（或更早）</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/worldspawn" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

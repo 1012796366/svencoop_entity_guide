@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>trigger_effect · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="对目标玩家或怪物应用所选的效果或修正。这包括辉光壳层等视觉效果，也包括对速度、摩擦、重力等的修正。可以同时应用多个效果。每个效果都可以增加或减少。效果可以被多次增加和减少，即使某个效果名称暗示它只能被禁用或启用，例如对玩家以“增加”值应用三次隐身（通过触发 trigger_effect 三次）会让玩家在第一次“增加”时">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/trigger_effect" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>trigger_effect</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>对目标玩家或怪物应用所选的效果或修正。这包括辉光壳层等视觉效果，也包括对速度、摩擦、重力等的修正。可以同时应用多个效果。每个效果都可以增加或减少。效果可以被多次增加和减少，即使某个效果名称暗示它只能被禁用或启用，例如对玩家以“增加”值应用三次隐身（通过触发 trigger_effect 三次）会让玩家在第一次“增加”时隐身，但第二次和第三次触发仍会计数。在这种情况下，必须由另一个 trigger_effect 以“减少”值应用隐身，才能让玩家再次可见。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 trigger_effect 的名称，以便其他实体可以触发它来应用效果。所有触发使用类型的作用都相同。可被作为移除目标。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 要应用效果的目标。支持使用 !activator（激活者）和 !caller（调用者）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>辉光壳层模式</b></span> <kbd class="tooltip" data-tooltip="choices">effect_glow_mode</kbd> : 指定是把辉光壳层效果加到玩家身上，还是从玩家身上减去。保留“无变化”可禁用此效果更改。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无变化</li>
+<li><b>1 </b> : 增加</li>
+<li><b>2 </b> : 减少</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>辉光壳层颜色 (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">effect_glow</kbd> : 如果“辉光壳层模式”不是“无变化”，要增加或减少的颜色。这允许在使用多个 trigger_effects 时混合颜色，例如第一个可以把“辉光壳层模式”设为“增加”，值为 0 255 140，第二个可以把“辉光壳层模式”设为“减少”，值为 0 155 10。玩家的辉光壳层颜色最终会是 0 100 130。请注意，此值可以降到 0 0 0 以下并升到 255 255 255 以上，而且 trigger_effect 每次被触发时都可以无限次增加或减去指定的值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>禁用武器</b></span> <kbd class="tooltip" data-tooltip="choices">effect_block_weapons_mode</kbd> : 对阻止使用武器的效果加 1 或减 1。请注意，此值可以降到 0 以下或升到 1 以上，因为 trigger_effect 每次被触发时都可以无限次增加或减少该值，但只要总值大于 0，它就会始终以相同方式禁用目标武器。保留“无变化”可禁用此效果更改。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无变化</li>
+<li><b>1 </b> : 增加</li>
+<li><b>2 </b> : 减少</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>无敌</b></span> <kbd class="tooltip" data-tooltip="choices">effect_invulnerable_mode</kbd> : 对使目标无敌的效果加 1 或减 1。请注意，此值可以降到 0 以下或升到 1 以上，因为 trigger_effect 每次被触发时都可以无限次增加或减少该值，但只要总值大于 0，它就会始终以相同方式使目标无敌。保留“无变化”可禁用此效果更改。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无变化</li>
+<li><b>1 </b> : 增加</li>
+<li><b>2 </b> : 减少</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>不可见</b></span> <kbd class="tooltip" data-tooltip="choices">effect_invisible_mode</kbd> : 对使目标不可见的效果加 1 或减 1。请注意，此值可以降到 0 以下或升到 1 以上，因为 trigger_effect 每次被触发时都可以无限次增加或减少该值，但只要总值大于 0，它就会始终以相同方式使目标不可见。保留“无变化”可禁用此效果更改。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无变化</li>
+<li><b>1 </b> : 增加</li>
+<li><b>2 </b> : 减少</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>非固体</b></span> <kbd class="tooltip" data-tooltip="choices">effect_nonsolid_mode</kbd> : 对使目标对某些物体变为非固体的效果加 1 或减 1。请注意，此值可以降到 0 以下或升到 1 以上，因为 trigger_effect 每次被触发时都可以无限次增加或减少该值，但只要总值大于 0，它就会始终以相同方式使目标变为非固体。保留“无变化”可禁用此效果更改。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无变化</li>
+<li><b>1 </b> : 增加</li>
+<li><b>2 </b> : 减少</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>溺水前时间模式</b></span> <kbd class="tooltip" data-tooltip="choices">effect_respiration_mode</kbd> : 指定是把溺水前时间修正效果加到目标上，还是从目标身上减去。保留“无变化”可禁用此效果更改。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-6" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-6">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无变化</li>
+<li><b>1 </b> : 增加</li>
+<li><b>2 </b> : 减少</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>溺水前时间（秒）</b></span> <kbd class="tooltip" data-tooltip="string">effect_respiration</kbd> : 如果“溺水前时间模式”不是“无变化”，要增加或减少的溺水前时间秒数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>摩擦修正模式</b></span> <kbd class="tooltip" data-tooltip="choices">effect_friction_mode</kbd> : 指定是把摩擦修正效果加到目标上，还是从目标身上减去。保留“无变化”可禁用此效果更改。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-7" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-7">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无变化</li>
+<li><b>1 </b> : 增加</li>
+<li><b>2 </b> : 减少</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>摩擦修正 (%)</b></span> <kbd class="tooltip" data-tooltip="string">effect_friction</kbd> : 如果“摩擦修正模式”不是“无变化”，要增加或减少的摩擦百分比。指定的值是目标总摩擦的百分比，因此减去 50 再加 50 最终会恢复到正常摩擦。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>重力修正模式</b></span> <kbd class="tooltip" data-tooltip="choices">effect_gravity_mode</kbd> : 指定是把重力修正效果加到目标上，还是从目标身上减去。保留“无变化”可禁用此效果更改。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-8" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-8">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无变化</li>
+<li><b>1 </b> : 增加</li>
+<li><b>2 </b> : 减少</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>重力修正 (%)</b></span> <kbd class="tooltip" data-tooltip="string">effect_gravity</kbd> : 如果“重力修正模式”不是“无变化”，要增加或减少的重力百分比。指定的值是目标总重力的百分比，因此减去 50 再加 50 最终会恢复到正常重力。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>速度修正模式</b></span> <kbd class="tooltip" data-tooltip="choices">effect_speed_mode</kbd> : 指定是把速度修正效果加到目标上，还是从目标身上减去。保留“无变化”可禁用此效果更改。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-9" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-9">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无变化</li>
+<li><b>1 </b> : 增加</li>
+<li><b>2 </b> : 减少</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>速度修正 (%)</b></span> <kbd class="tooltip" data-tooltip="string">effect_speed</kbd> : 如果“速度修正模式”不是“无变化”，要增加或减少的速度百分比。指定的值是目标总速度的百分比，因此减去 50 再加 50 最终会恢复到正常速度。此值可以高于 100 和低于 0，但目标的最终速度会被限制在 0 到 100 的值之间。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>伤害修正模式</b></span> <kbd class="tooltip" data-tooltip="choices">effect_damage_mode</kbd> : 指定是把伤害修正效果加到目标上，还是从目标身上减去。保留“无变化”可禁用此效果更改。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-10" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-10">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 无变化</li>
+<li><b>1 </b> : 增加</li>
+<li><b>2 </b> : 减少</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>伤害修正 (%)</b></span> <kbd class="tooltip" data-tooltip="string">effect_damage</kbd> : 如果“伤害修正模式”不是“无变化”，要增加或减少的伤害百分比。指定的值是目标总伤害的百分比，因此减去 50 再加 50 最终会恢复到正常伤害。此值可以高于 100 和低于 0，因此伤害会改为治疗。</p>
+</div>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/trigger_effect" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

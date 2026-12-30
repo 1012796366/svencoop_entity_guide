@@ -1,0 +1,255 @@
+/* ===== Sven Co-op Manor 实体指南 · 中文离线版定制样式 ===== */
+
+html {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+}
+
+#body-wrapper p,
+#body-wrapper li,
+#body-wrapper td,
+#body-wrapper th,
+#body-wrapper blockquote,
+.notices {
+    line-height: 1.72;
+}
+
+#body-wrapper .entityentry p:last-child {
+    margin-bottom: 0;
+}
+
+/* 中文段落之间略留呼吸空间，避免整页贴成一块 */
+.entityentry {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+a {
+    color: #7fb2e5;
+}
+
+a:hover,
+a:focus {
+    color: #b7d6f5;
+}
+
+/* ---------- 本地搜索 ---------- */
+.local-search-box {
+    margin: 0.9rem auto 1.2rem;
+    width: 100%;
+}
+
+.local-search-box .search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.local-search-box .search-input {
+    display: inline-block;
+    width: 100%;
+    max-width: 30rem;
+    min-width: 12rem;
+    padding: 0.42rem 0.7rem;
+    font-size: 0.86rem;
+    line-height: 1.5;
+    color: #dbe6f2;
+    background: #1b222c;
+    border: 1px solid #3c4a5c;
+    border-radius: 0.35rem;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.local-search-box .search-input::placeholder {
+    color: #7d8b9c;
+}
+
+.local-search-box .search-input:focus {
+    border-color: #5e87ad;
+    background: #1f2935;
+    box-shadow: 0 0 0 0.12rem rgba(94, 135, 173, 0.28);
+}
+
+.local-search-results {
+    max-width: 44rem;
+    margin: 0.65rem auto 0;
+    text-align: left;
+    background: #151b23;
+    border: 1px solid #33404f;
+    border-radius: 0.45rem;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+}
+
+.local-search-results[hidden] {
+    display: none;
+}
+
+.local-search-results .lsr-item {
+    display: block;
+    padding: 0.55rem 0.8rem;
+    border-bottom: 1px solid #26313d;
+    text-decoration: none;
+    color: #dbe6f2;
+    transition: background 0.12s;
+}
+
+.local-search-results .lsr-item:last-child {
+    border-bottom: 0;
+}
+
+.local-search-results .lsr-item:hover,
+.local-search-results .lsr-item.selected {
+    background: #1f2d3b;
+    text-decoration: none;
+}
+
+.local-search-results .lsr-title {
+    display: block;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: #9fc5e8;
+}
+
+.local-search-results .lsr-desc {
+    display: block;
+    margin-top: 0.12rem;
+    font-size: 0.7rem;
+    color: #93a3b6;
+    line-height: 1.55;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.local-search-results .lsr-empty {
+    padding: 0.7rem 0.9rem;
+    font-size: 0.78rem;
+    color: #93a3b6;
+}
+
+/* ---------- 实体页标题 ---------- */
+#body-wrapper .entityname h2 {
+    font-size: 1.5rem;
+    letter-spacing: 0.01em;
+    word-break: break-word;
+}
+
+#body-wrapper .entitylastmodified {
+    color: #8a97a8;
+}
+
+/* ---------- 选项 / 标记 / 列表 ---------- */
+#body-wrapper li {
+    margin-bottom: 0.12rem;
+}
+
+#body-wrapper kbd {
+    font-size: 0.72em;
+    white-space: nowrap;
+}
+
+#body-wrapper img {
+    max-width: 100%;
+}
+
+#body-wrapper img.sc-no-preview {
+    width: 180px;
+    height: 128px;
+    opacity: 0.9;
+}
+
+/* 原站为英文排版，这里让中文长词与链接更自然地换行 */
+#body-wrapper a {
+    word-break: break-word;
+}
+
+/* ---------- 页脚 ---------- */
+#footer {
+    padding-top: 1.1rem;
+    padding-bottom: 1.1rem;
+}
+
+#footer .footer-badges {
+    margin: 0;
+    float: left;
+}
+
+#footer .footer-badges img {
+    vertical-align: middle;
+    margin-right: 0.35rem;
+}
+
+#footer .footer-note {
+    clear: both;
+    margin: 0.8rem 0 0;
+    padding-top: 0.65rem;
+    border-top: 1px solid #2c3743;
+    font-size: 0.62rem;
+    line-height: 1.7;
+    color: #8a97a8;
+}
+
+/* ---------- 小屏适配 ---------- */
+@media screen and (max-width: 660px) {
+    .local-search-box .search-input {
+        max-width: 100%;
+    }
+
+    .local-search-results {
+        max-width: 100%;
+    }
+
+    #footer .footer-badges {
+        float: none;
+    }
+}
+
+/* ---------- 页面编辑器新增的段落 / 图片块 ---------- */
+.custom-paragraph {
+    margin: 0.65rem 0;
+    line-height: 1.72;
+}
+
+.custom-figure {
+    margin: 0.85rem 0;
+    padding: 0;
+    max-width: 100%;
+}
+
+.custom-figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #2b3b4f;
+}
+
+.custom-figure figcaption {
+    margin-top: 0.35rem;
+    font-size: 0.72rem;
+    line-height: 1.6;
+    color: #9fb0c4;
+}
+
+/* 页面编辑模式（studio iframe）内的辅助样式 */
+.sc-edit-block:hover {
+    outline: 2px dashed rgba(96, 165, 250, 0.85);
+    outline-offset: 2px;
+}
+
+.sc-edit-block:focus {
+    outline: 2px solid #60a5fa;
+    outline-offset: 2px;
+}
+
+.custom-paragraph:empty {
+    min-height: 1.4em;
+}

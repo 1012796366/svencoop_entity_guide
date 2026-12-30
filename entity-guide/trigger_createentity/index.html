@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>trigger_createentity · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="此实体允许你在运行时通过触发它来创建任意实体。设置所需的 classname 和新的 targetname（如需要），然后关闭 Valve Hammer Editor 的智能编辑模式，以设置用于初始化待生成实体的键值。对于键，写入一个减号（&#39;-&#39;）后跟你想要设置的键名；对于值，填入你希望该键被设为的值。另外，你也可以从">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/trigger_createentity" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>trigger_createentity</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>此实体允许你在运行时通过触发它来创建任意实体。设置所需的 classname 和新的 targetname（如需要），然后关闭 Valve Hammer Editor 的智能编辑模式，以设置用于初始化待生成实体的键值。对于键，写入一个减号（'-'）后跟你想要设置的键名；对于值，填入你希望该键被设为的值。另外，你也可以从另一个实体复制键值。为此，请改用加号（'+'）作为前缀而不是减号，并在值的位置写入要复制的实体名称，而不是值本身。你不能复制实体特定的键值，因为这些键值无法从外部读取。例如：键 "-health" 的值为 "50.0"，即可将生命值键值设为 50.0；键 "-message" 的值为 "Hello world!"，即可将 message 键值设为 "Hello world!"；键 "+model" 的值为 "crate_6"，即可将 targetname 为 "crate_6" 的实体的模型键值复制到生成的实体的模型键值。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 trigger_createentity 的名称，以便其他实体触发它生成实体。所有触发使用类型的效果都相同。可设为 Kill 目标，但已经生成的实体会保留下来。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 每当有实体生成时要触发的实体。触发使用类型为“切换”。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>触发前延迟</b></span> <kbd class="tooltip" data-tooltip="string">delay</kbd> : 触发“目标”中指定的实体之前的延迟。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">killtarget</kbd> : 出于某种原因，这由生成的实体处理。指定当任何使用此 trigger_createentity 生成的实体被触发时要移除的实体。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>子项 classname</b></span> <kbd class="tooltip" data-tooltip="string">m_iszCrtEntChildClass</kbd> : 用于确定要生成哪种类型实体的实体类名称。此项为必填。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>子项 targetname</b></span> <kbd class="tooltip" data-tooltip="string">m_iszCrtEntChildName</kbd> : 要在生成的实体上设置的新 targetname。这是可选项。你也可以使用上文说明的方法复制另一个实体的 targetname，并将此项留空。</p>
+</div>
+</div>
+<div class="notices blue">
+<p>Spawnflags 实际上是一个名为 spawnflags 的键值，因此你必须使用它，而不能直接在 trigger_createentity 自身设置 spawnflags。值为 1 表示勾选第 1 个复选框；值为 2 表示勾选第 2 个复选框；值为 4 表示勾选第 3 个复选框；值为 8 表示勾选第 4 个复选框。如你所见，每增加一个复选框，数值就会翻倍。要组合 spawnflags，请将各数值相加。例如，值为 5 表示勾选第 1 个和第 3 个复选框，因为它仅由 1（第 1 个复选框）加上 4（第 3 个复选框）组成。</p>
+</div>
+<div class="notices blue">
+<p>如果你尝试创建笔刷实体，请确保你有另一个笔刷实体可供复制其模型。还要确保那个实体绑定了原点笔刷，否则你的新实体生成时会带有一个偏移：从坐标系中心到你所复制模型的实体的偏移。</p>
+</div>
+<div class="notices blue">
+<p>如果你尝试从另一个实体复制 model 键值，但找不到另一个实体，trigger_createentity 将拒绝生成该实体，因为生成模型为空的笔刷实体很容易导致游戏崩溃。</p>
+</div>
+<div class="notices blue">
+<p>请注意，最终生成所创建实体的调用发生在所有键值设置完成之后，这与游戏引擎中通常的情况相同。如果你设置的键值要求预缓存尚未预缓存的模型文件，游戏将会关闭。例如，当你生成带有某种材质的 func_breakable，而该材质要求预缓存金属碎块，但地图中此前没有检测到需要它们时，就可能发生这种情况。这种情况下，你必须用 custom_precache 实体预缓存它们，或者确保至少有一个材质类型为 "metal" 的 func_breakable。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/trigger_createentity" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

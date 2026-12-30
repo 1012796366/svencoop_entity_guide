@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>multisource · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="multisource 实体是唯一的主控实体，它会在所有以该 multisource 实体为目标（或移除目标）的实体都被触发后启动 disabled/locked，并将其状态设为 enabled/unlocked。因此它也被称为 &#39;AND-Gate&#39;。multisource 有多种使用方式：作为主控实体：用于“锁定”实">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/multisource" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>multisource</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>multisource 实体是唯一的主控实体，它会在所有以该 multisource 实体为目标（或移除目标）的实体都被触发后启动 disabled/locked，并将其状态设为 enabled/unlocked。因此它也被称为 'AND-Gate'。multisource 有多种使用方式：</p><ul><li>作为主控实体：用于“锁定”实体、触发器、按钮和门。你可以把 'multisource' 的名称指定为触发器、按钮、门等实体的“主控”实体，从而锁定或临时禁用某些实体。当 'multisource' 被所有可能的触发源触发时（即所有以该 multisource 为目标的对象都已触发它），对应的触发器、按钮或门就会解锁（释放）。func_button 有一种特殊能力：当按钮复位（不再被按下，参见 func_button 的 “Delay Before Reset” 键值）时，它会撤回自己的触发信号，这意味着对应的触发器、按钮或门会再次被锁定，等待 multisource 再次启用。你可以制作两个按钮来解锁一扇门，但只解锁有限的时间；也可以使用 func_trigger，仅在有人踏入时才激活按钮，等等。支持 master 键值的实体：<ul><li>info_player_deathmatch、info_player_dm2 -&gt; 在此禁用（重新）生成，直到解锁。</li><li>func_door、func_door_rotating、func_water、momentary_door -&gt; 禁用打开直到解锁。</li><li>trigger_once、trigger_multiple、trigger_monsterjump、trigger_teleport、trigger_hurt、trigger_changelevel -&gt; 禁用触发直到解锁。</li><li>game_counter、game_counter_set、game_end、game_player_hurt、game_score、game_player_team、game_team_master、game_team_set、game_text、game_zone_player -&gt; 禁用直到解锁。</li><li>button_target、func_button、func_rot_button、momentary_rot_button -&gt; 禁用按钮按下，直到解锁。</li></ul></li><li>作为多重触发实体：当 multisource 被所有可能的触发者触发时（即所有以该 multisource 为目标的实体都已触发它），它会触发其目标。Func_button 具有一种特殊能力：当按钮重置时（即不再被按下，参见 func_button 中的“重置前延迟”键值），它会撤回其触发，这意味着再次按下该按钮即可再次触发 multisource，而这个 multisource 也可以再次触发其目标，即使信号要经过 mutli_manager！借助这一特性，你可以制作出众所周知的“双按钮”——必须由两名玩家同时按下才能打开门。</li><li>作为单次触发实体：但如果我们需要的不是多重触发而是单次触发，即使 multisource 可能因为按钮而被反复 enabled/disabled，那该怎么办？解决方案是在触发目标实体之前先触发 trigger_relay 实体，例如，当 multisource 的目标是要打开的门、multi_manager 或其他任何东西时，我们应该在 multisource 与目标门/multi_manager/其他任何实体之间加入 trigger_relay，即：'multisource' --&gt; 'trigger_relay' --&gt; 'some entity'，而不是直接让 'multisource' --&gt; 'some entity' 触发。trigger_relay 的状态应设为 "On" 以永久启用被触发的实体，或设为 "Off" 以关闭这些实体。你可以创建两个需要由两名玩家同时按下的按钮来开门。门打开后，按钮仍可能处于按下状态，但门不会再次被触发。</li></ul><p></p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 multisource 的名称，以便其他实体可以把它作为主控来引用，或触发它作为启用它所需的输入之一。所有触发使用类型的作用都相同。不应将其作为移除目标，因为这会破坏其功能。当使用 multisource 作为主控来锁定另一个实体时，必须将此 multisource 的 targetname 值填入待锁定实体的 master 值中，multisource 才能锁定它，同时要确保有某个其他实体被设置为以该 multisource 为目标。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 在 multisource 将其状态变为启用后，每次都会触发的实体。触发使用类型为 'Toggle'。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>全局状态主控</b></span> <kbd class="tooltip" data-tooltip="string">globalstate</kbd> : 如果设置，multisource 实体将在地图加载时从此处指定的全局状态变量读取其初始状态。有关更多信息，请参见 <a href="../../entity-guide/env_global/index.html">env_global</a>。使用此项时，你不应有任何实体以该 multisource 实体为目标。</p>
+</div>
+</div>
+<div class="notices blue">
+<p>如果某个有效实体没有以被用作主控的 multisource 为目标，或者该目标实体已不存在，那么在有任何东西能够以它为目标之前，multisource 不会锁定实体。</p>
+</div>
+<div class="notices blue">
+<p>如果你更改了某个以 multisource 实体为目标的实体的目标，该 multisource 实体将自动不再期望收到它的输入。</p>
+</div>
+<div class="notices blue">
+<p>请注意，此实体只考虑 "targets" 和 "killtargets" 键，因此其他触发输入（如 "TriggerTarget"）不会生效。在这种情况下，请将 <a href="../../entity-guide/trigger_relay/index.html">trigger_relay</a> 用作具有非典型触发输出的实体与 multisource 之间的桥梁。</p>
+</div>
+<div class="notices red">
+<p>在 multisource 中，“移除目标”也算作正常的目标触发，不要对此实体使用“移除目标”，否则它会因等待一次移除输入而无法工作。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/multisource" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

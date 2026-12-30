@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>实体 CVAR · 实体指南 · Sven Co-op Manor 中文</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="实体 CVAR：06-Jul-2023">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/entity_cvars" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="active">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>Entity CVARs</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>06-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<h3>简介</h3>
+<hr>
+<p>与实体相关的命令，可通过配置文件或游戏内控制台命令进行编辑。大多数怪物和武器都可以修改以适配你的地图。在较新版本中移除三级系统后，所有技能等级只使用一套默认设置，并根据玩家数量调整难度。不过，你仍然可以用这些 CVAR 覆盖它们。请注意，并非所有怪物都可编辑（不过此处列出的所有实体都可修改）。要查看可用的武器命令，请参阅武器实体页面。</p>
+<h3>怪物</h3>
+<hr>
+<table class="rndt">
+<thead>
+  <tr>
+    <th class="rndt-cell"><b>预览</b></th>
+    <th class="rndt-cell"><b>描述</b></th>
+  </tr>
+</thead>
+<tbody class="cvarst">
+  <tr>
+    <td class="rndt-cell20"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_alien_controller.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Alien Controller</span><br><span class="highlight1">monster_alien_controller</span><br><br>sk_controller_health # （默认：90）：生命值。<br><br>sk_controller_dmgzap # （默认：20）：大型能量球伤害。<br><br>sk_controller_speedball # （默认：900）：Alien Controller 的能量球速度。<br><br>sk_controller_dmgball # （默认：4）：小型能量球伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_alien_grunt.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">异形士兵</span><br><span class="highlight1">monster_alien_grunt</span><br><br>sk_agrunt_health # （默认：150）：生命值。<br><br>sk_agrunt_dmg_punch # （默认：20）：拳击伤害。<br><br>sk_agrunt_melee_engage_distance # （默认：256）：执行近战攻击所需的距离。<br><br>sk_agrunt_berserker_dmg_punch # （默认：30）：狂暴拳击伤害。<br><br>sk_hornet_dmg # （默认：10）：黄蜂伤害。<br><br>sk_hornet_pdmg # （默认：12）：未知。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_alien_slave.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Vortigaunt</span><br><span class="highlight1">monster_alien_slave</span><br><br>sk_islave_health # （默认：80）：生命值。<br><br>sk_islave_dmg_claw # （默认：8）：单次挥砍伤害。<br><br>sk_islave_dmg_clawrake # （默认：24）：多段挥砍伤害。<br><br>sk_islave_dmg_zap # （默认：11）：绿色能量光束伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_alien_tor.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Xen Overlord</span><br><span class="highlight1">monster_alien_tor</span><br><br>sk_tor_health # （默认：800）：生命值。<br><br>sk_tor_punch # （默认：55）：近战攻击伤害。<br><br>sk_tor_energybeam # （默认：3）：法杖能量弹伤害（会将你击飞到空中的那种）。<br><br>sk_tor_sonicblast # （默认：15）：践踏冲击伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_alien_voltigore.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Voltigore</span><br><span class="highlight1">monster_alien_voltigore</span><br><br>sk_voltigore_health # （默认：350）：生命值。<br><br>sk_voltigore_dmg_punch # （默认：30）：近战攻击伤害。<br><br>sk_voltigore_dmg_beam # （默认：40）：紫色能量光束伤害。<br><br>sk_voltigore_dmg_explode # （默认：200）：死亡时的光束爆炸伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_apache.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Apache Helicopter</span><br><span class="highlight1">monster_apache</span><br><br>sk_apache_health # （默认：500）：生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_babygarg.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Baby Gargantua</span><br><span class="highlight1">monster_babygarg</span><br><br>sk_babygargantua_health # （默认：600）：生命值。<br><br>sk_babygargantua_dmg_slash # （默认：25）：挥砍伤害。<br><br>sk_babygargantua_dmg_fire # （默认：2）：火焰伤害。<br><br>sk_babygargantua_dmg_stomp # （默认：50）：践踏伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_barnacle.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Barnacle</span><br><span class="highlight1">monster_barnacle</span><br><br>sk_barnacle_health # （默认：50）：生命值。<br><br>sk_barnacle_bite # （默认：8）：单次撕咬伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_barney.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Barney/Barnabus</span><br><span class="highlight1">monster_barney</span><br><br>sk_barney_health # （默认：65）：生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_bigmomma.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Gonarch</span><br><span class="highlight1">monster_bigmomma</span><br><br>sk_bigmomma_health_factor # （默认：1）：生命值倍率。<br><br>sk_bigmomma_dmg_slash # （默认：60）：挥砍伤害。<br><br>sk_bigmomma_dmg_blast # （默认：140）：爆炸伤害。<br><br>sk_bigmomma_radius_blast # （默认：260）：爆炸半径。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_blkop_osprey.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Osprey Helicopter</span><br><span class="highlight1">monster_blkop_osprey</span><br><br>sk_blkopsopsrey # （默认：600）：生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_bullchicken.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Bullsquid</span><br><span class="highlight1">monster_bullchicken</span><br><br>sk_bullsquid_health # （默认：110）：挥砍伤害。<br><br>sk_bullsquid_dmg_bite # （默认：25）：撕咬伤害。<br><br>sk_bullsquid_dmg_whip # （默认：45）：撕咬伤害。<br><br>sk_bullsquid_dmg_spit # （默认：15）：撕咬伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_gargantua.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Gargantua</span><br><span class="highlight1">monster_gargantua</span><br><br>sk_gargantua_health # （默认：1000）：生命值。<br><br>sk_gargantua_dmg_slash # （默认：50）：挥砍伤害。<br><br>sk_gargantua_dmg_fire # （默认：4）：火焰伤害。<br><br>sk_gargantua_dmg_stomp # （默认：100）：践踏伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_gonome.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Gonome</span><br><span class="highlight1">monster_gonome</span><br><br>sk_gonome_health # （默认：200）：生命值。<br><br>sk_gonome_dmg_one_slash # （默认：30）：单次挥砍伤害。<br><br>sk_gonome_dmg_guts # （默认：15）：远程攻击伤害。<br><br>sk_gonome_dmg_one_bite # （默认：15）：践踏伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_headcrab.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Headcrab</span><br><span class="highlight1">monster_headcrab</span><br><br>sk_headcrab_health # （默认：20）：生命值。<br><br>sk_headcrab_dmg_bite # （默认：10）：头部啃咬伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_houndeye.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Snark</span><br><span class="highlight1">monster_houndeye</span><br><br>sk_houndeye_health # （默认：60）：生命值。<br><br>sk_houndeye_dmg_blast # （默认：15）：声波冲击伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_human_assassin.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Female Assassin</span><br><span class="highlight1">monster_human_assassin</span><br><br>sk_hassassin_health # （默认：50）：生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_human_grunt.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">士兵</span><br><span class="highlight1">monster_human_grunt</span><br><br>sk_hgrunt_health # （默认：100）：生命值。<br><br>sk_hgrunt_kick # （默认：12）：踢击伤害。<br><br>sk_hgrunt_pellets # （默认：7）：每颗弹丸的伤害（每发 6 颗弹丸）。<br><br>sk_hgrunt_gspeed # （默认：500）：射击速度。<br><br>sk_grunt_buckshot # （默认：6）：每颗弹丸的伤害（每发 6 颗弹丸），覆盖上方的弹丸设置。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_hwgrunt.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">重武器士兵</span><br><span class="highlight1">monster_hwgrunt</span><br><br>sk_hwgrunt_health # （默认：200）：生命值。<br><br>sk_hwgrunt_minipellets # （默认：1）：伤害倍率。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_ichthyosaur.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Ichthyosaur</span><br><span class="highlight1">monster_ichthyosaur</span><br><br>sk_ichthyosaur_health # （默认：350）：生命值。<br><br>sk_ichthyosaur_shake # （默认：30）：伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_kingpin.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Kingpin</span><br><span class="highlight1">monster_kingpin</span><br><br>sk_kingpin_health # （默认：450）：生命值。<br><br>sk_kingpin_ligthning # （默认：25）：闪电伤害。<br><br>sk_kingpin_teleblast # （默认：15）：传送弹爆炸伤害。<br><br>sk_kingpin_plasma_blast # （默认：80）：等离子爆炸伤害。<br><br>sk_kingpin_melee # （默认：40）：近战伤害。<br><br>sk_kingpin_telefrag # （默认：500）：传送阻挡伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_leech.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Leech</span><br><span class="highlight1">monster_leech</span><br><br>sk_leech_health # （默认：3）：生命值。<br><br>sk_leech_dmg_bite # （默认：5）：撕咬伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_male_assassin.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Male Assassin</span><br><span class="highlight1">monster_male_assassin</span><br><br>sk_massassin_sniper # （默认：40）：狙击伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_miniturret.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Small Mounted Turret</span><br><span class="highlight1">monster_miniturret</span><br><br>sk_miniturret_health # （默认：80）：生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_nihilanth.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Nihilanth</span><br><span class="highlight1">monster_nihilanth</span><br><br>sk_nihilanth_health # （默认：900）：生命值。<br><br>sk_nihilanth_zap # （默认：30）：电击伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_osprey.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Osprey Helicopter</span><br><span class="highlight1">monster_osprey</span><br><br>sk_opsrey # （默认：600）：生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_otis.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Otis/Otto</span><br><span class="highlight1">monster_otis</span><br><br>sk_otis_health # （默认：65）：生命值。<br><br>sk_otis_bullet # （默认：34）：远程伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_pitdrone.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Pitdrone</span><br><span class="highlight1">monster_pitdrone</span><br><br>sk_pitdrone_health # （默认：60）：生命值。<br><br>sk_pitdrone_dmg_bite # （默认：25）：撕咬伤害。<br><br>sk_pitdrone_dmg_whip # （默认：25）：鞭击伤害。<br><br>sk_pitdrone_dmg_spit # （默认：15）：远程伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_robogrunt.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">机器人士兵</span><br><span class="highlight1">monster_robogrunt</span><br><br>sk_grunt_buckshot # （默认：6）：每颗弹丸的伤害（每发 6 颗弹丸）。<br><br>sk_rgrunt_explode # （默认：100）：死亡后的爆炸伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_scientist.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Scientist</span><br><span class="highlight1">monster_scientist</span><br><br>sk_scientist_heal # （默认：100）：科学家用急救包治疗玩家的治疗量。<br><br>sk_scientist_health # （默认：50）：科学家生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_sentry.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Sentry</span><br><span class="highlight1">monster_sentry</span><br><br>sk_sentry_health # （默认：80）：科学家生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_shockroach.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Shock Roach</span><br><span class="highlight1">monster_shockroach</span><br><br>sk_shockroach_dmg_xpl_touch # （默认：350）：装备时爆炸的伤害。<br><br>sk_shockroach_dmg_xpl_splash # （默认：150）：爆炸时对附近造成的伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_shocktrooper.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Shock Trooper</span><br><span class="highlight1">monster_shocktrooper</span><br><br>sk_shocktrooper_health # （默认：200）：生命值。sk_shocktrooper_kick # （默认：12）：踢击伤害。sk_shocktrooper_maxcharge # （默认：10）：最大充能数量。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_snark.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Snark</span><br><span class="highlight1">monster_snark</span><br><br>sk_snark_health # （默认：2）：生命值。sk_snark_bite # （默认：10）：撕咬伤害。<br><br>sk_snark_pop # （默认：5）：爆炸伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_sqknest.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Snark Nest</span><br><span class="highlight1">monster_sqknest</span><br><br>sk_sqnest_health # （默认：50）：生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_stukabat.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Stukabat</span><br><span class="highlight1">monster_stukabat</span><br><br>sk_stukabat # （默认：123）：生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_tentacle.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Tentacle</span><br><span class="highlight1">monster_tentacle</span><br><br>sk_tentacle # （默认：750）：生命值。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_turret.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Large Mounted Turret</span><br><span class="highlight1">monster_turret</span><br>sk_turret_health # （默认：200）：生命值。</td>
+  </tr>
+<tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_zombie.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Zombie Scientist</span><br><span class="highlight1">monster_zombie</span><br><br>sk_zombie_health # （默认：100）：生命值。<br><br>sk_zombie_dmg_one_slash # （默认：25）：撕咬伤害。<br><br>sk_zombie_dmg_both_slash # （默认：40）：爆炸伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_zombie_barney.png"></td>
+    <td class="rndt-cell"><span style="font-weight:bold">Zombie Barney</span><br><span class="highlight1">monster_zombie_barney</span><br><br>sk_zombie_barney_health # （默认：110）：生命值。<br><br>sk_zombie_barney_dmg_one_slash # （默认：25）：撕咬伤害。<br><br>sk_zombie_barney_dmg_both_slash # （默认：40）：爆炸伤害。</td>
+  </tr>
+  <tr>
+    <td class="rndt-cell"><img alt="Monster" src="../../assets/user/pages/03.entity-guide/08.entity_cvars/monster_zombie_soldier.png"></td>
+    <td class="rndt-cell"><span style="font-weight:700">Zombie Scientist</span><br><span class="highlight1">monster_zombie_soldier</span><br><br>sk_zombie_soldier_health # （默认：150）：生命值。<br><br>sk_zombie_soldier_dmg_one_slash # （默认：40）：撕咬伤害。<br><br>sk_zombie_soldier_dmg_both_slash # （默认：55）：爆炸伤害。</td>
+  </tr>
+</tbody>
+</table>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/entity_cvars" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="active">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

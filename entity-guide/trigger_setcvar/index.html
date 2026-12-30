@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>trigger_setcvar · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="一种点实体，允许你设置若干控制变量（&quot;CVars&quot;），例如 sv_gravity。操作方法：给它起个名称，设置要更改哪个 CVar 以及期望的新值，然后触发它。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/trigger_setcvar" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>trigger_setcvar</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>一种点实体，允许你设置若干控制变量（"CVars"），例如 sv_gravity。操作方法：给它起个名称，设置要更改哪个 CVar 以及期望的新值，然后触发它。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 trigger_setcvar 的名称，以便其他实体触发它来设置 cvar。仅接受 'On' 和 'Toggle' 触发使用类型。可以被“移除目标”指定。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>CVAR（仅允许这些）</b></span> <kbd class="tooltip" data-tooltip="choices">m_iszCVarToChange</kbd> : 设置要更改的 CVar 名称。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>"mp_allowmonsterinfo"</b> : 允许玩家查看所看到怪物的信息。禁用此项会导致难以分辨谁是盟友、谁是敌人。</li>
+<li><b>"mp_banana"</b> : 允许玩家投掷香蕉炸弹。</li>
+<li><b>"mp_barnacle_paralyze"</b> : 禁止被 Barnacle 抓住的玩家使用武器。</li>
+<li><b>"mp_disablegaussjump"</b> : 禁用高斯枪蓄力射击造成的垂直击退。这有时会被用于利用地图漏洞，或到达玩家本不该去的地方。这是 mp_allowgaussjump 的直接复制，但由于某种原因，它在 Sven Co-op 3.0 中被反转了。</li>
+<li><b>"mp_disable_autoclimb"</b> : 禁止玩家使用自动攀爬功能。</li>
+<li><b>"mp_disable_pcbalancing"</b> : 根据 mp_pcbalancing_factorlist 设置禁用玩家武器伤害平衡。</li>
+<li><b>"mp_disable_player_rappel"</b> : 禁止玩家用 Barnacle 抓钩互相抓取。</li>
+<li><b>"mp_dropweapons"</b> : 允许玩家丢弃武器和弹药。转管机枪和电击步枪始终可以丢弃。</li>
+<li><b>"mp_falldamage"</b> : 指定玩家坠落时受到伤害的方式。1：无，玩家永远不会因坠落而受到伤害。0：简单，最多造成 10 点伤害。1：真实，坠落的速度和距离决定造成多少伤害。</li>
+<li><b>"mp_flashlight"</b> : 允许玩家使用手电筒。需要一件 HEV 防护服（默认提供）。</li>
+<li><b>"mp_forcerespawn"</b> : 强制玩家死亡后重生。禁用此项则允许玩家在自己准备好时重生（推荐）。</li>
+<li><b>"mp_fraglimit"</b> : 有人在获得这么多分数后地图会切换。在大多数情况下不推荐。</li>
+<li><b>"mp_grapple_mode"</b> : 用抓钩抓住比头蟹更大的怪物时，被拉向怪物的是玩家，而不是怪物被拉向玩家。</li>
+<li><b>"mp_monsterpoints"</b> : 允许玩家通过击杀怪物获得分数；此选项可切换为开启或关闭。如果不希望玩家因击杀怪物获得击杀数，请将其设为 0。</li>
+<li><b>"mp_noblastgibs"</b> : 禁止怪物被爆炸物杀死时变成碎块（被撕成碎片）。</li>
+<li><b>"mp_nomedkit"</b> : 默认情况下，所有玩家在开始地图时都会携带一个医疗包，可用来治疗其他玩家和 NPC。使用此命令会阻止玩家以医疗包开局。你可以在地图中某处放置一个 weapon_medkit，让玩家在地图中拾取医疗包。</li>
+<li><b>"mp_no_akimbo_uzis"</b> : 禁止玩家持有双持乌兹冲锋枪。这有助于在某些地图或玩家人数较多时平衡强度。</li>
+<li><b>"mp_npckill"</b> : 设置击杀盟友 NPC 的行为。这会取代旧的 killnpc 设置。0：禁止击杀盟友 NPC。1：允许击杀盟友 NPC。2：允许盟友 NPC 被除玩家、盟友 NPC 和人类被动分类之外的事物击杀。</li>
+<li><b>"mp_pcbalancing_factorlist"</b> : 根据在场玩家数量，按一组倍率序列平衡玩家武器伤害。默认值 (1.0;1.8;1.4;1.2;1.1;1.0) 表示：1 名玩家时伤害倍率为 1 倍，2 名玩家时 1.8 倍，3 名玩家时 1.4 倍，4 名玩家时 1.2 倍，5 名玩家时 1.5 倍，6 名或更多玩家时 1 倍。</li>
+<li><b>"mp_respawndelay"</b> : 玩家重生前必须等待的时间（秒）。默认为 5 秒，以鼓励使用重生功能。</li>
+<li><b>"mp_timelimit"</b> : 如果地图尚未完成，地图会在这段时间（分钟）后更换。如果设为 0，时间限制为无限，但如果没有玩家在场，服务器的 mp_timelimit_empty 会提前结束你的地图。</li>
+<li><b>"mp_weaponstay"</b> : 武器可以被多次拾取，转管机枪除外。禁用此项会导致少数几个玩家拿走所有武器，让其他人一无所有。</li>
+<li><b>"mp_weapon_respawndelay"</b> : 为武器设置自定义重生延迟。-2：使用游戏默认延迟。-1：从不重生。0：立即重生。&gt;0：在指定秒数后重生。地图中的单个实体可以覆盖此全局设置。</li>
+<li><b>"mp_ammo_respawndelay"</b> : 为弹药设置自定义重生延迟。-2：使用游戏默认延迟。-1：从不重生。0：立即重生。&gt;0：在指定秒数后重生。地图中的单个实体可以覆盖此全局设置。</li>
+<li><b>"mp_item_respawndelay"</b> : 为物品设置自定义重生延迟。-2：使用游戏默认延迟。-1：从不重生。0：立即重生。&gt;0：在指定秒数后重生。地图中的单个实体可以覆盖此全局设置。</li>
+<li><b>"npc_dropweapons"</b> : NPC 死亡时会掉落其武器。</li>
+<li><b>"skill"</b> : 你的服务器将使用的默认技能等级。地图可以在各自的配置中覆盖此项。0：始终由地图选择。1：简单，敌人很容易被杀死，玩家很难被杀死。2：困难，敌人很难被杀死，玩家很容易被杀死。3：真实，敌人很容易被杀死，玩家极易被杀死——启用真实的武器伤害。如果你想更改某个技能变量，请务必附加 1、2 或 3 来指定相应的技能等级。你也可以省略数字，或改用井号（'#'），这样技能 CVar 的全部 3 个技能变体都会被更改，相应的伤害、生命值或其他数值也会更新到游戏引擎中。如果你更改了 "skill" 这个 CVar 本身，所有技能 CVar 都会被重新读取，这是一项开销相对较大的操作，所以最好不要频繁执行。</li>
+<li><b>"sk_"</b> : sk_*（见 skill.cfg） : 所有技能变量都可以放在这里，例如 'sk_headcrab_health'。可用的 'sk_' 变量完整列表请参见 svencoop/skill.cfg 文件。</li>
+<li><b>"sv_ai_enemy_detection_mode"</b> : 允许 NPC 在没有玩家足够靠近时也扫描敌人并战斗。</li>
+<li><b>"sv_accelerate"</b> : 玩家在地面上加速的速度。</li>
+<li><b>"sv_airaccelerate"</b> : 玩家在空中时的加速度。</li>
+<li><b>"sv_friction"</b> : 地面产生的摩擦力大小。</li>
+<li><b>"sv_gravity"</b> : 重力大小（最大值 units/second）。</li>
+<li><b>"sv_maxspeed"</b> : 玩家在地面上奔跑的速度——不包括各种触发器和效果（爆炸等）带来的助益，这些助益可以让玩家移动得更快。</li>
+<li><b>"sv_wateraccelerate"</b> : 玩家在水下加速的速度。</li>
+<li><b>"sv_waterfriction"</b> : 摩擦力是否同样作用于水中。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>新值</b></span> <kbd class="tooltip" data-tooltip="string">message</kbd> : 指定新的 CVar 值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>设置后触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">netname</kbd> : 每当设置 CVar 时要触发的实体。触发使用类型为 'Toggle'。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>要设置的 CVAR</b></span> <kbd class="tooltip" data-tooltip="choices">SetType</kbd> : 允许过滤 CVAR 类型。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 全部</li>
+<li><b>1 </b> : 引擎</li>
+<li><b>2 </b> : AngelScript</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="notices blue">
+<p>玩家和服务器控制台会收到一条控制台消息，说明哪个 CVar 发生了更改以及改成了什么值。如果你设置的是技能 CVar，则只有服务器控制台会打印有关更改的信息。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/trigger_setcvar" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

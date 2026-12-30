@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>scripted_sentence · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="允许任何怪物说出预先组合好的语句或自定义音频文件。会根据文件内容自动进行口型同步。如果语句没有指定名称，它将在地图开始时或达到搜索半径时被激活。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/scripted_sentence" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>scripted_sentence</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>允许任何怪物说出预先组合好的语句或自定义音频文件。会根据文件内容自动进行口型同步。如果语句没有指定名称，它将在地图开始时或达到搜索半径时被激活。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 scripted_sentence 的名称，以便其他实体可以触发它来播放语句。仅当“搜索半径”设为 '0' 时才会生效。所有触发使用类型的作用都相同。可被 killtarget 移除。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 语句播放时要触发的实体。触发使用类型为 'Toggle'。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>触发前延迟</b></span> <kbd class="tooltip" data-tooltip="string">delay</kbd> : 触发“目标”中指定的实体之前的延迟。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>移除目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">killtarget</kbd> : 语句播放时要移除的实体。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>语句名称</b></span> <kbd class="tooltip" data-tooltip="string">sentence</kbd> : 要播放的语句名称（来自“sentences.txt”）或音效文件。输入音效文件时会自动进行口型同步。要使用音效文件，请先写 '+' 符号，再写带路径的文件名（例如，如果要设置位于“svencoop/sound/mymap/bell1.wav”中的文件，请输入 '+mymap/bell1.wav'。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>说话者类型</b></span> <kbd class="tooltip" data-tooltip="string">entity</kbd> : 将要“说出”此语句的怪物的名称 OR 类名。如果指定了类名，则使用搜索半径（当具有指定类名的怪物到达半径内时激活语句）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>语句时间</b></span> <kbd class="tooltip" data-tooltip="string">duration</kbd> : 怪物说话持续的时间（秒）。最佳取值是音效文件的时长。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>搜索半径</b></span> <kbd class="tooltip" data-tooltip="integer">radius</kbd> : 搜索有效目标怪物的半径（单位）。仅当你为“说话者类型”指定了怪物类名时才会生效。会禁用直接触发。设为 0 可禁用。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>再次触发前延迟</b></span> <kbd class="tooltip" data-tooltip="string">refire</kbd> : 播放语句之间的时间间隔。当语句有名称时，此功能被禁用。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>倾听者类型</b></span> <kbd class="tooltip" data-tooltip="string">listener</kbd> : 怪物在“说”语句时看向的实体名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>音量 0-10</b></span> <kbd class="tooltip" data-tooltip="string">volume</kbd> : 说话者的可听度。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>音效半径</b></span> <kbd class="tooltip" data-tooltip="Choices">attenuation</kbd> : 自定义音效半径（与 <a href="../../entity-guide/ambient_generic/index.html">ambient_generic</a> 中的半径标记类似）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 小半径 : 约 384 个单位。</li>
+<li><b>1 </b> : 中等半径 : 约 768 个单位。</li>
+<li><b>2 </b> : 大半径 : 约 1536 个单位。</li>
+<li><b>3 </b> : 到处播放 : 音效将在所有地方播放。</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1 </b> : <span style="color:#9fc5e8;">Fire Once</span> : 只能被激活一次。</p>
+</li>
+<li class="imagepadding">
+<p><b>2 </b> : <span style="color:#9fc5e8;">Followers Only</span> : 仅当此怪物正在跟随玩家（通过 'USE' 跟随命令）时才说话。</p>
+</li>
+<li class="imagepadding">
+<p><b>4 </b> : <span style="color:#9fc5e8;">Interrupt Speech</span> : 覆盖受影响怪物当前的语音（包括默认语音）。不过，某些怪物交互仍可能打断此语句。</p>
+</li>
+<li class="imagepadding">
+<p><b>8 </b> : <span style="color:#9fc5e8;">Concurrent</span> : 此语句不能与其他语句同时播放（从当前被调用的语句中随机挑选）。还会覆盖任何其他语句（类似中断语音，但全局生效），但其他怪物的默认语句除外。</p>
+</li>
+</ul>
+</div>
+<div class="notices blue">
+<p>音效文件会自动预缓存（不同于怪物类中的语句）。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/scripted_sentence" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

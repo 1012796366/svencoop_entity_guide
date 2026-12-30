@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>触发系统 · 实体指南 · Sven Co-op Manor 中文</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="触发系统：06-Jul-2023">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/triggering_system" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="active">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>Triggering System</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>06-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<h3>简介</h3>
+<hr>
+<p>游戏引擎将所有实体保存在一个链表中。每个实体都有一个内部唯一的实体 ID，可用于引用它。每个实体都需要一个 edict。edict 可以理解为一种实体槽位。edict 的默认数量为 885 + (maxplayers * 15)，并且在地图于服务器上运行时无法更改。该公式中的数字 '885' 可以通过命令行参数 'num_edicts #' 来更改，其中井号必须替换为大于 885 的数字。对于 Sven Co-op 服务器，通常将其设为 4095。如果需要创建一个实体，但没有空闲的 edict 可用，游戏会崩溃并报错 "ED_Alloc: No free edicts."。</p>
+<h3>触发</h3>
+<hr>
+<p>实体之间可以使用不同的输入互相触发。以下是这些输入的列表。本指南有时会提到它们以便更好地解释，所以请务必记住它们。</p>
+<ul>
+<li><strong>激活者</strong>：触发链中的第一个实体。例如：玩家按下某个 func_button，然后它触发更多实体。根据配置不同，会使用其激活者的实体例如有：Game_text、env_fade 或 game_player_hurt。对于所有在“被触发”与“触发其目标”之间存在预期延迟的实体，它们传递给其目标的激活者默认会被替换为它们自身。这是为了防止引用已经从游戏中移除的实体，从而导致意外行为。在某些情况下，可以使用特殊字符串 '!activator'（不带引号）来引用激活者。这并非在所有地方都一致适用。有关特定实体是否支持此功能，请参阅本指南中的具体实体条目。</li>
+<li><strong>调用者</strong>：触发链中的前一个实体。例如：前述的 func_button 触发了一个 multi_manager，因此 multi_manager 的调用者就是 func_button。在某些情况下，可以使用特殊字符串 '!caller'（不带引号）来引用调用者。这并非在所有地方都一致适用。有关特定实体是否支持此功能，请参阅本指南中的具体实体条目。</li>
+<li><strong>使用类型</strong>: 告诉目标实体要执行什么操作。该机制并非始终一致地实现——只有当游戏源码中明确编写了对应使用类型的处理逻辑时，实体才会按该使用类型作出反应，而并非每个实体和每种使用类型都具备这种处理。下面解释当前游戏引擎中的全部五种使用类型。
+<ul>
+<li><strong>关闭</strong>：关闭目标实体。</li>
+<li><strong>开启</strong>：开启目标实体。</li>
+<li><strong>设置</strong>：如果目标实体支持，则设置其某个特定值，目标实体可能会做出相应反应。</li>
+<li><strong>切换</strong>：如果目标实体处于开启状态，则将其关闭。如果目标实体处于关闭状态，则将其开启。</li>
+<li><strong>移除</strong>：从游戏中移除目标实体。</li>
+</ul></li>
+<li><strong>值</strong>：一个实数，其用途取决于触发者和目标实体。例如，game_zone_player 在被触发时，会以使用类型 'Set' 触发其 'out-counter'（应当是一个 game_counter 实体），并将传递的值设为在其碰撞体之外的玩家数量。game_counter 会识别使用类型 'Set'，并将其当前值设为 game_zone_player 实体转发来的值。此外，game_counter 随后会检查新值是否与其“Limit value”匹配，如果匹配则触发其目标。不过，也可以看到完全不同的用法，例如当 func_button 触发某个实体时。func_button 会将重置前延迟作为值传递，但不允许使用类型 'Set'。你可以通过用 func_button 触发 multisource 实体来观察这一效果。multisource 实体的状态只会持续保持为“解锁”，直到 func_button 的重置前延迟结束。这是因为 multisource 实体确切知道它被 func_button 触发时以其重置前延迟作为传递值所设定的延迟。</li>
+</ul>
+<h3>通配符</h3>
+<hr>
+<p>可以一次性触发多个具有相同前缀的实体，这样无需使用 multimanager 或中继，就能更快地对它们执行目标或 Kill 目标操作。只需在目标字段中写入一个实体名称，并在字符串末尾加上星号（*）。任何以该字符串开头的实体都会成为目标。例如：func_door 的目标是 'action_*'，因此它会触发像 'action_door'、'action_wall'、'action_grunts' 等实体。对实体执行 Kill 目标操作时也可以这样做。</p>
+<h3>预期的默认行为</h3>
+<hr>
+<p>大多数实体都会表现出某些默认行为，因此在这些情况下，本指南不会特别解释相应的键值and/or标记。只要某个实体可以设置目标，通常就意味着名称与所指定目标相同的所有实体都会被触发。Kill 目标也是如此，它会从游戏中移除所有目标实体。只要某个实体允许设置 'Trigger-state'，就不应期望本指南解释其含义，因为你应当已经在上文读过关于使用类型的内容。本指南的大部分内容只解释那些与通常预期的默认行为不同的地方。我来这里不是为了给每个实体上千次地复制粘贴相同的基础键值，因为本指南完全是用纯 HTML 写成的，除了 Notepad2 之外没有使用任何程序协助。我也不打算把它写成一本关于一般地图制作方法的指南。它主要用作参考，说明特定实体在 Sven Co-op 4.5 中的运作方式。读者应具备使用某个 GoldSource 模组进行地图制作的经验。</p>
+<h3>特殊 targetname</h3>
+<hr>
+<p>游戏引擎知道五个特殊的 targetname。使用这些名称命名的实体，会在相应的玩家事件发生时以使用类型“切换”被触发。激活者和调用者被设为引发该事件的玩家。</p>
+<ul>
+<li><strong><em>"game_playerkill"</em></strong>：玩家杀死另一名玩家。激活者和调用者被设为该击杀者。</li>
+<li><strong><em>"game_playerdie"</em></strong>：玩家死亡。激活者和调用者被设为死亡的玩家。</li>
+<li><strong><em>"game_playerjoin"</em></strong>：玩家加入游戏。激活者和调用者被设为加入的玩家。</li>
+<li><strong><em>"game_playerleave"</em></strong>：玩家离开游戏。激活者和调用者被设为离开的玩家。</li>
+<li><strong><em>"game_playerspawn"</em></strong>：玩家生成或重生。激活者和调用者被设为spawning/respawning玩家。</li>
+</ul>
+<p><br>另外，实体名称绝不应以 '0' 开头。</p>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/triggering_system" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="active">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>trigger_copyvalue · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="提供对某实体的键值进行运算的选项，可结合另一个实体的另一个键值。这是 trigger_changevalue 的增强版本。支持自定义键值。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/trigger_copyvalue" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>trigger_copyvalue</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>提供对某实体的键值进行运算的选项，可结合另一个实体的另一个键值。这是 <a href="../../entity-guide/trigger_changevalue/index.html">trigger_changevalue</a> 的增强版本。支持<a href="../../entity-guide/custom_keyvalues/index.html">自定义键值</a>。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 trigger_copyvalue 的名称，以便其他实体触发它来应用值更改（或在勾选 "Constant" 标记时启用常量复制器）。启用 "Constant" 标记时，行为取决于触发使用类型：'On'——开启常量复制器，'Off'——关闭常量复制器，'Toggle'——切换常量复制器。未启用 "Constant" 标记时，接受所有使用类型以复制一次。可设为 Kill 目标。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>源实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">netname</kbd> : 为操作提供源键值的实体的名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>源键</b></span> <kbd class="tooltip" data-tooltip="string">m_iszSrcValueName</kbd> : 源实体的键值名称，也就是在操作中处于后一个位置的键值。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>目标实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 要修改其键值的那个实体的名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>目标键</b></span> <kbd class="tooltip" data-tooltip="string">m_iszDstValueName</kbd> : 要写入目标实体的键值名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>动作</b></span> <kbd class="tooltip" data-tooltip="choices">m_iszValueType</kbd> : 此设置指定目标键值与静态源值之间的关系。具体会发生什么也取决于这两者的类型。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 替换 (= source) : 用“源值”替换“目标键”的值。</li>
+<li><b>1 </b> : 加 (= old + source) : 将“源值”加到“目标键”的值上。</li>
+<li><b>2 </b> : 乘 (= old * source) : 将“目标键”的值乘以“源值”。</li>
+<li><b>3 </b> : 减 (= old - source) : 从“目标键”的值中减去“源值”。</li>
+<li><b>4 </b> : 除 (= old / source) : 用“目标键”的值除以“源值”。</li>
+<li><b>16 </b> : 幂 (= old ^ source) : “源值”的“目标键”值次方。为简单起见，0 的 0 次方神奇地等于 1，而将负数取非整数次幂时，底数会被当作正数处理。</li>
+<li><b>12 </b> : 取模 (= old % source) : “Modulo”的缩写，用于计算除法余数。例如，63 % 13 等于 11，因为 63 - 13 = 50，50 - 13 = 37，37 - 13 = 24，24 - 13 = 11。再减第 5 次会得到负数结果，因此省略。这个值的实际计算使用了更聪明、快速的方法；这里只是为了便于说明。用法示例：你有一个以秒为单位的值，例如 285，想知道它等于多少分钟加多少秒，于是除以 60 得到 4.75。舍去 0.75 后剩下 4。对于剩余的秒数，计算 285 % 60 = 45，这与 60 * 0.75 相同。然后你就知道 285 秒等于 4 分 45 秒。支持实数与负值。</li>
+<li><b>5 </b> : AND (= old &amp; source) : 对“目标键”与“源值”进行按位 AND 运算。按位 AND 的输出在两个操作数的对应位都为 1 时为 1。结果保存在“目标键”的值中。</li>
+<li><b>6 </b> : OR (= old | source) : 对“目标键”与“源值”进行按位 OR 运算。按位 OR 的输出在两个操作数的至少一个对应位为 1 时为 1。结果保存在“目标键”的值中。</li>
+<li><b>13 </b> : XOR (= old ^ source) : 对“目标键”与“源值”进行按位 XOR 运算。按位 XOR 的输出在两个操作数的对应位相反时为 1。结果保存在“目标键”的值中。</li>
+<li><b>7 </b> : NAND (= !(old &amp; source)) : 对“目标键”与“源值”进行按位 NAND 运算。按位 NAND 的输出在两个操作数的至少一个对应位为 0 时为 1。结果保存在“目标键”的值中。</li>
+<li><b>8 </b> : NOR (= !(old | source)) : 对“目标键”与“源值”进行按位 NOR 运算。按位 NOR 的输出在两个操作数的对应位都为 0 时为 1。结果保存在“目标键”的值中。</li>
+<li><b>14 </b> : NXOR (= !(old ^ source)) : 对“目标键”与“源值”进行按位 NXOR 运算。按位 NXOR 的输出在两个操作数的对应位相同时为 1。结果保存在“目标键”的值中。</li>
+<li><b>9 </b> : 方向转角度</li>
+<li><b>10 </b> : 角度转方向</li>
+<li><b>11 </b> : 追加（字符串拼接） : 将你的源值追加到目标键值后面。后者必须是字符串，否则无法工作。</li>
+<li><b>17 </b> : 正弦 (= sin(source))</li>
+<li><b>18 </b> : 余弦 (= cos(source))</li>
+<li><b>19 </b> : 正切 (= tan(source))</li>
+<li><b>23 </b> : 余切 (= cot(source))</li>
+<li><b>20 </b> : 反正弦 (= arcsin(source))</li>
+<li><b>21 </b> : 反余弦 (= arccos(source))</li>
+<li><b>22 </b> : 反正切 (= arctan(source))</li>
+<li><b>24 </b> : 反余切 (= arccot(source))</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>Float-to-string/-int 转换</b></span> <kbd class="tooltip" data-tooltip="choices">m_iFloatConversion</kbd> : 指定浮点数应如何写入字符串或转换为整数。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 6 位小数（默认）</li>
+<li><b>1 </b> : 5 位小数，四舍五入到 5 位小数</li>
+<li><b>4 </b> : 4 位小数，四舍五入到 4 位小数</li>
+<li><b>7 </b> : 3 位小数，四舍五入到 3 位小数</li>
+<li><b>10 </b> : 2 位小数，四舍五入到 2 位小数</li>
+<li><b>13 </b> : 1 位小数，四舍五入到 1 位小数</li>
+<li><b>16 </b> : 整数，四舍五入</li>
+<li><b>17 </b> : 整数，向上取整</li>
+<li><b>18 </b> : 整数，向下取整</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>三角函数 I/O</b></span> <kbd class="tooltip" data-tooltip="choices">m_trigonometricBehaviour</kbd> : 使用三角函数或反三角函数时，用此项指定你使用的输入度量，或你期望的输出度量（使用反三角函数时）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 输入为角度（反函数输出为角度）</li>
+<li><b>1 </b> : 输入为弧度（反函数输出为弧度）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>追加空格（用于字符串）</b></span> <kbd class="tooltip" data-tooltip="integer">m_iAppendSpaces</kbd> : 当目标键值是字符串且你正在设置或追加它时，此选项指定要在新字符串末尾追加多少个空格。之所以这样实现，是因为 Valve Hammer Editor 会截掉键值末尾的空格。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>动作后触发</b></span> <kbd class="tooltip" data-tooltip="target_destination">message</kbd> : 操作完成后要触发的实体。当你需要一连串逻辑操作来实现特定效果时（例如为 game_text 实体拼接一条要显示的消息），这非常有用。在常量模式下设置后，每个间隔也会触发它。触发使用类型为“切换”。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>复制间隔（秒）</b></span> <kbd class="tooltip" data-tooltip="string">dmg</kbd> : 使用常量模式时，用此项指定 trigger_copyvalue 执行操作的间隔之间的延迟，以秒计。默认为 0.0 秒，即每个服务器帧一次。</p>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1 </b> : <span style="color:#9fc5e8;">Don't use X</span> : 使用 vectors/arrays 时，此选项会忽略第一个数组。例如，设置渲染颜色时，指定此标记会忽略“红”值。</p>
+</li>
+<li class="imagepadding">
+<p><b>2 </b> : <span style="color:#9fc5e8;">Don't use Y</span> : 使用 vectors/arrays 时，此选项会忽略第二个数组。例如，设置角度时，指定此标记会忽略“偏航”值。</p>
+</li>
+<li class="imagepadding">
+<p><b>4 </b> : <span style="color:#9fc5e8;">Don't use Z</span> : 使用 vectors/arrays 时，此选项会忽略第三个数组。例如，设置速度时，指定此标记会忽略垂直方向的速度。</p>
+</li>
+<li class="imagepadding">
+<p><b>8 </b> : <span style="color:#9fc5e8;">Constant</span> : 使 trigger_copyvalue 可切换，并在其激活期间，在每个更新间隔（参见下方的 "Copy-interval (seconds)"）对目标键值执行指定的操作。</p>
+</li>
+<li class="imagepadding">
+<p><b>16 </b> : <span style="color:#9fc5e8;">Start On</span> : 使此实体从关卡加载开始便处于启用状态；这仅在与 "Constant" 组合时才有意义。</p>
+</li>
+<li class="imagepadding">
+<p><b>32 </b> : <span style="color:#9fc5e8;">Invert target value</span> : 在继续之前，目标键值会乘以 -1。</p>
+</li>
+<li class="imagepadding">
+<p><b>64 </b> : <span style="color:#9fc5e8;">Invert source value</span> : 在继续之前，源值会乘以 -1；此更改只是临时的，而且这个键值相当无用，因为你总能在静态源值前加一个负号。</p>
+</li>
+<li class="imagepadding">
+<p><b>128 </b> : <span style="color:#9fc5e8;">Multiple destinations</span> : 使 trigger_copyvalue 影响所有目标实体，而不仅仅找到的第一个。</p>
+</li>
+</ul>
+</div>
+<div class="notices blue">
+<p>当源键值类型为向量而目标键值类型为浮点数或整数时，将使用向量的长度进行运算。被 spawnflags 排除的向量分量不会计入长度。如果只使用一个向量分量，则会直接传递它，即原始值，而不是它的 length/absolute 值。</p>
+</div>
+<div class="notices blue">
+<p>用于排除向量维度的 spawnflags 会同时影响源键值和目标键值。当你将浮点数或整数的值设置给向量时，只有未被排除的向量分量会被设为 float/integer. 的值</p>
+</div>
+<div class="notices blue">
+<p>“方向转角度”和“角度转方向”在你想要让某物沿其朝向移动，或强制玩家看向其所乘列车的方向时很有用。当你想要将一个实体附着到另一个实体上并让它围绕后者旋转时，它也非常有用。输出的方向向量是归一化的，即总长度恰好为 1。</p>
+</div>
+<div class="notices blue">
+<p>你不能将模型从一个笔刷实体复制到另一个笔刷实体，因为那需要额外的操作才能生效。请改用 <a href="../../entity-guide/trigger_changemodel/index.html">trigger_changemodel</a>。</p>
+</div>
+<div class="notices red">
+<p>目前，向字符串写入会持续消耗服务器内存，这是 Valve 在 Goldsource 引擎中处理字符串“管理”的方式所致；这意味着你设置的字符串会留在服务器内存中，除非服务器重启，最终会导致内存占满并使服务器关闭。虽然这已经相当过时（字符串并不需要太多内存），但尽量不要 THAT 频繁地写入它们，例如在常量模式下不要每个服务器帧都写，而是至少间隔 0.3 秒，尤其是在拼接较大的字符串时。</p>
+</div>
+<div class="notices red">
+<p>带有 "Start On" 的常量模式不起作用。请改用带延迟的 <a href="../../entity-guide/trigger_auto/index.html">trigger_auto</a> 来在地图开始时激活此实体。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/trigger_copyvalue" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

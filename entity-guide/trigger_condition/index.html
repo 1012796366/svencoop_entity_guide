@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>trigger_condition · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="这是一种默认可切换的实体，激活后会使用指定的比较器，将任意实体的任意键值与指定的值或另一个实体的键值进行比较，并在条件结果发生变化时（默认）或手动激活 trigger_condition 实体的瞬间，根据结果（真或假）触发其对应目标。激活期间，trigger_condition 默认每 0.1 秒检查一次其条件。支持自">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/trigger_condition" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>trigger_condition</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>这是一种默认可切换的实体，激活后会使用指定的比较器，将任意实体的任意键值与指定的值或另一个实体的键值进行比较，并在条件结果发生变化时（默认）或手动激活 trigger_condition 实体的瞬间，根据结果（真或假）触发其对应目标。激活期间，trigger_condition 默认每 0.1 秒检查一次其条件。支持<a href="../../entity-guide/custom_keyvalues/index.html">自定义键值</a>。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 trigger_condition 的名称，使其他实体可以触发它来开始监视键值（或在勾选“循环”标记时比较一次）。禁用“循环”标记时，其行为取决于触发的使用类型：“开启”会打开比较器，“关闭”会关闭比较器，“切换”会切换比较器。启用“循环”标记时，只接受“开启”和“切换”触发使用类型来比较一次。可通过“移除目标”移除。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>受监控的实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 要监控其某个键值的实体的名称。目标实体可能会在过程中被移除。同名的实体应当只存在一个。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>受监控的键</b></span> <kbd class="tooltip" data-tooltip="string">m_iszValueName</kbd> : 其值要与比较键的值进行比较的键的名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>比较实体</b></span> <kbd class="tooltip" data-tooltip="target_destination">m_iszSourceName</kbd> : 其某个键值将作为比较值的实体名称。此名称对应的实体应当只有一个。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>比较键</b></span> <kbd class="tooltip" data-tooltip="string">m_iszSourceKey</kbd> : 要与受监控键的值进行比较的键的名称。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>比较值（备选）</b></span> <kbd class="tooltip" data-tooltip="string">m_iszCheckValue</kbd> : 如果你不想将受监控键值与另一个实体的键值进行比较，可以直接在此处指定一个值。这种情况下请将 "Compare-entity" 留空。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>比较器；监控值 -&gt; 比较值</b></span> <kbd class="tooltip" data-tooltip="choices">m_iCheckType</kbd> : 设置受监控键值与其他比较值之间的比较类型。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : ==（等于）</li>
+<li><b>1 </b> : !=（不等于）</li>
+<li><b>2 </b> : &lt;（小于）</li>
+<li><b>3 </b> : &gt;（大于）</li>
+<li><b>4 </b> : &lt;=（小于或等于）</li>
+<li><b>5 </b> : &gt;=（大于或等于）</li>
+<li><b>6 </b> : &amp;（逻辑 AND）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>'true' 情况的目标</b></span> <kbd class="tooltip" data-tooltip="string">netname</kbd> : 当条件为真时要触发的目标。触发使用类型为“切换”。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>'false' 情况的目标</b></span> <kbd class="tooltip" data-tooltip="string">message</kbd> : 当条件为假时要触发的目标。触发使用类型为“切换”。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>常量模式触发行为</b></span> <kbd class="tooltip" data-tooltip="choices">m_iCheckBehaviour</kbd> : 如果 trigger_condition 使用 constant/non-cyclic/toggle-mode，此选项指定它如何触发其真目标和假目标。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 交替触发 true/false : 默认。等待条件发生变化，以触发目标。</li>
+<li><b>1 </b> : 仅在结果为假后等待 : 只在结果为假后才等待结果为真的情况。</li>
+<li><b>2 </b> : 仅在结果为真后等待 : 只在结果为真后才等待结果为假的情况。</li>
+<li><b>3 </b> : 两者都始终触发 : 无论上一次结果如何，每个间隔都会触发。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>检查间隔（秒）</b></span> <kbd class="tooltip" data-tooltip="string">m_fCheckInterval</kbd> : 如果 trigger_condition 是 toggleable/constant，此选项指定检查间隔之间的延迟，以秒计。设为 0.0 表示每个服务器帧都检查。默认值为 0.1 秒。</p>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1 </b> : <span style="color:#9fc5e8;">Start Off</span> : trigger_condition 初始为关闭状态，必须手动触发开启才能工作。当选中 "Cyclic" 标记时会自动如此。</p>
+</li>
+<li class="imagepadding">
+<p><b>2 </b> : <span style="color:#9fc5e8;">Don't use X (R)</span> : 使用 vectors/arrays 时，将忽略第一个数组。</p>
+</li>
+<li class="imagepadding">
+<p><b>4 </b> : <span style="color:#9fc5e8;">Don't use Y (G)</span> : 使用 vectors/arrays 时，此选项会忽略第二个数组。</p>
+</li>
+<li class="imagepadding">
+<p><b>8 </b> : <span style="color:#9fc5e8;">Don't use Z (B)</span> : 使用 vectors/arrays 时，将忽略第三个数组。</p>
+</li>
+<li class="imagepadding">
+<p><b>16 </b> : <span style="color:#9fc5e8;">Don't use W (A)</span> : 使用 vectors/arrays 时，将忽略第四个数组。</p>
+</li>
+<li class="imagepadding">
+<p><b>32 </b> : <span style="color:#9fc5e8;">Cyclic; no toggle</span> : 将 trigger_condition 的行为改为单次触发行为。设置此标记后，实体将根据其条件结果触发一次目标，然后进入空闲状态，直到再次被触发。</p>
+</li>
+<li class="imagepadding">
+<p><b>64 </b> : <span style="color:#9fc5e8;">Keep '!activator'</span> : 由于 trigger_condition 的默认行为，考虑到激活 trigger_condition 与其条件结果发生变化之间预期会有延迟，对原始激活者的引用会被 trigger_condition 本身覆盖；在此延迟期间，原始激活者可能已被移除，从而在使用时造成意外行为。因此，你必须显式启用此标记，激活者才能被正常传递。仅当由 trigger_condition 触发的实体会期望该激活者指向一个有效实体时，这样使用才有危险。</p>
+</li>
+<li class="imagepadding">
+<p><b>128 </b> : <span style="color:#9fc5e8;">Ignore initial result</span> : 如果设置此项且未选中“循环”标记，则每次激活它时，它产生的第一个结果都会被忽略，不会触发任何东西，之后会按照指定的触发行为正常运行。</p>
+</li>
+</ul>
+</div>
+<div class="notices blue">
+<p>Trigger_condition 支持在“受监控的实体”和“比较实体”字段中使用 "!activator" 与 "!caller"。</p>
+</div>
+<div class="notices blue">
+<p>比较的类型可能取决于受监控键值和比较键值的类型。例如，将受监控键值中的字符串 "0 0 0" 与向量 { 0.0 0.0 0.0 } 进行比较时，向量会被转换为字符串 "0.000000 0.000000 0.000000"。"0 0 0" 与 "0.000000 0.000000 0.000000" 并不相等。然而，将受监控键值中的向量 { 0.0 0.0 0.0 } 与字符串 "0 0 0" 进行比较时，字符串会被解析为另一个向量 { 0.0 0.0 0.0 }，随后便与受监控键值中的向量相等。</p>
+</div>
+<div class="notices blue">
+<p>将向量与整数或浮点数比较时，会比较该向量的长度。（两种顺序都可以。）这同样会考虑向量维度排除键值。例外：如果你恰好排除三个向量维度中的两个，你会得到该向量在未排除的那个维度上的范围值。也就是说，如果该范围值为负，你得到的也会是负值。</p>
+</div>
+<div class="notices blue">
+<p>将向量相互比较时，会比较它们的长度，除非比较类型为“相等”或“不等”。如果这不是你想要的结果，目前你只能将各维度范围解析为浮点数并逐一比较。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/trigger_condition" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

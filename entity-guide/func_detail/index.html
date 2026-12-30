@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>func_detail · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Func_detail 是一种很有用的笔刷实体，类似于 func_wall，只是不支持渲染模式。桌子、标牌、计算机、管道、汽车等细节笔刷应改为 func_detail，而不是 func_wall。与 func_detail 绑定的笔刷属于细节笔刷。细节笔刷不会阻挡 vis，也不会减慢 vis 处理速度。它不会切割其他笔">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/func_detail" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>func_detail</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>Func_detail 是一种很有用的笔刷实体，类似于 <a href="../../entity-guide/func_wall/index.html">func_wall</a>，只是不支持渲染模式。桌子、标牌、计算机、管道、汽车等细节笔刷应改为 func_detail，而不是 func_wall。与 func_detail 绑定的笔刷属于细节笔刷。细节笔刷不会阻挡 vis，也不会减慢 vis 处理速度。它不会切割其他笔刷——这有助于避免许多编译警告。func_detail 最重要的特性之一是细节笔刷不计入模型数量上限（就像 func_walls 一样），而在 Sven Co-op 中很容易超出该上限。你可以自定义细节等级（见下文说明）以及 func_brush 的碰撞（它比 func_illusionary 更好，因为能更好地接收光照并支持游戏内贴花）。强烈建议使用这种笔刷代替 func_wall。所有键值都是可选的，对于新手地图制作者，建议保持原样（除了“Passable”键）。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>细节等级</b></span> <kbd class="tooltip" data-tooltip="integer">zhlt_detaillevel</kbd> : 笔刷的细节等级。每个等级都会被相同或更低细节等级的笔刷切割，并且始终会被世界笔刷切割，同时只会切割等级相同或更高的笔刷。对于较小的细节，请使用较高的数值。尽量避免在地图中使用过多细节等级（这会增加 .bsp 文件大小）。例如：由笔刷构成的 func_detail 桌子细节等级为 1。桌子上还有另一个 func_details，用来表示计算机屏幕、键盘和杯子。这些应使用细节等级 2，这样它们就不会切割桌子的面。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>降低自身等级以切割其他笔刷</b></span> <kbd class="tooltip" data-tooltip="integer">zhlt_chopdown</kbd> : 如果将此值设为不小于某个细节等级，则该笔刷可以切割世界笔刷（当“细节等级”减去“降低自身等级以切割其他笔刷”的结果等于 0 时）以及来自更低细节等级的笔刷。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>提高自身等级以被切割</b></span> <kbd class="tooltip" data-tooltip="integer">zhlt_chopup</kbd> : 指定被细节等级高于此 func_detail 的笔刷切割。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>面重叠时的优先级</b></span> <kbd class="tooltip" data-tooltip="integer">zhlt_coplanarpriority</kbd> : 通过为每个细节设置各自的优先级，帮助防止两个或多个重叠的细节笔刷面之间出现 z-fighting。请注意，这两个笔刷必须具有相同的细节等级才能使用此优先级（与世界笔刷配合使用时应将细节等级设为 0）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>裁剪碰撞体的细节等级</b></span> <kbd class="tooltip" data-tooltip="integer">zhlt_clipnodedetaillevel</kbd> : 除非你正在处理裁剪碰撞体错误，否则应始终设为“0”或“1”。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>禁用裁剪</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_noclip</kbd> : 指定 func_detail 是可以穿过（“是”）还是具有完整碰撞（“否”）。请注意，当它可通行时，子弹仍会击中此实体。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 默认</li>
+<li><b>1 </b> : 始终非固体</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="notices blue">
+<p>细节层使用更先进的方法来确定叶节点内容，因此不会产生“叶节点内容不明确”的编译警告。</p>
+</div>
+<div class="notices blue">
+<p>尽管它在编译期间会变成普通的世界笔刷，但它不能用于封闭地图。在处理碰撞体 0 时，它会与普通的世界笔刷分开保留，因此不能用来防止泄漏。只应使用普通的世界笔刷来封闭地图。</p>
+</div>
+<div class="notices blue">
+<p>即使将 Passable 设为“是”（zhlt_noclip 为 1），它仍会受到喷漆和弹孔等贴花的影响。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/func_detail" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

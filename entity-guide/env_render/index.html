@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>env_render · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="一种点实体，可让你更改另一个实体的渲染模式、渲染特效、渲染量和渲染颜色。此实体支持使用激活者 !activator 和调用者 !caller。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/env_render" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>env_render</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>一种点实体，可让你更改另一个实体的渲染模式、渲染特效、渲染量和渲染颜色。此实体支持使用激活者 !activator 和调用者 !caller。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 env_render 的名称，以便其他实体可以触发它来应用渲染模式。所有触发使用类型的作用都相同。可被作为移除目标，但已应用的渲染设置会保留。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 要触发（fire）的实体名称。它与哪个函数相关取决于相应的实体。大多数实体只会触发其目标，而另一些实体则会对其目标执行操作，或将目标用作其他活动的参照。通常，同名的多个实体都可能被指向。大多数实体不需要目标，但对于大多数逻辑实体和基本触发系统来说，拥有目标是必不可少的。</p>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<span style="color:#cae4fc;"><b>渲染键值</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染特效</b></span> <kbd class="tooltip" data-tooltip="choices">renderfx</kbd> : 设置自定义渲染 FX 特效。仅当“渲染模式”设置为 'Normal' 以外的值时有效</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 默认渲染。</li>
+<li><b>1</b> : 慢速脉冲 : 透明度在循环中缓慢地淡入淡出。</li>
+<li><b>2</b> : 快速脉冲 : 透明度在循环中快速地淡入淡出。</li>
+<li><b>3</b> : 慢速宽脉冲 : 透明度在循环中缓慢地大幅度淡入淡出。</li>
+<li><b>4</b> : 快速宽脉冲 : 透明度在循环中快速地大幅度淡入淡出。</li>
+<li><b>9</b> : 慢速频闪 : 规则地慢速 appearing/dissapearing.</li>
+<li><b>10</b> : 快速频闪 : 规则地快速 appearing/dissapearing.</li>
+<li><b>11</b> : 更快频闪 : 规则地极快 appearing/dissapearing.</li>
+<li><b>12</b> : 慢速闪烁 : 随机慢速 appearing/dissapearing.</li>
+<li><b>13</b> : 快速闪烁 : 随机快速 appearing/dissapearing.</li>
+<li><b>5</b> : 慢速淡出消失 : 不起作用。缓慢淡出直至完全隐形。仅在实体生成时，或在运行时更改了它的“渲染 FX”（例如通过 env_render）时生效一次。需要较高的“FX 特效量”</li>
+<li><b>6</b> : 快速淡出消失 : 不起作用。快速淡出直至完全不可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较高的“FX 量”</li>
+<li><b>7</b> : 慢速变为固体 : 不起作用。从不可见缓慢淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>8</b> : 快速变为固体 : 不起作用。从不可见快速淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>14</b> : 恒定辉光 : 仅适用于 'Glow' 渲染模式的精灵。禁用精灵缩放。</li>
+<li><b>15</b> : 扭曲 : 随机扭曲，循环。</li>
+<li><b>16</b> : 全息（扭曲 + 淡出） : 应用“随机扭曲”+“脉冲”，循环播放。</li>
+<li><b>17</b> : 死亡玩家（DONT USE！）</li>
+<li><b>18</b> : 爆炸（类似 Garg）</li>
+<li><b>19</b> : 辉光壳层 : 为模型添加漂亮的动态辉光壳层。可以应用颜色。“FX 特效量”控制辉光壳层的大小。</li>
+<li><b>20</b> : ClampMinScale（精灵）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染模式</b></span> <kbd class="tooltip" data-tooltip="choices">rendermode</kbd> : 渲染模式决定此实体的渲染方式。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 普通渲染。实体将接受光照，但精灵除外。使用此项时“FX 特效量”不再适用。</li>
+<li><b>1</b> : 颜色 : 仅限笔刷实体：此实体不会渲染贴图，而是整体显示为一种颜色，由“FX 特效颜色”设置。“FX 特效量”设置透明度。0 表示不可见，255 表示完全不透明。</li>
+<li><b>2</b> : 贴图 : 仅渲染贴图。实体不会接受光照，而是按贴图原样渲染。“FX 特效量”用于设置透明度。0 表示不可见，255 表示完全不透明。这用于窗户等透明物体。提示：如果只用单个实体制作一扇隔开暗室与亮室的窗户，可以给从暗室看到的一侧应用比从亮室看到的一侧更亮的玻璃贴图。这样，从两侧看窗户的亮度都会显得真实，而不只是其中一侧。通常，越暗的房间需要越低的渲染量，让玻璃更加透明，否则窗户会亮得不合常理。</li>
+<li><b>3</b> : 辉光 : 仅限精灵。无论你与它的距离如何，精灵看起来大小都相同。此外，你离它越远，它就越不明显（在约 500 个单位远时已几乎不可见）。适合用于灯光光晕。此模式以叠加模式渲染精灵。</li>
+<li><b>4</b> : 固体 : 仅笔刷实体。笔刷实体中所有以 '{' 开头的贴图，其调色板的最后一种颜色（通常为蓝色、黑色或紫色）会被渲染为完全透明。这用于带镂空部分的贴图，例如格栅和栏杆。需要将“FX 特效量”设置为大于 0 的值，通常为 255。</li>
+<li><b>5</b> : 叠加 : 与“渲染模式”的“贴图”作用相同，只不过实体的外观会叠加到背景上，而不是取平均值。这意味着贴图中的黑色像素会完全透明，而全亮像素则以“FX 特效量”除以 255 的系数叠加。这常用于表示发光亮点的精灵，以及用覆盖层 func_illusionaries 让计算机贴图呈现出许多细小的发光灯、屏幕及其他元素的外观。渲染量为 255 时很明亮，0 时不可见。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>FX 特效量 (1 - 255)</b></span> <kbd class="tooltip" data-tooltip="integer">renderamt</kbd> : 当使用的“渲染模式”不是“普通”时采用的渲染量。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>FX 特效颜色 (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">rendercolor</kbd> : 与“渲染模式”的“颜色”和“辉光”配合使用，用于设置颜色。也会设置“辉光壳层”渲染模式下的颜色。</p>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>半径（0 表示禁用）</b></span> <kbd class="tooltip" data-tooltip="string">armorvalue</kbd> : 设置搜索 env_render 目标的半径，以单位计。如果你不需要目标位于特定半径内，而是可以位于地图上的任何位置，请将此值设为 0。</p>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1</b> : <span style="color:#9fc5e8;">No Renderfx</span> : 如果设置，env_render 不会更改其目标的渲染特效。</p>
+</li>
+<li class="imagepadding">
+<p><b>2</b> : <span style="color:#9fc5e8;">No Renderamt</span> : 如果设置，env_render 不会更改其目标的渲染量。</p>
+</li>
+<li class="imagepadding">
+<p><b>4</b> : <span style="color:#9fc5e8;">No Rendermode</span> : 如果设置，env_render 不会更改其目标的渲染模式。</p>
+</li>
+<li class="imagepadding">
+<p><b>8</b> : <span style="color:#9fc5e8;">No Rendercolor</span> : 如果设置，env_render 不会更改其目标的渲染颜色。</p>
+</li>
+<li class="imagepadding">
+<p><b>16</b> : <span style="color:#9fc5e8;">Auto Apply</span> : 如果设置，env_render 会在指定半径内搜索其目标，并定期而不是仅在触发时，对找到的每个有效实体应用更改。</p>
+</li>
+<li class="imagepadding">
+<p><b>2048 </b> : <span style="color:#9fc5e8;">Not in Deathmatch</span> : 在 Sven Co-op 中已废弃。使该实体不出现在多人游戏中。</p>
+</li>
+</ul>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/env_render" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

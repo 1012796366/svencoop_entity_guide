@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>op4mortar · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="一种大型固定式迫击炮，具备机械能力来左右转动left/right并改变俯仰角以锁定目标。可以设置为自动瞄准和开火，或由玩家通过 func_op4mortarcontroller 控制。op4mortar 不是固体的；你可能需要用 clip 笔刷将它包围起来。它也是不可摧毁的，因此不是其敌人的目标。它不显示任何 HUD ">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/op4mortar" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>op4mortar</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img alt="" src="../../assets/user/pages/03.entity-guide/op4mortar/preview.png"></p>
+</div>
+<div class="column entityentry">
+<p>一种大型固定式迫击炮，具备机械能力来左右转动left/right并改变俯仰角以锁定目标。可以设置为自动瞄准和开火，或由玩家通过 <a href="../../entity-guide/func_op4mortarcontroller/index.html">func_op4mortarcontroller</a> 控制。op4mortar 不是固体的；你可能需要用 clip 笔刷将它包围起来。它也是不可摧毁的，因此不是其敌人的目标。它不显示任何 HUD 信息。其俯仰和偏航的最大旋转速度均为每秒 40 度。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 op4mortar 的名称，以便其他实体触发它射击。仅接受 'On' 触发使用类型。可将其设为 Kill 目标。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>分类</b></span> <kbd class="tooltip" data-tooltip="choices">classify</kbd> : 设置生成的 op4mortar 的类别。想想看，僵尸和人类士兵默认都是玩家的敌人，但彼此也会互相厌恶并攻击。这种关系是由这两种实体类型各自的类别建立的。有关不同类别之间如何反应的完整表格，请参阅 <a href="https://wiki.svencoop.com/Class_Relationship_Table">怪物类别关系表</a>。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-1 </b> : 无</li>
+<li><b>0 </b> : 物体默认 : 保留默认分类。</li>
+<li><b>1 </b> : 机械</li>
+<li><b>2 </b> : 玩家</li>
+<li><b>3 </b> : 人类被动</li>
+<li><b>4 </b> : 人类军方</li>
+<li><b>5 </b> : 外星军方</li>
+<li><b>6 </b> : 外星被动</li>
+<li><b>7 </b> : 外星怪物</li>
+<li><b>8 </b> : 外星猎物</li>
+<li><b>9 </b> : 外星掠食者</li>
+<li><b>10 </b> : 昆虫</li>
+<li><b>11 </b> : 玩家盟友</li>
+<li><b>12 </b> : 玩家Hornet/Snark</li>
+<li><b>13 </b> : 外星Hornet/Snark</li>
+<li><b>14 </b> : X 种族</li>
+<li><b>15 </b> : X 种族：Shocktrooper/Voltigore</li>
+<li><b>16 </b> : 队伍 1 : 用它来分类到自定义队伍。</li>
+<li><b>17 </b> : 队伍 2 : 用它来分类到自定义队伍。</li>
+<li><b>18 </b> : 队伍 3 : 用它来分类到自定义队伍。</li>
+<li><b>19 </b> : 队伍 4 : 用它来分类到自定义队伍。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>速度</b></span> <kbd class="tooltip" data-tooltip="integer">mortar_velocity</kbd> : 迫击炮发射的爆炸弹丸的速度，以每秒单位数计。与速度较低的迫击炮相比，速度较高的迫击炮需要以更高的仰角朝天空瞄准才能击中近距离目标。迫击炮不会尝试使用小于 45 度的俯仰角。在无空气阻力且发射点与弹丸触地点高度相同的条件下，45 度的发射角可提供最大射程。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>水平 MIN</b></span> <kbd class="tooltip" data-tooltip="integer">h_min</kbd> : 从给定偏航角向左的最大旋转角度。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>水平 MAX</b></span> <kbd class="tooltip" data-tooltip="integer">h_max</kbd> : 从给定偏航角向右的最大旋转角度。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最小目标距离</b></span> <kbd class="tooltip" data-tooltip="integer">mindist</kbd> : 弹丸可飞行到的最近距离。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最大目标距离</b></span> <kbd class="tooltip" data-tooltip="integer">maxdist</kbd> : 弹丸可飞行到的最远距离。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>射击间隔（秒）</b></span> <kbd class="tooltip" data-tooltip="integer">firedelay</kbd> : 射击之间的延迟，以秒为单位。游戏接受的最小值为一秒，以避免刷屏。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>是玩家盟友</b></span> <kbd class="tooltip" data-tooltip="Choices">is_player_ally</kbd> : 如果此 op4mortar 在启用 "Active" 标记的情况下自动开火，此选项定义它是否将玩家视为敌人。此外，它还决定玩家是否会被弹丸的爆炸所伤害。开火的玩家总是会受伤。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否（默认）</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1 </b> : <span style="color:#9fc5e8;">Active</span> : 如果设置，迫击炮将初始为激活状态，并自动瞄准和开火。如果未设置，op4mortar 需要一个 targetname 才能启动。</p>
+</li>
+<li class="imagepadding">
+<p><b>16 </b> : <span style="color:#9fc5e8;">Line of Sight</span> : 如果设置，op4mortar 仅在其目标处于直接视线内时才会开火。否则，只要目标在射程内，它就会开火，无论是否有墙阻挡视线（“弹道”）。</p>
+</li>
+<li class="imagepadding">
+<p><b>32 </b> : <span style="color:#9fc5e8;">Can Control</span> : 如果设置，此 op4mortar 可通过 <a href="../../entity-guide/func_op4mortarcontroller/index.html">func_op4mortarcontroller</a> 控制。会使 "Active" 标记过时。触发 op4mortar 会使其开火，射击遵循其射击间的延迟。</p>
+</li>
+</ul>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/op4mortar" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

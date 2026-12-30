@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>func_rot_button · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="笔刷实体，玩家站在它旁边并看向它时，对它执行“使用”命令即可触发它。这是 func_button 的旋转版本，可用于创建杠杆或阀门等可旋转的交互物体。此实体需要 origin 笔刷，func_rot_button 会绕其旋转。">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/func_rot_button" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>func_rot_button</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>笔刷实体，玩家站在它旁边并看向它时，对它执行“使用”命令即可触发它。这是 <a href="../../entity-guide/func_button/index.html">func_button</a> 的旋转版本，可用于创建杠杆或阀门等可旋转的交互物体。此实体需要 origin 笔刷，func_rot_button 会绕其旋转。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 func_rot_button 的名称，以便其他实体触发它并执行 press/toggle。所有触发使用类型的效果相同。可以被“移除目标”指定。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 当 func_rot_button 被按下时要触发的实体。触发使用类型由“使用类型”键值定义。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>全局实体名称</b></span> <kbd class="tooltip" data-tooltip="string">globalname</kbd> : 实体的全局名称，允许在多个地图中拥有同一个实体（例如 map1 和 map2 中的电梯具有相同的“全局实体名称”，这会告诉引擎将这些实体视为同一个实体，因此所有电梯设置、位置、动作等都会在地图切换的瞬间复制到另一个地图）。</p>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<span style="color:#cae4fc;"><b>物品栏规则</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>物品栏：需要物品</b></span> <kbd class="tooltip" data-tooltip="string">item_name_required</kbd> : 使用此实体所需的物品（名称以空格分隔）。对应 item_inventory 的“物品名称”值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>物品栏：需要组内物品</b></span> <kbd class="tooltip" data-tooltip="string">item_group_required</kbd> : 使用此实体所需的组（以空格分隔），携带的物品必须属于这些组。对应 item_inventory 的“物品组名称”值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>物品栏：组内需拥有的物品数量 (0 = 全部)</b></span> <kbd class="tooltip" data-tooltip="integer">item_group_required_num</kbd> : 使用此实体所需的、属于指定组物品的最小数量。须与“物品栏：需要组内物品”键值配合使用。值为 '0' 表示需要当前组中的所有物品。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>物品栏：不能拥有物品</b></span> <kbd class="tooltip" data-tooltip="string">item_name_canthave</kbd> : 玩家物品栏中一旦拥有这些物品，测试将不通过，并禁止使用此实体。对应 item_inventory 的“物品名称”值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>物品栏：不能拥有组内物品</b></span> <kbd class="tooltip" data-tooltip="string">item_group_canthave</kbd> : 玩家物品栏中若拥有属于指定组的物品，测试将不通过，并禁止使用此实体。对应 item_inventory 的“物品组名称”值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>物品栏：组内不能拥有的物品数量 (0 = 全部)</b></span> <kbd class="tooltip" data-tooltip="integer">item_group_canthave_num</kbd> : 玩家物品栏中属于指定组的物品达到此最小数量时，测试将不通过，并禁止使用此实体。对应 item_inventory 的“物品组名称”值。值为 '0' 表示当前组中不得装备任何物品才能通过测试。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>通过时：忽略物品的使用触发？</b></span> <kbd class="tooltip" data-tooltip="choices">pass_ignore_use_triggers</kbd> : 如果设为 'Yes'，当此实体使用物品时，不会触发物品在 'Target: On use (by trigger)' 中设置的触发目标。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>通过时：丢弃物品</b></span> <kbd class="tooltip" data-tooltip="string">pass_drop_item_name</kbd> : 当测试结果通过且实体成功被使用时，要强制丢弃的物品。对应 item_inventory 的“物品名称”值。多个物品名称以空格分隔。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>通过时：丢弃组内物品</b></span> <kbd class="tooltip" data-tooltip="string">pass_drop_item_group</kbd> : 当测试结果通过且实体成功被使用时，要强制丢弃的物品，这些物品属于指定组。该组中的所有物品都会被丢弃。对应 item_inventory 的“物品组名称”值。多个物品名称以空格分隔。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>通过时：忽略物品的丢弃触发？</b></span> <kbd class="tooltip" data-tooltip="choices">pass_ignore_drop_triggers</kbd> : 如果设为 'Yes'，当此实体通过上方的 "Drop items(s)" 事件丢弃物品时，不会触发物品在“目标：丢弃时”中设置的触发目标。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>通过时：归还物品</b></span> <kbd class="tooltip" data-tooltip="string">pass_return_item_name</kbd> : 测试结果通过时要归还到其起始位置的物品。对应 item_inventory 的“物品名称”值。多个物品名称以空格分隔。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>通过时：归还组内物品</b></span> <kbd class="tooltip" data-tooltip="string">pass_return_item_group</kbd> : 当测试结果为通过时，要归还到其起始位置的物品，这些物品属于指定组。该组中的所有物品都会被归还。对应 item_inventory 的“物品组名称”值。多个组名以空格分隔。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>通过时：忽略物品的归还触发？</b></span> <kbd class="tooltip" data-tooltip="choices">pass_ignore_return_triggers</kbd> : 如果设为 'Yes'，当此实体通过上方的 "Return items(s)" 事件归还物品时，不会触发物品在“目标：归还时”中设置的触发目标。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>通过时：销毁物品</b></span> <kbd class="tooltip" data-tooltip="string">pass_destroy_item_name</kbd> : 测试结果通过时要移除的物品。对应 item_inventory 的“物品名称”值。多个物品名称以空格分隔。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>通过时：销毁组内物品</b></span> <kbd class="tooltip" data-tooltip="string">pass_destroy_item_group</kbd> : 测试结果通过时要移除的物品，这些物品属于指定组。该组中的所有物品都会被移除。对应 item_inventory 的“物品组名称”值。多个组名以空格分隔。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>通过时：忽略物品的销毁触发？</b></span> <kbd class="tooltip" data-tooltip="choices">pass_ignore_destroy_triggers</kbd> : 如果设为 'Yes'，当此实体通过上方的 "Destroy items(s)" 事件销毁物品时，不会触发物品在“目标：销毁时”中设置的触发目标。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>目标：物品栏规则未通过</b></span> <kbd class="tooltip" data-tooltip="string">target_on_fail</kbd> : 每当测试结果不通过时要触发的实体。</p>
+</div>
+</div>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-6" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-6">
+<span style="color:#cae4fc;"><b>渲染键值</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染特效</b></span> <kbd class="tooltip" data-tooltip="choices">renderfx</kbd> : 设置自定义渲染 FX 特效。仅当“渲染模式”设置为 'Normal' 以外的值时有效</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-7" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-7">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 默认渲染。</li>
+<li><b>1</b> : 慢速脉冲 : 透明度在循环中缓慢地淡入淡出。</li>
+<li><b>2</b> : 快速脉冲 : 透明度在循环中快速地淡入淡出。</li>
+<li><b>3</b> : 慢速宽脉冲 : 透明度在循环中缓慢地大幅度淡入淡出。</li>
+<li><b>4</b> : 快速宽脉冲 : 透明度在循环中快速地大幅度淡入淡出。</li>
+<li><b>9</b> : 慢速频闪 : 规则地慢速 appearing/dissapearing.</li>
+<li><b>10</b> : 快速频闪 : 规则地快速 appearing/dissapearing.</li>
+<li><b>11</b> : 更快频闪 : 规则地极快 appearing/dissapearing.</li>
+<li><b>12</b> : 慢速闪烁 : 随机慢速 appearing/dissapearing.</li>
+<li><b>13</b> : 快速闪烁 : 随机快速 appearing/dissapearing.</li>
+<li><b>5</b> : 慢速淡出消失 : 不起作用。缓慢淡出直至完全隐形。仅在实体生成时，或在运行时更改了它的“渲染 FX”（例如通过 env_render）时生效一次。需要较高的“FX 特效量”</li>
+<li><b>6</b> : 快速淡出消失 : 不起作用。快速淡出直至完全不可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较高的“FX 量”</li>
+<li><b>7</b> : 慢速变为固体 : 不起作用。从不可见缓慢淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>8</b> : 快速变为固体 : 不起作用。从不可见快速淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>14</b> : 恒定辉光 : 仅适用于 'Glow' 渲染模式的精灵。禁用精灵缩放。</li>
+<li><b>15</b> : 扭曲 : 随机扭曲，循环。</li>
+<li><b>16</b> : 全息（扭曲 + 淡出） : 应用“随机扭曲”+“脉冲”，循环播放。</li>
+<li><b>17</b> : 死亡玩家（DONT USE！）</li>
+<li><b>18</b> : 爆炸（类似 Garg）</li>
+<li><b>19</b> : 辉光壳层 : 为模型添加漂亮的动态辉光壳层。可以应用颜色。“FX 特效量”控制辉光壳层的大小。</li>
+<li><b>20</b> : ClampMinScale（精灵）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染模式</b></span> <kbd class="tooltip" data-tooltip="choices">rendermode</kbd> : 渲染模式决定此实体的渲染方式。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-8" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-8">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 普通渲染。实体将接受光照，但精灵除外。使用此项时“FX 特效量”不再适用。</li>
+<li><b>1</b> : 颜色 : 仅限笔刷实体：此实体不会渲染贴图，而是整体显示为一种颜色，由“FX 特效颜色”设置。“FX 特效量”设置透明度。0 表示不可见，255 表示完全不透明。</li>
+<li><b>2</b> : 贴图 : 仅渲染贴图。实体不会接受光照，而是按贴图原样渲染。“FX 特效量”用于设置透明度。0 表示不可见，255 表示完全不透明。这用于窗户等透明物体。提示：如果只用单个实体制作一扇隔开暗室与亮室的窗户，可以给从暗室看到的一侧应用比从亮室看到的一侧更亮的玻璃贴图。这样，从两侧看窗户的亮度都会显得真实，而不只是其中一侧。通常，越暗的房间需要越低的渲染量，让玻璃更加透明，否则窗户会亮得不合常理。</li>
+<li><b>3</b> : 辉光 : 仅限精灵。无论你与它的距离如何，精灵看起来大小都相同。此外，你离它越远，它就越不明显（在约 500 个单位远时已几乎不可见）。适合用于灯光光晕。此模式以叠加模式渲染精灵。</li>
+<li><b>4</b> : 固体 : 仅笔刷实体。笔刷实体中所有以 '{' 开头的贴图，其调色板的最后一种颜色（通常为蓝色、黑色或紫色）会被渲染为完全透明。这用于带镂空部分的贴图，例如格栅和栏杆。需要将“FX 特效量”设置为大于 0 的值，通常为 255。</li>
+<li><b>5</b> : 叠加 : 与“渲染模式”的“贴图”作用相同，只不过实体的外观会叠加到背景上，而不是取平均值。这意味着贴图中的黑色像素会完全透明，而全亮像素则以“FX 特效量”除以 255 的系数叠加。这常用于表示发光亮点的精灵，以及用覆盖层 func_illusionaries 让计算机贴图呈现出许多细小的发光灯、屏幕及其他元素的外观。渲染量为 255 时很明亮，0 时不可见。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>FX 特效量 (1 - 255)</b></span> <kbd class="tooltip" data-tooltip="integer">renderamt</kbd> : 当使用的“渲染模式”不是“普通”时采用的渲染量。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>FX 特效颜色 (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">rendercolor</kbd> : 与“渲染模式”的“颜色”和“辉光”配合使用，用于设置颜色。也会设置“辉光壳层”渲染模式下的颜色。</p>
+</div>
+</div>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>俯仰 偏航 翻滚 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">angles</kbd> : 这里的 Z 表示 Y，Y 表示 Z，也就是说，要按 Hammer 网格的思维方式来理解。（Hammer 用 Z 表示高度，用 Y 表示深度，而其他所有正常的三维应用程序恰好相反；尽管如此，此键值描述中的字母仍按惯例顺序排列）从技术上讲，这是一个包含欧拉角的三维向量，用于描述实体的旋转或效果方向。例如，func_door_rotating 会将其用作初始旋转，而 trigger_push 则会保持其原始朝向，并将其用于推动效果的方向。欧拉角是一个层级系统，用于确定物体在三维空间中的朝向。偏航值为 0 表示实体面向东方。（在俯视图中朝右）90 表示面向北方。（在俯视图中朝上）偏航之后应用俯仰。想象在第一人称视角下用你的角色瞄准 up/down。最后应用翻滚值。想象你的角色在第一人称视角下向侧面倒下。有些实体（大多是点实体）不会将 angles 键值用于任何用途。</p>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-9" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-9">
+<span style="color:#cae4fc;"><b>ZHLT 键值</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 模板模型目标</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_usemodel</kbd> : 对于笔刷实体：设置此实体的笔刷模型模板。将其设为另一个笔刷实体（现称为模板）的名称，就会改用该实体的笔刷模型。模板可以通过“复制”单个笔刷实体（按名称标识的模板）并在多处使用来节省服务器资源（可用于桌子、柱子、桶、汽车等实体）。此外，编译地图时，无论有多少实体引用某个模板，该模板都只占用一个实体槽位。对于基于模型的点实体：复制指定实体的显示模型，以改用它的模型。在大多数情况下，使用“自定义模型”更为合适，但如果无法使用，请使用“ZHLT 从目标复制光照”。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 从目标复制光照</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_copylight</kbd> : 对于笔刷实体：从指定实体复制光照信息。当我们希望此实体以与地图中其他实体相似的方式被照亮时，这会很有用。例如，地图上有几个 func_pushables，它们的光照各不相同，但它们可以移动（而动态实体上的光照不会更新），看起来可能会很粗糙。借助此键值，我们可以避免这种情况，让所有 func_pushables 以相同的方式接收光照。另一个例子：走廊里有几扇窗户（例如 func_breakables），它们的光照都还可以接受，但最后一扇窗户从另一个房间接收到了一部分光线，破坏了整体氛围。我们可以把这扇窗户的“从目标复制光照”设为任意另一扇窗户来修复。请注意，这也可以用于完全不同的实体，因此我们也可以把光照从 func_door 复制到 func_breakable。对于基于模型的点实体：如果你对模型光照不满意（例如太暗），可以在此指定一个实体的名称，以复制它的光照数值——它可以是另一个基于模型的实体，或者干脆是 <a href="../../entity-guide/info_target/index.html">info_target</a>。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 禁用裁剪</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_noclip</kbd> : 启用或禁用实体的碰撞。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-10" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-10">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 默认 : 保持默认碰撞。</li>
+<li><b>1 </b> : 始终非固体 : 这会使实体变为非固体——该实体的所有碰撞信息都会被忽略。当实体没有内置的禁用碰撞能力（例如在 func_door 中选择“Passable”标记），而你非常希望禁用此实体的碰撞时，可以使用它。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 不可见</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_invisible</kbd> : 仅限笔刷实体。决定实体是否可见。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-11" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-11">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 可见（默认）</li>
+<li><b>1 </b> : 不可见</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 自定义阴影（不透明时）</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_customshadow</kbd> : 仅限不透明笔刷实体。如果此实体的“ZHLT 光照标记”使用了任何含 'Opaque' 一词的选项，就可以自定义该实体投下的阴影。数值格式：[0 - 1.0] [0 - 1.0] [0 - 1.0]，三个值表示颜色，或只用一个值表示透明度。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 嵌入光照贴图（半透明时）</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_embedlightmap</kbd> : 仅限透明笔刷实体。将其设为 'Yes'，这个透明实体会从周围环境获取光照，看起来会自然得多。当实体（例如由 func_wall 表示的玻璃）忽略周围的光照时，可以使用它。请注意，这开销很大，因此不应过于频繁地使用，但这些光照贴图的分辨率可以通过下方说明的键值来控制。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-12" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-12">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否（默认）</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 嵌入光照贴图分辨率</b></span> <kbd class="tooltip" data-tooltip="integer">zhlt_embedlightmapresolution</kbd> : 取值为 2 的幂，用于控制透明贴图所嵌入光照贴图的分辨率（见上方键值）。数值越高，优化效果越好。默认且推荐的值为 4。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 光照标记</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_lightflags</kbd> : 仅限笔刷实体。更改投射或接收光照的设置。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-13" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-13">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 默认 : 让实体自行决定光照设置。</li>
+<li><b>1 </b> : 嵌入修复 : 对指定实体禁用渗色修复。有时实体穿墙后，某一侧的光照可能会出错。出现此问题时使用该标记。</li>
+<li><b>2 </b> : 不透明（阻挡光线） : 对于 func_door 或 func_illusionary 生成阴影可能很有用。也可以在透明 '{' 贴图上以 'Solid' 渲染模式（量：255）生成阴影。请注意，阴影锐度取决于编译参数 '-blur' 的值。上方地图的模糊值为 0.5（默认为 1.5）。</li>
+<li><b>3 </b> : 不透明 + 嵌入修复 : 同时采用 'Opaque' 和 'Embedded Fix' 两项设置。</li>
+<li><b>6 </b> : 不透明 + 凹面修复 : 你可以使用 'Concave Fix' 来代替 'Embedded Fix'。它通常用于曲面实体，当你发现曲面（拱形）实体上出现黑色接缝时就可以使用。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 光照原点目标</b></span> <kbd class="tooltip" data-tooltip="string">light_origin</kbd> : 将其设为 <a href="../../entity-guide/info_target/index.html">info_target</a> 的名称，此实体将从指定的 <a href="../../entity-guide/info_target/index.html">info_target</a> 位置而非自身位置接收光照。由于许多实体可以移动，而光照不会动态更新，因此你可以选择实体在游戏中的受光方式（例如电梯、可推动物体等）。现在，你不必为了获得理想的外观而在地图起始时把整个实体放进光照充足的房间了。</p>
+</div>
+</div>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-14" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-14">
+<span style="color:#cae4fc;"><b>音效与语句</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>锁定音效</b></span> <kbd class="tooltip" data-tooltip="choices">locked_sound</kbd> : 玩家尝试使用 func_rot_button 但它因具有 targetname 或使用 <a href="../../entity-guide/multisource/index.html">multisource</a> 实体而被锁定时要播放的音效。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-15" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-15">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 无</li>
+<li><b>2</b> : 拒绝访问<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Access Denied"><source src="../../assets/user/pages/03.entity-guide/audio/access-denied.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>8</b> : 小型电击<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Small zap"><source src="../../assets/user/pages/03.entity-guide/audio/small-zap.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>10</b> : 蜂鸣<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Buzz"><source src="../../assets/user/pages/03.entity-guide/audio/buzz.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>11</b> : 蜂鸣停止<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Buzz Off"><source src="../../assets/user/pages/03.entity-guide/audio/buzz-off.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>12</b> : 门闩锁定<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Latch Locked"><source src="../../assets/user/pages/03.entity-guide/audio/latch-locked.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>解锁音效</b></span> <kbd class="tooltip" data-tooltip="choices">unlocked_sound</kbd> : 如果 func_rot_button 在未锁定时被 pressed/touched，则播放此音效。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-16" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-16">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 无</li>
+<li><b>1</b> : 强电击与预热<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Big zap &amp;amp; Warmup"><source src="../../assets/user/pages/03.entity-guide/audio/big-zap-warmup.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>3</b> : 允许访问<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Access Granted"><source src="../../assets/user/pages/03.entity-guide/audio/access-granted.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>4</b> : 快速密码锁<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Quick Combolock"><source src="../../assets/user/pages/03.entity-guide/audio/quick-combolock.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>5</b> : 电动门闩 1<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Power Deadbolt 1"><source src="../../assets/user/pages/03.entity-guide/audio/power-deadbolt-1.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>6</b> : 电动门闩 2<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Power Deadbolt 2"><source src="../../assets/user/pages/03.entity-guide/audio/power-deadbolt-2.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>7</b> : 柱塞<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Plunger"><source src="../../assets/user/pages/03.entity-guide/audio/plunger.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>8</b> : 小型电击<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Small zap"><source src="../../assets/user/pages/03.entity-guide/audio/small-zap.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>9</b> : 门禁卡音效<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Keycard Sound"><source src="../../assets/user/pages/03.entity-guide/audio/keycard-sound.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>10</b> : 蜂鸣<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Buzz"><source src="../../assets/user/pages/03.entity-guide/audio/buzz.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>13</b> : 门闩解锁<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Latch Unlocked"><source src="../../assets/user/pages/03.entity-guide/audio/latch-unlocked.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>14</b> : 电灯开关<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Lightswitch"><source src="../../assets/user/pages/03.entity-guide/audio/lightswitch.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>锁定语句</b></span> <kbd class="tooltip" data-tooltip="choices">locked_sentence</kbd> : 玩家尝试使用 func_rot_button 但它因具有 targetname 或使用 <a href="../../entity-guide/multisource/index.html">multisource</a> 实体而被锁定时要播放的语句。语句从 sound/default_sentences.txt 文件中选取。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-17" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-17">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 无</li>
+<li><b>1</b> : 通用：拒绝访问 : 随后从 18(!) 条语音提示中随机播放一条。详细列表请查看 "default_sentences.txt" 中的 NA0-NA18 语句。</li>
+<li><b>2</b> : 安全锁定 : 随后播放以下语音提示之一：“安全锁已启用”、“安全区域，禁止进入”、“安全锁定，禁止进入”、“安全门，禁止进入”、“安全系统已生效”、“安全系统已武装，禁止进入”、“门已上锁”和“非法访问，请离开”。</li>
+<li><b>3</b> : 防爆门 : 随后播放以下语音提示之一：“应急防爆门已激活”、“应急防爆护盾已激活”和“防爆隔离护盾已关闭”。</li>
+<li><b>4</b> : 防火门 : 播放“防火隔离门已关闭”语音提示。</li>
+<li><b>5</b> : 化学门 : 播放“化学泄漏隔离门已激活”语音提示。</li>
+<li><b>6</b> : 辐射门 : 播放“辐射隔离门已激活”语音提示。</li>
+<li><b>7</b> : 常规隔离 : 播放“应急隔离门已启用”语音提示。</li>
+<li><b>8</b> : 维护门 : 随后播放以下语音提示之一：“禁止进入，维护区域”和“维护区域禁止人员进入”。</li>
+<li><b>9</b> : 损坏的关闭门 : 随后播放以下语音提示之一：“抱歉，此门无法使用”、“抱歉，门已停用”和“检测到门体损坏，请联系维修人员”。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>解锁语句</b></span> <kbd class="tooltip" data-tooltip="choices">unlocked_sentence</kbd> : 门打开时播放的语句。只播放少数几次。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-18" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-18">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 无</li>
+<li><b>1</b> : 通用：允许访问 : 随后播放以下语音提示之一：“允许访问”、“允许进入”、“准许进入”、“准许通行”、“授权访问”、“允许进入”、“授权访问”、“设施访问权限已授予”和“允许访问”。</li>
+<li><b>2</b> : 安全解除 : 随后播放以下语音提示之一：“安全锁已解除”、“安全检查通过，请继续”、“安全锁定已解除”、“安全覆盖已接受”、“安全访问已确认”、“安全系统已解除”和“门禁安全已解除”。</li>
+<li><b>3</b> : 防爆门 : 随后播放以下语音提示之一：“应急防爆门，开启”、“应急防爆护盾，已停用”和“防爆隔离护盾，已开启”。</li>
+<li><b>4</b> : 防火门 : 播放“防火隔离门，开启”语音提示。</li>
+<li><b>5</b> : 化学门 : 播放“化学泄漏隔离门，开启”语音提示。</li>
+<li><b>6</b> : 辐射门 : 播放“辐射隔离门，开启”语音提示。</li>
+<li><b>7</b> : 常规隔离 : 播放“应急隔离门已解除”语音提示。</li>
+<li><b>8</b> : 维护区域 : 随后播放以下语音提示之一：“允许进入维护区域”和“维护区域门已打开”。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>锁定音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">locked_sound_override</kbd> : 尝试打开锁定的 func_rot_button 时使用的音效文件。当不想使用默认音效列表中的音效时很有用。它会覆盖默认的“锁定音效”音效。请注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>解锁音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">unlocked_sound_override</kbd> : 尝试打开 func_rot_button 时使用的音效文件。当不想使用默认音效列表中的音效时很有用。它会覆盖默认的“解锁音效”音效。请注意，即使编辑器的音效浏览器只允许选择 WAV 文件，也可以使用其他音效格式（AIFF、ASF、DLS、FLAC、IT、M3U、MID、MOD、MP2、MP3、OGG、S3M、VAG、WMA、XM）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>锁定语句覆盖</b></span> <kbd class="tooltip" data-tooltip="string">locked_sentence_override</kbd> : 尝试打开锁定的 func_rot_button 时使用的语句，来自 "default_sentences.txt" 或自定义语句文件（可在地图属性中添加）。当你想用自己的语句覆盖锁定语句时很有用。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>解锁语句覆盖</b></span> <kbd class="tooltip" data-tooltip="string">unlocked_sentence_override</kbd> : 当 func_rot_button 打开时使用的语句，来自 "default_sentences.txt" 或自定义语句文件（可在地图属性中添加）。当你想用自己的语句覆盖锁定语句时很有用。</p>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ChangeTarget 名称</b></span> <kbd class="tooltip" data-tooltip="target_destination">changetarget</kbd> : 无实际作用的键值。如果指定，它本应将此 func_rot_button 的目标的“目标”字段改为此 func_rot_button 的“ChangeTarget 名称”中指定的名称。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>主控</b></span> <kbd class="tooltip" data-tooltip="string">master</kbd> : 会（暂时）禁用此 func_rot_button 的 <a href="../../entity-guide/multisource/index.html">multisource</a> 实体的名称。如果指定了主控，func_rot_button 将无法工作。当 multisource 实体由所有可能的输入触发 triggered/being 时，func_rot_button 将被启用并可以按下。当 multisource 失去至少一个输入信号时，实体会再次被禁用。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>速度</b></span> <kbd class="tooltip" data-tooltip="integer">speed</kbd> : 按下时按钮旋转的速度（默认绕 z 轴）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>生命值（&gt; 0 时可射击）</b></span> <kbd class="tooltip" data-tooltip="integer">health</kbd> : 如果在此输入大于 0 的值，按钮将变为只能通过射击激活，并且只有在生命值耗尽时才能被激活。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>音效</b></span> <kbd class="tooltip" data-tooltip="choices">sounds</kbd> : 设置按下按钮时要播放的音效。按钮锁定时也会播放。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-19" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-19">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>21</b> : 吱嘎<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Squeaky"><source src="../../assets/user/pages/03.entity-guide/audio/lever1.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>22</b> : 吱嘎气动<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Squeaky Pneumatic"><source src="../../assets/user/pages/03.entity-guide/audio/lever2.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>23</b> : 棘轮呻吟<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Ratchet Groan"><source src="../../assets/user/pages/03.entity-guide/audio/lever3.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>24</b> : 清脆棘轮<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Clean Ratchet"><source src="../../assets/user/pages/03.entity-guide/audio/lever4.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+<li><b>25</b> : 气体闷响<div class="imagepadding">
+<p><audio controls="1" controlslist="nodownload nofullscreen noremoteplayback" alt="Gas Clunk"><source src="../../assets/user/pages/03.entity-guide/audio/lever5.wav">你的浏览器不支持音频标签。</audio></p>
+</div></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>音效覆盖</b></span> <kbd class="tooltip" data-tooltip="sound">noise</kbd> : 自定义音效，用于覆盖按下按钮时从“音效”列表播放的默认音效。按钮锁定时也会播放。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>重置前延迟</b></span> <kbd class="tooltip" data-tooltip="choices">wait</kbd> : 按钮被按下后，会在这段时间内保持按下状态。这也会影响其上所有可切换贴图。如果设为 '-1'，按钮只能按下一次，之后将永远保持按下状态。如果 func_rot_button 的目标中包含 multisource 实体，该 multisource 实体会认为按钮的输入仅在这段时间内有效。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-20" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-20">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-1</b> : 保持按下状态</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>触发前延迟</b></span> <kbd class="tooltip" data-tooltip="string">delay</kbd> : 触发“目标”中指定的实体之前的延迟。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>距离（度）</b></span> <kbd class="tooltip" data-tooltip="integer">distance</kbd> : 按钮绕其原点轴（默认为 z 轴）旋转的角度。可为负值。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>_minlight</b></span> <kbd class="tooltip" data-tooltip="integer">_minlight</kbd> : 设置最低光照等级。如果实体在编译后的地图上太暗，请设置此值。对计算机屏幕或全息影像等也很有用。默认值为 0，最大值为 1。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>使用类型</b></span> <kbd class="tooltip" data-tooltip="choices">use_type</kbd> : 设置按钮触发其目标时使用的使用类型。默认为 'Toggle'。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-21" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-21">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 关闭</li>
+<li><b>1</b> : 开启</li>
+<li><b>2</b> : 设置</li>
+<li><b>3</b> : 切换</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1 </b> : <span style="color:#9fc5e8;">Not solid</span> : 关闭此实体的固体属性。</p>
+</li>
+<li class="imagepadding">
+<p><b>2 </b> : <span style="color:#9fc5e8;">Reverse Dir</span> : 反转旋转方向。将 "Distance" 值设为负数也会产生相同的效果。</p>
+</li>
+<li class="imagepadding">
+<p><b>32</b> : <span style="color:#9fc5e8;">Toggle</span> : 设置后，此 func_rot_button 将忽略重置前延迟而改为可切换模式：只要其某个面上指定了此类贴图，每次按下时就会在对应的贴图状态之间切换。不过，要使此功能生效，重置前延迟仍须大于零。</p>
+</li>
+<li class="imagepadding">
+<p><b>64</b> : <span style="color:#9fc5e8;">X Axis</span> : 设置后，它会绕 x 轴旋转。</p>
+</li>
+<li class="imagepadding">
+<p><b>128</b> : <span style="color:#9fc5e8;">Y Axis</span> : 设置后，它会绕 y 轴旋转。</p>
+</li>
+<li class="imagepadding">
+<p><b>256</b> : <span style="color:#9fc5e8;">Touch Activates</span> : 设置后，此 func_rot_button 可以通过触碰来激活。这会禁用通过使用键进行激活。</p>
+</li>
+<li class="imagepadding">
+<p><b>2048 </b> : <span style="color:#9fc5e8;">Not in Deathmatch</span> : 在 Sven Co-op 中已废弃。使该实体不出现在多人游戏中。</p>
+</li>
+</ul>
+</div>
+<div class="notices red">
+<p>由于与 func_button 的标记 64 冲突，使用 "X-axis" 标记会导致火花出现在世界原点。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/func_rot_button" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

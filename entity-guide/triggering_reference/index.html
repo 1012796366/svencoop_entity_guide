@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>I/O 触发参考 · 实体指南 · Sven Co-op Manor 中文</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="I/O 触发参考：06-Jul-2023">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/triggering_reference" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="active">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>I/O Triggering Reference</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>06-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<h3>简介</h3>
+<hr>
+<p>触发对于为地图增添生机和互动性至关重要。许多实体都能触发其目标，但来自不同实体的触发可能产生不同的结果，主要取决于触发的使用类型（也称为“触发状态”）。大多数情况下使用的是“切换”使用类型，但请记住并非总是如此，当某些功能没有按预期工作时，这可能会让地图制作者感到困惑。本指南将展示每个实体如何处理其接收到的触发信号（输入）中的不同使用类型，以及在发出的触发信号（输出）中使用哪些使用类型。</p>
+<table cellspacing="0">
+<tbody>
+<tr>
+<td>
+<div dir="ltr">
+<div style="text-align:center">
+<div style="margin-right:auto;margin-left:auto">
+<div style="text-align:left">
+<table class="rndt">
+<tbody>
+<tr>
+<td style="width:188px;height:24px"><b><font color="#ffffff">实体名称</font></b></td>
+<td style="width:469px;height:24px"><b><font color="#ffffff">接收输入时</font></b></td>
+<td style="width:354px;height:24px"><b><font color="#ffffff">发送输出</font></b></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/aiscripted_sequence/index.html" style="text-decoration:none;background-color:transparent">aiscripted_sequence</a>
+<div style="text-align:center;margin-right:auto;margin-left:auto"></div>
+</td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、 </font><font color="#ffff00">切换</font><font>、</font> <font color="#cc0000">关闭</font> <font>-&gt; 播放动画</font><br> <font color="#ffffff">移除 </font><font>-&gt; 摧毁（但动画会继续）</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font> -&gt; OnAnimationEnd （</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:141px"><a href="../../entity-guide/ambient_generic/index.html" style="text-decoration:none;text-align:justify">ambient_generic</a></td>
+<td style="width:469px;height:141px"><font color="#00ff00">开启</font><font> -&gt; 播放音效——</font><font size="3" style="">仅当上一次接收过其他输入时有效。</font><br> <font color="#ffff00">切换</font><font> -&gt; 播放/停止音效（Play/stop）</font><br> <font color="#cc0000">关闭</font><font> -&gt; 停止音效</font><br> <font color="#ffffff">移除 </font><font>-&gt; 摧毁（如果音效正在播放则停止它）</font></td>
+<td style="width:354px;height:141px"><font color="#666666">&lt;N/A&gt;</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/ambient_music/index.html" style="line-height:24px;text-align:justify;text-decoration:none">ambient_music</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 播放&nbsp;</font>音乐<br> <font color="#ffff00">切换</font><font>&nbsp;-&gt;&nbsp;</font>Play/stop 音乐<br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 停止&nbsp;</font>音乐<font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font>（如果音乐正在播放，则停止音乐）</td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/A&gt;</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px">所有&nbsp;<astyle>ammo_ <div style="text-align:center;margin-right:auto;margin-left:auto"></div> </astyle></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换&nbsp;</font><font>-&gt; 由激活者 (!activator) 拾取（如果可能）<br> </font><font color="#666666">关闭&nbsp;-&gt;&nbsp;无</font><br> <font color="#ffffff">移除 </font><font>-&gt; 摧毁（移除弹药，它不会重生）</font></td>
+<td style="width:354px;height:72px"><font color="#666666">目标 -&gt; 无操作</font><br> <font color="#666666">移除目标 -&gt;&nbsp;无操作</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/cycler/index.html" style="text-decoration:none;text-align:justify">cycler</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 循环播放动画</font><br> <font color="#ffffff">移除</font><font> -&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/cycler_wreckage/index.html" style="text-decoration:none;text-align:justify">cycler_wreckage</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">开启</span><span style="color:rgb(102,102,102)">、</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">切换</span><span style="color:rgb(102,102,102)">、</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无<br> </span><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（移除发射器和迷雾）</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/env_beam/index.html" style="text-decoration:none;text-align:justify">env_beam</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开启光束（可能会稍有延迟）</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; Enable/disable 光束&nbsp;</font><span style="">（可能会稍有延迟）</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 禁用光束&nbsp;</font><span style="">（可能会稍有延迟）</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_beverage/index.html" style="text-decoration:none;text-align:justify">env_beverage</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 生成模型（如果尚未生成模型）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（已生成的模型不会被移除）</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_blood/index.html" style="text-decoration:none;text-align:justify;background-color:transparent">env_blood</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 发射血液</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（已生成的血液流不会被移除）</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_explosion/index.html" style="text-decoration:none;text-align:justify">env_explosion</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 产生爆炸</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（爆炸效果不会被移除）</span></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_fade/index.html" style="text-decoration:none;text-align:justify">env_fade</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 开始淡出（覆盖先前的淡出）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（移除实体但保留淡出效果）</span></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/env_fog/index.html" style="text-decoration:none;text-align:justify">env_fog</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开启雾气</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 切换雾气 on/off</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 关闭雾气</font><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁（同时移除雾气）</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_funnel/index.html" style="text-decoration:none;text-align:justify">env_funnel</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 发射漏斗</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（漏斗不会被移除）</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">&lt;N/A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_global/index.html" style="text-decoration:none;text-align:justify">env_global</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 设置全局变量</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（仅移除实体本身）</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">要设置的全局状态</font><font>&nbsp;-&gt; OnTrigger（</font><font color="#00ffff">SetGlobalViariable</font><font>）</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_glow/index.html" style="text-decoration:none;text-align:justify">env_glow</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">开启</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">切换</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/env_laser/index.html" style="text-decoration:none;text-align:justify">env_laser</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开启光束</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; Enable/disable 光束</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 禁用光束</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_render/index.html" style="text-decoration:none;text-align:justify">env_render</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 将渲染模式应用到目标</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（渲染模式仍会保留）</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="../../entity-guide/env_render_individual/index.html" style="background-color:transparent;line-height:24px;text-align:justify;text-decoration:none">env_render_individual</a></td>
+<td style="width:469px;height:24px"><font color="#00ff00">开启</font><font>&nbsp;-&gt;&nbsp;</font>对目标应用渲染模式<br> <font color="#ffff00">切换</font><font>&nbsp;-&gt;&nbsp;</font>对目标应用渲染模式<br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt;&nbsp;</font>还原渲染模式更改<font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt;&nbsp;</font>摧毁（如果渲染模式更改已生效，则还原）</td>
+<td style="width:354px;height:24px"><font color="#666666">目标 -&gt; 无操作（用于其他用途）</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_sentence/index.html" style="text-decoration:none;text-align:justify">env_sentence</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 播放语句（多次触发时重叠播放）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（仅移除发射器，播报会自行结束）</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnSentenceStart（</font><span style="background-color:transparent"><font color="#00ffff">与收到的一致</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_shake/index.html" style="text-decoration:none;text-align:justify">env_shake</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 震动（覆盖当前震动）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（仅移除发射器，震动仍会持续）</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_shooter/index.html" style="text-decoration:none;text-align:justify">env_shooter</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 生成模型（生成期间除外）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（仅移除发射器，碎块仍然存在）</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/env_sound/index.html" style="text-decoration:none;text-align:justify">env_sound</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 在半径内搜索以施加音效（仅在指定了仅限使用者且指定了半径时）<br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（仅移除发射器，效果仍然保留）</font></td>
+<td style="width:354px;height:72px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_spark/index.html" style="text-decoration:none;text-align:justify">env_spark</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 切换电火花（Toggle/Turn）<br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/env_sprite/index.html" style="text-decoration:none;text-align:justify">env_sprite</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开启精灵</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 将精灵切换为 on/off</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 关闭精灵</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/env_spritetrain/index.html" style="text-decoration:none;text-align:justify">env_spritetrain</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 让列车开始移动</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 列车移动/停止（Start/stop）</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 停止列车移动</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（列车会被摧毁，但精灵仍会保留）</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/env_xenmaker/index.html" style="text-decoration:none;text-align:justify">env_xenmaker</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 生成怪物（如果有可用空间）<br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（队列中的怪物不会生成）</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">目标 -&gt; 无</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/game_counter/index.html" style="text-decoration:none;text-align:justify">game_counter</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>&nbsp;-&gt; 计数器加 1</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 计数器减 1<br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（实体与数据一并移除）</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnHitMax/OnOverMax（</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt; OnHitMax/</font><span style="">OnOverMax</span><font style="background-color:transparent">&nbsp;（</font><span style="background-color:transparent"><font color="#00ffff">摧毁</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/game_counter_set/index.html" style="text-decoration:none;text-align:justify">game_c</a><a href="../../entity-guide/game_counter_set/index.html" style="text-decoration:none;text-align:justify"><font>ounter_set</font></a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 将计数器设为新值<br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnValueSet（</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">）</span><span style="color:rgb(102,102,102)"><br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnValueSet</span><font style="background-color:transparent">&nbsp;（</font><span style="background-color:transparent"><font color="#00ffff">摧毁</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/game_end/index.html" style="text-decoration:none;text-align:justify">game_end</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 结束地图<br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/game_player_counter/index.html" style="text-decoration:none;text-align:justify">game_player_counter</a></td>
+<td style="width:469px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">最小目标</font><font>&nbsp;-&gt; OnHitMin （</font><span style="background-color:transparent"><font color="#00ffff">开启</font></span><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">最大目标</font><font>&nbsp;-&gt; OnHitMax</font><font style="background-color:transparent">&nbsp;（</font><span style="background-color:transparent"><font color="#00ffff">开启</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/game_player_equip/index.html" style="text-decoration:none;text-align:justify">game_player_equip</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 修改物品栏<br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（仅移除实体，不会收回已给予的物品）</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">目标 -&gt; 无操作<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt; OnEquipModify</font><font style="background-color:transparent">&nbsp;（</font><span style="background-color:transparent"><font color="#00ffff">摧毁</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/game_player_hurt/index.html" style="text-decoration:none;text-align:justify">game_player_hurt</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 施加伤害</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnDamageDeal（</font><span style="background-color:transparent"><font color="#00ffff">与收到的相同</font></span><span style="background-color:transparent">)</span><span style="color:rgb(102,102,102)"><br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnDamageDeal</span><font style="background-color:transparent">&nbsp;（</font><span style="background-color:transparent"><font color="#00ffff">摧毁</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/game_score/index.html" style="text-decoration:none;text-align:justify">game_score</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 应用积分</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">目标 -&gt; 无操作</font><br> <font color="#666666">移除目标 -&gt;&nbsp;无操作</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/game_slot_counter/index.html" style="text-decoration:none;text-align:justify">game_slot_counter</a></td>
+<td style="width:469px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; </font><font color="#666666">&lt;未测试&gt;</font><span style="color:rgb(102,102,102)"><br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="color:rgb(102,102,102)">&lt;</span><span style="color:rgb(102,102,102)">未测试&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/game_text/index.html" style="text-decoration:none;text-align:justify">game_text</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 显示文本（覆盖同一通道上的先前文本）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（移除实体但保留文本效果）</span></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnDisplayText （</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">）</span><span style="color:rgb(102,102,102)"><br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnDisplayText</span><font style="background-color:transparent">&nbsp;（</font><span style="background-color:transparent"><font color="#00ffff">摧毁</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/gibshooter/index.html" style="text-decoration:none;text-align:justify">gibshooter</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 生成碎块（生成期间除外）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（仅移除发射器，碎块仍然存在）</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/info_bigmomma/index.html" style="text-decoration:none;text-align:justify;background-color:transparent">info_bigmomma</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">开启</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">切换</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁节点</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">接近时触发</font><span style="color:rgb(102,102,102)"> </span><font>-&gt;&nbsp;</font><font>OnReachNode（</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/info_null/index.html" style="text-decoration:none;text-align:justify;background-color:transparent">info_null</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">开启</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">切换</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁节点</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/info_player_deathmatch/index.html" style="text-decoration:none;text-align:justify">info_player_deathmatch</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 启用出生点</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; Enable/Disable 出生点</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 禁用出生点</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（玩家无法再在此生成）</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnSpawned（</font><font color="#00ffff">触发&nbsp;<span style="background-color:transparent">状态值</span></font><span style="background-color:transparent">）<br> &lt;仅在选中 </span><span style="background-color:transparent"><font color="#6aa84f">生成时触发</font></span><span style="background-color:transparent"> 时适用&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/info_target/index.html" style="text-decoration:none;text-align:justify;background-color:transparent">info_target</a></td>
+<td style="width:469px;height:72px"><span style="color:rgb(102,102,102)">开启</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">切换</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁，可能导致崩溃（以它为目标的实体不会失去这个目标点）</font></td>
+<td style="width:354px;height:72px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/info_teleport_destination/index.html" style="text-decoration:none;text-align:justify;background-color:transparent">info_teleport_destination</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">开启</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">切换</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁目的地</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnSpawned（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）<br> &lt;仅在选中&nbsp;</span><span style="background-color:transparent"><font color="#6aa84f">到达时触发</font></span><span style="background-color:transparent">&nbsp;时适用&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px">所有&nbsp;<a style="text-decoration:none;text-align:justify;background-color:transparent">items_</a><br> <br> 但以下除外：</td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换&nbsp;</font><font>-&gt; !activator（激活者）拾取（如果可能）<br> </font><font color="#666666">关闭&nbsp;-&gt;&nbsp;无操作</font><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁（移除物品，它不会重生）</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnPickedUp（</font><font color="#00ffff">切换</font><span style="background-color:transparent">)</span><br> <font color="#666666">移除目标 -&gt;&nbsp;无操作</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px">item_airtank</td>
+<td style="width:469px;height:72px"><span style="color:rgb(102,102,102)">开启</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">切换</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁物品</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnTouched（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp; &nbsp; OnAirEnd&nbsp;</span></span></span></span></span><font>（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt; OnTouched（</font><font color="#00ffff">摧毁</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px">item_generic</td>
+<td style="width:469px;height:24px"><span style="color:rgb(102,102,102)">开启</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">切换</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">关闭、移除</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span></td>
+<td style="width:354px;height:24px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px">item_inventory</td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style="">!activator（激活者）拾取（如果可能）</span><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 拾取/放下 up/drop 物品</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 强制丢弃物品</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（如果已装备，则从物品栏中移除）</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">所有目标</font><font>&nbsp;-&gt; 不同的 </font><font color="#a64d79">目标</font><font> 字段（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/light/index.html" style="text-decoration:none;text-align:justify">light</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style="">开灯</span><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 切换灯光</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 关灯</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（光照样式不会被关闭）</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">目标 -&gt; 无操作（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/light_environment/index.html" style="text-decoration:none;text-align:justify">light_environment</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style="">开灯（需要 -noskyfix）</span><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 切换灯光&nbsp;</font><span style="">（需要 -noskyfix）</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 关灯&nbsp;</font><span style="">（需要 -noskyfix）</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（光照样式不会被关闭）</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/light_spot/index.html" style="text-decoration:none;text-align:justify">light_spot</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style="">开灯</span><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 切换灯光</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 关灯</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（光照样式不会被关闭）</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><astyle>所有 monsters_<br> <br> <br> 但以下除外：</astyle></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style="">启用怪物（仅在使用</span><font color="#6aa84f"> 初始未激活 </font><span style="">标记时）</span><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; Disable/Enable 怪物&nbsp;</font><span style="">（仅在使用</span><font color="#6aa84f">&nbsp;初始未激活&nbsp;</font><span style="">标记时）</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 禁用怪物&nbsp;</font><span style="">（仅在使用</span><font color="#6aa84f">&nbsp;初始未激活&nbsp;</font><span style="">标记时）</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）<br> </span><font color="#9fc5e8">触发条件目标</font><font>&nbsp;-&gt; <br> 取决于&nbsp;</font><font color="#a64d79">触发条件</font><font>&nbsp;的设置（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px">所有 _repelling 怪物</td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 绳降</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px">monster_satchel</td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 引爆</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（它不会爆炸，激光会保留——这是一个 bug）</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/monstermaker/index.html" style="text-decoration:none;text-align:justify">monstermaker</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开启生成器/on/single 生成（</font><font color="#6aa84f">循环</font><font>&nbsp;模式）</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 切换生成器/</font><font>单次生成（</font><font color="#6aa84f">循环</font><font>&nbsp;模式）</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 关闭生成器/</font><font>单次生成（</font><font color="#6aa84f">循环</font><font>&nbsp;模式）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（不会杀死已生成的实体）</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnSpawnMonster （</font><font color="#00ffff">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/multi_manager/index.html" style="text-decoration:none;text-align:justify">multi_manager</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 运行</font><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁（同时终止所有正在运行的动作）</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">值</font><font>&nbsp;-&gt; OnTrigger （</font><font color="#00ffff">切换</font><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">值</font><font>&nbsp;</font><font color="#9fc5e8">以 '#0' 结尾</font><font>-&gt;&nbsp;</font><span style="">OnTrigger</span><font>&nbsp;（</font><font color="#00ffff">关闭</font><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">值</font><font>&nbsp;</font><font color="#9fc5e8">以 '#1' 结尾</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnTrigger&nbsp;</span><font>（</font><font color="#00ffff">开启</font><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">值</font><font>&nbsp;</font><font color="#9fc5e8">以 '#2' 结尾</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnTrigger</span><font>&nbsp;（</font><font color="#00ffff">移除</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/multisource/index.html" style="text-decoration:none;text-align:justify">multisource</a></td>
+<td style="width:469px;height:72px"><span style="">所有&nbsp;</span><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>但仅 "target" 输入 -&gt; Trigger/Unlock</font><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁（不要在 multisource 上使用）<br> </font><font color="#ff00ff">重置 </font><font>（仅 func_button）&nbsp;</font><span style="">-&gt;&nbsp;</span><span style="">锁定</span></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnEveryInputReceived （</font><font color="#00ffff">切换</font><span style="background-color:transparent">）<br> </span><span style="color:rgb(159,197,232)">@Slave*</span><font>&nbsp;-&gt; OnEveryInputReceived （</font><font color="#00ffff">解锁</font><span style="background-color:transparent">）<br> </span><span style="color:rgb(159,197,232)">@Slave*</span><font>&nbsp;-&gt; OnAnyInputMissing （</font><font color="#00ffff">锁定</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/op4mortar/index.html" style="text-decoration:none;text-align:justify">op4mortar</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>-&gt; 发射迫击炮<br> </font><font color="#666666">切换、&nbsp;关闭&nbsp;-&gt;&nbsp;无</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:72px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/path_corner/index.html" style="text-decoration:none;text-align:justify">path_corner</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">开启</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">切换</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">关闭&nbsp;</span><span style="color:rgb(102,102,102)">-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（如果对象正朝此 path_corner 前进，则会停止）</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">抵达时触发</font><font>&nbsp;-&gt; OnArrive（</font><font color="#00ffff">切换</font><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">@等待再次触发</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnArrive</span><font>&nbsp;（</font><font color="#00ffff">切换</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/path_track/index.html" style="text-decoration:none;text-align:justify">path_track</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 启用路径</font><font>&nbsp;（还原&nbsp;</font><font color="#a64d79">分支路径</font><font>&nbsp;如果已经打开）</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 启用/禁用路径（Enable/Disable）&nbsp;</font><span style="">(</span><font>use/revert&nbsp;</font><font color="#a64d79">分支路径</font><span style="background-color:transparent">)</span><font color="#a64d79"><br> </font><font color="#cc0000">关闭</font><font>&nbsp;-&gt; 禁用路径（使用 </font><font color="#a64d79">分支路径</font><font>，如果已指定）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（列车会表现得像被移到了地图中心）</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">经过时触发</font><font>&nbsp;-&gt; OnPassThrough （</font><font color="#00ffff">切换</font><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">死胡同时触发</font><font>&nbsp;-&gt; OnDeadEnd （</font><font color="#00ffff">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/player_weaponstrip/index.html" style="text-decoration:none;text-align:justify">player_weaponstrip</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; StripWeapons</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/scripted_sentence/index.html" style="text-decoration:none;text-align:justify">scripted_sentence</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; SpeakSentence</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnArrive（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/scripted_sequence/index.html" style="text-decoration:none;text-align:justify">scripted_sequence</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 开始播放动作动画（同时切换空闲动画）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（同时停止 idle/action 动画）</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnEndAnimation（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">&nbsp;OnEndAnimation&nbsp;</span><font>（</font><font color="#00ffff">移除</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/speaker/index.html" style="text-decoration:none;text-align:justify">speaker</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt;&nbsp;</font><span style="">启用播报器</span><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 禁用/</font><span style="">启用播报器</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 禁用</font><span style="">&nbsp;播报器</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（已播放的音效不会被移除）</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/squadmaker/index.html" style="text-decoration:none;text-align:justify">squadmaker</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开启生成器/on/single 生成（</font><font color="#6aa84f">循环</font><font>&nbsp;模式）</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 切换生成器/</font><font>单次生成（</font><font color="#6aa84f">循环</font><font>&nbsp;模式）</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 关闭生成器/</font><font>单次生成（</font><font color="#6aa84f">循环</font><font>&nbsp;模式）</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（不会杀死已生成的实体）</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnSpawnMonster （</font><font color="#00ffff">切换</font><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">触发条件目标</font><font>&nbsp;-&gt;&nbsp;<br> 取决于&nbsp;</font><font color="#a64d79">触发条件</font><font>&nbsp;的设置（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/target_cdaudio/index.html" style="text-decoration:none;text-align:justify">target_cdaudio</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 播放音轨</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（音乐仍在播放）</span></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_auto/index.html" style="text-decoration:none;text-align:justify">trigger_auto</a></td>
+<td style="width:469px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnMapStart （</font><font color="#00ffff">触发&nbsp;<span style="background-color:transparent">状态值</span></font><span style="background-color:transparent">）</span><span style="background-color:transparent"><br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">&nbsp;OnMapStart&nbsp;</span><font>（</font><font color="#00ffff">移除</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/trigger_camera/index.html" style="text-decoration:none;text-align:justify">trigger_camera</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开启镜头</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 切换镜头 on/off</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 关闭镜头<br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（镜头视角仍会保留且永不过期）</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnCameraFinished</span><font>&nbsp;（</font><font color="#00ffff">切换</font><span style="background-color:transparent">），<br> 也用于设定视角目标。</span><span style="color:rgb(102,102,102)"><br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">&nbsp;OnCameraFinished&nbsp;</span><font>（</font><font color="#00ffff">移除</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/trigger_change_class/index.html" style="text-decoration:none;text-align:justify">trigger_change_class</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换&nbsp;</font><font>-&gt; 更改分类<br> </font><font color="#666666">关闭&nbsp;-&gt;&nbsp;无操作</font><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁</font></td>
+<td style="width:354px;height:72px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_changemaxammo/index.html" style="text-decoration:none;text-align:justify">trigger_changemaxammo</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 修改弹药上限</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_changemodel/index.html" style="text-decoration:none;text-align:justify">trigger_changemodel</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 更改模型</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_changetarget/index.html" style="text-decoration:none;text-align:justify">trigger_changetarget</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 更改目标</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span><span style="color:rgb(102,102,102)"><br> 移除目标 -&gt;&nbsp;无</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_changevalue/index.html" style="text-decoration:none;text-align:justify">trigger_changevalue</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 更改值</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">动作后触发</font><font>&nbsp;-&gt; OnTrigger（</font><font color="#00ffff">切换</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/trigger_condition/index.html" style="text-decoration:none;text-align:justify">trigger_condition</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 将 once/turn 常量比较器设为开启</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt;&nbsp;</font><span style="">将 once/turn 常量比较器 on/off</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style="">关闭常量比较器</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">条件为“真”时的目标</font><font>&nbsp;-&gt; OnTrue（</font><font color="#00ffff">切换</font><span style="background-color:transparent">)/<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp;</span></span></span></span></span></span></span><font>-&gt; OnEveryTickIsTrue</font><span style="color:rgb(159,197,232);line-height:normal">**</span><font style="background-color:transparent">&nbsp;（</font><font color="#00ffff" style="background-color:transparent">切换</font><span style="background-color:transparent">)</span><font><br> </font><font color="#9fc5e8">条件为“假”时的目标</font><font>&nbsp;-&gt; OnFalse (</font><font color="#00ffff">切换</font><span style="background-color:transparent">)/<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp;</span></span></span></span></span></span></span><font>-&gt; OnEveryTickIsFalse</font><span style="color:rgb(159,197,232);line-height:normal">**</span><font style="background-color:transparent">&nbsp;（</font><font color="#00ffff" style="background-color:transparent">切换</font><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/trigger_copyvalue/index.html" style="text-decoration:none;text-align:justify">trigger_copyvalue</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 复制 once/turn 常量复制器开启</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt;&nbsp;</font><span style="">复制一次/</span><span style="">on/off 常量复制器</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style="">复制 once/turn 常量复制器关闭</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">动作后触发</font><font>&nbsp;-&gt; OnTrigger （</font><font color="#00ffff">切换</font><span style="background-color:transparent">）/<br> <span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp;&nbsp; &nbsp;<span>&nbsp; &nbsp;</span></span></span></span></span></span></span><font>-&gt; OnEveryTick</font><span style="color:rgb(159,197,232);line-height:normal">**</span><font style="background-color:transparent">&nbsp;（</font><font color="#00ffff" style="background-color:transparent">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_createentity/index.html" style="text-decoration:none;text-align:justify">trigger_createentity</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 生成实体</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（它不会杀死已生成的实体）</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnSpawnEntity（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">&nbsp;OnChildActivated&nbsp;</span><font>（</font><font color="#00ffff">移除</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_cyclicobserver/index.html" style="text-decoration:none;text-align:justify">trigger_cyclicobserver</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 应用设置</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnEntityTriggered（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/trigger_entity_iterator/index.html" style="text-decoration:none;text-align:justify">trigger_entity_iterator</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; Reset/Start 迭代</font><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><span style="">Start/Stop&nbsp;</span><span style="">迭代<br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">停止&nbsp;</span><span style="">迭代</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(159,197,232);text-align:justify">实体的触发目标&nbsp;</span><span style="">-&gt;</span><font style="background-color:transparent">&nbsp;ForceTrigger- BySpecifiedCaller（</font><span style="color:rgb(0,255,255);background-color:transparent">触发&nbsp;</span><span style="color:rgb(0,255,255);background-color:transparent">状态值</span><span style="background-color:transparent">）</span><span style="color:rgb(159,197,232);text-align:justify"><br> </span><span style="color:rgb(159,197,232);text-align:justify">每次运行结束时触发</span><font>&nbsp;-&gt; OnIterationFinished&nbsp;</font><font>（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/trigger_hurt_remote/index.html" style="text-decoration:none;text-align:justify">trigger_hurt_remote</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; 伤害（once/turn）&nbsp;</font><font color="#6aa84f">持续</font><font>模式开启</font><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>伤害（once/toggle）&nbsp;</font><font color="#6aa84f">持续</font><font>&nbsp;模式切换</font><span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 使&nbsp;</font><font color="#6aa84f">持续</font><font>&nbsp;模式关闭</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/trigger_numericdisplay/index.html" style="text-decoration:none;text-align:justify">trigger_numericdisplay</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; 触发一次（</font><font color="#6aa84f">循环</font><font> 模式专用）/</font><font>开启</font><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>触发一次&nbsp;</font><font>（</font><font color="#6aa84f">循环</font><font>&nbsp;模式专用）</font><span style="background-color:transparent">/切换</span><font><br> </font><font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 触发一次&nbsp;</font><font>（</font><font color="#6aa84f">循环</font><font>&nbsp;模式专用）</font><font style="background-color:transparent">/</font><font style="background-color:transparent">关闭</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁计数器（最后记录的数字会保持显示）</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_random/index.html" style="text-decoration:none;text-align:justify">trigger_random</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 挑选目标/</font><span style="">切换计时器（</span><font color="#6aa84f">定时</font><span style=""> 模式专用）</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标&nbsp;</font><font color="#666666">（随机选取 1-16）</font><font>&nbsp;-&gt; OnTrigger （</font><font color="#00ffff">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_relay/index.html" style="text-decoration:none;text-align:justify">trigger_relay</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 触发目标</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnTrigger&nbsp;</font><font>（</font><font color="#00ffff">触发&nbsp;<span style="background-color:transparent">状态值</span></font><span style="background-color:transparent">）</span><span style="background-color:transparent"><br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnTrigger&nbsp;</span><font>（</font><font color="#00ffff">移除</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_renameplayer/index.html" style="text-decoration:none;text-align:justify">trigger_renameplayer</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">由激活者 (!activator) </span><span style="background-color:transparent">重命名&nbsp;</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_respawn/index.html" style="text-decoration:none;text-align:justify">trigger_respawn</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 重生玩家</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/trigger_setcvar/index.html" style="text-align:justify;text-decoration:none">trigger_setcvar</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换&nbsp;</font><font>-&gt; 执行命令<br> </font><font color="#666666">关闭&nbsp;-&gt;&nbsp;无</font><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnExecute&nbsp;</font><font>（</font><font color="#00ffff">切换</font><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/trigger_setorigin/index.html" style="text-decoration:none;text-align:justify">trigger_setorigin</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换&nbsp;</font><font>-&gt; 开启固定原点设置（origin/turn）<br> </font><font color="#cc0000">关闭&nbsp;</font><font>-&gt;</font><font color="#666666">&nbsp;</font><span style="">关闭固定原点设置</span><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁&nbsp;</font><span style="">（固定位置的实体会掉下来）</span></td>
+<td style="width:354px;height:72px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_track_goal/index.html" style="text-align:justify;text-decoration:none">trigger_track_goal</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 呼叫列车前往指定位置</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（列车仍会移动到所需路径）</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/trigger_vote/index.html" style="text-align:justify;text-decoration:none">trigger_vote</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 开始投票</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">同意目标</font><font>&nbsp;-&gt; OnEndVote&nbsp;</font><font>(</font><font color="#00ffff">开启</font><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">反对目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnEndVote&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">开启</span><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">未投票目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnEndVote</span><font>&nbsp;</font><font>(</font><span style="color:rgb(0,255,255)">开启</span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px">所有&nbsp;<a style="text-decoration:none;text-align:justify">weapon_</a><br></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换&nbsp;</font><font>-&gt; !activator（激活者）拾取（如果可能）<br> </font><font color="#666666">关闭&nbsp;-&gt;&nbsp;无操作</font><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁（移除物品，它不会重生）</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnPickedUp&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">）</span><span style="background-color:transparent"><br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnPickedUp&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/weaponbox/index.html" style="text-align:justify;text-decoration:none">weaponbox</a></td>
+<td style="width:469px;height:48px"><span style="color:rgb(102,102,102)">开启</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">切换</span><span style="color:rgb(102,102,102)">,</span><span style="color:rgb(102,102,102)">&nbsp;</span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><br> <font color="#ffffff">移除&nbsp;</font><font>-&gt; 摧毁物品</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px">所有&nbsp;<a style="text-decoration:none;text-align:justify">xen_</a></td>
+<td style="width:469px;height:48px"><font color="#666666">开启,&nbsp;切换,&nbsp;关闭&nbsp;</font><span style="color:rgb(102,102,102)">-&gt;&nbsp;无操作</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/button_target/index.html" style="text-decoration:none;text-align:justify;background-color:transparent">button_target</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">按下&nbsp;</span><span style="">（手动添加的 targetname）</span><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换&nbsp;</font><span style="">（手动添加的 targetname）</span><span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">松开&nbsp;</span><span style="">（手动添加的 targetname）</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（手动添加的 targetname）</span></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; OnDamagedPressed（</font><font color="#00ffff">On/Off 开关</font><span style="background-color:transparent">)<br>（开启、然后关闭、再开启、再关闭，依此类推；<br>此模式在选择 </span><span style="background-color:transparent"><font color="#6aa84f">Start On</font></span><span style="background-color:transparent"> 时保留）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/env_bubbles/index.html" style="text-decoration:none;text-align:justify">env_bubbles</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; 开启或重置（on/reset）</font><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换</font><span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">关闭</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_breakable/index.html" style="text-align:justify;text-decoration:none;background-color:transparent">func_breakable</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;</span><span style="background-color:transparent">破坏</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnBreak&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnBreak&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_button/index.html" style="text-align:justify;text-decoration:none">func_button</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;按下 on/toggle</span><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnPressed&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnPressed&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/func_clip/index.html" style="text-align:justify;text-decoration:none">func_clip</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;</span><span style="background-color:transparent">启用</span><br> <font color="#cc0000">关闭</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;</span><span style="background-color:transparent">停用</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:72px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_conveyor/index.html" style="text-decoration:none;text-align:justify">func_conveyor</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 反转传送带</font><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:192px"><a href="../../entity-guide/func_door/index.html" style="text-align:justify;text-decoration:none">func_door</a><br>
+<a href="../../entity-guide/func_door_rotating/index.html" style="text-align:justify;text-decoration:none">func_door_rotating</a></td>
+<td style="width:469px;height:192px"><font color="#00ff00">开启&nbsp;</font><span style="">-&gt; 若为 Closed/Open 则打开</span><font color="#ff00ff">*</font><span style="">&nbsp;</span><span style="">（</span><span style="">选中了&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">）</span><span style=""><br> </span><font color="#ffff00">切换&nbsp;</font><span style="">-&gt; 若为 Closed/Toggle 则打开</span><span style="">&nbsp;</span><span style="">如果未在移动（</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记</span><span style="background-color:transparent">）</span><font color="#6aa84f" style="background-color:transparent"><br> </font><font color="#cc0000">关闭</font><font>&nbsp;</font><span style="">-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><span style="">/关闭</span><font color="#ff00ff">*</font><span style="">&nbsp;</span><span style="">（</span><span style="">选中了&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">）</span><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style="color:rgb(255,0,255)">*</span><font>取决于&nbsp;</font><font color="#a64d79">遵循触发模式</font><font color="#6aa84f">&nbsp;</font><font>键值&nbsp;</font><span style="">（</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;已启用</span><span style="background-color:transparent">）</span><span style="background-color:transparent">：</span><br> <font>&nbsp; -</font><font color="#9fc5e8">否</font><font>： </font><font color="#00ff00">开启</font><font> 和 </font><font color="#cc0000">关闭 </font><font>的作用与</font><font color="#ffff00"> 切换</font><br> <span style="">&nbsp; -</span><font color="#9fc5e8">是</font><font><span>：同上，但&nbsp;</span></font><span style="color:rgb(0,255,0)">开启</span><font><span>&nbsp;仅打开，且&nbsp;</span></font><span style="color:rgb(204,0,0)">关闭</span><span style="">&nbsp;仅关闭<br> </span><font>&nbsp; -</font><font color="#9fc5e8">是，即使当前正在移动</font><font>：&nbsp;</font><span style="">同上，强制 close/open</span></td>
+<td style="width:354px;height:192px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnFullyOpen/Closed&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnOpen&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">)<br></span><font color="#e69138">**打开时触发</font><font color="#9fc5e8">&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnFullyOpen</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent;">)<br></span><font color="#e69138">**关闭时触发</font><font color="#f6b26b">&nbsp;</font><span style="">-</span><font style="background-color:transparent">&gt; On</font><span style="">Closed</span><span style="background-color:transparent;">&nbsp;</span><font style="background-color:transparent">(</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent;">)</span><span style="background-color:transparent"><br></span><font color="#9fc5e8">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartOpening</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent">)<br></span><font color="#9fc5e8">打开完成时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndOpening</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartClosing</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">关闭完成时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndClosing</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)</span><font color="#9fc5e8"><br> </font><font color="#9fc5e8">破坏时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnBreak&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent"><font>)</font><br><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">其中&nbsp;</span><font color="#00ffff">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font><br><font color="#ff9900" size="4">**</font>已废弃</td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_friction/index.html" style="text-decoration:none;text-align:justify">func_friction</a></td>
+<td style="width:469px;height:48px"><font color="#666666">开启,&nbsp;切换,&nbsp;关闭&nbsp;</font><span style="color:rgb(102,102,102)">-&gt;&nbsp;无操作</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（手动添加的 targetname）</span></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/func_guntarget/index.html" style="text-decoration:none;text-align:justify">func_guntarget</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;</span><span style="">开始移动</span><br> <span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">受到伤害时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnAllDamageTake&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_healthcharger/index.html" style="text-align:justify;text-decoration:none">func_healthcharger</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 治疗 1 点（手动添加的 targetname）</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（手动添加的 targetname）</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">耗尽时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnEmpty&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">充能完成时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnRecharged&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_illusionary/index.html" style="text-decoration:none;text-align:justify">func_illusionary</a></td>
+<td style="width:469px;height:48px"><font color="#666666">开启,&nbsp;切换,&nbsp;关闭&nbsp;</font><span style="color:rgb(102,102,102)">-&gt;&nbsp;无操作</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/func_ladder/index.html" style="text-decoration:none;text-align:justify">func_ladder</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; 启用攀爬</font><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换攀爬</font><span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">禁用攀爬</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="../../entity-guide/func_mirror/index.html" style="text-align:justify;line-height:24px;text-decoration:none">func_mirror</a></td>
+<td style="width:469px;height:24px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; 启用镜像</font><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换镜像</font><span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">禁用镜像</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:24px"><font color="#666666">目标 -&gt; 无操作 </font></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="../../entity-guide/func_monitor/index.html" style="line-height:24px;text-align:justify;text-decoration:none">func_monitor</a></td>
+<td style="width:469px;height:24px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; 启用监视器</font><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换监视器&nbsp;</font>（关闭时笔刷仍会渲染）<span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">停用监视器（笔刷仍会渲染）</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（笔刷会被完全移除）</font></td>
+<td style="width:354px;height:24px"><font color="#666666">目标 -&gt; 无（用于其他用途） </font></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/func_monsterclip/index.html" style="text-decoration:none;text-align:justify">func_monsterclip</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; 启用裁剪</font><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换裁剪</font><span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">禁用裁剪</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_mortar_field/index.html" style="text-decoration:none;text-align:justify">func_mortar_field</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 呼叫迫击炮打击</font><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_op4mortarcontroller/index.html" style="text-decoration:none;text-align:justify">func_op4mortarcontroller</a></td>
+<td style="width:469px;height:48px"><font color="#666666">开启,&nbsp;切换,&nbsp;关闭&nbsp;</font><span style="color:rgb(102,102,102)">-&gt;&nbsp;无操作</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（手动添加的 targetname）</span></td>
+<td style="width:354px;height:48px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_pendulum/index.html" style="text-decoration:none;text-align:justify">func_pendulum</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 切换摆动</font><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/func_plat/index.html" style="text-align:justify;text-decoration:none">func_plat</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; 向前移动（Enable/Move）&nbsp;</font><span style="">(</span><span style="">并选中&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">时）</span><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><span style="">启用/</span><font>移动 </font><span style="">(</span><span style="">并选中&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">时）</span><span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">启用</span><font>/</font><font>向后移动&nbsp;</font><span style="">(</span><span style="">并选中&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">时）</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;<br></span><font color="#9fc5e8">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartOpening</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">打开结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndOpening</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartClosing</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">关闭结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndClosing</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)</span><span style="color:rgb(102,102,102)"><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">其中&nbsp;</span><font color="#00ffff">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/func_platrot/index.html" style="text-align:justify;text-decoration:none">func_platrot</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; Enable/Move 向前&nbsp;</font><span style="">（</span><span style="">选中了&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">）</span><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><span style="">启用/</span><font>移动&nbsp;</font><span style="">（</span><span style="">选中了&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">）</span><span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">启用</span><font>/</font><font>向后移动&nbsp;</font><span style="">（</span><span style="">选中了&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">）</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;<br></span><font color="#9fc5e8">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartOpening</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">打开结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndOpening</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartClosing</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">关闭结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndClosing</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)</span><span style="color:rgb(102,102,102)"><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">其中&nbsp;</span><font color="#00ffff">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="../../entity-guide/func_portal/index.html" style="line-height:24px;text-align:justify;text-decoration:none">func_portal</a></td>
+<td style="width:469px;height:24px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt; 启用传送门</font><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt;&nbsp;</font><font>切换传送门</font><span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">禁用传送门</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:24px"><font color="#666666">目标 -&gt; 无操作（用于其他用途）</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_pushable/index.html" style="text-decoration:none;text-align:justify">func_pushable</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 同步推动</font><span style="color:rgb(159,197,232);line-height:normal">***</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnBreak&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnBreak&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_recharge/index.html" style="text-align:justify;text-decoration:none">func_recharge</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 充能 1 点（手动添加的 targetname）</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（手动添加的 targetname）</span></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">耗尽时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnEmpty&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">充能完成时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnRecharged&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/func_rot_button/index.html" style="text-align:justify;text-decoration:none">func_rot_button</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;按下 on/toggle</span><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnPressed&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnPressed&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:168px"><a href="../../entity-guide/func_rotating/index.html" style="text-decoration:none;text-align:justify">func_rotating</a></td>
+<td style="width:469px;height:168px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开始移动</font><span style="color:rgb(255,0,255)">*</span><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 开始/</font><span style="">停止移动</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style="">停止移动</span><span style="color:rgb(255,0,255)">*</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style="color:rgb(255,0,255)">*</span><font>取决于&nbsp;</font><font color="#a64d79">遵循触发模式</font><font color="#6aa84f">&nbsp;</font><font>键值</font><span style="background-color:transparent">：</span><br> <font>&nbsp; -</font><font color="#9fc5e8">否</font><font>：&nbsp;</font><font color="#00ff00">开启</font><font>&nbsp;和&nbsp;</font><font color="#cc0000">关闭&nbsp;</font><font>的作用与</font><font color="#ffff00">&nbsp;切换</font><br> <span style="">&nbsp; -</span><font color="#9fc5e8">是</font><font>：同上，但&nbsp;</font><span style="color:rgb(0,255,0)">开启</span><font>&nbsp;会开始，而&nbsp;</font><span style="color:rgb(204,0,0)">关闭</span><span style="">&nbsp;仅停止旋转</span></td>
+<td style="width:354px;height:168px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/func_tank/index.html" style="text-align:justify;text-decoration:none">func_tank</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;取得控制权（并非每个&nbsp;</span><span style="">'!caller'&nbsp;</span><span style="">都能生效）<br> </span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnFireWhenControlled&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/func_tankcontrols/index.html" style="text-align:justify;text-decoration:none">func_tankcontrols</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;取得控制权&nbsp;</span><span style="">（手动添加的 targetname）</span><span style=""><br> </span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁&nbsp;</font><span style="">（手动添加的 targetname）</span></td>
+<td style="width:354px;height:72px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/func_tanklaser/index.html" style="text-align:justify;text-decoration:none">func_tanklaser</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;取得控制权（并非每个&nbsp;</span><span style="">'!caller'&nbsp;</span><span style="">都能生效）<br> </span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnFireWhenControlled&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/func_tankmortar/index.html" style="text-align:justify;text-decoration:none">func_tankmortar</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;取得控制权（并非每个&nbsp;</span><span style="">'!caller'&nbsp;</span><span style="">都能生效）<br> </span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnFireWhenControlled&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/func_tankrocket/index.html" style="text-align:justify;text-decoration:none">func_tankrocket</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>&nbsp;</font>&nbsp;<font>-&gt;</font><span style="">&nbsp;取得控制权（并非所有 '!caller' 都有效）<br> </span><span style="color:rgb(102,102,102)">关闭</span><span style="color:rgb(102,102,102)">&nbsp;-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:72px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnFireWhenControlled&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:144px"><a href="../../entity-guide/func_trackautochange/index.html" style="text-align:justify;text-decoration:none">func_trackautochange</a></td>
+<td style="width:469px;height:144px"><font color="#00ff00">开启</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">停止列车移动（沿轨道运行一段路径后）</span><font><br> </font><font color="#ffff00">切换&nbsp;</font><font>-&gt; 切换列车移动（沿轨道运行一段路径后）</font><span style=""><br> </span><font color="#cc0000">关闭</font>&nbsp;<font>-&gt;&nbsp;</font><span style="">开始列车移动（沿轨道运行一段路径后）</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁平台（列车不会继续前进）<br> 触发平台本身不会使平台移动，而且在触发 func_trackautochange 时可能会出现异常行为。</font></td>
+<td style="width:354px;height:144px"><font color="#e69138">**打开时触发</font><font color="#9fc5e8">&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnFullyOpen</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent;">)<br></span><font color="#e69138">**关闭时触发</font><font color="#f6b26b">&nbsp;</font><span style="">-</span><font style="background-color:transparent">&gt; 关闭</font><span style="">完成时</span><span style="background-color:transparent;">&nbsp;</span><font style="background-color:transparent">(</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent;">)</span><span style="background-color:transparent"><br></span><font color="#9fc5e8">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartOpening</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">打开结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndOpening</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartClosing</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">关闭结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndClosing</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">其中&nbsp;</span><font color="#00ffff">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font><br><font color="#ff9900" size="4">**</font>已废弃</td>
+</tr>
+<tr>
+<td style="width:188px;height:72px"><a href="../../entity-guide/func_trackchange/index.html" style="text-align:justify;text-decoration:none">func_trackchange</a></td>
+<td style="width:469px;height:72px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 移动平台 up/down</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁<br> 如果 tracktrain 在平台上，它也会随平台一起移动。</font></td>
+<td style="width:354px;height:72px"><font color="#e69138">**打开时触发</font><font color="#9fc5e8">&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnFullyOpen</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent;">)<br></span><font color="#e69138">**关闭时触发</font><font color="#f6b26b">&nbsp;</font><span style="">-</span><font style="background-color:transparent">&gt; 关闭</font><span style="">完成时</span><span style="background-color:transparent;">&nbsp;</span><font style="background-color:transparent">(</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent;">)</span><span style="background-color:transparent"><br></span><font color="#9fc5e8">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartOpening</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">打开结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndOpening</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartClosing</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br></span><font color="#9fc5e8">关闭结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndClosing</span><span style="">&nbsp;</span><font>(</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">)<br><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">其中&nbsp;</span><font color="#00ffff">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font><br><font color="#ff9900" size="4">**</font>已废弃</td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/func_tracktrain/index.html" style="text-decoration:none;text-align:justify">func_tracktrain</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开始移动</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 开始/</font><span style="">停止移动</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style="">停止移动</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:168px"><a href="../../entity-guide/func_train/index.html" style="text-decoration:none;text-align:justify">func_train</a></td>
+<td style="width:469px;height:168px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开始移动</font><span style="color:rgb(255,0,255)">*</span><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 开始/</font><span style="">停止移动</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style="">停止移动</span><span style="color:rgb(255,0,255)">*</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style="color:rgb(255,0,255)">*</span><font>取决于&nbsp;</font><font color="#a64d79">遵循触发模式</font><font color="#6aa84f">&nbsp;</font><font>键值</font><span style="background-color:transparent">：</span><br> <font>&nbsp; -</font><font color="#9fc5e8">否</font><font>：&nbsp;</font><font color="#00ff00">开启</font><font>&nbsp;和&nbsp;</font><font color="#cc0000">关闭&nbsp;</font><font>的作用等同于</font><font color="#ffff00">&nbsp;切换</font><br> <span style="">&nbsp; -</span><font color="#9fc5e8">是</font><font>：同上，但&nbsp;</font><span style="color:rgb(0,255,0)">开启</span><font>&nbsp;会启动，而&nbsp;</font><span style="color:rgb(204,0,0)">关闭</span><span style="">&nbsp;只会停止列车</span></td>
+<td style="width:354px;height:168px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="../../entity-guide/func_traincontrols/index.html" style="text-align:justify;text-decoration:none">func_traincontrols</a></td>
+<td style="width:469px;height:24px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+<td style="width:354px;height:24px"><span style="color:rgb(102,102,102)">目标 -&gt; 无（用于其他用途）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/func_wall/index.html" style="text-decoration:none;text-align:justify">func_wall</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 关闭动画贴图（+'NUM' 到 +A 状态）</font><font color="#9fc5e8">****</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 开始/</font><span style="">停止移动&nbsp;</span><span style="">（在 +'NUM'/+A 状态之间切换）</span><span style="color:rgb(159,197,232)">****</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style="">开启动画贴图</span><span style="">&nbsp;</span><span style="">（从 +A 到 +'NUM' 状态）</span><span style="color:rgb(159,197,232)">****</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/func_wall_toggle/index.html" style="text-decoration:none;text-align:justify">func_wall_toggle</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开启</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 切换</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt; 关闭</font><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:192px"><a href="../../entity-guide/func_water/index.html" style="text-align:justify;text-decoration:none">func_water</a></td>
+<td style="width:469px;height:192px"><font color="#00ff00">开启&nbsp;</font><span style="">-&gt; 若为 Closed/Open 则打开</span><font color="#ff00ff">*</font><span style="">&nbsp;</span><span style="">（</span><span style="">选中了&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">）</span><span style=""><br> </span><font color="#ffff00">切换&nbsp;</font><span style="">-&gt; 若为 Closed/Toggle 则打开</span><span style="">&nbsp;</span><span style="">如果未在移动（</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记</span><span style="background-color:transparent">）</span><font color="#6aa84f" style="background-color:transparent"><br> </font><font color="#cc0000">关闭</font><font>&nbsp;</font><span style="">-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><span style="">/关闭</span><font color="#ff00ff">*</font><span style="">&nbsp;</span><span style="">（</span><span style="">选中了&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">）</span><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style="color:rgb(255,0,255)">*</span><font>取决于&nbsp;</font><font color="#a64d79">遵循触发模式</font><font color="#6aa84f">&nbsp;</font><font>键值&nbsp;</font><span style="">（</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;已启用</span><span style="background-color:transparent">）</span><span style="background-color:transparent">：</span><br> <font>&nbsp; -</font><font color="#9fc5e8">否</font><font>：&nbsp;</font><font color="#00ff00">开启</font><font>&nbsp;和&nbsp;</font><font color="#cc0000">关闭&nbsp;</font><font>的作用与</font><font color="#ffff00">&nbsp;切换</font><br> <span style="">&nbsp; -</span><font color="#9fc5e8">是</font><font>：同上，但&nbsp;</font><span style="color:rgb(0,255,0)">开启</span><font>&nbsp;仅打开，且&nbsp;</font><span style="color:rgb(204,0,0)">关闭</span><span style="">&nbsp;仅关闭<br> </span><font>&nbsp; -</font><font color="#9fc5e8">是，即使当前正在移动</font><font>：&nbsp;</font><span style="">同上，强制 close/open</span></td>
+<td style="width:354px;height:192px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnFullyOpen/Closed&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnOpen&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">）<br></span><font color="#e69138">**打开时触发</font><font color="#9fc5e8">&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnFullyOpen</span><span style="">&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent;">）<br></span><font color="#e69138">**关闭时触发</font><font color="#f6b26b">&nbsp;</font><span style="">-</span><font style="background-color:transparent">&gt; On</font><span style="">Closed</span><span style="background-color:transparent;">&nbsp;</span><font style="background-color:transparent">（</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent;">）</span><span style="background-color:transparent"><br></span><font color="#9fc5e8">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartOpening</span><span style="">&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">）<br></span><font color="#9fc5e8">打开结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndOpening</span><span style="">&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">）<br></span><font color="#9fc5e8">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartClosing</span><span style="">&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">）<br></span><font color="#9fc5e8">关闭结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndClosing</span><span style="">&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">）</span><font color="#9fc5e8"><br> </font><font color="#9fc5e8">破坏时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnBreak&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent">）<br><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">其中&nbsp;</span><font color="#00ffff">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font><br><font color="#ff9900" size="4">**</font>已废弃</td>
+</tr>
+<tr>
+<td style="width:188px;height:120px"><a href="../../entity-guide/game_zone_player/index.html" style="text-decoration:none;text-align:justify">game_zone_player</a></td>
+<td style="width:469px;height:120px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 检查玩家是否存在并触发目标</font><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt;&nbsp;</font><span style="">检查玩家是否存在并触发目标</span><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt;&nbsp;</font><span style="">检查玩家是否存在并触发目标</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style="">实体将这些&nbsp;</span><span style="">输入传递给目标，并将玩家设为 '!activator'</span></td>
+<td style="width:354px;height:120px"><font color="#9fc5e8">面向 IN 玩家的目标</font><font>&nbsp;-&gt; <br> </font><span style="">OnTriggerPlayersInside&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">与收到的一致</font></span><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">面向 OUT 玩家的目标</font><font>&nbsp;-&gt;&nbsp;<br> </font><span style="">OnTriggerPlayersOutside&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">与收到的一致</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:192px"><a href="../../entity-guide/momentary_door/index.html" style="text-align:justify;text-decoration:none">momentary_door</a></td>
+<td style="width:469px;height:192px"><font color="#00ff00">开启&nbsp;</font><span style="">-&gt; 若为 Closed/Open 则打开</span><font color="#ff00ff">*</font><span style="">&nbsp;</span><span style="">（</span><span style="">选中了&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">）</span><span style=""><br> </span><font color="#ffff00">切换&nbsp;</font><span style="">-&gt; 若为 Closed/Toggle 则打开</span><span style="">&nbsp;</span><span style="">如果未在移动（</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记</span><span style="background-color:transparent">）</span><font color="#6aa84f" style="background-color:transparent"><br> </font><font color="#cc0000">关闭</font><font>&nbsp;</font><span style="">-&gt;&nbsp;</span><span style="color:rgb(102,102,102)">无操作</span><span style="">/关闭</span><font color="#ff00ff">*</font><span style="">&nbsp;</span><span style="">（</span><span style="">选中了&nbsp;</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;</span><span style="background-color:transparent">标记&nbsp;</span><span style="background-color:transparent">）</span><font color="#ffffff"><br> 移除</font><font>&nbsp;-&gt; 摧毁<br> </font><span style="color:rgb(255,0,255)">*</span><font>取决于&nbsp;</font><font color="#a64d79">遵循触发模式</font><font color="#6aa84f">&nbsp;</font><font>键值&nbsp;</font><span style="">（</span><font color="#6aa84f" style="background-color:transparent">切换</font><span style="background-color:transparent">&nbsp;已启用</span><span style="background-color:transparent">）</span><span style="background-color:transparent">：</span><br> <font>&nbsp; -</font><font color="#9fc5e8">否</font><font>：&nbsp;</font><font color="#00ff00">开启</font><font>&nbsp;和&nbsp;</font><font color="#cc0000">关闭&nbsp;</font><font>的作用与</font><font color="#ffff00">&nbsp;切换</font><br> <span style="">&nbsp; -</span><font color="#9fc5e8">是</font><font>：同上，但&nbsp;</font><span style="color:rgb(0,255,0)">开启</span><font>&nbsp;仅打开，且&nbsp;</font><span style="color:rgb(204,0,0)">关闭</span><span style="">&nbsp;仅关闭<br> </span><font>&nbsp; -</font><font color="#9fc5e8">是，即使当前正在移动</font><font>：&nbsp;</font><span style="">同上，强制 close/open</span></td>
+<td style="width:354px;height:192px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnFullyOpen/Closed&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnOpen&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">）<br> </span><font color="#e69138">**打开时触发</font><font color="#9fc5e8">&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnFullyOpen</span><span style="">&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent">）<br> </span><font color="#e69138">**关闭时触发</font><font color="#f6b26b">&nbsp;</font><span style="">-</span><font style="background-color:transparent">&gt; On</font><span style="">Closed</span><span style="background-color:transparent">&nbsp;</span><font style="background-color:transparent">（</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent">）<br></span><font color="#9fc5e8">开始打开时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartOpening</span><span style="">&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">）<br></span><font color="#9fc5e8">打开结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndOpening</span><span style="">&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">）<br></span><font color="#9fc5e8">开始关闭时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnStartClosing</span><span style="">&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">）<br></span><font color="#9fc5e8">关闭结束时触发</font><font>-&gt;&nbsp;</font><span style="">OnEndClosing</span><span style="">&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">TS*</span><span style="background-color:transparent;">）</span><font color="#9fc5e8"><br> </font><font color="#9fc5e8">破坏时触发&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnBreak&nbsp;</span><font>（</font><span style="color:rgb(0,255,255)">切换</span><span style="background-color:transparent">）<br><br></span><font color="#00ffff" size="4">*</font><span style="background-color:transparent;">其中&nbsp;</span><font color="#00ffff">TS&nbsp;</font>是对应的<font>&nbsp;触发状态键值</font><br><font color="#ff9900" size="4">**</font>已废弃</td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/momentary_rot_button/index.html" style="text-align:justify;text-decoration:none">momentary_rot_button</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 按下一次</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt; 用于其他用途，但会在转动时反复触发目标</font><span style="">&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/player_respawn_zone/index.html" style="text-decoration:none;text-align:justify">player_respawn_zone</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 重生</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/trigger_cameratarget/index.html" style="text-align:justify;background-color:transparent;line-height:24px;text-decoration:none">trigger_cameratarget</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开启</font><span style="">可点击性</span><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 切换可点击性</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt;&nbsp;</font><font>关闭&nbsp;</font><span style="">可点击性</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><font color="#9fc5e8">单击目标&nbsp;</font><span style="color:rgb(102,102,102)">（left/right/third）&nbsp;</span><span style="background-color:transparent">-&gt;&nbsp;<br> </span><font>取决于&nbsp;</font><font color="#a64d79">单击动作</font><font>&nbsp;设置</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_cdaudio/index.html" style="text-align:justify;text-decoration:none">trigger_cdaudio</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>,&nbsp;</font><font color="#ffff00">切换</font><font>,</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 播放音轨</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（音乐仍在播放）</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_changelevel/index.html" style="text-align:justify;text-decoration:none;background-color:transparent">trigger_changelevel</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 更换关卡</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_gravity/index.html" style="text-decoration:none;text-align:justify">trigger_gravity</a></td>
+<td style="width:469px;height:48px"><font color="#666666">开启、&nbsp;切换、&nbsp;关闭&nbsp;</font><span style="color:rgb(102,102,102)">-&gt;&nbsp;无操作</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁（已更改的重力不会被重置）</font></td>
+<td style="width:354px;height:48px"><font color="#666666">目标 -&gt; 无操作</font><br> <font color="#666666">移除目标 -&gt;&nbsp;无操作</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_hurt/index.html" style="text-align:justify;text-decoration:none">trigger_hurt</a></td>
+<td style="width:469px;height:48px"><font color="#00ff00">开启</font><font>、&nbsp;</font><font color="#ffff00">切换</font><font>、</font>&nbsp;<font color="#cc0000">关闭</font>&nbsp;<font>-&gt; 切换触发</font><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnDealDamage</span><span style="">&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">）<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;</font><font color="#666666">（未列出） </font><font>-&gt;&nbsp;</font><span style="">OnDealDamage&nbsp;</span><font>（</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">）</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:24px"><a href="../../entity-guide/trigger_monsterjump/index.html" style="text-decoration:none;text-align:justify">trigger_monsterjump</a></td>
+<td style="width:469px;height:24px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+<td style="width:354px;height:24px"><font color="#666666">&lt;N/</font><span style="color:rgb(102,102,102)">A&gt;</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_multiple/index.html" style="text-align:justify;text-decoration:none">trigger_multiple</a></td>
+<td style="width:469px;height:48px"><font color="#666666">开启,&nbsp;切换,&nbsp;关闭&nbsp;</font><span style="color:rgb(102,102,102)">-&gt;&nbsp;无操作</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnTouch/OnEnter/OnExit</span><span style="">&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnTouch</span><span style="">&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_once/index.html" style="text-align:justify;text-decoration:none">trigger_once</a></td>
+<td style="width:469px;height:48px"><font color="#666666">开启,&nbsp;切换,&nbsp;关闭&nbsp;</font><span style="color:rgb(102,102,102)">-&gt;&nbsp;无操作</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#9fc5e8">目标</font><font>&nbsp;-&gt;&nbsp;</font><span style="">OnTouch/OnEnter/OnExit</span><span style="">&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">切换</font></span><span style="background-color:transparent">)<br> </span><font color="#9fc5e8">移除目标</font><font>&nbsp;</font><font>-&gt;&nbsp;</font><span style="">OnTouch</span><span style="">&nbsp;</span><font>(</font><span style="background-color:transparent"><font color="#00ffff">移除</font></span><span style="background-color:transparent">)</span></td>
+</tr>
+<tr>
+<td style="width:188px;height:48px"><a href="../../entity-guide/trigger_push/index.html" style="text-decoration:none;text-align:justify">trigger_push</a></td>
+<td style="width:469px;height:48px"><font color="#666666">开启,&nbsp;切换,&nbsp;关闭&nbsp;</font><span style="color:rgb(102,102,102)">-&gt;&nbsp;无操作</span><font><br> </font><font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:48px"><font color="#666666">目标 -&gt; 无操作</font><br> <font color="#666666">移除目标 -&gt;&nbsp;无操作</font></td>
+</tr>
+<tr>
+<td style="width:188px;height:96px"><a href="../../entity-guide/trigger_teleport/index.html" style="text-align:justify;text-decoration:none">trigger_teleport</a></td>
+<td style="width:469px;height:96px"><font color="#00ff00">开启</font><font>&nbsp;-&gt; 开启</font><span style="">传送</span><br> <font color="#ffff00">切换</font><font>&nbsp;-&gt; 切换传送</font><br> <font color="#cc0000">关闭</font><font>&nbsp;-&gt;&nbsp;</font><font>关闭</font><span style="">传送</span><span style="">&nbsp;</span><br> <font color="#ffffff">移除</font><font>&nbsp;-&gt; 摧毁</font></td>
+<td style="width:354px;height:96px"><span style="color:rgb(102,102,102)">目标 -&gt; 无操作（另作他用）<br> </span><span style="color:rgb(102,102,102)">移除目标 -&gt;&nbsp;无操作</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<p><br> @ ——前缀，用于标记通过此 key/flag 引用本实体的实体，但本实体并不直接引用它们。<br> *从属（slave）——把该 multisource 当作“主控（master）”的那些实体。“slave”一词并不常用，此处仅用于正式表述。<br> ** ——按实体的时间间隔计时触发，而不是按服务器帧。<br> *** ——设置触发可推动物的实体（如按钮）时会出现异常行为：试着先行走，再在仍处于行走状态时使用该按钮，按钮会把可推动物推走。<br> **** ——如果 func_wall 具有动画或可切换贴图，当它被触发时，动画贴图会变为该贴图的 +A(Off) 变体（如果存在该变体）。</p>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/triggering_reference" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="active">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>

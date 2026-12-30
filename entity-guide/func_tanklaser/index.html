@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>func_tanklaser · Sven Co-op 实体指南（中文）</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="与 func_tank 相同，但发射的是激光而不是子弹。func_tanklaser 用于表示一门固定炮，在允许的情况下，玩家和怪物都可以控制它。无论哪一方要使用它，都必须连接到单个 func_tankcontrols 实体。如果你希望 func_tanklaser 可由玩家控制，需要指定 func_tanklaser">
+    <link rel="icon" type="image/png" href="../../assets/user/themes/darkquark/images/favicon.png" />
+    <link rel="canonical" href="https://www.svenmanor.com/entity-guide/func_tanklaser" />
+    <link href="../../assets/user/themes/darkquark/css/all.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/line-awesome.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/markdown-notices/assets/notices.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/form/assets/form-styles.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/simplesearch/css/simplesearch.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/plugins/login/css/login.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-exp.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/spectre-icons.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css-compiled/theme.min.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/user/themes/darkquark/css/custom.css" type="text/css" rel="stylesheet">
+    <link href="../../assets/site/zh.css" type="text/css" rel="stylesheet">
+
+</head>
+<body id="top" class=" header-fixed header-animated sticky-footer">
+    <div id="page-wrapper">
+        <section id="header" class="section">
+            <section class="container grid-lg">
+                <nav class="navbar">
+                    <section class="navbar-section logo">
+                        <a href="../../index.html" class="navbar-brand mr-10">
+                            <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                        </a>
+                    </section>
+                    <section class="navbar-section desktop-menu">
+                        <nav class="dropmenu animated">
+<ul>
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+                        </nav>
+                    </section>
+                </nav>
+            </section>
+        </section>
+        <div class="mobile-menu">
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+        </div>
+
+        <section id="start">
+            <section id="body-wrapper" class="section">
+                <section class="container grid-lg">
+
+                <section class="container grid-lg"><div class="search-wrapper local-search-box">
+  <form class="search" data-local-search-form="" role="search">
+    <input name="searchfield" class="search-input" aria-label="搜索实体指南" type="text" placeholder="搜索实体 / 键值 / 内容…" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="local-search-results" hidden=""></div>
+</div>
+
+                                            
+                                            <div class="flexwrap">
+        <div class="rowwrap">
+            <div class="columnwrap entityname"><h2>func_tanklaser</h2></div>
+            <div class="columnwrap entitylastmodified">
+                最后修改 <p>12-Jul-2023</p></div>
+        </div>
+        <div>
+            <div></div>
+<div class="container previewimg">
+<div class="columns">
+<div class="imagepadding column col-auto">
+<p><img src="../../assets/site/no-preview.svg" alt="暂无预览图" class="sc-no-preview"></p>
+</div>
+<div class="column entityentry">
+<p>与 <a href="../../entity-guide/func_tank/index.html">func_tank</a> 相同，但发射的是激光而不是子弹。func_tanklaser 用于表示一门固定炮，在允许的情况下，玩家和怪物都可以控制它。无论哪一方要使用它，都必须连接到单个 func_tankcontrols 实体。如果你希望 func_tanklaser 可由玩家控制，需要指定 func_tanklaser 的名称，并在本实体之外再使用 func_tankcontrols 实体。自动炮塔需要启用“激活”标记。实体需要一个与枪管绑定的 origin 笔刷，以便围绕它旋转。</p>
+</div>
+</div>
+</div>
+<div>
+<table class="titletable">
+<tbody>
+<tr>
+<td>
+<h3>键值</h3>
+</td>
+<td class="titletablecheck" id="checkboxandlabel"><input type="checkbox" id="displaycommon"><label for="displaycommon"> 显示通用键值</label></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>OnDestroy 函数</b></span> <kbd class="tooltip" data-tooltip="string">ondestroyfn</kbd> : 当实体以任何方式被销毁（杀死）时，从已解析的 .as 脚本文件中使用的函数名称。如果该函数归属于某个命名空间，则必须为键值使用带命名空间名称的前缀（例如 mynamespace::MyFunction）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>名称</b></span> <kbd class="tooltip" data-tooltip="target_source">targetname</kbd> : 设置 func_tanklaser 的名称，以便其他实体触发它来取得控制权，最好使用 <a href="../../entity-guide/func_tankcontrols/index.html">func_tankcontrols</a>。像 <a href="../../entity-guide/func_button/index.html">func_button</a> 这样的其他一些实体也可以。不接受 'Off' 使用类型。可被设为移除目标。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>目标</b></span> <kbd class="tooltip" data-tooltip="target_destination">target</kbd> : 每当受控的 func_tanklaser 开火时要触发的实体。触发使用类型为 'Toggle'。</p>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-1" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-1">
+<span style="color:#cae4fc;"><b>渲染键值</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染特效</b></span> <kbd class="tooltip" data-tooltip="choices">renderfx</kbd> : 设置自定义渲染 FX 特效。仅当“渲染模式”设置为 'Normal' 以外的值时有效</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-2" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-2">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 默认渲染。</li>
+<li><b>1</b> : 慢速脉冲 : 透明度在循环中缓慢地淡入淡出。</li>
+<li><b>2</b> : 快速脉冲 : 透明度在循环中快速地淡入淡出。</li>
+<li><b>3</b> : 慢速宽脉冲 : 透明度在循环中缓慢地大幅度淡入淡出。</li>
+<li><b>4</b> : 快速宽脉冲 : 透明度在循环中快速地大幅度淡入淡出。</li>
+<li><b>9</b> : 慢速频闪 : 规则地慢速 appearing/dissapearing.</li>
+<li><b>10</b> : 快速频闪 : 规则地快速 appearing/dissapearing.</li>
+<li><b>11</b> : 更快频闪 : 规则地极快 appearing/dissapearing.</li>
+<li><b>12</b> : 慢速闪烁 : 随机慢速 appearing/dissapearing.</li>
+<li><b>13</b> : 快速闪烁 : 随机快速 appearing/dissapearing.</li>
+<li><b>5</b> : 慢速淡出消失 : 不起作用。缓慢淡出直至完全隐形。仅在实体生成时，或在运行时更改了它的“渲染 FX”（例如通过 env_render）时生效一次。需要较高的“FX 特效量”</li>
+<li><b>6</b> : 快速淡出消失 : 不起作用。快速淡出直至完全不可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较高的“FX 量”</li>
+<li><b>7</b> : 慢速变为固体 : 不起作用。从不可见缓慢淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>8</b> : 快速变为固体 : 不起作用。从不可见快速淡入到完全可见。仅在实体生成时或运行时（例如通过 env_render）更改其“渲染 FX”后生效一次。需要较低或为零的“FX 量”</li>
+<li><b>14</b> : 恒定辉光 : 仅适用于 'Glow' 渲染模式的精灵。禁用精灵缩放。</li>
+<li><b>15</b> : 扭曲 : 随机扭曲，循环。</li>
+<li><b>16</b> : 全息（扭曲 + 淡出） : 应用“随机扭曲”+“脉冲”，循环播放。</li>
+<li><b>17</b> : 死亡玩家（DONT USE！）</li>
+<li><b>18</b> : 爆炸（类似 Garg）</li>
+<li><b>19</b> : 辉光壳层 : 为模型添加漂亮的动态辉光壳层。可以应用颜色。“FX 特效量”控制辉光壳层的大小。</li>
+<li><b>20</b> : ClampMinScale（精灵）</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>渲染模式</b></span> <kbd class="tooltip" data-tooltip="choices">rendermode</kbd> : 渲染模式决定此实体的渲染方式。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-3" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-3">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 普通 : 普通渲染。实体将接受光照，但精灵除外。使用此项时“FX 特效量”不再适用。</li>
+<li><b>1</b> : 颜色 : 仅限笔刷实体：此实体不会渲染贴图，而是整体显示为一种颜色，由“FX 特效颜色”设置。“FX 特效量”设置透明度。0 表示不可见，255 表示完全不透明。</li>
+<li><b>2</b> : 贴图 : 仅渲染贴图。实体不会接受光照，而是按贴图原样渲染。“FX 特效量”用于设置透明度。0 表示不可见，255 表示完全不透明。这用于窗户等透明物体。提示：如果只用单个实体制作一扇隔开暗室与亮室的窗户，可以给从暗室看到的一侧应用比从亮室看到的一侧更亮的玻璃贴图。这样，从两侧看窗户的亮度都会显得真实，而不只是其中一侧。通常，越暗的房间需要越低的渲染量，让玻璃更加透明，否则窗户会亮得不合常理。</li>
+<li><b>3</b> : 辉光 : 仅限精灵。无论你与它的距离如何，精灵看起来大小都相同。此外，你离它越远，它就越不明显（在约 500 个单位远时已几乎不可见）。适合用于灯光光晕。此模式以叠加模式渲染精灵。</li>
+<li><b>4</b> : 固体 : 仅笔刷实体。笔刷实体中所有以 '{' 开头的贴图，其调色板的最后一种颜色（通常为蓝色、黑色或紫色）会被渲染为完全透明。这用于带镂空部分的贴图，例如格栅和栏杆。需要将“FX 特效量”设置为大于 0 的值，通常为 255。</li>
+<li><b>5</b> : 叠加 : 与“渲染模式”的“贴图”作用相同，只不过实体的外观会叠加到背景上，而不是取平均值。这意味着贴图中的黑色像素会完全透明，而全亮像素则以“FX 特效量”除以 255 的系数叠加。这常用于表示发光亮点的精灵，以及用覆盖层 func_illusionaries 让计算机贴图呈现出许多细小的发光灯、屏幕及其他元素的外观。渲染量为 255 时很明亮，0 时不可见。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>FX 特效量 (1 - 255)</b></span> <kbd class="tooltip" data-tooltip="integer">renderamt</kbd> : 当使用的“渲染模式”不是“普通”时采用的渲染量。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>FX 特效颜色 (R G B)</b></span> <kbd class="tooltip" data-tooltip="color255">rendercolor</kbd> : 与“渲染模式”的“颜色”和“辉光”配合使用，用于设置颜色。也会设置“辉光壳层”渲染模式下的颜色。</p>
+</div>
+</div>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>全局实体名称</b></span> <kbd class="tooltip" data-tooltip="string">globalname</kbd> : 实体的全局名称，允许在多个地图中拥有同一个实体（例如 map1 和 map2 中的电梯具有相同的“全局实体名称”，这会告诉引擎将这些实体视为同一个实体，因此所有电梯设置、位置、动作等都会在地图切换的瞬间复制到另一个地图）。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>俯仰 偏航 翻滚 (X Y Z)</b></span> <kbd class="tooltip" data-tooltip="string">angles</kbd> : 这里的 Z 表示 Y，Y 表示 Z，也就是说，要按 Hammer 网格的思维方式来理解。（Hammer 用 Z 表示高度，用 Y 表示深度，而其他所有正常的三维应用程序恰好相反；尽管如此，此键值描述中的字母仍按惯例顺序排列）从技术上讲，这是一个包含欧拉角的三维向量，用于描述实体的旋转或效果方向。例如，func_door_rotating 会将其用作初始旋转，而 trigger_push 则会保持其原始朝向，并将其用于推动效果的方向。欧拉角是一个层级系统，用于确定物体在三维空间中的朝向。偏航值为 0 表示实体面向东方。（在俯视图中朝右）90 表示面向北方。（在俯视图中朝上）偏航之后应用俯仰。想象在第一人称视角下用你的角色瞄准 up/down。最后应用翻滚值。想象你的角色在第一人称视角下向侧面倒下。有些实体（大多是点实体）不会将 angles 键值用于任何用途。</p>
+</div>
+<div class="entityentry commonkeys-checkbox">
+<p><span style="color:#9fc5e8;"><b>（队伍）主控</b></span> <kbd class="tooltip" data-tooltip="string">master</kbd> : 目前不受支持。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>偏航速率</b></span> <kbd class="tooltip" data-tooltip="string">yawrate</kbd> : 枪管水平方向的旋转速度，单位为度/秒。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>偏航范围</b></span> <kbd class="tooltip" data-tooltip="string">yawrange</kbd> : 枪管向左、向右每一侧水平旋转的范围（度）。整个枪管范围是这个值的两倍，例如设为 90 时，枪管可向左旋转 90 度、向右旋转 90 度，总计 180 度。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>偏航容差</b></span> <kbd class="tooltip" data-tooltip="string">yawtolerance</kbd> : 额外的左右范围。如果炮管试图转动超出偏航范围 + 偏航容差，就会迅速回到最大偏航范围。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>俯仰速率</b></span> <kbd class="tooltip" data-tooltip="string">pitchrate</kbd> : 枪管垂直方向的旋转速度，单位为度/秒。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>俯仰范围</b></span> <kbd class="tooltip" data-tooltip="string">pitchrange</kbd> : 枪管上下垂直旋转的范围。整个枪管范围是这个值的两倍，例如设为 10 时，枪管可向上旋转 10 度、向下旋转 10 度，总计 20 度。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>俯仰容差</b></span> <kbd class="tooltip" data-tooltip="string">pitchtolerance</kbd> : 额外的上下范围。如果炮管试图转动超出俯仰范围 + 俯仰容差，就会迅速回到最大俯仰范围。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>枪管长度</b></span> <kbd class="tooltip" data-tooltip="string">barrel</kbd> : 决定子弹从何处射出。距离从 origin 笔刷计算到枪管末端。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>枪管水平宽度</b></span> <kbd class="tooltip" data-tooltip="string">barrely</kbd> : 枪管的水平宽度（x 轴）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>枪管垂直宽度</b></span> <kbd class="tooltip" data-tooltip="string">barrelz</kbd> : 枪管的垂直宽度（z 轴）。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>烟雾精灵</b></span> <kbd class="tooltip" data-tooltip="string">spritesmoke</kbd> : 每次射出子弹时显示的精灵名称。以 'sprites/' 文件夹开头。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>闪光精灵</b></span> <kbd class="tooltip" data-tooltip="string">spriteflash</kbd> : 用作枪口闪光的精灵名称。以 'sprites/' 文件夹开头。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>精灵缩放</b></span> <kbd class="tooltip" data-tooltip="string">spritescale</kbd> : 烟雾精灵和闪光精灵的缩放。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>旋转音效</b></span> <kbd class="tooltip" data-tooltip="sound">rotatesound</kbd> : 枪管旋转时循环播放的音效文件。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>射速</b></span> <kbd class="tooltip" data-tooltip="string">firerate</kbd> : 每秒发射的子弹数。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>每发子弹伤害</b></span> <kbd class="tooltip" data-tooltip="string">bullet_damage</kbd> : 每次射击造成的伤害。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>持续射击时间</b></span> <kbd class="tooltip" data-tooltip="string">persistence</kbd> : 当玩家离开视野后，此实体继续射击的秒数。仅对自动炮塔有效。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>子弹精度</b></span> <kbd class="tooltip" data-tooltip="choices">firespread</kbd> : 允许自定义子弹散布程度，从完美射击到《星球大战》风暴兵般的准头。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-4" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-4">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0</b> : 完美射击</li>
+<li><b>1</b> : 小锥形</li>
+<li><b>2</b> : 中锥形</li>
+<li><b>3</b> : 大锥形</li>
+<li><b>4</b> : 超大锥形</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最小目标距离</b></span> <kbd class="tooltip" data-tooltip="string">minRange</kbd> : 射击目标所需的最小视距，仅用于自动炮塔。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最大目标距离</b></span> <kbd class="tooltip" data-tooltip="string">maxRange</kbd> : 射击目标的最大视距，仅用于自动炮塔。高于 2048 的值无效。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>最低光照等级</b></span> <kbd class="tooltip" data-tooltip="string">_minlight</kbd> : 设置最低光照等级。如果实体在编译后的地图中过暗，请设置此值。对于计算机屏幕或全息影像等也很有用。默认值为 0，最大值为 1。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 玩家</b></span> <kbd class="tooltip" data-tooltip="choices">relation_player</kbd> : 设置对玩家的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-5" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-5">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 未知</b></span> <kbd class="tooltip" data-tooltip="choices">relation_none</kbd> : 设置对分类为 "unknown" 的实体的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-6" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-6">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 机械</b></span> <kbd class="tooltip" data-tooltip="choices">relation_machine</kbd> : 设置对机械的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-7" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-7">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 人类被动</b></span> <kbd class="tooltip" data-tooltip="choices">relation_human_passive</kbd> : 设置对（被动）人类的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-8" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-8">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 人类军方</b></span> <kbd class="tooltip" data-tooltip="choices">relation_human_militar</kbd> : 设置对人类军方的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-9" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-9">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 外星军方</b></span> <kbd class="tooltip" data-tooltip="choices">relation_alien_militar</kbd> : 设置对外星军方的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-10" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-10">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 外星被动</b></span> <kbd class="tooltip" data-tooltip="choices">relation_alien_passive</kbd> : 设置对被动型外星生物的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-11" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-11">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 外星怪物</b></span> <kbd class="tooltip" data-tooltip="choices">relation_alien_monster</kbd> : 设置对外星怪物的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-12" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-12">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 外星猎物</b></span> <kbd class="tooltip" data-tooltip="choices">relation_alien_prey</kbd> : 设置对外星猎物的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-13" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-13">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 外星掠食者</b></span> <kbd class="tooltip" data-tooltip="choices">relation_alien_predator</kbd> : 设置对外星掠食者的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-14" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-14">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 昆虫</b></span> <kbd class="tooltip" data-tooltip="choices">relation_insect</kbd> : 设置对昆虫的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-15" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-15">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 玩家盟友</b></span> <kbd class="tooltip" data-tooltip="choices">relation_player_ally</kbd> : 设置对玩家盟友的关系。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-16" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-16">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 玩家生化武器</b></span> <kbd class="tooltip" data-tooltip="choices">relation_player_bioweapon</kbd> : 设置对玩家生化武器的关系（例如玩家投掷的 snark）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-17" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-17">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>R 怪物生化武器</b></span> <kbd class="tooltip" data-tooltip="choices">relation_monster_bioweapon</kbd> : 设置对怪物生化武器的关系（例如 shocktroopers 掉落的 shockroach）。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-18" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-18">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>-2</b> : 盟友</li>
+<li><b>-1</b> : 友方</li>
+<li><b>0</b> : 无关系</li>
+<li><b>1</b> : 厌恶</li>
+<li><b>2</b> : 憎恨</li>
+<li><b>3</b> : 死敌</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="accordion entityentry">
+<input type="checkbox" id="accordion-19" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-19">
+<span style="color:#cae4fc;"><b>ZHLT 键值</b></span>
+<i class="icon icon-arrow-right mr-1"></i>
+</label>
+<div class="accordion-body entgroup">
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 模板模型目标</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_usemodel</kbd> : 对于笔刷实体：设置此实体的笔刷模型模板。将其设为另一个笔刷实体（现称为模板）的名称，就会改用该实体的笔刷模型。模板可以通过“复制”单个笔刷实体（按名称标识的模板）并在多处使用来节省服务器资源（可用于桌子、柱子、桶、汽车等实体）。此外，编译地图时，无论有多少实体引用某个模板，该模板都只占用一个实体槽位。对于基于模型的点实体：复制指定实体的显示模型，以改用它的模型。在大多数情况下，使用“自定义模型”更为合适，但如果无法使用，请使用“ZHLT 从目标复制光照”。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 从目标复制光照</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_copylight</kbd> : 对于笔刷实体：从指定实体复制光照信息。当我们希望此实体以与地图中其他实体相似的方式被照亮时，这会很有用。例如，地图上有几个 func_pushables，它们的光照各不相同，但它们可以移动（而动态实体上的光照不会更新），看起来可能会很粗糙。借助此键值，我们可以避免这种情况，让所有 func_pushables 以相同的方式接收光照。另一个例子：走廊里有几扇窗户（例如 func_breakables），它们的光照都还可以接受，但最后一扇窗户从另一个房间接收到了一部分光线，破坏了整体氛围。我们可以把这扇窗户的“从目标复制光照”设为任意另一扇窗户来修复。请注意，这也可以用于完全不同的实体，因此我们也可以把光照从 func_door 复制到 func_breakable。对于基于模型的点实体：如果你对模型光照不满意（例如太暗），可以在此指定一个实体的名称，以复制它的光照数值——它可以是另一个基于模型的实体，或者干脆是 <a href="../../entity-guide/info_target/index.html">info_target</a>。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 禁用裁剪</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_noclip</kbd> : 启用或禁用实体的碰撞。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-20" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-20">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 默认 : 保持默认碰撞。</li>
+<li><b>1 </b> : 始终非固体 : 这会使实体变为非固体——该实体的所有碰撞信息都会被忽略。当实体没有内置的禁用碰撞能力（例如在 func_door 中选择“Passable”标记），而你非常希望禁用此实体的碰撞时，可以使用它。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 不可见</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_invisible</kbd> : 仅限笔刷实体。决定实体是否可见。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-21" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-21">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 可见（默认）</li>
+<li><b>1 </b> : 不可见</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 自定义阴影（不透明时）</b></span> <kbd class="tooltip" data-tooltip="string">zhlt_customshadow</kbd> : 仅限不透明笔刷实体。如果此实体的“ZHLT 光照标记”使用了任何含 'Opaque' 一词的选项，就可以自定义该实体投下的阴影。数值格式：[0 - 1.0] [0 - 1.0] [0 - 1.0]，三个值表示颜色，或只用一个值表示透明度。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 嵌入光照贴图（半透明时）</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_embedlightmap</kbd> : 仅限透明笔刷实体。将其设为 'Yes'，这个透明实体会从周围环境获取光照，看起来会自然得多。当实体（例如由 func_wall 表示的玻璃）忽略周围的光照时，可以使用它。请注意，这开销很大，因此不应过于频繁地使用，但这些光照贴图的分辨率可以通过下方说明的键值来控制。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-22" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-22">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 否（默认）</li>
+<li><b>1 </b> : 是</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 嵌入光照贴图分辨率</b></span> <kbd class="tooltip" data-tooltip="integer">zhlt_embedlightmapresolution</kbd> : 取值为 2 的幂，用于控制透明贴图所嵌入光照贴图的分辨率（见上方键值）。数值越高，优化效果越好。默认且推荐的值为 4。</p>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 光照标记</b></span> <kbd class="tooltip" data-tooltip="choices">zhlt_lightflags</kbd> : 仅限笔刷实体。更改投射或接收光照的设置。</p>
+<div class="accordion">
+<input type="checkbox" id="accordion-23" name="accordion-checkbox" hidden="">
+<label class="accordion-header" for="accordion-23">
+<i class="icon icon-arrow-right mr-1"></i>
+选项：
+</label>
+<div class="accordion-body">
+<ul>
+<li><b>0 </b> : 默认 : 让实体自行决定光照设置。</li>
+<li><b>1 </b> : 嵌入修复 : 对指定实体禁用渗色修复。有时实体穿墙后，某一侧的光照可能会出错。出现此问题时使用该标记。</li>
+<li><b>2 </b> : 不透明（阻挡光线） : 对于 func_door 或 func_illusionary 生成阴影可能很有用。也可以在透明 '{' 贴图上以 'Solid' 渲染模式（量：255）生成阴影。请注意，阴影锐度取决于编译参数 '-blur' 的值。上方地图的模糊值为 0.5（默认为 1.5）。</li>
+<li><b>3 </b> : 不透明 + 嵌入修复 : 同时采用 'Opaque' 和 'Embedded Fix' 两项设置。</li>
+<li><b>6 </b> : 不透明 + 凹面修复 : 你可以使用 'Concave Fix' 来代替 'Embedded Fix'。它通常用于曲面实体，当你发现曲面（拱形）实体上出现黑色接缝时就可以使用。</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>ZHLT 光照原点目标</b></span> <kbd class="tooltip" data-tooltip="string">light_origin</kbd> : 将其设为 <a href="../../entity-guide/info_target/index.html">info_target</a> 的名称，此实体将从指定的 <a href="../../entity-guide/info_target/index.html">info_target</a> 位置而非自身位置接收光照。由于许多实体可以移动，而光照不会动态更新，因此你可以选择实体在游戏中的受光方式（例如电梯、可推动物体等）。现在，你不必为了获得理想的外观而在地图起始时把整个实体放进光照充足的房间了。</p>
+</div>
+</div>
+</div>
+<div class="entityentry">
+<p><span style="color:#9fc5e8;"><b>env_laser 实体</b></span> <kbd class="tooltip" data-tooltip="target_source">laserentity</kbd> : 为了让 func_tanklaser 具有视觉特效，需要从在此指定的 env_laser 实体复制这些特效。</p>
+</div>
+</div>
+<h3>标记</h3>
+<hr>
+<div class="entityflags">
+<ul>
+<li class="imagepadding">
+<p><b>1 </b> : <span style="color:#9fc5e8;">Active</span> : 使此 func_tanklaser 在启动时即处于激活状态，这意味着它会试图杀死视野距离内的每一个敌人。</p>
+</li>
+<li class="imagepadding">
+<p><b>16</b> : <span style="color:#9fc5e8;">Only Direct</span> : 如果选择，自动 func_tanklaser 只会在目标处于其视线内时触发其目标。</p>
+</li>
+<li class="imagepadding">
+<p><b>32</b> : <span style="color:#9fc5e8;">Controllable</span> : 如果选择，玩家可以控制此炮塔。请记住，这需要 <a href="../../entity-guide/func_tankcontrols/index.html">func_tankcontrols</a>。</p>
+</li>
+<li class="imagepadding">
+<p><b>512</b> : <span style="color:#9fc5e8;">Use Relations</span> : 启用关系键值的使用（可能存在问题）。</p>
+</li>
+<li class="imagepadding">
+<p><b>1024</b> : <span style="color:#9fc5e8;">Player can't fire</span> : 阻止玩家开火（玩家仍可能登上坦克）。</p>
+</li>
+<li class="imagepadding">
+<p><b>2048 </b> : <span style="color:#9fc5e8;">Not in Deathmatch</span> : 在 Sven Co-op 中已废弃。使该实体不出现在多人游戏中。</p>
+</li>
+</ul>
+</div>
+<div class="notices blue">
+<p>炮塔既可以受控也可以是自动的——在玩家取得对此 func_tank 的控制之前，它会攻击玩家。</p>
+</div>
+<div class="notices blue">
+<p>在编辑器的 x/y 视图中，实体必须朝向东方；枪管的角度必须在物体属性中通过 'Yaw' 罗盘进行自定义。</p>
+</div>
+<div class="notices red">
+<p>所有 func_tank 实体的最大范围不能设置得高于 2048。</p>
+</div>
+        </div>
+    </div>
+
+                </section>
+            
+                </section>
+            </section>
+        </section>
+    </div>
+    <section id="footer" class="section bg-gray">
+        <section class="container grid-lg">
+            <div class="theme-switch">
+                <div class="switch"></div>
+            </div>
+            <p class="footer-badges">
+                <a href="http://www.svencoop.com/" target="_blank" rel="noopener"><img src="../../assets/site/svenbutton.gif" alt="Sven Co-op" /></a>
+                <a href="http://scmapdb.com/" target="_blank" rel="noopener"><img src="../../assets/site/scmapdb.svg" alt="Sven Co-Op Map Database" /></a>
+                <a href="https://svencoopedia.fandom.com/" target="_blank" rel="noopener"><img alt="Sven Co-Opedia" src="../../assets/user/pages/images/scpedia.png" /></a>
+            </p>
+            <p class="footer-note">中文离线汉化版 · 内容译自 <a href="https://www.svenmanor.com/entity-guide">Sven Co-op Manor</a>，原文版权归原作者所有 · <a href="https://www.svenmanor.com/entity-guide/func_tanklaser" target="_blank" rel="noopener">查看本页英文原文</a></p>
+        </section>
+    </section>
+
+    <div class="mobile-container">
+        <div class="overlay" id="overlay">
+            <div class="mobile-logo">
+                <a href="../../index.html" class="navbar-brand mr-10">
+                    <img src="../../assets/user/themes/darkquark/images/logo/customLogoprojektrebirth.png" alt="Sven Coop Manor" />
+                </a>
+            </div>
+            <nav class="overlay-menu">
+<ul class="tree">
+  <li><a href="../../index.html" class="">首页</a>
+  </li>
+  <li><a href="../../entity-guide/index.html" class="active">实体指南</a>
+    <ul>
+      <li><a href="../../entity-guide/triggering_system/index.html" class="">触发系统</a></li>
+      <li><a href="../../entity-guide/trigger_filtering/index.html" class="">触发过滤</a></li>
+      <li><a href="../../entity-guide/entity_rendering/index.html" class="">实体渲染</a></li>
+      <li><a href="../../entity-guide/entity_keyvalues/index.html" class="">实体键值</a></li>
+      <li><a href="../../entity-guide/common_keyvalues/index.html" class="">通用键值</a></li>
+      <li><a href="../../entity-guide/custom_keyvalues/index.html" class="">自定义键值</a></li>
+      <li><a href="../../entity-guide/entity_cvars/index.html" class="">实体 CVAR</a></li>
+      <li><a href="../../entity-guide/triggering_reference/index.html" class="">I/O 触发参考</a></li>
+      <li><a href="../../entity-guide/zhlt_keyvalues/index.html" class="">ZHLT 键值</a></li>
+      <li><a href="../../entity-guide/material_sounds/index.html" class="">材质音效</a></li>
+      <li><a href="../../entity-guide/entity_sounds/index.html" class="">实体音效</a></li>
+    </ul>
+  </li>
+  <li><a href="../../about/index.html" class="">关于</a>
+  </li>
+</ul>
+
+            </nav>
+        </div>
+    </div>
+
+    <script>window.__SC_SEARCH_ROOT__ = "../../";</script>
+    <script src="../../assets/system/assets/jquery/jquery-3.x.min.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/jquery.treemenu.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/site.js"></script>
+    <script src="../../assets/user/themes/darkquark/js/checkboxCommon.js"></script>
+    <script src="../../assets/site/search-index.js"></script>
+    <script src="../../assets/site/search-local.js"></script>
+
+</body>
+</html>
